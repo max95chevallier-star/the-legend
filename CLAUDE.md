@@ -10,8 +10,15 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   (`output: "export"`) : aucune fonction serveur, aucune optimisation d'image à la volée.
 - Données en JSON dans data/, types dans lib/types.ts, adresses dans lib/liens.ts.
 - Guide graphique en tête de app/globals.css. Couleurs uniquement par variables.
-- /demo présente tous les composants (non indexée). SilhouetteDemo ne sert que là.
+- /demo présente les composants (non indexée).
 - Zéro invention : une donnée sans source reste vide (`verified: false`).
 - Images : licence libre uniquement, avec auteur, licence et modifications affichés.
 - Avant d'envoyer : `npm run types`, `npm run lint`, `npm run build`.
 - Max n'est pas développeur : expliquer en français simple, en le tutoyant.
+- Vitrine (components/vitrine/) : une voiture détourée par écran dans une galerie
+  blanche. C'est l'effet « grandiose et futuriste » demandé par Max (inspirations :
+  sites Porsche et Aston Martin). Fond clair conservé.
+- Designers : ni onglet ni page. Leur nom est cliquable et mène à un petit chapitre
+  dans la fiche du modèle (décision de Max).
+- Photos : `node scripts/images.mjs <png détouré> <nom>`, puis crédit dans `images`
+  du modèle (`edits: "détourée"` obligatoire si la photo a été détourée).

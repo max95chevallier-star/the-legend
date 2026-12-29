@@ -1,0 +1,31 @@
+{
+  "slug": "aston-martin",
+  "name": "Aston Martin",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "GB",
+  "city": "Gaydon",
+  "continent": "europe",
+  "coords": {
+    "lat": 52.19,
+    "lng": -1.49
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#00594f",
+  "livery": [
+    "#00594f",
+    "#c6d64a",
+    "#00594f"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

@@ -24,6 +24,8 @@
   --contour: #8a8a84; /* bordure des boutons et filtres : 3:1 sur le fond */
   --geant: #dcdcd6; /* lettrage géant, décoratif */
   --accent: #c8102e;
+  --mur: #dfe1e1; /* murs de la vitrine */
+  --ombre: #b9bdbf; /* ombres de la vitrine */
 }
 
 @theme inline {
@@ -184,28 +186,110 @@ body {
   }
 }
 
-/* ---------- Mode affiche (components/modele/Affiche.tsx) ---------- */
-.affiche {
-  container-type: inline-size;
+/* ---------- Vitrine (components/vitrine/) ----------
+   Une voiture par écran, d'un bord à l'autre. À l'arrivée, les néons
+   s'allument du fond vers l'avant, le nom monte, la voiture entre. */
+.vitrine {
   position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--fond) 0%, var(--surface) 100%);
+  background: var(--mur);
 }
-.affiche-geant {
-  /* --lettres : longueur du nom, pour qu'il remplisse la largeur sans déborder */
-  font-size: min(38cqw, calc(112cqw / var(--lettres)));
-  line-height: 0.78;
-  letter-spacing: -0.04em;
+.vitrine-decor {
+  z-index: -3;
+}
+.vitrine-geant {
+  position: absolute;
+  z-index: -2;
+  inset-inline: 0;
+  bottom: 41%;
+  text-align: center;
+  /* le nom remplit la largeur, sans dépasser une hauteur raisonnable */
+  font-size: min(27cqw, 46svh, calc(118cqw / var(--lettres)));
+  line-height: 0.74;
+  letter-spacing: -0.045em;
   white-space: nowrap;
 }
-.affiche-contour {
-  color: transparent;
-  -webkit-text-stroke: 2px var(--contour);
+.vitrine-voiture {
+  position: absolute;
+  z-index: -1;
+  bottom: 17.5%;
+  left: 50%;
+  width: min(74cqw, 118svh);
+  translate: -50% 0;
 }
-
-/* ---------- Scène d'une décennie (components/SceneDecennie.tsx) ---------- */
-.studio {
-  background: linear-gradient(180deg, var(--surface) 0%, var(--filet) 62%, var(--fond) 78%, var(--surface) 100%);
+.vitrine-reflet {
+  position: absolute;
+  inset-inline: 0;
+  top: 97%;
+  transform: scaleY(-1);
+  opacity: 0.22;
+  -webkit-mask-image: linear-gradient(0deg, #000 0%, transparent 42%);
+  mask-image: linear-gradient(0deg, #000 0%, transparent 42%);
+}
+@media (max-width: 767px) {
+  .vitrine-voiture {
+    width: 98cqw;
+    bottom: 27%;
+  }
+  .vitrine-geant {
+    bottom: 47%;
+    font-size: min(40cqw, calc(132cqw / var(--lettres)));
+  }
+  .vitrine {
+    background: var(--filet);
+  }
+  .vitrine-decor {
+    height: 86%;
+  }
+  .vitrine-podium {
+    transform: scale(0.385, 0.6);
+    transform-origin: 800px 812px;
+  }
+}
+/* la rampe des décennies occupe le bas de l'écran */
+.decennies .vitrine {
+  min-height: calc(100svh - 56px);
+}
+.vitrine-anneau {
+  stroke-dasharray: 1;
+}
+[data-allumee="non"] .vitrine-neon {
+  opacity: 0;
+}
+[data-allumee="non"] :is(.vitrine-geant, .vitrine-voiture) {
+  opacity: 0;
+}
+[data-allumee="oui"] .vitrine-neon {
+  animation: neon 600ms ease both;
+}
+[data-allumee="oui"] .vitrine-geant {
+  animation: monte 1100ms var(--ease-doux) 350ms both;
+}
+[data-allumee="oui"] .vitrine-voiture {
+  animation: entre 1300ms cubic-bezier(0.16, 1, 0.3, 1) 450ms both;
+}
+[data-allumee="oui"] .vitrine-anneau {
+  animation: trace 1400ms var(--ease-doux) 700ms both;
+}
+@keyframes neon {
+  0% { opacity: 0; }
+  35% { opacity: 0.9; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+@keyframes monte {
+  from { opacity: 0; transform: translateY(18%); }
+}
+@keyframes entre {
+  from { opacity: 0; transform: translateX(16%); }
+}
+@keyframes trace {
+  from { stroke-dashoffset: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -216,6 +300,7 @@ body {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     transition-duration: 0.01ms !important;
   }
 }

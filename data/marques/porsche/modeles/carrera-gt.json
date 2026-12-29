@@ -1,0 +1,45 @@
+{
+  "slug": "carrera-gt",
+  "brand": "porsche",
+  "name": "Carrera GT",
+  "tagline": "Un V10 né pour la course",
+  "summary": "Un V10 atmosphérique de 5,7 litres et 1 270 exemplaires assemblés à Leipzig.",
+  "types": [
+    "supercar",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2003,
+    "verified": true,
+    "source": "cgt"
+  },
+  "yearEnd": {
+    "value": 2006,
+    "verified": true,
+    "source": "cgt"
+  },
+  "designers": {
+    "value": null,
+    "verified": false,
+    "note": "Équipe de Harm Lagaay, chef du design Porsche : auteurs précis à confirmer"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "production": {
+    "value": 1270,
+    "verified": true,
+    "source": "cgt"
+  },
+  "images": [],
+  "sources": [
+    {
+      "id": "cgt",
+      "title": "Celebrating 20 years of the Porsche Carrera GT",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_US/products/porsche-klassik-20-years-carrera-gt-22859.html"
+    }
+  ]
+}

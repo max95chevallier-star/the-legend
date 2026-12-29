@@ -1,0 +1,48 @@
+{
+  "slug": "300-sl",
+  "brand": "mercedes-benz",
+  "name": "300 SL",
+  "tagline": "Des portes qui s’ouvrent vers le ciel",
+  "summary": "Ses portes papillon répondent à une contrainte : le châssis tubulaire, trop haut sur les côtés, interdisait des portes classiques.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1954,
+    "verified": true,
+    "source": "mb300"
+  },
+  "yearEnd": {
+    "value": 1957,
+    "verified": true,
+    "source": "mb300"
+  },
+  "designers": {
+    "value": [
+      "friedrich-geiger"
+    ],
+    "verified": true,
+    "source": "geiger"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "images": [],
+  "sources": [
+    {
+      "id": "mb300",
+      "title": "Mercedes-Benz 300 SL « Gullwing » (W 198)",
+      "publisher": "Mercedes-Benz",
+      "url": "https://mercedes-benz.com/en/innovation/milestones/mercedes-benz-300-sl-gullwing-w-198"
+    },
+    {
+      "id": "geiger",
+      "title": "Friedrich Geiger",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Geiger"
+    }
+  ]
+}

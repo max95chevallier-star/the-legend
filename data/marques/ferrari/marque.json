@@ -1,0 +1,31 @@
+{
+  "slug": "ferrari",
+  "name": "Ferrari",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "IT",
+  "city": "Maranello",
+  "continent": "europe",
+  "coords": {
+    "lat": 44.53,
+    "lng": 10.86
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#c8102e",
+  "livery": [
+    "#c8102e",
+    "#f4d03f",
+    "#c8102e"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

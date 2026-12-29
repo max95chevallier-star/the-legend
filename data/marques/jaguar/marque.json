@@ -1,0 +1,31 @@
+{
+  "slug": "jaguar",
+  "name": "Jaguar",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "GB",
+  "city": "Coventry",
+  "continent": "europe",
+  "coords": {
+    "lat": 52.41,
+    "lng": -1.51
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#1f5238",
+  "livery": [
+    "#1f5238",
+    "#e3e3de",
+    "#1f5238"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

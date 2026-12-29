@@ -1,0 +1,51 @@
+{
+  "slug": "countach",
+  "brand": "lamborghini",
+  "name": "Countach",
+  "tagline": "Le futur, taillé à la règle",
+  "summary": "Annoncée par un prototype à Genève en 1971, elle reste seize ans au catalogue sans perdre son profil en coin.",
+  "types": [
+    "supercar"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1974,
+    "verified": true,
+    "source": "countach"
+  },
+  "yearEnd": {
+    "value": 1990,
+    "verified": true,
+    "source": "countach"
+  },
+  "designers": {
+    "value": [
+      "marcello-gandini"
+    ],
+    "verified": true,
+    "source": "countach"
+  },
+  "coachbuilder": {
+    "value": "Bertone",
+    "verified": true,
+    "source": "countach"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "production": {
+    "value": 1983,
+    "verified": true,
+    "source": "countach"
+  },
+  "images": [],
+  "sources": [
+    {
+      "id": "countach",
+      "title": "Lamborghini Countach",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+    }
+  ]
+}

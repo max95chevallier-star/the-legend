@@ -1,20 +1,24 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { periode } from "../../lib/format";
+import { liens } from "../../lib/liens";
+import type { Brand, Model } from "../../lib/types";
+import Voiture from "../vitrine/Voiture";
 
 // Carte d'un modèle dans une grille.
-export default function CarteModele({ href, nom, annees, type, designer, children }: { href: string; nom: string; annees: string; type: string; designer: string; children: ReactNode }) {
+export default function CarteModele({ marque, modele }: { marque: Brand; modele: Model }) {
+  const image = modele.images.find((i) => i.kind === "detouree");
   return (
-    <Link href={href} className="group block">
-      <span className="flex aspect-[4/3] items-center overflow-hidden bg-surface p-5">
-        <span className="block w-full transition-transform duration-500 ease-doux group-hover:scale-[1.04]">{children}</span>
+    <Link href={liens.modele(marque.slug, modele.slug)} className="group block">
+      <span className="flex aspect-[16/10] items-end overflow-hidden bg-gradient-to-b from-surface to-filet px-5 pb-8">
+        <span className="block w-full transition-transform duration-700 ease-doux group-hover:scale-[1.06]">
+          {image && <Voiture image={image} sizes="(min-width: 1024px) 400px, 92vw" decoratif />}
+        </span>
       </span>
       <span className="mt-4 flex items-baseline justify-between gap-4 border-b border-filet pb-3 transition-colors duration-300 group-hover:border-texte">
-        <span className="titre text-xl">{nom}</span>
-        <span className="chiffres text-sm text-discret">{annees}</span>
-      </span>
-      <span className="mt-3 flex justify-between gap-4 text-sm text-discret">
-        <span>{type}</span>
-        <span className="text-right">{designer}</span>
+        <span className="titre text-xl">
+          {marque.name} {modele.name}
+        </span>
+        <span className="chiffres text-sm whitespace-nowrap text-discret">{periode(modele.yearStart, modele.yearEnd)}</span>
       </span>
     </Link>
   );

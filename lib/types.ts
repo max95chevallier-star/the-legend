@@ -33,9 +33,9 @@ export type Brand = {
   founded: Fact<number>; defunct?: Fact<number>;
   founders: Fact<string[]>; motto?: Fact<string>;
   accentColor: string; livery: string[]; // bandes du mode affiche
-  logo: Logo;
+  logo?: Logo; // ajouté avec la carte (étape 5)
   history: Chapter[]; sportStory: Chapter[];
-  factories: Factory[]; designers: string[];
+  factories: Factory[];
   sources: Source[];
 };
 export type Factory = {
@@ -47,7 +47,7 @@ export type Factory = {
 
 // ---------- Modèle ----------
 export type Model = {
-  slug: string; brand: string; name: string; tagline?: string;
+  slug: string; brand: string; name: string; tagline?: string; summary: string;
   types: BodyType[]; status: "production" | "historique";
   yearStart: Fact<number>; yearEnd?: Fact<number>;
   designers: Fact<string[]>; coachbuilder?: Fact<string>;
@@ -90,5 +90,5 @@ export type Designer = {
 export type ModelRef = { brand: string; model: string };
 export type HomeData = {
   hero: ModelRef; legends: ModelRef[];
-  decades: ({ decade: number; caption: string } & ModelRef)[];
+  decades: ({ decade: number } & ModelRef)[];
 };

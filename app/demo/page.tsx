@@ -5,17 +5,15 @@ import CarteChiffre from "../../components/CarteChiffre";
 import Donnee from "../../components/Donnee";
 import Onglets from "../../components/Onglets";
 import PageHeader from "../../components/PageHeader";
-import SceneDecennie from "../../components/SceneDecennie";
 import Section from "../../components/Section";
 import FriseHistoire from "../../components/marque/FriseHistoire";
 import ThemeMarque from "../../components/marque/ThemeMarque";
-import Affiche from "../../components/modele/Affiche";
+import Voiture from "../../components/vitrine/Voiture";
 import PanneauxObliques from "../../components/modele/PanneauxObliques";
-import SilhouetteDemo from "../../components/modele/SilhouetteDemo";
 import TableauMotorisations from "../../components/modele/TableauMotorisations";
-import { themesMarques } from "../../lib/themesMarques";
+import { accueil, marque, modele } from "../../lib/donnees";
+import { periode } from "../../lib/format";
 import type { Engine, Fact } from "../../lib/types";
-import GrilleDemo from "./GrilleDemo";
 
 export const metadata: Metadata = { title: "Démo des composants", robots: { index: false, follow: false } };
 
@@ -49,12 +47,12 @@ const palette = [
 ];
 
 export default function Demo() {
-  const porsche = themesMarques[0];
+  const themesMarques = ["porsche", "ferrari", "alpine", "aston-martin"].map(marque);
   return (
     <>
       <PageHeader titre="Démo des composants">
         <p>
-          Les briques visuelles de Legends. Les voitures sont des silhouettes imaginaires et les chiffres « 000 » sont des exemples : aucune donnée réelle sur cette page.
+          Les briques visuelles de Legends. Les chiffres « 000 » sont des exemples.
         </p>
       </PageHeader>
 
@@ -107,16 +105,15 @@ export default function Demo() {
         <div className="mt-10 grid gap-10">
           {themesMarques.map((m) => (
             <ThemeMarque key={m.slug} marque={m}>
-              <p className="titre mb-2 text-xl">{m.nom}</p>
+              <p className="titre mb-2 text-xl">{m.name}</p>
               <Onglets
-                label={`Fiche ${m.nom}`}
+                label={`Fiche ${m.name}`}
                 actif={`#${m.slug}`}
                 onglets={[
                   { href: `#${m.slug}`, label: "Histoire" },
                   { href: "#modeles", label: "Modèles" },
                   { href: "#sport", label: "Sport" },
                   { href: "#fabrication", label: "Fabrication" },
-                  { href: "#designers", label: "Designers" },
                 ]}
               />
             </ThemeMarque>
@@ -124,50 +121,20 @@ export default function Demo() {
         </div>
       </Section>
 
-      <Section id="affiche" titre="Mode affiche" aide="L’ouverture de chaque fiche modèle : nom géant, bande aux couleurs de la marque et chiffres clés." >
-        <div className="grid gap-10">
-          <ThemeMarque marque={porsche}>
-            <Affiche niveau="h3" marque="Porsche" nom="911" annees="0000 – 0000" signature="Nom du designer" numero="01" pays={<span className="text-sm">Allemagne</span>} accroche="Phrase d’accroche du modèle" bandes={porsche.livery} moteur={moteur}>
-              <SilhouetteDemo couleur="#b9bcc0" />
-            </Affiche>
-          </ThemeMarque>
-          <ThemeMarque marque={themesMarques[2]}>
-            <Affiche niveau="h3" contour marque="Alpine" nom="A110" annees="0000 – 0000" signature="Nom du designer" numero="02" pays={<span className="text-sm">France</span>} bandes={themesMarques[2].livery} moteur={moteurVide}>
-              <SilhouetteDemo trait />
-            </Affiche>
-          </ThemeMarque>
-        </div>
-      </Section>
-
       <Section id="generations" titre="Générations" aide="Survolez une bande ou atteignez-la au clavier : elle s’élargit et prend sa couleur. Sur téléphone, les bandes deviennent des cartes.">
         <PanneauxObliques
           label="Générations (exemple)"
-          panneaux={(["coupe", "spider", "berline", "coupe"] as const).map((forme, i) => ({
+          panneaux={accueil.decades.slice(0, 4).map(modele).map((m) => ({
             href: "#generations",
-            nom: `Série ${i + 1}`,
-            detail: "0000 – 0000",
+            nom: m.name,
+            detail: periode(m.yearStart, m.yearEnd) ?? "",
             image: (
               <span className="absolute inset-x-0 bottom-[8%] mx-auto block w-[92%] max-w-[560px] md:bottom-[24%] md:w-[560px] md:max-w-none md:left-1/2 md:-translate-x-1/2">
-                <SilhouetteDemo forme={forme} couleur={themesMarques[i].accentColor} />
+                {m.images[0] && <Voiture image={m.images[0]} sizes="560px" decoratif />}
               </span>
             ),
           }))}
         />
-      </Section>
-
-      <Section id="decennies" titre="Frise par décennie" aide="Une scène par décennie. La flèche mène à la suivante.">
-        <div className="-mx-5 md:mx-0">
-          <SceneDecennie id="d1950" decennie={1950} modele="Modèle marquant" legende="Deux lignes de légende pour dire pourquoi cette voiture a marqué sa décennie." href="#d1950" suivante="d1960">
-            <SilhouetteDemo forme="spider" couleur="#aeb2b6" />
-          </SceneDecennie>
-          <SceneDecennie id="d1960" decennie={1960} modele="Modèle marquant" legende="Deux lignes de légende pour dire pourquoi cette voiture a marqué sa décennie." href="#d1960">
-            <SilhouetteDemo forme="coupe" couleur="#aeb2b6" />
-          </SceneDecennie>
-        </div>
-      </Section>
-
-      <Section id="grille" titre="Grille de modèles et filtres">
-        <GrilleDemo />
       </Section>
 
       <Section id="chiffres" titre="Chiffres clés et données à vérifier" aide="Une donnée sans source reste vide et s’affiche « Non renseigné ».">

@@ -1,0 +1,53 @@
+{
+  "slug": "a110",
+  "brand": "alpine",
+  "name": "A110",
+  "tagline": "La légèreté, retrouvée",
+  "summary": "Révélée à Genève en mars 2017, elle fait renaître un nom mythique dans l’usine historique de Dieppe.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2017,
+    "verified": true,
+    "source": "a110"
+  },
+  "yearEnd": {
+    "value": 2026,
+    "verified": true,
+    "source": "a110"
+  },
+  "designers": {
+    "value": [
+      "deyan-denkov",
+      "laurent-negroni"
+    ],
+    "verified": true,
+    "source": "a110"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "production": {
+    "value": null,
+    "verified": false
+  },
+  "images": [],
+  "sources": [
+    {
+      "id": "a110",
+      "title": "Alpine A110 (2017)",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)"
+    },
+    {
+      "id": "largus",
+      "title": "Nouvelle Alpine 2017 : les dix choses à savoir",
+      "publisher": "L’argus",
+      "url": "https://www.largus.fr/geneve/nouvelle-alpine-2017-10-choses-a-savoir-sur-lalpine-a110-8431407.html"
+    }
+  ]
+}

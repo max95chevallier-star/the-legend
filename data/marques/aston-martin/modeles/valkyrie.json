@@ -1,0 +1,53 @@
+{
+  "slug": "valkyrie",
+  "brand": "aston-martin",
+  "name": "Valkyrie",
+  "tagline": "La Formule 1 avec une plaque d’immatriculation",
+  "summary": "Née avec Red Bull Racing autour d’un V12 hybride, elle applique à la route les idées de la Formule 1.",
+  "types": [
+    "supercar"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2021,
+    "verified": true,
+    "source": "valkyrie"
+  },
+  "yearEnd": {
+    "value": 2024,
+    "verified": true,
+    "source": "valkyrie"
+  },
+  "designers": {
+    "value": [
+      "adrian-newey",
+      "miles-nurnberger"
+    ],
+    "verified": true,
+    "source": "valkyrie"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "production": {
+    "value": null,
+    "verified": false,
+    "note": "150 annoncés par la marque, total final à confirmer"
+  },
+  "images": [],
+  "sources": [
+    {
+      "id": "valkyrie",
+      "title": "Aston Martin Valkyrie",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
+    },
+    {
+      "id": "aston",
+      "title": "First Aston Martin Valkyrie customer car complete",
+      "publisher": "Aston Martin",
+      "url": "https://www.astonmartin.com/en/our-world/news/2021/11/4/first-aston-martin-valkyrie-customer-car-complete"
+    }
+  ]
+}

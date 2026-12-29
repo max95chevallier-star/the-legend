@@ -1,0 +1,56 @@
+{
+  "slug": "f40",
+  "brand": "ferrari",
+  "name": "F40",
+  "tagline": "Le dernier rêve d’Enzo",
+  "summary": "Présentée à Maranello le 21 juillet 1987, elle fête les quarante ans de Ferrari.",
+  "types": [
+    "supercar"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1987,
+    "verified": true,
+    "source": "ferrari"
+  },
+  "yearEnd": {
+    "value": 1992,
+    "verified": true,
+    "source": "supercars"
+  },
+  "designers": {
+    "value": [
+      "pininfarina"
+    ],
+    "verified": true,
+    "source": "ferrari"
+  },
+  "coachbuilder": {
+    "value": "Pininfarina",
+    "verified": true,
+    "source": "ferrari"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "production": {
+    "value": null,
+    "verified": false
+  },
+  "images": [],
+  "sources": [
+    {
+      "id": "ferrari",
+      "title": "1987 : Enzo’s dream",
+      "publisher": "Ferrari",
+      "url": "https://ferrari.com/en-ET/history/moments/1987/enzos-dream"
+    },
+    {
+      "id": "supercars",
+      "title": "1987 – 1992 Ferrari F40",
+      "publisher": "Supercars.net",
+      "url": "https://www.supercars.net/blog/1987-ferrari-f40/"
+    }
+  ]
+}

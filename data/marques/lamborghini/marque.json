@@ -1,0 +1,31 @@
+{
+  "slug": "lamborghini",
+  "name": "Lamborghini",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "IT",
+  "city": "Sant’Agata Bolognese",
+  "continent": "europe",
+  "coords": {
+    "lat": 44.66,
+    "lng": 11.13
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#8a6414",
+  "livery": [
+    "#e0b32b",
+    "#141414",
+    "#e0b32b"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

@@ -12,7 +12,7 @@ const menu = [
 export default function EnTete() {
   const page = usePathname() ?? "/";
   return (
-    <header className="border-b border-filet bg-fond">
+    <header className="absolute inset-x-0 top-0 z-30">
       <div className="conteneur flex h-16 items-center justify-between gap-6 md:h-20">
         <Link href={liens.accueil} className="titre inline-flex min-h-11 items-center text-xl md:text-2xl">
           LEGENDS

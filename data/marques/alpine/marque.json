@@ -1,0 +1,31 @@
+{
+  "slug": "alpine",
+  "name": "Alpine",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "FR",
+  "city": "Dieppe",
+  "continent": "europe",
+  "coords": {
+    "lat": 49.92,
+    "lng": 1.08
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#0a5fb4",
+  "livery": [
+    "#0a5fb4",
+    "#e3e3de",
+    "#0a5fb4"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

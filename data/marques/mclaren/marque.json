@@ -1,0 +1,31 @@
+{
+  "slug": "mclaren",
+  "name": "McLaren",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "GB",
+  "city": "Woking",
+  "continent": "europe",
+  "coords": {
+    "lat": 51.32,
+    "lng": -0.56
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#b84a00",
+  "livery": [
+    "#f07d1a",
+    "#141414",
+    "#f07d1a"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "mercedes-benz",
+  "name": "Mercedes-Benz",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "DE",
+  "city": "Stuttgart",
+  "continent": "europe",
+  "coords": {
+    "lat": 48.78,
+    "lng": 9.18
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#4d5a63",
+  "livery": [
+    "#c3c8ce",
+    "#4d5a63",
+    "#c3c8ce"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

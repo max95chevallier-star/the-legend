@@ -1,0 +1,37 @@
+{
+  "slug": "911",
+  "brand": "porsche",
+  "name": "911",
+  "tagline": "La silhouette qui n’a jamais changé d’avis",
+  "summary": "Montrée à Francfort en 1963 sous le nom de 901, elle devient 911 après une objection de Peugeot, qui protégeait ce type de numéro en France.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "production",
+  "yearStart": {
+    "value": 1964,
+    "verified": true,
+    "source": "porsche911"
+  },
+  "designers": {
+    "value": [
+      "ferdinand-alexander-porsche"
+    ],
+    "verified": true,
+    "source": "porsche911"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "images": [],
+  "sources": [
+    {
+      "id": "porsche911",
+      "title": "Du 754 à la 901, puis à la 911",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/history/porsche-911-evolutionary-history-754-901-ferry-porsche-14641.html"
+    }
+  ]
+}

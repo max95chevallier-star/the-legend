@@ -1,0 +1,49 @@
+{
+  "slug": "e-type",
+  "brand": "jaguar",
+  "name": "E-Type",
+  "tagline": "L’aérodynamique devenue sculpture",
+  "summary": "Dévoilée à Genève en mars 1961, elle fait sensation. Plus de 70 000 exemplaires suivront.",
+  "types": [
+    "sportive",
+    "coupe",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1961,
+    "verified": true,
+    "source": "jlr"
+  },
+  "yearEnd": {
+    "value": 1974,
+    "verified": true,
+    "source": "etype"
+  },
+  "designers": {
+    "value": [
+      "malcolm-sayer"
+    ],
+    "verified": true,
+    "source": "jlr"
+  },
+  "story": [],
+  "generations": [],
+  "engines": [],
+  "specialEditions": [],
+  "images": [],
+  "sources": [
+    {
+      "id": "jlr",
+      "title": "Jaguar celebrates 50 years of iconic E-Type",
+      "publisher": "JLR",
+      "url": "https://media.jlr.com/corporate/news/2011/01/jaguar-celebrates-50-years-iconic-e-type"
+    },
+    {
+      "id": "etype",
+      "title": "Jaguar E-Type",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_E-Type"
+    }
+  ]
+}

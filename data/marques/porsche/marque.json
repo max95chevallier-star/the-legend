@@ -1,0 +1,31 @@
+{
+  "slug": "porsche",
+  "name": "Porsche",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "DE",
+  "city": "Stuttgart",
+  "continent": "europe",
+  "coords": {
+    "lat": 48.78,
+    "lng": 9.18
+  },
+  "founded": {
+    "value": null,
+    "verified": false
+  },
+  "founders": {
+    "value": null,
+    "verified": false
+  },
+  "accentColor": "#8a6414",
+  "livery": [
+    "#c3c8ce",
+    "#b3192b",
+    "#c3c8ce"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": []
+}

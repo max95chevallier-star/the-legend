@@ -1,0 +1,211 @@
+[
+  {
+    "slug": "ferdinand-alexander-porsche",
+    "name": "Ferdinand Alexander Porsche",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Fils de Ferry Porsche, il réalise en 1959 la maquette d’un coupé. Elle sert de base au prototype 754, dont descend la 911.",
+    "sources": [
+      {
+        "id": "porsche911",
+        "title": "Du 754 à la 901, puis à la 911",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/history/porsche-911-evolutionary-history-754-901-ferry-porsche-14641.html"
+      }
+    ]
+  },
+  {
+    "slug": "friedrich-geiger",
+    "name": "Friedrich Geiger",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il revient chez Daimler-Benz en 1950 comme ingénieur d’essai au département style. Après avoir dessiné la 300 SL, il prend la tête du style de la marque.",
+    "sources": [
+      {
+        "id": "geiger",
+        "title": "Friedrich Geiger",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Geiger"
+      }
+    ]
+  },
+  {
+    "slug": "malcolm-sayer",
+    "name": "Malcolm Sayer",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Ingénieur aéronautique de formation, il signe les proportions de la carrosserie de l’E-Type.",
+    "sources": [
+      {
+        "id": "jlr",
+        "title": "Jaguar celebrates 50 years of iconic E-Type",
+        "publisher": "JLR",
+        "url": "https://media.jlr.com/corporate/news/2011/01/jaguar-celebrates-50-years-iconic-e-type"
+      }
+    ]
+  },
+  {
+    "slug": "marcello-gandini",
+    "name": "Marcello Gandini",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il dessine la Countach au sein du studio Bertone, qui fabrique aussi ses panneaux de carrosserie en aluminium.",
+    "sources": [
+      {
+        "id": "countach",
+        "title": "Lamborghini Countach",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+      }
+    ]
+  },
+  {
+    "slug": "pininfarina",
+    "name": "Pininfarina",
+    "kind": "studio",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Le studio façonne la F40 autour du projet technique et stylistique de l’ingénieur Nicola Materazzi.",
+    "sources": [
+      {
+        "id": "ferrari",
+        "title": "1987 : Enzo’s dream",
+        "publisher": "Ferrari",
+        "url": "https://ferrari.com/en-ET/history/moments/1987/enzos-dream"
+      }
+    ]
+  },
+  {
+    "slug": "gordon-murray",
+    "name": "Gordon Murray",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Ingénieur en chef du projet, il est à l’origine du concept de la F1.",
+    "sources": [
+      {
+        "id": "f1",
+        "title": "McLaren F1",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/McLaren_F1"
+      }
+    ]
+  },
+  {
+    "slug": "peter-stevens",
+    "name": "Peter Stevens",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il est recruté pour dessiner l’extérieur et l’intérieur de la F1.",
+    "sources": [
+      {
+        "id": "f1",
+        "title": "McLaren F1",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/McLaren_F1"
+      }
+    ]
+  },
+  {
+    "slug": "deyan-denkov",
+    "name": "Deyan Denkov",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il signe l’extérieur de l’A110 de 2017.",
+    "sources": [
+      {
+        "id": "a110",
+        "title": "Alpine A110 (2017)",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)"
+      }
+    ]
+  },
+  {
+    "slug": "laurent-negroni",
+    "name": "Laurent Negroni",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il signe l’intérieur de l’A110 de 2017.",
+    "sources": [
+      {
+        "id": "a110",
+        "title": "Alpine A110 (2017)",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)"
+      }
+    ]
+  },
+  {
+    "slug": "adrian-newey",
+    "name": "Adrian Newey",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il est crédité du dessin de la Valkyrie avec Miles Nurnberger.",
+    "sources": [
+      {
+        "id": "valkyrie",
+        "title": "Aston Martin Valkyrie",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
+      }
+    ]
+  },
+  {
+    "slug": "miles-nurnberger",
+    "name": "Miles Nurnberger",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il est crédité du dessin de la Valkyrie avec Adrian Newey.",
+    "sources": [
+      {
+        "id": "valkyrie",
+        "title": "Aston Martin Valkyrie",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
+      }
+    ]
+  }
+]

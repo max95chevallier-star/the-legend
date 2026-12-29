@@ -12,7 +12,7 @@ export default function PageHeader({
   children?: ReactNode;
 }) {
   return (
-    <header className="conteneur pt-12 pb-10 md:pt-20 md:pb-14">
+    <header className="conteneur pt-28 pb-10 md:pt-40 md:pb-14">
       {fil.length > 0 && (
         <nav aria-label="Fil d’Ariane" className="mb-4 text-sm text-discret">
           <ol className="flex flex-wrap gap-x-2">
