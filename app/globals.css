@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+/* ================================================================
+   GUIDE GRAPHIQUE DE LEGENDS (thème clair, une galerie d'exposition)
+   ----------------------------------------------------------------
+   COULEURS : toujours par les variables ci-dessous, jamais en dur
+   dans un composant.
+   - Accent : UN SEUL élément à la couleur d'accent par section, en
+     touches (filet, onglet actif, chiffre clé), jamais en fond plein.
+     Chaque marque remplace --accent (voir components/marque/ThemeMarque).
+   POLICES
+   - Archivo élargie (.titre)      : titres du site, noms géants.
+   - Marcellus (.titre-gamme)      : noms de gammes, en capitales.
+   - Inter                         : texte ; .chiffres pour les fiches.
+   FORMES : angles droits, filets fins, beaucoup de blanc, pas d'ombre
+   sauf sous les voitures.
+================================================================= */
+:root {
+  --fond: #fafaf8;
+  --surface: #f2f2ef;
+  --texte: #141414;
+  --discret: #6b6b6b;
+  --filet: #e3e3de;
+  --contour: #8a8a84; /* bordure des boutons et filtres : 3:1 sur le fond */
+  --geant: #dcdcd6; /* lettrage géant, décoratif */
+  --accent: #c8102e;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-fond: var(--fond);
+  --color-surface: var(--surface);
+  --color-texte: var(--texte);
+  --color-discret: var(--discret);
+  --color-filet: var(--filet);
+  --color-contour: var(--contour);
+  --color-geant: var(--geant);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --ease-doux: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+html,
+body {
+  overflow-x: clip;
+}
+body {
+  background: var(--fond);
+  color: var(--texte);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+:focus-visible {
+  outline: 2px solid var(--texte);
+  outline-offset: 3px;
+}
+
+@layer components {
+  .titre {
+    font-family: var(--font-archivo), "Helvetica Neue", sans-serif;
+    font-stretch: 125%;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 0.95;
+  }
+  .titre-gamme {
+    font-family: var(--font-marcellus), Georgia, serif;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    line-height: 1.05;
+  }
+  .libelle {
+    font-family: var(--font-archivo), sans-serif;
+    font-stretch: 125%;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .chiffres {
+    font-variant-numeric: tabular-nums;
+  }
+  .conteneur {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .conteneur {
+      padding-inline: 2.5rem;
+    }
+  }
+}
+
+/* ---------- Apparition au défilement (components/Apparition.tsx) ---------- */
+.apparition {
+  transition:
+    opacity 700ms var(--ease-doux),
+    translate 700ms var(--ease-doux);
+}
+.apparition-cachee {
+  opacity: 0;
+  translate: 0 20px;
+}
+
+/* ---------- Panneaux obliques (components/modele/PanneauxObliques.tsx) ----------
+   Téléphone : cartes empilées. Ordinateur : bandes en biais, celle qu'on
+   survole ou qu'on atteint au clavier s'élargit et prend sa couleur. */
+.obliques {
+  display: grid;
+  gap: 10px;
+}
+.oblique {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  height: 210px;
+  background: var(--surface);
+}
+.oblique:focus-visible {
+  outline-offset: -4px;
+}
+.oblique-image {
+  position: absolute;
+  inset: 0;
+}
+.oblique-texte {
+  position: relative;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+}
+@media (min-width: 900px) {
+  .obliques {
+    display: flex;
+    gap: 8px;
+    overflow: hidden;
+    height: 480px;
+  }
+  .oblique {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 100%;
+    transform: skewX(-9deg);
+    transition: flex-grow 500ms var(--ease-doux);
+  }
+  /* les deux bouts débordent pour que le cadre reste droit */
+  .oblique:first-child {
+    margin-left: -44px;
+    padding-left: 44px;
+  }
+  .oblique:last-child {
+    margin-right: -44px;
+    padding-right: 44px;
+  }
+  .oblique-image {
+    inset: 0 -50px;
+    transform: skewX(9deg);
+    filter: grayscale(1);
+    opacity: 0.6;
+    transition:
+      filter 500ms ease,
+      opacity 500ms ease;
+  }
+  .oblique-texte {
+    align-items: center;
+    padding: 56px 16px;
+    text-align: center;
+    transform: skewX(9deg);
+  }
+  .oblique:hover,
+  .oblique:focus-visible {
+    flex-grow: 1.7;
+  }
+  .oblique:hover .oblique-image,
+  .oblique:focus-visible .oblique-image {
+    filter: none;
+    opacity: 1;
+  }
+}
+
+/* ---------- Mode affiche (components/modele/Affiche.tsx) ---------- */
+.affiche {
+  container-type: inline-size;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--fond) 0%, var(--surface) 100%);
+}
+.affiche-geant {
+  /* --lettres : longueur du nom, pour qu'il remplisse la largeur sans déborder */
+  font-size: min(38cqw, calc(112cqw / var(--lettres)));
+  line-height: 0.78;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+.affiche-contour {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--contour);
+}
+
+/* ---------- Scène d'une décennie (components/SceneDecennie.tsx) ---------- */
+.studio {
+  background: linear-gradient(180deg, var(--surface) 0%, var(--filet) 62%, var(--fond) 78%, var(--surface) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

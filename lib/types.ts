@@ -1,0 +1,94 @@
+// ---------- Briques communes ----------
+/** Une donnée : soit prouvée par une source, soit vide et à vérifier. */
+export type Fact<T> =
+  | { value: T; verified: true; source: string; note?: string } // source = id d'une Source
+  | { value: null; verified: false; note?: string };
+
+export type Source = {
+  id: string; title: string; publisher?: string; url?: string; accessed?: string;
+};
+export type Image = {
+  src: string; width: number; height: number; alt: string;
+  kind: "photo" | "detouree" | "blueprint";
+  author: string; license: string; licenseUrl?: string; pageUrl: string;
+  edits?: string; // ex. « détourée » : à signaler pour les licences CC BY et BY-SA
+};
+export type Logo = { src: string; pageUrl: string; author?: string; license: string };
+export type Chapter = {
+  id: string; title: string; from?: Fact<number>; to?: Fact<number>;
+  paragraphs: string[]; image?: Image; sources: string[];
+};
+export type Continent =
+  | "europe" | "amerique-du-nord" | "asie" | "oceanie" | "amerique-du-sud";
+export type BodyType =
+  | "berline" | "coupe" | "sportive" | "supercar" | "gt" | "cabriolet" | "suv" | "break";
+
+// ---------- Marque ----------
+export type Brand = {
+  slug: string; name: string;
+  completeness: "complete" | "squelette";
+  status: "active" | "disparue";
+  country: string; // code ISO, ex. "DE" : donne le nom et le drapeau
+  city: string; continent: Continent; coords: { lat: number; lng: number };
+  founded: Fact<number>; defunct?: Fact<number>;
+  founders: Fact<string[]>; motto?: Fact<string>;
+  accentColor: string; livery: string[]; // bandes du mode affiche
+  logo: Logo;
+  history: Chapter[]; sportStory: Chapter[];
+  factories: Factory[]; designers: string[];
+  sources: Source[];
+};
+export type Factory = {
+  id: string; name: string; city: string; country: string;
+  coords: { lat: number; lng: number };
+  from: Fact<number>; to?: Fact<number>; // pas de « to » = toujours en activité
+  models: string[];
+};
+
+// ---------- Modèle ----------
+export type Model = {
+  slug: string; brand: string; name: string; tagline?: string;
+  types: BodyType[]; status: "production" | "historique";
+  yearStart: Fact<number>; yearEnd?: Fact<number>;
+  designers: Fact<string[]>; coachbuilder?: Fact<string>;
+  story: Chapter[];
+  generations: Generation[]; engines: Engine[]; specialEditions: Edition[];
+  production?: Fact<number>; launchPrice?: Fact<Price>;
+  posterEngine?: string; // motorisation affichée sur l'affiche
+  images: Image[]; sources: Source[];
+};
+export type Price = { amount: number; currency: string; year: number };
+export type Generation = {
+  slug: string; name: string; from: Fact<number>; to?: Fact<number>;
+  designers?: Fact<string[]>; summary: string;
+  phases: { name: string; year: Fact<number>; changes: string[] }[];
+  image?: Image;
+};
+export type Engine = {
+  id: string; name: string; code?: Fact<string>;
+  generation?: string;
+  layout: Fact<string>; energy: "essence" | "diesel" | "hybride" | "electrique";
+  displacementCc?: Fact<number>;
+  powerCh: Fact<number>; powerStandard?: "DIN" | "SAE brut" | "SAE net" | "CEE";
+  torqueNm: Fact<number>; gearbox: Fact<string>;
+  zeroToHundredS: Fact<number>; topSpeedKmh: Fact<number>; weightKg: Fact<number>;
+  from: Fact<number>; to?: Fact<number>;
+};
+export type Edition = {
+  slug: string; name: string;
+  kind: "serie-limitee" | "version-sportive" | "course" | "one-off";
+  generation?: string; engine?: string; year: Fact<number>;
+  units?: Fact<number>; summary: string; image?: Image;
+};
+
+// ---------- Designer et accueil ----------
+export type Designer = {
+  slug: string; name: string; kind: "personne" | "studio"; nationality: Fact<string>;
+  born?: Fact<number>; died?: Fact<number>; studios: string[]; bio: string;
+  sources: Source[];
+};
+export type ModelRef = { brand: string; model: string };
+export type HomeData = {
+  hero: ModelRef; legends: ModelRef[];
+  decades: ({ decade: number; caption: string } & ModelRef)[];
+};
