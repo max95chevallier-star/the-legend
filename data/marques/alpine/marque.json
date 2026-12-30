@@ -345,5 +345,17 @@
       "url": "https://en.wikipedia.org/wiki/Alpine_A424",
       "accessed": "2026-12-30"
     }
-  ]
+  ],
+  "logo": {
+    "src": "/logos/alpine.png",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Alpine_logo.png",
+    "license": "Domaine public",
+    "box": [
+      28.1,
+      57.3,
+      943.8,
+      361.5
+    ],
+    "ratio": 2.0961
+  }
 }

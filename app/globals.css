@@ -369,9 +369,44 @@ body {
 .vitrine-fiche .vitrine-logo {
   --haut-logo: min(28svh, calc(32cqw / var(--forme, 1)));
 }
+/* grand écran : le titre a sa colonne à gauche (--titre), le logo tient entre
+   elle et son symétrique à droite. Ils ne se touchent jamais. */
+@media (min-width: 768px) {
+  .vitrine-titree {
+    --titre: 266px;
+    --place-logo: calc(100cqw - 2 * (max(2.5rem, (100cqw - 80rem) / 2 + 2.5rem) + var(--titre)));
+  }
+  .vitrine-fiche {
+    --titre: calc(min(30cqw, 380px) + 24px);
+  }
+  .vitrine-titree .vitrine-logo {
+    --haut-logo: min(37svh, calc(min(44cqw, var(--place-logo)) / var(--forme, 1)));
+  }
+  .vitrine-fiche .vitrine-logo {
+    --haut-logo: min(28svh, calc(min(32cqw, var(--place-logo)) / var(--forme, 1)));
+  }
+  .vitrine-titre {
+    max-width: min(30cqw, 380px);
+  }
+}
+/* écran bas : une voiture longue ne monte pas jusqu'aux textes */
+@media (min-width: 768px) and (max-height: 780px) {
+  .vitrine-fiche.vitrine-modele > :is(.vitrine-voiture, .vitrine-logo) {
+    --largeur: min(56cqw, 94svh, calc(32svh * var(--ratio)));
+  }
+}
 /* logo tout en largeur : au-dessus de la voiture, jamais caché */
 .vitrine-logo-large {
-  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) + 5svh);
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) + 2.5svh);
+}
+@media (min-width: 768px) {
+  /* et jamais coupé par le haut de l'écran */
+  .vitrine-titree .vitrine-logo-large {
+    --haut-logo: min(34svh - 60px, calc(min(44cqw, var(--place-logo)) / var(--forme, 1)));
+  }
+  .vitrine-fiche .vitrine-logo-large {
+    --haut-logo: min(34svh - 126px, calc(min(32cqw, var(--place-logo)) / var(--forme, 1)));
+  }
 }
 .vitrine-logo-nom {
   width: max-content;
@@ -435,7 +470,7 @@ body {
 }
 @media (max-width: 767px) {
   .vitrine-courte {
-    min-height: 84svh;
+    min-height: max(84svh, 640px);
   }
 }
 @media (max-width: 767px) {
@@ -449,6 +484,15 @@ body {
   .vitrine-titree .vitrine-logo {
     --haut-logo: min(19svh, calc(72cqw / var(--forme, 1)));
   }
+  .vitrine-fiche > :is(.vitrine-voiture, .vitrine-logo) {
+    --sol: 29%;
+  }
+  .vitrine-fiche .vitrine-logo {
+    --haut-logo: min(13svh, calc(72cqw / var(--forme, 1)));
+  }
+  .vitrine-fiche .vitrine-logo-large {
+    --haut-logo: min(8.5svh, calc(72cqw / var(--forme, 1)));
+  }
   .vitrine-numero {
     top: calc(66% + 0.3em);
   }
@@ -458,6 +502,9 @@ body {
   }
   .decennies .vitrine-logo {
     --haut-logo: min(24svh, calc(72cqw / var(--forme, 1)));
+  }
+  .decennies .vitrine-logo-large {
+    --haut-logo: min(12svh, calc(60cqw / var(--forme, 1)));
   }
   .decennies .vitrine-decor {
     height: 78%;
@@ -482,6 +529,15 @@ body {
   }
   .decennies .vitrine-logo {
     --haut-logo: min(18svh, calc(72cqw / var(--forme, 1)));
+  }
+  .decennies .vitrine-logo-large {
+    --haut-logo: min(8svh, calc(56cqw / var(--forme, 1)));
+  }
+  .vitrine-fiche > :is(.vitrine-voiture, .vitrine-logo) {
+    --sol: 27%;
+  }
+  .vitrine-fiche .vitrine-logo {
+    --haut-logo: min(9.5svh, calc(72cqw / var(--forme, 1)));
   }
   .decennies .vitrine-numero {
     top: calc(48% + 0.3em);

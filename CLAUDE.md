@@ -61,3 +61,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   Version large pour ordinateur, version haute pour téléphone. La vitrine de la 911 vient après les chiffres.
   Scripts de montage : scripts/film/ (Python, à lancer à la main).
 - Bas des vitrines : textes dans `.bas-vitrine` (deux colonnes), le milieu reste libre pour le nom du modèle.
+- Vitrine d'un modèle : le titre et le grand logo ne se touchent jamais (`--titre` et `--place-logo` dans globals.css).
+  Logo Alpine : Alpine_logo.png de Commons, choisi par Max (Alpine_Logo.svg est celui d'Alpine Electronics).
