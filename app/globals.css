@@ -178,6 +178,12 @@ body {
   .oblique-texte > * {
     transform: skewX(9deg);
   }
+  .oblique:first-child .oblique-texte {
+    padding-left: 48px;
+  }
+  .oblique:last-child .oblique-texte {
+    padding-right: 72px;
+  }
   .oblique:hover,
   .oblique:focus-visible {
     flex-grow: 1.7;
