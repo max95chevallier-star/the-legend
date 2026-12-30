@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from "fs";
 import path from "path";
 import type { OngletMarque } from "./liens";
-import type { BodyType, Brand, Designer, HomeData, Model, ModelRef } from "./types";
+import type { BodyType, Brand, Designer, Fact, HomeData, Model, ModelRef } from "./types";
 
 const racine = path.join(process.cwd(), "data");
 // typographie française : espaces insécables devant : ; ? ! » % et dans les nombres
@@ -26,8 +26,12 @@ export const marque = (slug: string) => trouver(marques.find((m) => m.slug === s
 export const modele = (r: ModelRef) =>
   trouver(modeles.find((m) => m.brand === r.brand && m.slug === r.model), `modèle ${r.brand}/${r.model}`);
 export const modelesDe = (slug: string) => modeles.filter((m) => m.brand === slug);
-export const designersDe = (m: Model) =>
-  (m.designers.verified ? m.designers.value : []).map((s) => trouver(designers.find((d) => d.slug === s), `designer ${s}`));
+export const designersPar = (f: Fact<string[]> | undefined): Designer[] =>
+  (f?.verified ? f.value : []).map((s) => trouver(designers.find((d) => d.slug === s), `designer ${s}`));
+/** Designers du modèle d'origine. */
+export const designersDe = (m: Model) => designersPar(m.designers);
+/** Tous ceux qui ont droit à un chapitre : le modèle, puis ses générations. */
+export const designersCites = (m: Model) => [...new Set([...designersDe(m), ...m.generations.flatMap((g) => designersPar(g.designers))])];
 
 export const TYPES: Record<BodyType, string> = {
   berline: "Berline", coupe: "Coupé", sportive: "Sportive", supercar: "Supercar",

@@ -207,5 +207,137 @@
         "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
       }
     ]
+  },
+  {
+    "slug": "anatole-lapine",
+    "name": "Anatole Lapine",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "born": {
+      "value": 1930,
+      "verified": true,
+      "source": "wikilapine"
+    },
+    "died": {
+      "value": 2012,
+      "verified": true,
+      "source": "wikilapine"
+    },
+    "studios": [],
+    "bio": "Né à Riga, il travaille d’abord pour General Motors, à Detroit, notamment autour de la Corvette, puis pour Opel. Il dirige le style de Porsche de 1969 à 1989. On lui doit la Série G, ses soufflets et ses entourages noirs à la place des chromes. La 964 est son dernier projet.",
+    "sources": [
+      {
+        "id": "wikilapine",
+        "title": "Anatole Lapine",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Anatole_Lapine"
+      },
+      {
+        "id": "designers",
+        "title": "Une icône, quatre designers",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/products/one-icon-four-designers-10714.html"
+      }
+    ]
+  },
+  {
+    "slug": "tony-hatter",
+    "name": "Tony Hatter",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "born": {
+      "value": 1954,
+      "verified": true,
+      "source": "hatter"
+    },
+    "studios": [],
+    "bio": "Né à Newcastle, il se rêve chez Porsche à 17 ans, après avoir vu le film « Le Mans ». Il passe par Opel et rejoint Stuttgart en 1986. Il signe la 993, puis les 911 GT1 de course, et prend sa retraite en 2020.",
+    "sources": [
+      {
+        "id": "hatter",
+        "title": "Tony Hatter, témoin de son époque",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/Contemporary-witness---Tony-Hatter.html"
+      }
+    ]
+  },
+  {
+    "slug": "pinky-lai",
+    "name": "Pinky Lai",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "born": {
+      "value": 1951,
+      "verified": true,
+      "source": "wikilai"
+    },
+    "studios": [],
+    "bio": "Né à Hong Kong, il étudie à Rome puis à Londres, travaille chez Ford et BMW, et arrive chez Porsche en 1989. Il est responsable de l’extérieur de la 996, puis du Boxster de deuxième génération et du Cayman. Il part à la retraite en 2014.",
+    "sources": [
+      {
+        "id": "wikilai",
+        "title": "Pinky Lai",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Pinky_Lai"
+      }
+    ]
+  },
+  {
+    "slug": "harm-lagaay",
+    "name": "Harm Lagaay",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Néerlandais, il travaille auprès d’Anatole Lapine de 1971 à 1977, puis lui succède à la tête du style de Porsche en 1989. Les 993, 996 et 997 naissent sous sa direction. La 997 est présentée juste avant son départ, en 2004.",
+    "sources": [
+      {
+        "id": "designers",
+        "title": "Une icône, quatre designers",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/products/one-icon-four-designers-10714.html"
+      }
+    ]
+  },
+  {
+    "slug": "michael-mauer",
+    "name": "Michael Mauer",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "born": {
+      "value": 1962,
+      "verified": true,
+      "source": "wikimauer"
+    },
+    "studios": [],
+    "bio": "Formé à Pforzheim, il passe par Mercedes-Benz, Smart et Saab avant de prendre la tête du style de Porsche en 2004. Les 991 et 992 sont dessinées sous sa direction, comme la 918 Spyder.",
+    "sources": [
+      {
+        "id": "wikimauer",
+        "title": "Michael Mauer",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Mauer"
+      },
+      {
+        "id": "designers",
+        "title": "Une icône, quatre designers",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/products/one-icon-four-designers-10714.html"
+      }
+    ]
   }
 ]

@@ -10,18 +10,20 @@ export default function Vitrine({
   marque,
   modele,
   priorite = false,
+  courte = false,
   haut,
   bas,
 }: {
   marque: Brand;
   modele: Model;
   priorite?: boolean;
+  courte?: boolean; // laisse voir le début de la suite sous la vitrine
   haut?: ReactNode;
   bas?: ReactNode;
 }) {
   const image = modele.images.find((i) => i.kind === "detouree");
   return (
-    <div className={`vitrine ${haut ? "vitrine-titree" : ""}`} style={{ "--accent": marque.accentColor, "--lettres": modele.name.length, "--ratio": image ? image.width / image.height : 2.6 } as CSSProperties}>
+    <div className={`vitrine ${haut ? "vitrine-titree" : ""} ${courte ? "vitrine-courte" : ""}`} style={{ "--accent": marque.accentColor, "--lettres": modele.name.length, "--ratio": image ? image.width / image.height : 2.6 } as CSSProperties}>
       <Galerie bandes={marque.livery} />
       <p aria-hidden="true" className="titre vitrine-geant">
         {modele.name}

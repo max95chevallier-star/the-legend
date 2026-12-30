@@ -173,6 +173,9 @@ body {
     align-items: center;
     padding: 56px 16px;
     text-align: center;
+  }
+  /* redressé ligne par ligne : chaque texte reste au milieu de sa bande */
+  .oblique-texte > * {
     transform: skewX(9deg);
   }
   .oblique:hover,
@@ -184,6 +187,53 @@ body {
     filter: none;
     opacity: 1;
   }
+}
+
+/* beaucoup de générations : bandes plus basses sur téléphone, plus ouvertes au survol */
+.obliques:has(> :nth-child(6)) .oblique {
+  height: 150px;
+}
+.obliques:has(> :nth-child(6)) .titre-gamme {
+  font-size: 1.6rem;
+}
+@media (max-width: 899px) {
+  .obliques:has(> :nth-child(6)) .oblique-texte > :last-child {
+    display: none; /* « Explorer » passerait sur la voiture */
+  }
+}
+@media (min-width: 900px) {
+  .obliques:has(> :nth-child(6)) {
+    height: 560px;
+  }
+  .obliques:has(> :nth-child(6)) .oblique {
+    height: 100%;
+  }
+  .obliques:has(> :nth-child(6)) .oblique:is(:hover, :focus-visible) {
+    flex-grow: 3.2;
+  }
+}
+
+/* ---------- Curseur des décennies (components/modele/ExplorateurModeles.tsx) ---------- */
+.curseur {
+  display: block;
+  width: 100%;
+  height: 44px;
+  appearance: none;
+  background: linear-gradient(var(--contour), var(--contour)) center / 100% 2px no-repeat;
+  cursor: pointer;
+}
+.curseur::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 30px;
+  background: var(--texte);
+}
+.curseur::-moz-range-thumb {
+  width: 14px;
+  height: 30px;
+  border: 0;
+  border-radius: 0;
+  background: var(--texte);
 }
 
 /* ---------- Vitrine (components/vitrine/) ----------
@@ -295,6 +345,23 @@ body {
   }
   .vitrine-marque .vitrine-geant {
     font-size: min(27cqw, 24svh, calc(118cqw / var(--lettres)));
+  }
+}
+/* fiche modèle complète : la bande des chiffres clés se voit dès l'arrivée */
+@media (min-width: 768px) {
+  .vitrine-courte {
+    min-height: calc(100svh - 150px);
+  }
+  .vitrine-courte :is(.vitrine-geant, .vitrine-voiture) {
+    --largeur: min(70cqw, 118svh, calc(32svh * var(--ratio)));
+  }
+  .vitrine-courte .vitrine-geant {
+    font-size: min(27cqw, 23svh, calc(118cqw / var(--lettres)));
+  }
+}
+@media (max-width: 767px) {
+  .vitrine-courte {
+    min-height: 84svh;
   }
 }
 .vitrine-vide .vitrine-geant {

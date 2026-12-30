@@ -1,16 +1,19 @@
 "use client";
 
 // Rangée de filtres à choix unique. « null » = tout afficher.
+// tous = libellé du premier bouton ; absent, il n'y a que les options (tri).
 export default function Filtres<T extends string>({
   label,
   options,
   choix,
   onChoix,
+  tous = "Tous",
 }: {
   label: string;
   options: { cle: T; label: string }[];
   choix: T | null;
   onChoix: (c: T | null) => void;
+  tous?: string | null;
 }) {
   const bouton = (cle: T | null, texte: string) => {
     const actif = choix === cle;
@@ -30,7 +33,7 @@ export default function Filtres<T extends string>({
   };
   return (
     <div role="group" aria-label={label} className="flex flex-wrap gap-2">
-      {bouton(null, "Tous")}
+      {tous && bouton(null, tous)}
       {options.map((o) => bouton(o.cle, o.label))}
     </div>
   );

@@ -29,3 +29,9 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Fiche marque : app/marques/[marque]/(fiche)/ (cadre commun + un dossier par onglet).
   Un onglet sans contenu est caché (ongletsDe dans lib/donnees.ts). Porsche est le
   modèle à suivre pour les textes : récit rédigé, chaque date rattachée à une source.
+- Fiche modèle : app/marques/[marque]/modeles/[modele]/ ; la 911 est le modèle à suivre.
+  Chaque section (récit, générations, motorisations, éditions, chiffres) n'apparaît que si
+  elle a du contenu. `posterEngine` = version affichée sous la vitrine. Une photo détourée
+  par génération (`image`). Note « Plus de » sur une donnée = la source donne un minimum.
+- Onglet Modèles : filtres dans components/modele/ExplorateurModeles.tsx, affichés dès
+  que la marque a deux modèles.

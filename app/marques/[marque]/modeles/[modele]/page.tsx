@@ -3,12 +3,17 @@ import Link from "next/link";
 import CarteChiffre from "../../../../../components/CarteChiffre";
 import Donnee from "../../../../../components/Donnee";
 import Section from "../../../../../components/Section";
+import FriseHistoire from "../../../../../components/marque/FriseHistoire";
 import ThemeMarque from "../../../../../components/marque/ThemeMarque";
 import { ChapitreDesigners, NomsDesigners } from "../../../../../components/modele/Designers";
+import Editions from "../../../../../components/modele/Editions";
+import { ListeGenerations, SelecteurGenerations } from "../../../../../components/modele/Generations";
+import SpecsAffiche from "../../../../../components/modele/SpecsAffiche";
+import TableauMotorisations from "../../../../../components/modele/TableauMotorisations";
 import Observateur from "../../../../../components/vitrine/Observateur";
 import Vitrine from "../../../../../components/vitrine/Vitrine";
-import { designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS } from "../../../../../lib/donnees";
-import { periode } from "../../../../../lib/format";
+import { designersCites, designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS } from "../../../../../lib/donnees";
+import { periode, prix } from "../../../../../lib/format";
 import { liens } from "../../../../../lib/liens";
 
 type Props = { params: Promise<{ marque: string; modele: string }> };
@@ -27,6 +32,18 @@ export default async function FicheModele({ params }: Props) {
   const m = lireModele({ brand: p.marque, model: p.modele });
   const b = lireMarque(m.brand);
   const designers = designersDe(m);
+  const cites = designersCites(m);
+  const affiche = m.engines.find((e) => e.id === m.posterEngine);
+  const enTravaux = m.story.length === 0;
+  // une section sans contenu n'existe pas, son lien non plus
+  const sommaire: [string, string, boolean][] = [
+    ["recit", "Récit", m.story.length > 0],
+    ["generations", "Générations", m.generations.length > 0],
+    ["motorisations", "Motorisations", m.engines.length > 0],
+    ["editions", "Éditions spéciales", m.specialEditions.length > 0],
+    ["chiffres", "Chiffres clés", !enTravaux],
+    ["designer", cites.length > 1 ? "Designers" : "Designer", cites.length > 0],
+  ];
   return (
     <ThemeMarque marque={b}>
       <Observateur />
@@ -34,6 +51,7 @@ export default async function FicheModele({ params }: Props) {
         marque={b}
         modele={m}
         priorite
+        courte={Boolean(affiche)}
         haut={
           <div className="flex items-start justify-between gap-6">
             <div>
@@ -57,26 +75,80 @@ export default async function FicheModele({ params }: Props) {
         }
         bas={<p className="titre-gamme text-center text-2xl text-balance md:text-4xl">{m.tagline}</p>}
       />
-      <Section id="recit" titre="En bref">
+      {affiche && <SpecsAffiche moteur={affiche} />}
+      <Section id="en-bref" titre="En bref">
         <p className="max-w-[60ch] text-xl leading-relaxed md:text-2xl">{m.summary}</p>
-        <dl className="mt-12 grid gap-8 sm:grid-cols-3">
-          <CarteChiffre libelle="Première année de production" accent>
-            <Donnee fait={m.yearStart} annee />
-          </CarteChiffre>
-          <CarteChiffre libelle="Dernière année de production">{m.yearEnd ? <Donnee fait={m.yearEnd} annee /> : <span className="text-2xl md:text-3xl">En production</span>}</CarteChiffre>
-          <CarteChiffre libelle={`Exemplaires produits${m.production?.note ? ` (${m.production.note})` : ""}`}>
-            <Donnee fait={m.production} />
-          </CarteChiffre>
-        </dl>
-        <p className="mt-12 text-discret">La fiche complète (récit, générations, motorisations, éditions spéciales) est en préparation.</p>
+        {enTravaux ? (
+          <p className="mt-10 text-discret">La fiche complète (récit, générations, motorisations, éditions spéciales) est en préparation.</p>
+        ) : (
+          <nav aria-label="Sommaire de la fiche" className="mt-10 flex flex-wrap gap-x-8 gap-y-1">
+            {sommaire.map(
+              ([id, label, plein]) =>
+                plein && (
+                  <a key={id} href={`#${id}`} className="inline-flex min-h-11 items-center underline decoration-contour underline-offset-8 hover:decoration-texte">
+                    {label}
+                  </a>
+                ),
+            )}
+          </nav>
+        )}
       </Section>
-      {designers.length > 0 && (
-        <Section id="designer" titre={designers.length > 1 ? "Les designers" : designers[0].kind === "studio" ? "Le studio de design" : "Le designer"}>
-          <ChapitreDesigners designers={designers} />
+      {m.story.length > 0 && (
+        <Section id="recit" titre="Le récit">
+          <FriseHistoire chapitres={m.story} />
+        </Section>
+      )}
+      {m.generations.length > 0 && (
+        <>
+          <section id="generations" aria-labelledby="generations-titre" className="scroll-mt-8 pt-12 md:pt-16">
+            <div className="conteneur">
+              <h2 id="generations-titre" className="titre border-t border-texte pt-5 text-2xl md:text-3xl">
+                {m.generations.length > 1 ? `${m.generations.length} générations` : "La génération"}
+              </h2>
+            </div>
+            {m.generations.length > 1 && (
+              <div className="mt-8 px-5 min-[900px]:px-0 md:mt-10">
+                <SelecteurGenerations generations={m.generations} />
+              </div>
+            )}
+          </section>
+          <div className="conteneur py-16 md:py-28">
+            <ListeGenerations modele={m} />
+          </div>
+        </>
+      )}
+      {m.engines.length > 0 && (
+        <Section id="motorisations" titre="Motorisations" aide="Une sélection de versions marquantes. Un tiret signale une valeur encore sans source fiable.">
+          <TableauMotorisations titre={`Motorisations de la ${b.name} ${m.name}`} moteurs={m.engines} generations={m.generations} />
+        </Section>
+      )}
+      {m.specialEditions.length > 0 && (
+        <Section id="editions" titre="Éditions spéciales">
+          <Editions editions={m.specialEditions} />
+        </Section>
+      )}
+      {(!enTravaux || m.production || m.launchPrice) && (
+        <Section id="chiffres" titre="Chiffres clés">
+          <dl className="grid gap-8 md:grid-cols-3">
+            <CarteChiffre libelle={`Exemplaires produits${m.production?.note ? ` (${m.production.note})` : ""}`} accent>
+              <Donnee fait={m.production} />
+            </CarteChiffre>
+            <CarteChiffre libelle={`Prix de lancement${m.launchPrice?.verified ? ` (${m.launchPrice.value.year})` : ""}`}>
+              {m.launchPrice?.verified ? <span className="chiffres whitespace-nowrap">{prix(m.launchPrice.value)}</span> : <Donnee fait={undefined} />}
+            </CarteChiffre>
+            <CarteChiffre libelle="Années de production">
+              <span className="chiffres">{periode(m.yearStart, m.yearEnd)}</span>
+            </CarteChiffre>
+          </dl>
+        </Section>
+      )}
+      {cites.length > 0 && (
+        <Section id="designer" titre={cites.length > 1 ? "Les designers" : cites[0].kind === "studio" ? "Le studio de design" : "Le designer"}>
+          <ChapitreDesigners designers={cites} />
         </Section>
       )}
       <Section id="sources" titre="Sources">
-        <ul className="grid gap-2">
+        <ul className="grid gap-2 md:grid-cols-2 md:gap-x-10">
           {m.sources.map((s) => (
             <li key={s.id}>
               <a href={s.url} className="underline decoration-contour underline-offset-4 hover:decoration-texte">

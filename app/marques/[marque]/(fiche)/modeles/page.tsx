@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import CarteModele from "../../../../../components/modele/CarteModele";
-import { marque as lireMarque, marquesAvec, modelesDe } from "../../../../../lib/donnees";
+import ExplorateurModeles from "../../../../../components/modele/ExplorateurModeles";
+import { marque as lireMarque, marquesAvec, modelesDe, TYPES } from "../../../../../lib/donnees";
+import { valeur } from "../../../../../lib/format";
+import type { BodyType } from "../../../../../lib/types";
 
 type Props = { params: Promise<{ marque: string }> };
 
@@ -12,14 +15,31 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Modeles({ params }: Props) {
   const b = lireMarque((await params).marque);
+  const liste = modelesDe(b.slug);
+  const types = (Object.keys(TYPES) as BodyType[]).filter((t) => liste.some((m) => m.types.includes(t)));
   return (
     <>
       <h2 className="sr-only">Modèles</h2>
-      <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-        {modelesDe(b.slug).map((m) => (
-          <CarteModele key={m.slug} marque={b} modele={m} />
-        ))}
-      </div>
+      {liste.length > 1 ? (
+        <ExplorateurModeles
+          types={types.map((cle) => ({ cle, label: TYPES[cle] }))}
+          fiches={liste.map((m) => ({
+            slug: m.slug,
+            nom: m.name,
+            types: m.types,
+            statut: m.status,
+            debut: valeur(m.yearStart),
+            fin: valeur(m.yearEnd),
+            carte: <CarteModele marque={b} modele={m} />,
+          }))}
+        />
+      ) : (
+        <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {liste.map((m) => (
+            <CarteModele key={m.slug} marque={b} modele={m} />
+          ))}
+        </div>
+      )}
     </>
   );
 }
