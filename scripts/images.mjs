@@ -13,6 +13,10 @@ mkdirSync("public/voitures", { recursive: true });
 let image = sharp(source).trim({ background: { r: 0, g: 0, b: 0, alpha: 0 }, threshold: 8 });
 if (options.includes("--miroir")) image = image.flop();
 const { data, info } = await image.png().toBuffer({ resolveWithObject: true });
+if (info.width < 1280) {
+  console.error(`Photo trop petite : ${info.width} px de large, 1280 au minimum.`);
+  process.exit(1);
+}
 const largeur = Math.min(info.width, 1920);
 for (const t of [640, 1280, 1920]) {
   if (t > info.width) continue;
