@@ -51,6 +51,7 @@ export default async function FicheModele({ params }: Props) {
         marque={b}
         modele={m}
         priorite
+        fiche
         courte={Boolean(affiche)}
         haut={
           <div className="flex items-start justify-between gap-6">

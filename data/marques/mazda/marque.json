@@ -32,7 +32,14 @@
     "src": "/logos/mazda.svg",
     "pageUrl": "https://simpleicons.org/?q=mazda",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      100,
+      1000,
+      800
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

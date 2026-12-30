@@ -33,7 +33,14 @@
   "logo": {
     "src": "/logos/jaguar.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_2024.svg",
-    "license": "Domaine public"
+    "license": "Domaine public",
+    "box": [
+      0,
+      0,
+      997.5,
+      123.3
+    ],
+    "ratio": 8.1081
   },
   "history": [],
   "sportStory": [],

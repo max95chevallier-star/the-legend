@@ -33,7 +33,14 @@
     "src": "/logos/mclaren.svg",
     "pageUrl": "https://simpleicons.org/?q=mclaren",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      425,
+      1000,
+      150
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

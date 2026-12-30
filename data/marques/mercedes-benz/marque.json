@@ -33,7 +33,14 @@
   "logo": {
     "src": "/logos/mercedes-benz.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Star_2022.svg",
-    "license": "Domaine public"
+    "license": "Domaine public",
+    "box": [
+      0.8,
+      10.8,
+      999.2,
+      989.2
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

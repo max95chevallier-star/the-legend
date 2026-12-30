@@ -33,7 +33,14 @@
     "src": "/logos/peugeot.svg",
     "pageUrl": "https://simpleicons.org/?q=peugeot",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      46.3,
+      0,
+      907.5,
+      1000
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

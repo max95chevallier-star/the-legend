@@ -30,7 +30,14 @@
     "src": "/logos/nissan.svg",
     "pageUrl": "https://simpleicons.org/?q=nissan",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      81.3,
+      1000,
+      837.5
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

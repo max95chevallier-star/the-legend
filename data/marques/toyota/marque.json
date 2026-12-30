@@ -32,7 +32,14 @@
     "src": "/logos/toyota.svg",
     "pageUrl": "https://simpleicons.org/?q=toyota",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      160,
+      1000,
+      680
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

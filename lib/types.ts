@@ -17,7 +17,11 @@ export type Image = {
   neons?: [string, string]; // vitrine : teinte claire puis intense de la carrosserie
   wheels?: Point[]; // où les pneus touchent le sol : avant et arrière du côté visible, puis avant de l'autre côté (photo de trois quarts)
 };
-export type Logo = { src: string; pageUrl: string; author?: string; license: string };
+export type Logo = {
+  src: string; pageUrl: string; author?: string; license: string;
+  ratio?: number; // largeur / hauteur du fichier
+  box?: [x: number, y: number, w: number, h: number]; // partie dessinée, pour un fichier large de 1000
+};
 export type Chapter = {
   id: string; title: string; from?: Fact<number>; to?: Fact<number>;
   paragraphs: string[]; image?: Image; sources: string[];

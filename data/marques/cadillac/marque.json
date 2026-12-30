@@ -34,7 +34,14 @@
     "src": "/logos/cadillac.svg",
     "pageUrl": "https://simpleicons.org/?q=cadillac",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      303.8,
+      1000,
+      392.5
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

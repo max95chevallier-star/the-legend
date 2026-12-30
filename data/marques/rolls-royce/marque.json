@@ -34,7 +34,14 @@
     "src": "/logos/rolls-royce.svg",
     "pageUrl": "https://simpleicons.org/?q=rollsroyce",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      120,
+      0,
+      760,
+      1000
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

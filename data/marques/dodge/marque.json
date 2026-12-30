@@ -33,7 +33,14 @@
   "logo": {
     "src": "/logos/dodge.svg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dodge_black_logo.svg",
-    "license": "Domaine public"
+    "license": "Domaine public",
+    "box": [
+      4.2,
+      3.3,
+      992.5,
+      139.2
+    ],
+    "ratio": 6.8182
   },
   "history": [],
   "sportStory": [],

@@ -344,6 +344,54 @@ body {
     padding-top: 72px;
   }
 }
+/* Vitrine d'un modèle : le logo de la marque en transparence derrière la
+   voiture, le nom du modèle en petit devant elle, posé sur le sol. */
+.vitrine-modele > .vitrine-voiture {
+  --sol: 26.5%;
+  --largeur: min(70cqw, 112svh, calc(37svh * var(--ratio)));
+}
+.vitrine-logo {
+  --sol: 26.5%;
+  --largeur: min(70cqw, 112svh, calc(37svh * var(--ratio)));
+  --haut-logo: min(44svh, calc(56cqw / var(--forme, 1)));
+  position: absolute;
+  z-index: -2;
+  left: 50%;
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) - var(--haut-logo) * 0.26);
+  height: var(--haut-logo);
+  width: calc(var(--haut-logo) * var(--forme, 1));
+  translate: -50% 0;
+  opacity: var(--opacite-logo, 0.35);
+}
+.vitrine-titree .vitrine-logo {
+  --haut-logo: min(37svh, calc(44cqw / var(--forme, 1)));
+}
+.vitrine-fiche .vitrine-logo {
+  --haut-logo: min(28svh, calc(32cqw / var(--forme, 1)));
+}
+/* logo tout en largeur : au-dessus de la voiture, jamais caché */
+.vitrine-logo-large {
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) + 5svh);
+}
+.vitrine-logo-nom {
+  width: max-content;
+  height: auto;
+  font-size: min(20cqw, 24svh, calc(90cqw / var(--lettres)));
+  line-height: 0.74;
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) - 0.1em);
+}
+.vitrine-titree .vitrine-logo-nom {
+  height: auto;
+  font-size: min(20cqw, 18svh, calc(66cqw / var(--lettres)));
+}
+.vitrine-numero {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(73.5% + 0.4em);
+  text-align: center;
+  font-size: clamp(32px, 3.7cqw, 60px);
+  line-height: 1;
+}
 /* fiche marque : une vitrine un peu moins haute, les onglets se voient */
 .vitrine-marque {
   min-height: 88svh;
@@ -373,6 +421,21 @@ body {
     min-height: 84svh;
   }
 }
+@media (max-width: 767px) {
+  .vitrine-modele > :is(.vitrine-voiture, .vitrine-logo) {
+    --sol: 34%;
+    --largeur: min(94cqw, calc(24svh * var(--ratio)));
+  }
+  .vitrine-logo {
+    --haut-logo: min(30svh, calc(76cqw / var(--forme, 1)));
+  }
+  .vitrine-titree .vitrine-logo {
+    --haut-logo: min(19svh, calc(72cqw / var(--forme, 1)));
+  }
+  .vitrine-numero {
+    top: calc(66% + 0.3em);
+  }
+}
 .vitrine-vide .vitrine-geant {
   bottom: calc(var(--sol) + 0.05em);
 }
@@ -384,13 +447,13 @@ body {
 [data-allumee="non"] .vitrine-neon {
   opacity: 0;
 }
-[data-allumee="non"] :is(.vitrine-geant, .vitrine-voiture) {
+[data-allumee="non"] :is(.vitrine-geant, .vitrine-voiture, .vitrine-logo, .vitrine-numero) {
   opacity: 0;
 }
 [data-allumee="oui"] .vitrine-neon {
   animation: neon 600ms ease both;
 }
-[data-allumee="oui"] .vitrine-geant {
+[data-allumee="oui"] :is(.vitrine-geant, .vitrine-logo, .vitrine-numero) {
   animation: monte 1100ms var(--ease-doux) 350ms both;
 }
 [data-allumee="oui"] .vitrine-voiture {

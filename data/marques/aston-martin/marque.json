@@ -34,7 +34,14 @@
     "src": "/logos/aston-martin.svg",
     "pageUrl": "https://simpleicons.org/?q=astonmartin",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      385,
+      1000,
+      230
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

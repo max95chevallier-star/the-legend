@@ -33,7 +33,14 @@
     "src": "/logos/ferrari.svg",
     "pageUrl": "https://simpleicons.org/?q=ferrari",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      140,
+      0,
+      720,
+      1000
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

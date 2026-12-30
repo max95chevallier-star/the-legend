@@ -33,7 +33,14 @@
     "src": "/logos/ford.svg",
     "pageUrl": "https://simpleicons.org/?q=ford",
     "author": "Simple Icons",
-    "license": "CC0 1.0"
+    "license": "CC0 1.0",
+    "box": [
+      0,
+      312.5,
+      1000,
+      375
+    ],
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],
