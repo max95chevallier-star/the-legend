@@ -64,7 +64,7 @@ export default async function FicheModele({ params }: Props) {
               </h1>
               <p className="mt-3 md:text-lg">
                 <NomsDesigners modele={m} designers={designers} />
-                {m.coachbuilder?.verified && <>, carrosserie {m.coachbuilder.value}</>}
+                {m.coachbuilder?.verified && !designers.some((d) => d.name === m.coachbuilder?.value) && <>, carrosserie {m.coachbuilder.value}</>}
               </p>
             </div>
             <p className="chiffres shrink-0 text-right md:text-lg">

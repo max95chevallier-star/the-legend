@@ -67,13 +67,13 @@ export default function Accueil() {
                   marque={b}
                   modele={m}
                   haut={
-                    <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+                    <>
                       <p className="titre chiffres text-5xl md:text-7xl">{d.decade}</p>
-                      {/* sur téléphone, le logo et le nom devant la voiture suffisent */}
-                      <h3 className="-mr-3 bg-fond/85 px-3 py-2 text-2xl font-semibold text-accent max-md:sr-only">
+                      {/* à l'écran, le logo et le nom sous la voiture suffisent */}
+                      <h3 className="sr-only">
                         {b.name} {m.name}
                       </h3>
-                    </div>
+                    </>
                   }
                   bas={
                     <div className="flex items-end justify-between gap-4 max-md:mb-1 max-md:flex-col max-md:items-center max-md:text-center md:flex-wrap">
@@ -84,7 +84,7 @@ export default function Accueil() {
                       </p>
                       <p className="max-w-lg leading-relaxed text-balance">{m.summary}</p>
                       <div className="max-md:order-2">
-                        <Bouton href={liens.modele(b.slug, m.slug)}>Découvrir la {m.name}</Bouton>
+                        <Bouton href={liens.modele(b.slug, m.slug)}>{/^[AEIOU]/.test(m.name) ? "Découvrir l’" : "Découvrir la "}{m.name}</Bouton>
                       </div>
                     </div>
                   }

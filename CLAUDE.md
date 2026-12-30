@@ -49,3 +49,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Ferrari, Alpine et Aston Martin : fiches marque complètes. Alpine a deux modèles séparés, la
   Berlinette (1963-1977) et l'A110 (2017-2026).
 - Mini-carte des usines : les numéros trop proches s'écartent tout seuls (CarteUsines.tsx).
+- Pas de doublon d'appellation (demande de Max) : à l'accueil, seuls le logo et le nom sous la voiture
+  identifient le modèle ; le carrossier n'est pas répété s'il est déjà cité comme designer.
