@@ -467,15 +467,25 @@ body {
     width: calc(min(30svh, 76cqw / var(--forme)) * var(--forme));
   }
 }
-/* dégradé fixe, visible avant (ou sans) les reflets animés */
+/* dégradé fixe, montré seulement quand les éclats animés sont impossibles */
 .fond-couleurs {
   position: absolute;
   z-index: -1;
   inset: 0;
+}
+.fond-couleurs::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 900ms ease;
   background:
     radial-gradient(62% 50% at 50% 50%, var(--fond) 35%, transparent),
     linear-gradient(transparent 62%, var(--fond)),
     linear-gradient(155deg, var(--claire), var(--vive) 38%, var(--fond) 55%, var(--claire) 70%, var(--profonde));
+}
+.fond-couleurs:has([data-repli])::before {
+  opacity: 1;
 }
 /* le menu reste lisible quelles que soient les couleurs */
 .fond-couleurs::after {

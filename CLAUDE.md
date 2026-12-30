@@ -65,7 +65,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   Logo Alpine : Alpine_logo.png de Commons, choisi par Max (Alpine_Logo.svg est celui d'Alpine Electronics).
 - Logo Jaguar : le félin bondissant demandé par Max, tiré de Simple Icons 13 (absent des versions récentes). Ne pas remettre celui de 2024.
 - Logo trop caché par la voiture : `"whole": true` dans `logo` (marque.json) le montre en entier au-dessus (demandé par Max pour Lamborghini).
-- Accueil d'une marque (demande de Max) : le logo seul, sans voiture ni néons, devant des reflets animés aux couleurs de la
-  marque (components/marque/FondCouleurs.tsx, WebGL ; couleurs dans `glow` de marque.json : principale, claire, profonde).
+- Accueil d'une marque (demande de Max) : le logo seul, sans voiture ni néons, devant un mur d'éclats blancs en 3D qui s'ouvre et
+  laisse passer une lumière aux couleurs de la marque (components/marque/FondCouleurs.tsx, WebGL ; couleurs dans `glow` de
+  marque.json : principale, claire, profonde). Inspiré d'une vidéo Pinterest envoyée par Max, recréé, jamais copié.
 - Néons des fiches modèle : Max les trouve moyens et cherche mieux ; à garder tant qu'il n'a pas choisi autre chose.
 - FondCouleurs : sans carte graphique, le dégradé fixe de `.fond-couleurs` reste affiché (volontaire, vitesse). Lighthouse mesure donc ce cas-là.
