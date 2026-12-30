@@ -13,7 +13,7 @@ export default function LogoGeant({ marque: b }: { marque: Brand }) {
     );
   const [x, y, l, h] = b.logo.box;
   return (
-    <svg viewBox={`${x} ${y} ${l} ${h}`} aria-hidden="true" className={`vitrine-logo ${l / h > 1.8 ? "vitrine-logo-large" : ""}`} style={{ "--forme": l / h } as CSSProperties}>
+    <svg viewBox={`${x} ${y} ${l} ${h}`} aria-hidden="true" className={`vitrine-logo ${b.logo.whole || l / h > 1.8 ? "vitrine-logo-large" : ""}`} style={{ "--forme": l / h } as CSSProperties}>
       <image href={b.logo.src} width="1000" height={1000 / (b.logo.ratio ?? 1)} />
     </svg>
   );

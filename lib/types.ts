@@ -21,6 +21,7 @@ export type Logo = {
   src: string; pageUrl: string; author?: string; license: string;
   ratio?: number; // largeur / hauteur du fichier
   box?: [x: number, y: number, w: number, h: number]; // partie dessinée, pour un fichier large de 1000
+  whole?: boolean; // vitrine : montré en entier au-dessus de la voiture (illisible à moitié caché)
 };
 export type Chapter = {
   id: string; title: string; from?: Fact<number>; to?: Fact<number>;
