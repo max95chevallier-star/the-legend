@@ -176,13 +176,11 @@ body {
   }
   /* redressé ligne par ligne : chaque texte reste au milieu de sa bande */
   .oblique-texte > * {
+    white-space: nowrap;
     transform: skewX(9deg);
   }
-  .oblique:first-child .oblique-texte {
-    padding-left: 48px;
-  }
   .oblique:last-child .oblique-texte {
-    padding-right: 72px;
+    padding-right: 56px;
   }
   .oblique:hover,
   .oblique:focus-visible {
