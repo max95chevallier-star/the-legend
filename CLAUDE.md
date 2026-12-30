@@ -60,3 +60,4 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   quatre vidéos Pexels de Kelly en noir et blanc, seuls les feux en couleur (jaune à l'avant, rouge à l'arrière).
   Version large pour ordinateur, version haute pour téléphone. La vitrine de la 911 vient après les chiffres.
   Scripts de montage : scripts/film/ (Python, à lancer à la main).
+- Bas des vitrines : textes dans `.bas-vitrine` (deux colonnes), le milieu reste libre pour le nom du modèle.

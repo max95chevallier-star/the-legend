@@ -395,6 +395,20 @@ body {
   font-size: clamp(32px, 3.7cqw, 60px);
   line-height: 1;
 }
+/* textes du bas en deux colonnes : le milieu reste au nom du modèle */
+@media (min-width: 768px) {
+  .bas-vitrine {
+    display: grid;
+    grid-template-columns: 1fr 28cqw 1fr;
+    align-items: end;
+  }
+}
+/* petits téléphones : la vitrine sans titre garde la place de son texte */
+@media (max-width: 767px) {
+  .vitrine-modele:not(.vitrine-titree) {
+    min-height: max(100svh, 720px);
+  }
+}
 /* fiche marque : une vitrine un peu moins haute, les onglets se voient */
 .vitrine-marque {
   min-height: 88svh;

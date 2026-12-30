@@ -66,9 +66,11 @@ export default function Accueil() {
           marque={marque(hero.brand)}
           modele={hero}
           bas={
-            <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
-              <p className="titre-gamme text-2xl text-balance md:text-4xl">{hero.tagline}</p>
-              <Bouton href={liens.modele(hero.brand, hero.slug)}>Découvrir la {hero.name}</Bouton>
+            <div className="bas-vitrine gap-5 max-md:flex max-md:flex-col max-md:items-start">
+              <p className="titre-gamme text-xl text-balance min-[360px]:text-2xl lg:text-3xl">{hero.tagline}</p>
+              <div className="md:col-start-3 md:justify-self-end">
+                <Bouton href={liens.modele(hero.brand, hero.slug)}>Découvrir la {hero.name}</Bouton>
+              </div>
             </div>
           }
         />
@@ -97,14 +99,14 @@ export default function Accueil() {
                     </>
                   }
                   bas={
-                    <div className="flex items-end justify-between gap-4 max-md:mb-1 max-md:flex-col max-md:items-center max-md:text-center md:flex-wrap">
+                    <div className="bas-vitrine gap-4 max-md:mb-1 max-md:flex max-md:flex-col max-md:items-center max-md:text-center">
                       <p className="chiffres text-balance max-md:order-1">
                         {periode(m.yearStart, m.yearEnd)}
                         <br />
                         <NomsDesigners modele={m} designers={designersDe(m)} />
                       </p>
-                      <p className="max-w-lg leading-relaxed text-balance">{m.summary}</p>
-                      <div className="max-md:order-2">
+                      <p className="max-w-lg leading-relaxed text-balance md:col-start-3 md:row-span-2 md:row-start-1 md:justify-self-end">{m.summary}</p>
+                      <div className="max-md:order-2 md:col-start-1">
                         <Bouton href={liens.modele(b.slug, m.slug)}>{/^[AEIOU]/.test(m.name) ? "Découvrir l’" : "Découvrir la "}{m.name}</Bouton>
                       </div>
                     </div>
