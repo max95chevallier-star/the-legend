@@ -7,16 +7,20 @@
   "city": "Dieppe",
   "continent": "europe",
   "coords": {
-    "lat": 49.92,
-    "lng": 1.08
+    "lat": 49.922,
+    "lng": 1.078
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1955,
+    "verified": true,
+    "source": "wikipedia"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Jean Rédélé"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#0a5fb4",
   "livery": [
@@ -27,5 +31,13 @@
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Alpine",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Automobiles_Alpine",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

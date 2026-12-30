@@ -7,16 +7,21 @@
   "city": "Woking",
   "continent": "europe",
   "coords": {
-    "lat": 51.32,
-    "lng": -0.56
+    "lat": 51.319,
+    "lng": -0.559
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1985,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "sous le nom McLaren Cars"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Ron Dennis"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#b84a00",
   "livery": [
@@ -24,8 +29,22 @@
     "#141414",
     "#f07d1a"
   ],
+  "logo": {
+    "src": "/logos/mclaren.svg",
+    "pageUrl": "https://simpleicons.org/?q=mclaren",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "McLaren",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Automotive",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

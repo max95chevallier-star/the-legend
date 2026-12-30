@@ -1,0 +1,44 @@
+{
+  "slug": "shelby",
+  "name": "Shelby",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "US",
+  "city": "Los Angeles",
+  "continent": "amerique-du-nord",
+  "coords": {
+    "lat": 33.991,
+    "lng": -118.46
+  },
+  "founded": {
+    "value": 1962,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "dans le quartier de Venice"
+  },
+  "founders": {
+    "value": [
+      "Carroll Shelby"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#1d4a94",
+  "livery": [
+    "#1d4a94",
+    "#ffffff",
+    "#1d4a94"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Shelby",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Shelby_American",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

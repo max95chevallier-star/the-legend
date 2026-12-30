@@ -1,0 +1,51 @@
+{
+  "slug": "cadillac",
+  "name": "Cadillac",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "US",
+  "city": "Détroit",
+  "continent": "amerique-du-nord",
+  "coords": {
+    "lat": 42.331,
+    "lng": -83.046
+  },
+  "founded": {
+    "value": 1902,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "William Murphy",
+      "Lemuel Bowen",
+      "Henry M. Leland"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#7a5a1e",
+  "livery": [
+    "#141414",
+    "#b89a55",
+    "#141414"
+  ],
+  "logo": {
+    "src": "/logos/cadillac.svg",
+    "pageUrl": "https://simpleicons.org/?q=cadillac",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Cadillac",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Cadillac",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

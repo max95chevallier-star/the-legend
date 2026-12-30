@@ -1,0 +1,51 @@
+{
+  "slug": "chevrolet",
+  "name": "Chevrolet",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "US",
+  "city": "Détroit",
+  "continent": "amerique-du-nord",
+  "coords": {
+    "lat": 42.331,
+    "lng": -83.046
+  },
+  "founded": {
+    "value": 1911,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "Louis Chevrolet",
+      "Arthur Chevrolet",
+      "William C. Durant"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#86650c",
+  "livery": [
+    "#d9a520",
+    "#141414",
+    "#d9a520"
+  ],
+  "logo": {
+    "src": "/logos/chevrolet.svg",
+    "pageUrl": "https://simpleicons.org/?q=chevrolet",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Chevrolet",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "koenigsegg",
+  "name": "Koenigsegg",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "SE",
+  "city": "Ängelholm",
+  "continent": "europe",
+  "coords": {
+    "lat": 56.243,
+    "lng": 12.862
+  },
+  "founded": {
+    "value": 1994,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Olofström"
+  },
+  "founders": {
+    "value": [
+      "Christian von Koenigsegg"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#8a5a12",
+  "livery": [
+    "#d08a1c",
+    "#1c4d96",
+    "#d08a1c"
+  ],
+  "logo": {
+    "src": "/logos/koenigsegg.svg",
+    "pageUrl": "https://simpleicons.org/?q=koenigsegg",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Koenigsegg",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

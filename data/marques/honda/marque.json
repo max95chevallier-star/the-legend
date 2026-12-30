@@ -1,0 +1,50 @@
+{
+  "slug": "honda",
+  "name": "Honda",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "JP",
+  "city": "Tokyo",
+  "continent": "asie",
+  "coords": {
+    "lat": 35.69,
+    "lng": 139.692
+  },
+  "founded": {
+    "value": 1948,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "succède à un institut de recherche ouvert en 1946"
+  },
+  "founders": {
+    "value": [
+      "Soichiro Honda"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#b8141e",
+  "livery": [
+    "#ffffff",
+    "#b8141e",
+    "#ffffff"
+  ],
+  "logo": {
+    "src": "/logos/honda.svg",
+    "pageUrl": "https://simpleicons.org/?q=honda",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Honda",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Honda",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

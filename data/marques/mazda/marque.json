@@ -1,0 +1,49 @@
+{
+  "slug": "mazda",
+  "name": "Mazda",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "JP",
+  "city": "Hiroshima",
+  "continent": "asie",
+  "coords": {
+    "lat": 34.4,
+    "lng": 132.45
+  },
+  "founded": {
+    "value": 1920,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "Jujiro Matsuda"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#9b1b30",
+  "livery": [
+    "#9b1b30",
+    "#c3c8ce",
+    "#9b1b30"
+  ],
+  "logo": {
+    "src": "/logos/mazda.svg",
+    "pageUrl": "https://simpleicons.org/?q=mazda",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Mazda",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Mazda",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

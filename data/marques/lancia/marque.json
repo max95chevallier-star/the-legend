@@ -1,0 +1,44 @@
+{
+  "slug": "lancia",
+  "name": "Lancia",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "IT",
+  "city": "Turin",
+  "continent": "europe",
+  "coords": {
+    "lat": 45.07,
+    "lng": 7.687
+  },
+  "founded": {
+    "value": 1906,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "Vincenzo Lancia",
+      "Claudio Fogolin"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#24508c",
+  "livery": [
+    "#24508c",
+    "#c8102e",
+    "#ffffff"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Lancia",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Lancia",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

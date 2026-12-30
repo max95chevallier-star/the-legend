@@ -7,16 +7,22 @@
   "city": "Gaydon",
   "continent": "europe",
   "coords": {
-    "lat": 52.19,
-    "lng": -1.49
+    "lat": 52.18,
+    "lng": -1.47
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1913,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Londres"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Lionel Martin",
+      "Robert Bamford"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#00594f",
   "livery": [
@@ -24,8 +30,22 @@
     "#c6d64a",
     "#00594f"
   ],
+  "logo": {
+    "src": "/logos/aston-martin.svg",
+    "pageUrl": "https://simpleicons.org/?q=astonmartin",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Aston Martin",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

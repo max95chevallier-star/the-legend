@@ -1,0 +1,44 @@
+{
+  "slug": "alfa-romeo",
+  "name": "Alfa Romeo",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "IT",
+  "city": "Milan",
+  "continent": "europe",
+  "coords": {
+    "lat": 45.464,
+    "lng": 9.19
+  },
+  "founded": {
+    "value": 1910,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "sous le nom A.L.F.A."
+  },
+  "founders": {
+    "value": [
+      "Ugo Stella"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#981e32",
+  "livery": [
+    "#981e32",
+    "#ffffff",
+    "#1d6b45"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Alfa Romeo",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

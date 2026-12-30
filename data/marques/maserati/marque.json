@@ -1,0 +1,54 @@
+{
+  "slug": "maserati",
+  "name": "Maserati",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "IT",
+  "city": "Modène",
+  "continent": "europe",
+  "coords": {
+    "lat": 44.648,
+    "lng": 10.925
+  },
+  "founded": {
+    "value": 1914,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Bologne"
+  },
+  "founders": {
+    "value": [
+      "Alfieri Maserati",
+      "Bindo Maserati",
+      "Carlo Maserati",
+      "Ettore Maserati",
+      "Ernesto Maserati"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#17407a",
+  "livery": [
+    "#17407a",
+    "#ffffff",
+    "#17407a"
+  ],
+  "logo": {
+    "src": "/logos/maserati.svg",
+    "pageUrl": "https://simpleicons.org/?q=maserati",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Maserati",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Maserati",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

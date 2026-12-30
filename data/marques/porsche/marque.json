@@ -7,16 +7,22 @@
   "city": "Stuttgart",
   "continent": "europe",
   "coords": {
-    "lat": 48.78,
-    "lng": 9.18
+    "lat": 48.782,
+    "lng": 9.177
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1931,
+    "verified": true,
+    "source": "wikipedia"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Ferdinand Porsche",
+      "Adolf Rosenberger",
+      "Anton Piëch"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#8a6414",
   "livery": [
@@ -24,8 +30,22 @@
     "#b3192b",
     "#c3c8ce"
   ],
+  "logo": {
+    "src": "/logos/porsche.svg",
+    "pageUrl": "https://simpleicons.org/?q=porsche",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Porsche",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Porsche",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

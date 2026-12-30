@@ -7,16 +7,22 @@
   "city": "Stuttgart",
   "continent": "europe",
   "coords": {
-    "lat": 48.78,
-    "lng": 9.18
+    "lat": 48.782,
+    "lng": 9.177
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1926,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "fusion des entreprises de Karl Benz et de Gottlieb Daimler"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Karl Benz",
+      "Gottlieb Daimler"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#4d5a63",
   "livery": [
@@ -24,8 +30,21 @@
     "#4d5a63",
     "#c3c8ce"
   ],
+  "logo": {
+    "src": "/logos/mercedes-benz.svg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Star_2022.svg",
+    "license": "Domaine public"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Mercedes-Benz",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

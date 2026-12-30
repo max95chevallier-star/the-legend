@@ -22,3 +22,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   dans la fiche du modèle (décision de Max).
 - Photos : `node scripts/images.mjs <png détouré> <nom>`, puis crédit dans `images`
   du modèle (`edits: "détourée"` obligatoire si la photo a été détourée).
+- Carte des marques (components/carte/) : fond dessiné par `node scripts/carte.mjs`
+  (public/carte/monde.svg). Grand écran : logos écartés et reliés à leur ville ;
+  téléphone et vue monde : grappes. Logos dans public/logos/, jamais modifiés :
+  Simple Icons (CC0) ou Wikimedia ; sans logo libre, le nom dans la police du site.

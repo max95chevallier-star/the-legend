@@ -1,0 +1,51 @@
+{
+  "slug": "bentley",
+  "name": "Bentley",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "GB",
+  "city": "Crewe",
+  "continent": "europe",
+  "coords": {
+    "lat": 53.098,
+    "lng": -2.442
+  },
+  "founded": {
+    "value": 1919,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Londres"
+  },
+  "founders": {
+    "value": [
+      "W. O. Bentley",
+      "H. M. Bentley"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#1c4a33",
+  "livery": [
+    "#1c4a33",
+    "#c3c8ce",
+    "#1c4a33"
+  ],
+  "logo": {
+    "src": "/logos/bentley.svg",
+    "pageUrl": "https://simpleicons.org/?q=bentley",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Bentley",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Bentley",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

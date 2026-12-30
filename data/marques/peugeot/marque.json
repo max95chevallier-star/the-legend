@@ -1,0 +1,50 @@
+{
+  "slug": "peugeot",
+  "name": "Peugeot",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "FR",
+  "city": "Sochaux",
+  "continent": "europe",
+  "coords": {
+    "lat": 47.508,
+    "lng": 6.827
+  },
+  "founded": {
+    "value": 1810,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "entreprise familiale ; la société automobile date de 1896"
+  },
+  "founders": {
+    "value": [
+      "Famille Peugeot"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#1f5fa8",
+  "livery": [
+    "#1f5fa8",
+    "#c3c8ce",
+    "#1f5fa8"
+  ],
+  "logo": {
+    "src": "/logos/peugeot.svg",
+    "pageUrl": "https://simpleicons.org/?q=peugeot",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Peugeot",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Peugeot",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

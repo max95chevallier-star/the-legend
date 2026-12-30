@@ -1,0 +1,44 @@
+{
+  "slug": "lotus",
+  "name": "Lotus",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "GB",
+  "city": "Hethel",
+  "continent": "europe",
+  "coords": {
+    "lat": 52.567,
+    "lng": 1.18
+  },
+  "founded": {
+    "value": 1952,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Londres, sous le nom Lotus Engineering"
+  },
+  "founders": {
+    "value": [
+      "Colin Chapman"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#1d5a35",
+  "livery": [
+    "#1d5a35",
+    "#e8c52b",
+    "#1d5a35"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Lotus",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Cars",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

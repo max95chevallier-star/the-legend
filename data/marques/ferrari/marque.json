@@ -7,16 +7,21 @@
   "city": "Maranello",
   "continent": "europe",
   "coords": {
-    "lat": 44.53,
-    "lng": 10.86
+    "lat": 44.531,
+    "lng": 10.869
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1939,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "sous le nom Auto Avio Costruzioni, à Modène"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Enzo Ferrari"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#c8102e",
   "livery": [
@@ -24,8 +29,22 @@
     "#f4d03f",
     "#c8102e"
   ],
+  "logo": {
+    "src": "/logos/ferrari.svg",
+    "pageUrl": "https://simpleicons.org/?q=ferrari",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Ferrari",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ferrari",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

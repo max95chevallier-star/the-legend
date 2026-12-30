@@ -1,0 +1,51 @@
+{
+  "slug": "rolls-royce",
+  "name": "Rolls-Royce",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "GB",
+  "city": "Derby",
+  "continent": "europe",
+  "coords": {
+    "lat": 52.923,
+    "lng": -1.477
+  },
+  "founded": {
+    "value": 1906,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Manchester ; l’association de Rolls et Royce date de 1904"
+  },
+  "founders": {
+    "value": [
+      "Charles Rolls",
+      "Henry Royce"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#4a3b63",
+  "livery": [
+    "#4a3b63",
+    "#c3c8ce",
+    "#4a3b63"
+  ],
+  "logo": {
+    "src": "/logos/rolls-royce.svg",
+    "pageUrl": "https://simpleicons.org/?q=rollsroyce",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Rolls-Royce",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Limited",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

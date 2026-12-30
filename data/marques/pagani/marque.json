@@ -1,0 +1,43 @@
+{
+  "slug": "pagani",
+  "name": "Pagani",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "IT",
+  "city": "San Cesario sul Panaro",
+  "continent": "europe",
+  "coords": {
+    "lat": 44.564,
+    "lng": 11.035
+  },
+  "founded": {
+    "value": 1992,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "Horacio Pagani"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#4d5a63",
+  "livery": [
+    "#4d5a63",
+    "#c3c8ce",
+    "#4d5a63"
+  ],
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Pagani (automobile)",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Pagani_(automobile)",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

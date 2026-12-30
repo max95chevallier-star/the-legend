@@ -334,3 +334,11 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- Carte des marques (components/carte/) ---------- */
+.carte-attaches {
+  animation: attaches 500ms ease 700ms both;
+}
+@keyframes attaches {
+  from { opacity: 0; }
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "bugatti",
+  "name": "Bugatti",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "FR",
+  "city": "Molsheim",
+  "continent": "europe",
+  "coords": {
+    "lat": 48.54,
+    "lng": 7.492
+  },
+  "founded": {
+    "value": 1909,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "Ettore Bugatti"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#1b5fae",
+  "livery": [
+    "#1b5fae",
+    "#141414",
+    "#1b5fae"
+  ],
+  "logo": {
+    "src": "/logos/bugatti.svg",
+    "pageUrl": "https://simpleicons.org/?q=bugatti",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Bugatti",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Bugatti",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

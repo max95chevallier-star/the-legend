@@ -7,16 +7,22 @@
   "city": "Coventry",
   "continent": "europe",
   "coords": {
-    "lat": 52.41,
-    "lng": -1.51
+    "lat": 52.407,
+    "lng": -1.512
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1922,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Blackpool, sous le nom Swallow Sidecar Company"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "William Lyons",
+      "William Walmsley"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#1f5238",
   "livery": [
@@ -24,8 +30,21 @@
     "#e3e3de",
     "#1f5238"
   ],
+  "logo": {
+    "src": "/logos/jaguar.svg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_2024.svg",
+    "license": "Domaine public"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Jaguar",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_Cars",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

@@ -1,0 +1,49 @@
+{
+  "slug": "toyota",
+  "name": "Toyota",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "JP",
+  "city": "Toyota",
+  "continent": "asie",
+  "coords": {
+    "lat": 35.083,
+    "lng": 137.15
+  },
+  "founded": {
+    "value": 1937,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": [
+      "Kiichiro Toyoda"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#c01a26",
+  "livery": [
+    "#c01a26",
+    "#ffffff",
+    "#c01a26"
+  ],
+  "logo": {
+    "src": "/logos/toyota.svg",
+    "pageUrl": "https://simpleicons.org/?q=toyota",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Toyota",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Toyota",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

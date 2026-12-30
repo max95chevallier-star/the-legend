@@ -1,0 +1,47 @@
+{
+  "slug": "nissan",
+  "name": "Nissan",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "JP",
+  "city": "Yokohama",
+  "continent": "asie",
+  "coords": {
+    "lat": 35.433,
+    "lng": 139.65
+  },
+  "founded": {
+    "value": 1933,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "founders": {
+    "value": null,
+    "verified": false,
+    "note": "plusieurs fondateurs selon les sociétés dont Nissan est issue"
+  },
+  "accentColor": "#b3122b",
+  "livery": [
+    "#c3c8ce",
+    "#b3122b",
+    "#c3c8ce"
+  ],
+  "logo": {
+    "src": "/logos/nissan.svg",
+    "pageUrl": "https://simpleicons.org/?q=nissan",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Nissan",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Nissan",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

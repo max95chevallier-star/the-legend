@@ -1,0 +1,50 @@
+{
+  "slug": "ford",
+  "name": "Ford",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "US",
+  "city": "Dearborn",
+  "continent": "amerique-du-nord",
+  "coords": {
+    "lat": 42.322,
+    "lng": -83.176
+  },
+  "founded": {
+    "value": 1903,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Détroit"
+  },
+  "founders": {
+    "value": [
+      "Henry Ford"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#1c4d96",
+  "livery": [
+    "#1c4d96",
+    "#ffffff",
+    "#1c4d96"
+  ],
+  "logo": {
+    "src": "/logos/ford.svg",
+    "pageUrl": "https://simpleicons.org/?q=ford",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Ford",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

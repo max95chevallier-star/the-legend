@@ -8,15 +8,19 @@
   "continent": "europe",
   "coords": {
     "lat": 44.66,
-    "lng": 11.13
+    "lng": 11.133
   },
   "founded": {
-    "value": null,
-    "verified": false
+    "value": 1963,
+    "verified": true,
+    "source": "wikipedia"
   },
   "founders": {
-    "value": null,
-    "verified": false
+    "value": [
+      "Ferruccio Lamborghini"
+    ],
+    "verified": true,
+    "source": "wikipedia"
   },
   "accentColor": "#8a6414",
   "livery": [
@@ -24,8 +28,22 @@
     "#141414",
     "#e0b32b"
   ],
+  "logo": {
+    "src": "/logos/lamborghini.svg",
+    "pageUrl": "https://simpleicons.org/?q=lamborghini",
+    "author": "Simple Icons",
+    "license": "CC0 1.0"
+  },
   "history": [],
   "sportStory": [],
   "factories": [],
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Lamborghini",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini",
+      "accessed": "2026-12-30"
+    }
+  ]
 }

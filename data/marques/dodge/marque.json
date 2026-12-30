@@ -1,0 +1,50 @@
+{
+  "slug": "dodge",
+  "name": "Dodge",
+  "completeness": "squelette",
+  "status": "active",
+  "country": "US",
+  "city": "Détroit",
+  "continent": "amerique-du-nord",
+  "coords": {
+    "lat": 42.331,
+    "lng": -83.046
+  },
+  "founded": {
+    "value": 1900,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "fabricant de pièces ; premières voitures complètes en 1914"
+  },
+  "founders": {
+    "value": [
+      "John Francis Dodge",
+      "Horace Elgin Dodge"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "accentColor": "#b01c1c",
+  "livery": [
+    "#141414",
+    "#b01c1c",
+    "#141414"
+  ],
+  "logo": {
+    "src": "/logos/dodge.svg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dodge_black_logo.svg",
+    "license": "Domaine public"
+  },
+  "history": [],
+  "sportStory": [],
+  "factories": [],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Dodge",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Dodge",
+      "accessed": "2026-12-30"
+    }
+  ]
+}
