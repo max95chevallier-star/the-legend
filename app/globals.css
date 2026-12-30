@@ -512,6 +512,84 @@ body {
   from { opacity: 0; transform: translateX(16%); }
 }
 
+/* ---------- Passage (components/vitrine/Passage.tsx) ----------
+   L'image du haut reste fixe et s'efface ; le texte glisse par-dessus, sur un
+   fond d'abord translucide. Une fois recouverte, elle part avec la page. */
+.passage-suite {
+  position: relative;
+  z-index: 1;
+}
+@media (prefers-reduced-motion: no-preference) and (min-height: 560px) {
+  .passage-image {
+    margin-bottom: -100svh;
+  }
+  .passage-image::after {
+    content: "";
+    display: block;
+    height: 100svh;
+  }
+  .passage-image > .vitrine {
+    position: sticky;
+    top: 0;
+  }
+  .passage-image > .vitrine::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--fond);
+    opacity: calc(var(--defile, 0) * 0.88);
+    pointer-events: none;
+  }
+  .passage-image > .vitrine > .conteneur {
+    opacity: calc(1 - var(--defile, 0) * 4);
+  }
+  /* au clavier, un lien de l'image ne reste ni caché ni effacé */
+  .passage-image > .vitrine:has(:focus-visible) {
+    position: relative;
+  }
+  .passage-image > .vitrine:has(:focus-visible)::after {
+    opacity: 0;
+  }
+  .passage-image > .vitrine:has(:focus-visible) > .conteneur {
+    opacity: 1;
+  }
+  .passage-suite {
+    /* page courte : avec le pied de page, la suite recouvre toujours l'image */
+    min-height: calc(100svh - 280px);
+    box-shadow: 0 96px var(--fond); /* couvre la marge avant le pied de page */
+    background: linear-gradient(color-mix(in srgb, var(--fond) 80%, transparent), var(--fond) 70svh);
+  }
+  /* bord adouci au-dessus du texte, invisible tant qu'on n'a pas défilé */
+  .passage-suite::before {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 100%;
+    height: 18svh;
+    background: linear-gradient(transparent, color-mix(in srgb, var(--fond) 80%, transparent));
+    opacity: calc(var(--defile, 0) * 4);
+    pointer-events: none;
+  }
+  /* --defile va de 0 à 1 ; sans animation-timeline, Observateur.tsx s'en charge */
+  @supports (animation-timeline: scroll()) {
+    .passage-image > .vitrine,
+    .passage-suite::before {
+      animation: defile linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 75svh;
+    }
+  }
+}
+@property --defile {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@keyframes defile {
+  to {
+    --defile: 1;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

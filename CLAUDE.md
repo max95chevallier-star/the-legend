@@ -53,3 +53,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Galerie.tsx : décor dessiné une fois en texte et partagé (vitesse) ; ne pas le repasser en éléments React.
 - Pas de doublon d'appellation (demande de Max) : à l'accueil, seuls le logo et le nom sous la voiture
   identifient le modèle ; le carrossier n'est pas répété s'il est déjà cité comme designer.
+- Défilement (demande de Max) : sur toute page avec une image en haut, l'entourer de `<Passage image={…}>`
+  (components/vitrine/Passage.tsx) : l'image reste fixe et s'efface, le texte glisse par-dessus. Ne pas mettre
+  d'`overflow: hidden` autour. Désactivé si l'appareil demande moins d'animations ou si l'écran fait moins de 560 px de haut.

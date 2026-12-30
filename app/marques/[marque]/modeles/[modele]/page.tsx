@@ -11,6 +11,7 @@ import { ListeGenerations, SelecteurGenerations } from "../../../../../component
 import SpecsAffiche from "../../../../../components/modele/SpecsAffiche";
 import TableauMotorisations from "../../../../../components/modele/TableauMotorisations";
 import Observateur from "../../../../../components/vitrine/Observateur";
+import Passage from "../../../../../components/vitrine/Passage";
 import Vitrine from "../../../../../components/vitrine/Vitrine";
 import { designersCites, designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS } from "../../../../../lib/donnees";
 import { periode, prix } from "../../../../../lib/format";
@@ -47,35 +48,39 @@ export default async function FicheModele({ params }: Props) {
   return (
     <ThemeMarque marque={b}>
       <Observateur />
-      <Vitrine
-        marque={b}
-        modele={m}
-        priorite
-        fiche
-        courte={Boolean(affiche)}
-        haut={
-          <div className="flex items-start justify-between gap-6">
-            <div className="md:max-w-[33vw]">
-              <h1 className="titre text-2xl min-[390px]:text-3xl md:text-5xl">
-                <Link href={liens.marque(b.slug)} className="underline-offset-8 hover:underline">
-                  {b.name}
-                </Link>{" "}
-                {m.name}
-              </h1>
-              <p className="mt-3 md:text-lg">
-                <NomsDesigners modele={m} designers={designers} />
-                {m.coachbuilder?.verified && !designers.some((d) => d.name === m.coachbuilder?.value) && <>, carrosserie {m.coachbuilder.value}</>}
-              </p>
-            </div>
-            <p className="chiffres shrink-0 text-right md:text-lg">
-              {PAYS[b.country]}
-              <br />
-              {periode(m.yearStart, m.yearEnd)}
-            </p>
-          </div>
+      <Passage
+        image={
+          <Vitrine
+            marque={b}
+            modele={m}
+            priorite
+            fiche
+            courte={Boolean(affiche)}
+            haut={
+              <div className="flex items-start justify-between gap-6">
+                <div className="md:max-w-[33vw]">
+                  <h1 className="titre text-2xl min-[390px]:text-3xl md:text-5xl">
+                    <Link href={liens.marque(b.slug)} className="underline-offset-8 hover:underline">
+                      {b.name}
+                    </Link>{" "}
+                    {m.name}
+                  </h1>
+                  <p className="mt-3 md:text-lg">
+                    <NomsDesigners modele={m} designers={designers} />
+                    {m.coachbuilder?.verified && !designers.some((d) => d.name === m.coachbuilder?.value) && <>, carrosserie {m.coachbuilder.value}</>}
+                  </p>
+                </div>
+                <p className="chiffres shrink-0 text-right md:text-lg">
+                  {PAYS[b.country]}
+                  <br />
+                  {periode(m.yearStart, m.yearEnd)}
+                </p>
+              </div>
+            }
+            bas={<p className="titre-gamme text-center text-2xl text-balance md:text-4xl">{m.tagline}</p>}
+          />
         }
-        bas={<p className="titre-gamme text-center text-2xl text-balance md:text-4xl">{m.tagline}</p>}
-      />
+      >
       {affiche && <SpecsAffiche moteur={affiche} />}
       <Section id="en-bref" titre="En bref">
         <p className="max-w-[60ch] text-xl leading-relaxed md:text-2xl">{m.summary}</p>
@@ -160,6 +165,7 @@ export default async function FicheModele({ params }: Props) {
           ))}
         </ul>
       </Section>
+      </Passage>
     </ThemeMarque>
   );
 }

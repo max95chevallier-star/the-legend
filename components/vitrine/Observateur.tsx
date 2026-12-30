@@ -15,7 +15,17 @@ export default function Observateur() {
       { threshold: 0.35 },
     );
     vitrines.forEach((v) => obs.observe(v));
+    // effet de passage (globals.css) pour les navigateurs sans animation-timeline
+    const racine = document.documentElement;
+    const defiler = () => racine.style.setProperty("--defile", String(Math.min(1, scrollY / (innerHeight * 0.75))));
+    const secours = !CSS.supports("animation-timeline: scroll()");
+    if (secours) {
+      defiler();
+      addEventListener("scroll", defiler, { passive: true });
+    }
     return () => {
+      removeEventListener("scroll", defiler);
+      racine.style.removeProperty("--defile");
       obs.disconnect();
       vitrines.forEach((v) => delete v.dataset.allumee);
     };

@@ -3,6 +3,7 @@ import OngletsMarque from "../../../../components/marque/OngletsMarque";
 import ThemeMarque from "../../../../components/marque/ThemeMarque";
 import VitrineMarque from "../../../../components/marque/VitrineMarque";
 import Observateur from "../../../../components/vitrine/Observateur";
+import Passage from "../../../../components/vitrine/Passage";
 import { accueil, marque as lireMarque, modelesDe, ongletsDe } from "../../../../lib/donnees";
 import { liens } from "../../../../lib/liens";
 
@@ -14,7 +15,7 @@ export default async function CadreFiche({ children, params }: { children: React
   return (
     <ThemeMarque marque={b}>
       <Observateur />
-      <VitrineMarque marque={b} image={vedette?.images.find((i) => i.kind === "detouree")} />
+      <Passage image={<VitrineMarque marque={b} image={vedette?.images.find((i) => i.kind === "detouree")} />}>
       <div className="conteneur pt-6">
         <OngletsMarque nom={b.name} onglets={ongletsDe(b).map((o) => ({ href: liens.marque(b.slug, o.cle), label: o.label }))} />
       </div>
@@ -36,6 +37,7 @@ export default async function CadreFiche({ children, params }: { children: React
           </ul>
         </details>
       </section>
+      </Passage>
     </ThemeMarque>
   );
 }

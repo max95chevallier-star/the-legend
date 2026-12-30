@@ -9,7 +9,7 @@ const colonnes = [
 
 export default function PiedDePage() {
   return (
-    <footer className="mt-24 border-t border-filet bg-surface">
+    <footer className="relative z-1 mt-24 border-t border-filet bg-surface">
       <div className="conteneur grid gap-10 py-14 md:grid-cols-[2fr_1fr_1fr]">
         <div>
           <p className="titre text-2xl">LEGENDS</p>

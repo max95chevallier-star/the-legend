@@ -13,7 +13,7 @@ export default function SpecsAffiche({ moteur }: { moteur: Engine }) {
     { libelle: "Vitesse max", Icone: Gauge, fait: moteur.topSpeedKmh, unite: "km/h" },
   ];
   return (
-    <div className="border-y border-filet bg-surface">
+    <div className="border-y border-filet bg-surface/70">
       <div className="conteneur py-7 md:py-9">
         <p className="text-sm text-discret">
           {moteur.name}

@@ -3,6 +3,7 @@ import Bouton from "../components/Bouton";
 import { NomsDesigners } from "../components/modele/Designers";
 import LegendeDuJour from "../components/vitrine/LegendeDuJour";
 import Observateur from "../components/vitrine/Observateur";
+import Passage from "../components/vitrine/Passage";
 import RampeDecennies from "../components/vitrine/RampeDecennies";
 import Vitrine from "../components/vitrine/Vitrine";
 import Voiture from "../components/vitrine/Voiture";
@@ -25,22 +26,26 @@ export default function Accueil() {
   return (
     <>
       <Observateur />
-      <Vitrine
-        marque={marque(hero.brand)}
-        modele={hero}
-        priorite
-        bas={
-          <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
-            <div>
-              <h1 className="titre text-4xl md:text-6xl">Legends</h1>
-              <p className="mt-2 text-lg md:text-xl">75 ans de légendes automobiles</p>
-            </div>
-            <Bouton href={liens.marques} plein>
-              Explorer les marques
-            </Bouton>
-          </div>
+      <Passage
+        image={
+          <Vitrine
+            marque={marque(hero.brand)}
+            modele={hero}
+            priorite
+            bas={
+              <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
+                <div>
+                  <h1 className="titre text-4xl md:text-6xl">Legends</h1>
+                  <p className="mt-2 text-lg md:text-xl">75 ans de légendes automobiles</p>
+                </div>
+                <Bouton href={liens.marques} plein>
+                  Explorer les marques
+                </Bouton>
+              </div>
+            }
+          />
         }
-      />
+      >
 
       <section aria-label="Le site en chiffres" className="conteneur py-20 md:py-32">
         <dl className="grid grid-cols-3 gap-4">
@@ -166,6 +171,7 @@ export default function Accueil() {
           ))}
         </ul>
       </section>
+      </Passage>
     </>
   );
 }
