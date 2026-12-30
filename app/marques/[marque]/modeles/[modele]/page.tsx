@@ -60,7 +60,7 @@ export default async function FicheModele({ params }: Props) {
               <div className="flex items-start justify-between gap-6">
                 <div className="vitrine-titre">
                   <h1 className="titre text-2xl min-[390px]:text-3xl md:text-[28px] lg:text-4xl xl:text-5xl">
-                    <Link href={liens.marque(b.slug)} className="whitespace-nowrap underline-offset-8 hover:underline">
+                    <Link href={liens.marque(b.slug)} className="md:whitespace-nowrap underline-offset-8 hover:underline">
                       {b.name}
                     </Link>{" "}
                     {m.name}
