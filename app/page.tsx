@@ -73,7 +73,7 @@ export default function Accueil() {
                         <h3 className="text-xl font-semibold text-accent md:text-2xl">
                           {b.name} {m.name}
                         </h3>
-                        <p className="mt-2 leading-relaxed">{m.summary}</p>
+                        <p className="mt-2 leading-relaxed md:hidden">{m.summary}</p>
                       </div>
                     </div>
                   }
@@ -84,6 +84,7 @@ export default function Accueil() {
                         <br />
                         <NomsDesigners modele={m} designers={designersDe(m)} />
                       </p>
+                      <p className="max-w-lg leading-relaxed max-md:hidden">{m.summary}</p>
                       <Bouton href={liens.modele(b.slug, m.slug)}>Découvrir la {m.name}</Bouton>
                     </div>
                   }

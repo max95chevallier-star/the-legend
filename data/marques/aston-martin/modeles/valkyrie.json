@@ -35,7 +35,20 @@
     "verified": false,
     "note": "150 annoncés par la marque, total final à confirmer"
   },
-  "images": [],
+  "images": [
+    {
+      "src": "/voitures/valkyrie",
+      "width": 1841,
+      "height": 513,
+      "alt": "Aston Martin Valkyrie vert foncé, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Valkyrie_Side_Angle.jpg",
+      "edits": "détourée"
+    }
+  ],
   "sources": [
     {
       "id": "valkyrie",

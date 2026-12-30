@@ -33,7 +33,20 @@
     "verified": true,
     "source": "cgt"
   },
-  "images": [],
+  "images": [
+    {
+      "src": "/voitures/carrera-gt",
+      "width": 1759,
+      "height": 936,
+      "alt": "Porsche Carrera GT grise, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2006_Porsche_Carrera_GT_LC24.jpg",
+      "edits": "détourée"
+    }
+  ],
   "sources": [
     {
       "id": "cgt",

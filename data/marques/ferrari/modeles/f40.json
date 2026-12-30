@@ -38,7 +38,20 @@
     "value": null,
     "verified": false
   },
-  "images": [],
+  "images": [
+    {
+      "src": "/voitures/f40",
+      "width": 1802,
+      "height": 473,
+      "alt": "Ferrari F40 rouge, vue de profil",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Red_Ferrari_F40_Side_View.jpg",
+      "edits": "détourée"
+    }
+  ],
   "sources": [
     {
       "id": "ferrari",

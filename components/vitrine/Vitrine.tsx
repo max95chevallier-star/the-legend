@@ -21,7 +21,7 @@ export default function Vitrine({
 }) {
   const image = modele.images.find((i) => i.kind === "detouree");
   return (
-    <div className="vitrine" style={{ "--accent": marque.accentColor, "--lettres": modele.name.length } as CSSProperties}>
+    <div className={`vitrine ${haut ? "vitrine-titree" : ""}`} style={{ "--accent": marque.accentColor, "--lettres": modele.name.length, "--ratio": image ? image.width / image.height : 2.6 } as CSSProperties}>
       <Galerie bandes={marque.livery} />
       <p aria-hidden="true" className="titre vitrine-geant">
         {modele.name}
@@ -38,7 +38,7 @@ export default function Vitrine({
           </>
         )}
       </div>
-      {haut && <div className="conteneur relative pt-24 md:pt-32">{haut}</div>}
+      {haut && <div className="vitrine-haut conteneur relative pt-24 md:pt-32">{haut}</div>}
       <div className="conteneur relative mt-auto pb-6 md:pb-8">
         {bas}
         {image && <Credit image={image} className="mt-4" />}

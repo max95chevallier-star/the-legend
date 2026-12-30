@@ -39,7 +39,20 @@
     "verified": true,
     "source": "countach"
   },
-  "images": [],
+  "images": [
+    {
+      "src": "/voitures/countach",
+      "width": 1804,
+      "height": 706,
+      "alt": "Lamborghini Countach jaune, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP400_IMG_2827b.jpg",
+      "edits": "détourée"
+    }
+  ],
   "sources": [
     {
       "id": "countach",

@@ -35,7 +35,20 @@
     "value": null,
     "verified": false
   },
-  "images": [],
+  "images": [
+    {
+      "src": "/voitures/a110",
+      "width": 1679,
+      "height": 868,
+      "alt": "Alpine A110 bleue, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Alpine_A110_Premiere_Edition_Auto_(31415).jpg",
+      "edits": "détourée"
+    }
+  ],
   "sources": [
     {
       "id": "a110",
