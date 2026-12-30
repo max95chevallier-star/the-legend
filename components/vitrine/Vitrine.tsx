@@ -19,7 +19,7 @@ export default function Vitrine({
   marque: Brand;
   modele: Model;
   priorite?: boolean;
-  fiche?: boolean; // page du modèle : pas de néons, logo à la couleur de la voiture ; le titre dit déjà le nom
+  fiche?: boolean; // page du modèle : pas de néons, logo dans un halo couleur voiture ; le titre dit déjà le nom
   courte?: boolean; // laisse voir le début de la suite sous la vitrine
   haut?: ReactNode;
   bas?: ReactNode;

@@ -4,7 +4,7 @@ import LogoHalo from "./LogoHalo";
 
 // Grand logo de la marque derrière la voiture, en transparence. Le fichier est
 // montré tel quel : le cadre (logo.box) ne fait que sauter ses marges vides.
-// Avec `couleurs` (fiche modèle) : teinté, sur son halo, contour animé.
+// Avec `couleurs` (fiche modèle) : en noir, halo et contour animé à ces couleurs.
 // Sans logo libre : le nom de la marque, dans la police du site.
 export default function LogoGeant({ marque: b, couleurs }: { marque: Brand; couleurs?: [string, string] }) {
   if (!b.logo?.box)

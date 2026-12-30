@@ -807,8 +807,8 @@ body {
   from { opacity: 0; }
 }
 
-/* ---------- Logo à la couleur de la voiture (components/vitrine/LogoHalo.tsx) ----------
-   Halo, logo teinté, et deux lumières qui font le tour du contour. */
+/* ---------- Halo à la couleur de la voiture (components/vitrine/LogoHalo.tsx) ----------
+   Logo noir, halo teinté, et deux lumières qui font le tour du contour. */
 .logo-halo {
   overflow: visible;
 }
@@ -820,16 +820,19 @@ body {
 }
 .logo-halo .logo-halo-lueur {
   fill: var(--clair);
-  stroke: var(--clair);
-  opacity: 0.5;
+  stroke: color-mix(in srgb, var(--vif) 55%, var(--clair));
+  opacity: 0.72;
   filter: blur(26px);
 }
 .logo-halo .logo-halo-fond {
-  fill: color-mix(in srgb, white 72%, transparent);
+  fill: color-mix(in srgb, white 88%, transparent);
   stroke: none;
 }
+.logo-halo-noir {
+  fill: var(--texte);
+}
 .logo-halo .logo-halo-ligne {
-  opacity: 0.28;
+  opacity: 0.4;
 }
 .logo-halo-course {
   animation: tour 9s linear infinite;
@@ -850,12 +853,12 @@ body {
 }
 .logo-halo.vitrine-logo {
   opacity: 1;
-  scale: 0.9; /* place du contour */
+  scale: 0.88; /* place du contour et du halo */
+  transform-origin: 50% 100%;
 }
 @media (max-width: 767px) {
   .logo-halo.vitrine-logo-large {
     scale: 0.84;
-    transform-origin: 50% 100%;
   }
 }
 /* mur clair et sol brillant, sans néons */

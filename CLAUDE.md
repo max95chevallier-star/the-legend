@@ -69,7 +69,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   laisse passer une lumière aux couleurs de la marque (components/marque/FondCouleurs.tsx, WebGL ; couleurs dans `glow` de
   marque.json : principale, claire, profonde). Inspiré d'une vidéo Pinterest envoyée par Max, recréé, jamais copié.
 - Fiches modèle (idée de Max) : plus de néons. Haut de page, générations et éditions montrent la voiture sur un sol brillant, avec
-  derrière elle le logo teinté à la couleur de la voiture, un halo et une lumière qui fait le tour du contour
+  derrière elle le logo en noir, entouré d'un halo et d'une lumière mobile à la couleur de la voiture
   (components/vitrine/LogoHalo.tsx et SceneVoiture.tsx). Les néons restent sur la vue des décennies de l'accueil.
   Toute photo détourée doit donc avoir `neons` (teintes de la voiture) et `wheels`. Contours : data/contours.json, refait par
   `node scripts/contours/dessiner.mjs <dossier>` puis `python3 scripts/contours/contours.py <dossier>` si un logo change.
