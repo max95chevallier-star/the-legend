@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Bouton from "../components/Bouton";
 import { NomsDesigners } from "../components/modele/Designers";
+import FilmAccueil from "../components/vitrine/FilmAccueil";
 import LegendeDuJour from "../components/vitrine/LegendeDuJour";
 import Observateur from "../components/vitrine/Observateur";
 import Passage from "../components/vitrine/Passage";
@@ -28,22 +29,24 @@ export default function Accueil() {
       <Observateur />
       <Passage
         image={
-          <Vitrine
-            marque={marque(hero.brand)}
-            modele={hero}
-            priorite
-            bas={
+          <div className="vitrine vitrine-film">
+            <FilmAccueil />
+            <div className="conteneur relative mt-auto pb-6 md:pb-8">
               <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
                 <div>
-                  <h1 className="titre text-4xl md:text-6xl">Legends</h1>
-                  <p className="mt-2 text-lg md:text-xl">75 ans de légendes automobiles</p>
+                  <h1 className="titre text-[clamp(44px,9vw,136px)] leading-none">Legends</h1>
+                  <p className="mt-4 text-lg md:mt-6 md:text-2xl">75 ans de légendes automobiles</p>
                 </div>
                 <Bouton href={liens.marques} plein>
                   Explorer les marques
                 </Bouton>
               </div>
-            }
-          />
+              <p className="mt-4 text-xs">
+                Vidéos{"\u00a0"}: <a href="https://www.pexels.com/fr-fr/@kelly/" className="underline underline-offset-2">Kelly</a>,{" "}
+                <a href="https://www.pexels.com/fr-fr/license/" className="underline underline-offset-2">licence Pexels</a>, passées en noir et blanc, phare colorisé
+              </p>
+            </div>
+          </div>
         }
       >
 
@@ -58,7 +61,20 @@ export default function Accueil() {
         </dl>
       </section>
 
-      <section aria-labelledby="decennies">
+      <section aria-label={`${marque(hero.brand).name} ${hero.name}`}>
+        <Vitrine
+          marque={marque(hero.brand)}
+          modele={hero}
+          bas={
+            <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
+              <p className="titre-gamme text-2xl text-balance md:text-4xl">{hero.tagline}</p>
+              <Bouton href={liens.modele(hero.brand, hero.slug)}>Découvrir la {hero.name}</Bouton>
+            </div>
+          }
+        />
+      </section>
+
+      <section aria-labelledby="decennies" className="pt-20 md:pt-32">
         <h2 id="decennies" className="titre conteneur pb-12 text-[clamp(32px,6vw,84px)] text-balance md:pb-20">
           Une décennie, une légende
         </h2>

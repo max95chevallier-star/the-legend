@@ -56,3 +56,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Défilement (demande de Max) : sur toute page avec une image en haut, l'entourer de `<Passage image={…}>`
   (components/vitrine/Passage.tsx) : l'image reste fixe et s'efface, le texte glisse par-dessus. Ne pas mettre
   d'`overflow: hidden` autour. Désactivé si l'appareil demande moins d'animations ou si l'écran fait moins de 560 px de haut.
+- Accueil : film en boucle (components/vitrine/FilmAccueil.tsx, fichiers dans public/accueil/) choisi par Max :
+  quatre vidéos Pexels de Kelly en noir et blanc, seuls les feux en couleur (jaune à l'avant, rouge à l'arrière).
+  Version large pour ordinateur, version haute pour téléphone. La vitrine de la 911 vient après les chiffres.
+  Scripts de montage : scripts/film/ (Python, à lancer à la main).
