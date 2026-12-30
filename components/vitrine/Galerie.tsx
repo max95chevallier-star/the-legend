@@ -3,17 +3,17 @@
 // voiture, ceux du fond restent blancs pour laisser lire le logo.
 // Dessin pur (aucune image), les animations sont dans globals.css (.vitrine-*).
 const FUITE = { x: 800, y: 420 };
-const PROFONDEURS = [1.22, 0.92, 0.7, 0.54, 0.42, 0.33, 0.265];
+const PROFONDEURS = [1.22, 0.92, 0.68, 0.48, 0.36, 0.275];
 // force de la couleur, de l'avant vers le fond ; au-delà, l'arche est blanche.
-// La première déborde de l'écran : on en voit trois.
-const COULEURS = [0.3, 0.45, 0.7, 1];
+// La première déborde de l'écran : on en voit deux.
+const COULEURS = [0.3, 0.5, 1];
 const HALO_BLANC = "#b4b8ba";
 
 // deux proportions : sur téléphone, un couloir étroit pour que les montants
-// restent à l'écran et que les plafonds colorés passent au-dessus des textes
+// restent à l'écran et que les plafonds colorés passent entre le menu et les textes
 type Forme = { id: string; demi: number; hauteur: number; rayon: number };
 const LARGE: Forme = { id: "l", demi: 760, hauteur: 690, rayon: 230 };
-const ETROITE: Forme = { id: "e", demi: 270, hauteur: 850, rayon: 110 };
+const ETROITE: Forme = { id: "e", demi: 270, hauteur: 735, rayon: 110 };
 
 // une arche : montants droits, plafond arrondi, ouverte au sol
 // sens = -1 : son image dans le sol
@@ -77,7 +77,7 @@ function Decor({ neons: [avant, arriere], forme, className }: { neons: [string, 
 
       {/* murs : chaque tronçon est un peu plus clair que le précédent */}
       {PROFONDEURS.map((k, i) => (
-        <path key={k} d={`${arche(k)}Z`} style={{ fill: `color-mix(in srgb, var(--mur) ${100 - i * 15}%, white)` }} />
+        <path key={k} d={`${arche(k)}Z`} style={{ fill: `color-mix(in srgb, var(--mur) ${100 - i * 18}%, white)` }} />
       ))}
       <ellipse cx={FUITE.x} cy={FUITE.y + 20} rx="430" ry="250" fill={`url(#g-lueur-${forme.id})`} opacity="0.85" />
 
