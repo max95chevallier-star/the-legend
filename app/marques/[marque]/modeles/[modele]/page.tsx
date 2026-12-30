@@ -63,7 +63,7 @@ export default async function FicheModele({ params }: Props) {
                     <Link href={liens.marque(b.slug)} className="md:whitespace-nowrap underline-offset-8 hover:underline">
                       {b.name}
                     </Link>{" "}
-                    {m.name}
+                    <span className={m.name.includes(" ") ? "" : "whitespace-nowrap"}>{m.name}</span>
                   </h1>
                   <p className="mt-3 md:text-lg">
                     <NomsDesigners modele={m} designers={designers} />

@@ -32,15 +32,16 @@
   ],
   "logo": {
     "src": "/logos/jaguar.svg",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_2024.svg",
-    "license": "Domaine public",
+    "pageUrl": "https://www.npmjs.com/package/simple-icons/v/13.0.0",
+    "author": "Simple Icons",
+    "license": "CC0 1.0",
     "box": [
       0,
-      0,
-      997.5,
-      123.3
+      275,
+      1000,
+      450
     ],
-    "ratio": 8.1081
+    "ratio": 1
   },
   "history": [],
   "sportStory": [],

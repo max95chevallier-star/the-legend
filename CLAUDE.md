@@ -63,3 +63,4 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Bas des vitrines : textes dans `.bas-vitrine` (deux colonnes), le milieu reste libre pour le nom du modèle.
 - Vitrine d'un modèle : le titre et le grand logo ne se touchent jamais (`--titre` et `--place-logo` dans globals.css).
   Logo Alpine : Alpine_logo.png de Commons, choisi par Max (Alpine_Logo.svg est celui d'Alpine Electronics).
+- Logo Jaguar : le félin bondissant demandé par Max, tiré de Simple Icons 13 (absent des versions récentes). Ne pas remettre celui de 2024.
