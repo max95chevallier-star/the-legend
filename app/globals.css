@@ -546,6 +546,22 @@ body {
     height: 70%;
   }
 }
+/* logo à montrer en entier (logo.whole) : posé juste derrière le toit */
+.vitrine-modele > .vitrine-logo-entier {
+  --haut-logo: min(37svh - 40px, calc(min(44cqw, var(--place-logo, 100cqw)) / var(--forme, 1)));
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) - var(--haut-logo) * 0.08);
+}
+.vitrine-fiche > .vitrine-logo-entier {
+  --haut-logo: min(32svh - 50px, calc(min(32cqw, var(--place-logo, 100cqw)) / var(--forme, 1)));
+}
+@media (max-width: 767px) {
+  .vitrine-modele > .vitrine-logo-entier {
+    --haut-logo: 16svh;
+  }
+  .vitrine-fiche > .vitrine-logo-entier {
+    --haut-logo: 12svh;
+  }
+}
 .vitrine-vide .vitrine-geant {
   bottom: calc(var(--sol) + 0.05em);
 }
