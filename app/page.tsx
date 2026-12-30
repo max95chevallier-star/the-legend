@@ -69,23 +69,23 @@ export default function Accueil() {
                   haut={
                     <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
                       <p className="titre chiffres text-5xl md:text-7xl">{d.decade}</p>
-                      <div className="max-w-sm bg-fond/85 px-3 py-2 max-md:-mx-3 md:-mr-3">
-                        <h3 className="text-xl font-semibold text-accent md:text-2xl">
-                          {b.name} {m.name}
-                        </h3>
-                        <p className="mt-2 leading-relaxed md:hidden">{m.summary}</p>
-                      </div>
+                      {/* sur téléphone, le logo et le nom devant la voiture suffisent */}
+                      <h3 className="-mr-3 bg-fond/85 px-3 py-2 text-2xl font-semibold text-accent max-md:sr-only">
+                        {b.name} {m.name}
+                      </h3>
                     </div>
                   }
                   bas={
-                    <div className="flex flex-wrap items-end justify-between gap-4 max-md:mb-1">
-                      <p className="chiffres">
+                    <div className="flex items-end justify-between gap-4 max-md:mb-1 max-md:flex-col max-md:items-center max-md:text-center md:flex-wrap">
+                      <p className="chiffres text-balance max-md:order-1">
                         {periode(m.yearStart, m.yearEnd)}
                         <br />
                         <NomsDesigners modele={m} designers={designersDe(m)} />
                       </p>
-                      <p className="max-w-lg leading-relaxed max-md:hidden">{m.summary}</p>
-                      <Bouton href={liens.modele(b.slug, m.slug)}>Découvrir la {m.name}</Bouton>
+                      <p className="max-w-lg leading-relaxed text-balance">{m.summary}</p>
+                      <div className="max-md:order-2">
+                        <Bouton href={liens.modele(b.slug, m.slug)}>Découvrir la {m.name}</Bouton>
+                      </div>
                     </div>
                   }
                 />

@@ -37,7 +37,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   que la marque a deux modèles.
 - Décor de la vitrine (demande de Max) : pas de podium, un sol complet et brillant où la
   voiture est posée, avec un léger reflet. Les deux premiers néons visibles (à l'avant) ont la
-  couleur de la voiture, le second plus intense ; ceux du fond sont blancs, pour laisser
+  couleur de la voiture, le second plus intense ; ceux du fond sont blancs et se fondent dans le mur, pour laisser
   lire le grand logo de la marque (transparent à 65 %, un peu caché derrière la voiture).
-  Le nom du modèle est en petit devant la voiture. Pour chaque photo mise
+  Le nom du modèle est en petit devant la voiture ;
+  sur téléphone, le texte se lit dessous, sans fond. Pour chaque photo mise
   en vitrine, remplir `neons` et `wheels` (points de contact des pneus, voir lib/types.ts).

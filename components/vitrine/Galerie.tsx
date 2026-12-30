@@ -7,6 +7,8 @@ const PROFONDEURS = [1.22, 0.92, 0.68, 0.48, 0.36, 0.275];
 // force de la couleur, de l'avant vers le fond ; au-delà, l'arche est blanche.
 // La première déborde de l'écran : on en voit deux.
 const COULEURS = [0.3, 0.5, 1];
+// force des arches blanches qui suivent : elles se fondent peu à peu dans le mur
+const BLANCS = [0.5, 0.22, 0.07];
 const HALO_BLANC = "#b4b8ba";
 
 // deux proportions : sur téléphone, un couloir étroit pour que les montants
@@ -47,7 +49,8 @@ function Decor({ neons: [avant, arriere], forme, className }: { neons: [string, 
   const SOL = sol(forme);
   const teinte = (i: number) =>
     i < COULEURS.length ? `color-mix(in oklab, ${arriere} ${Math.round((i / (COULEURS.length - 1)) * 100)}%, ${avant})` : HALO_BLANC;
-  const force = (i: number) => COULEURS[i] ?? 1;
+  const force = (i: number) => COULEURS[i] ?? BLANCS[i - COULEURS.length];
+  const lumiere = (i: number) => BLANCS[i - COULEURS.length] ?? 1;
   return (
     <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true" className={`vitrine-decor absolute inset-0 h-full w-full ${className}`}>
       <defs>
@@ -98,13 +101,13 @@ function Decor({ neons: [avant, arriere], forme, className }: { neons: [string, 
       {/* néons, allumés du fond vers l'avant : halo, tube, cœur blanc */}
       {PROFONDEURS.map((k, i) => (
         <g key={k} className="vitrine-neon" style={{ animationDelay: `${(PROFONDEURS.length - 1 - i) * 90}ms` }}>
-          <path d={arche(k)} style={{ fill: "none", stroke: "white", strokeWidth: 8 + 12 * k }} />
+          <path d={arche(k)} style={{ fill: "none", stroke: "white", strokeWidth: 8 + 12 * k, opacity: lumiere(i) }} />
           <g style={{ stroke: teinte(i), fill: "none" }}>
             <path d={arche(k)} strokeWidth={26 + 34 * k} opacity={0.1 * force(i)} />
             <path d={arche(k)} strokeWidth={14 + 20 * k} opacity={0.2 * force(i)} />
             <path d={arche(k)} strokeWidth={5 + 9 * k} stroke={i < COULEURS.length ? undefined : "white"} opacity={force(i)} />
           </g>
-          <path d={arche(k)} style={{ fill: "none", stroke: "white", strokeWidth: 1 + 2.4 * k, opacity: 0.75 }} />
+          <path d={arche(k)} style={{ fill: "none", stroke: "white", strokeWidth: 1 + 2.4 * k, opacity: 0.75 * lumiere(i) }} />
         </g>
       ))}
     </svg>
