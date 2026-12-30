@@ -21,6 +21,11 @@
     "note": "plusieurs fondateurs selon les sociétés dont Nissan est issue"
   },
   "accentColor": "#b3122b",
+  "glow": [
+    "#c8142e",
+    "#ff9aa5",
+    "#666b72"
+  ],
   "livery": [
     "#c3c8ce",
     "#b3122b",

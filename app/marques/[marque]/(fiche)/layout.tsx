@@ -4,18 +4,16 @@ import ThemeMarque from "../../../../components/marque/ThemeMarque";
 import VitrineMarque from "../../../../components/marque/VitrineMarque";
 import Observateur from "../../../../components/vitrine/Observateur";
 import Passage from "../../../../components/vitrine/Passage";
-import { accueil, marque as lireMarque, modelesDe, ongletsDe } from "../../../../lib/donnees";
+import { marque as lireMarque, ongletsDe } from "../../../../lib/donnees";
 import { liens } from "../../../../lib/liens";
 
 // Cadre d'une fiche marque, commun à ses onglets : vitrine, identité, sources.
 export default async function CadreFiche({ children, params }: { children: ReactNode; params: Promise<{ marque: string }> }) {
   const b = lireMarque((await params).marque);
-  const modeles = modelesDe(b.slug);
-  const vedette = modeles.find((m) => m.slug === accueil.hero.model && b.slug === accueil.hero.brand) ?? modeles[0];
   return (
     <ThemeMarque marque={b}>
       <Observateur />
-      <Passage image={<VitrineMarque marque={b} image={vedette?.images.find((i) => i.kind === "detouree")} />}>
+      <Passage image={<VitrineMarque marque={b} />}>
       <div className="conteneur pt-6">
         <OngletsMarque nom={b.name} onglets={ongletsDe(b).map((o) => ({ href: liens.marque(b.slug, o.cle), label: o.label }))} />
       </div>

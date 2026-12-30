@@ -43,6 +43,7 @@ export type Brand = {
   founded: Fact<number>; defunct?: Fact<number>;
   founders: Fact<string[]>; motto?: Fact<string>;
   accentColor: string; livery: string[]; // bandes du mode affiche
+  glow: [main: string, light: string, deep: string]; // couleurs du fond animé de la fiche marque
   logo?: Logo; // ajouté avec la carte (étape 5)
   history: Chapter[]; sportStory: Chapter[];
   factories: Factory[];

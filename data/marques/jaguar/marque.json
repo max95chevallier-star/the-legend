@@ -25,6 +25,11 @@
     "source": "wikipedia"
   },
   "accentColor": "#1f5238",
+  "glow": [
+    "#1f7f55",
+    "#a2d3b8",
+    "#0f4430"
+  ],
   "livery": [
     "#1f5238",
     "#e3e3de",
