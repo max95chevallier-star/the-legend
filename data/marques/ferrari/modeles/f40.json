@@ -3,9 +3,10 @@
   "brand": "ferrari",
   "name": "F40",
   "tagline": "Le dernier rêve d’Enzo",
-  "summary": "Présentée à Maranello le 21 juillet 1987, elle fête les quarante ans de Ferrari.",
+  "summary": "Deux turbos, 478 ch et une carrosserie en matériaux composites. Présentée à Maranello le 21 juillet 1987, la F40 fête les quarante ans de Ferrari, un an avant la mort de son fondateur.",
   "types": [
-    "supercar"
+    "supercar",
+    "coupe"
   ],
   "status": "historique",
   "yearStart": {
@@ -30,13 +31,199 @@
     "verified": true,
     "source": "ferrari"
   },
-  "story": [],
+  "story": [
+    {
+      "id": "evoluzione",
+      "title": "Les orphelines du Groupe B",
+      "from": {
+        "value": 1986,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1987,
+        "verified": true,
+        "source": "ferrari"
+      },
+      "paragraphs": [
+        "Ferrari préparait une version extrême de la 288 GTO pour courir en Groupe B. La catégorie disparaît, et cinq voitures de développement restent sans emploi. Plutôt que de les oublier, l’ingénieur Nicola Materazzi repart de leur mécanique et de leur allure pour concevoir une voiture de route.",
+        "Chez Pininfarina, Pietro Camardella dessine la carrosserie sous la direction d’Aldo Brovarone. L’aileron, les prises d’air et les flancs sont ceux d’une voiture de course à peine déguisée."
+      ],
+      "sources": [
+        "wikipedia",
+        "ferrari"
+      ]
+    },
+    {
+      "id": "juillet-1987",
+      "title": "Une vraie Ferrari",
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "ferrari"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Le 21 juillet 1987, on découvre la voiture au Centro Civico de Maranello. Les commandes affluent : 900 après la présentation. Enzo Ferrari, à qui l’on demande son avis, répond simplement que c’est une vraie Ferrari.",
+        "La structure mêle tubes d’acier et panneaux de Kevlar, trois fois plus rigide que celle d’une voiture ordinaire. Le tarif officiel est de 380 millions de lires. À la revente, on en demande jusqu’à 1,6 milliard."
+      ],
+      "sources": [
+        "ferrari"
+      ]
+    },
+    {
+      "id": "course",
+      "title": "La course, sur le tard",
+      "from": {
+        "value": 1989,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1996,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "La F40 n’était pas prévue pour courir. Des équipes s’en chargent. En 1989, Jean Alesi termine troisième à Laguna Seca, dans le championnat américain IMSA. Dans les années 1990, elle gagne à Vallelunga et deux fois à Anderstorp, en Suède.",
+        "Au Mans, elle n’aura pas la même réussite : dix-huitième en 1995, trois abandons l’année suivante."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
   "generations": [],
-  "engines": [],
-  "specialEditions": [],
+  "engines": [
+    {
+      "id": "f40",
+      "name": "F40",
+      "layout": {
+        "value": "V8 à 90°, biturbo",
+        "verified": true,
+        "source": "ferrari"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 2936,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 478,
+        "verified": true,
+        "source": "ferrari"
+      },
+      "torqueNm": {
+        "value": 577,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "zeroToHundredS": {
+        "value": 4.1,
+        "verified": true,
+        "source": "ferrari"
+      },
+      "topSpeedKmh": {
+        "value": 324,
+        "verified": true,
+        "source": "ferrari",
+        "note": "Annoncé par Ferrari ; 321 km/h mesurés par Sport Auto en 1988"
+      },
+      "weightKg": {
+        "value": 1254,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "ferrari"
+      },
+      "to": {
+        "value": 1992,
+        "verified": true,
+        "source": "supercars"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "lm",
+      "name": "F40 LM",
+      "kind": "course",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 19,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "La version de compétition, préparée pour les courses d’endurance."
+    },
+    {
+      "slug": "competizione",
+      "name": "F40 Competizione",
+      "kind": "course",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 10,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "700 ch et une vitesse annoncée d’environ 367 km/h. Deux des dix voitures sont d’anciennes LM."
+    },
+    {
+      "slug": "gte",
+      "name": "F40 GTE",
+      "kind": "course",
+      "year": {
+        "value": 1995,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "units": {
+        "value": 7,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "Des voitures transformées par Michelotto, avec un moteur porté à 3,5 puis 3,6 litres."
+    },
+    {
+      "slug": "valeo",
+      "name": "F40 Valeo",
+      "kind": "one-off",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 1,
+        "verified": true,
+        "source": "ferrari"
+      },
+      "summary": "Faite pour Gianni Agnelli, avec un embrayage automatique repris de la Mondial T et un intérieur en tissu noir."
+    }
+  ],
   "production": {
-    "value": null,
-    "verified": false
+    "value": 1311,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "versions de course comprises"
   },
   "images": [
     {
@@ -69,15 +256,34 @@
   "sources": [
     {
       "id": "ferrari",
-      "title": "1987 : Enzo’s dream",
+      "title": "1987 : le rêve d’Enzo",
       "publisher": "Ferrari",
-      "url": "https://ferrari.com/en-ET/history/moments/1987/enzos-dream"
+      "url": "https://ferrari.com/en-ET/history/moments/1987/enzos-dream",
+      "accessed": "2026-12-30"
     },
     {
       "id": "supercars",
-      "title": "1987 – 1992 Ferrari F40",
+      "title": "Ferrari F40, 1987-1992",
       "publisher": "Supercars.net",
-      "url": "https://www.supercars.net/blog/1987-ferrari-f40/"
+      "url": "https://www.supercars.net/blog/1987-ferrari-f40/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Ferrari F40",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "accessed": "2026-12-30"
     }
-  ]
+  ],
+  "launchPrice": {
+    "value": {
+      "amount": 380000000,
+      "currency": "ITL",
+      "year": 1987
+    },
+    "verified": true,
+    "source": "ferrari"
+  },
+  "posterEngine": "f40"
 }

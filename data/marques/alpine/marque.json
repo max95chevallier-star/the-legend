@@ -1,7 +1,7 @@
 {
   "slug": "alpine",
   "name": "Alpine",
-  "completeness": "squelette",
+  "completeness": "complete",
   "status": "active",
   "country": "FR",
   "city": "Dieppe",
@@ -28,15 +28,321 @@
     "#e3e3de",
     "#0a5fb4"
   ],
-  "history": [],
-  "sportStory": [],
-  "factories": [],
+  "history": [
+    {
+      "id": "redele",
+      "title": "Le garagiste de Dieppe",
+      "from": {
+        "value": 1950,
+        "verified": true,
+        "source": "redele"
+      },
+      "to": {
+        "value": 1955,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Jean Rédélé tient un garage à Dieppe. En 1950, il engage une 4 CV dans le rallye Dieppe-Rouen et gagne. Il prend goût aux routes de montagne, brille à la Coupe des Alpes en 1954, et trouve là le nom de sa future marque.",
+        "Alpine est créée en 1955. Sa première voiture, l’A106, est un petit coupé en fibre de verre posé sur la mécanique de la 4 CV. Une recette simple : peu de puissance, encore moins de poids."
+      ],
+      "sources": [
+        "redele",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "berlinette",
+      "title": "La berlinette",
+      "from": {
+        "value": 1958,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1972,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "L’A108 affine l’idée, puis l’A110 la porte au sommet. Basse et vive, dessinée par Giovanni Michelotti, elle doit son nom au Tour de France automobile, où l’A108 avait couru.",
+        "Le succès pousse les murs. En 1969, l’assemblage quitte l’atelier de l’avenue Pasteur pour une vraie usine, avenue de Bréauté. Elle y est toujours."
+      ],
+      "sources": [
+        "wikipedia",
+        "a110"
+      ]
+    },
+    {
+      "id": "renault",
+      "title": "Renault aux commandes",
+      "from": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "En 1973, l’année du titre mondial des rallyes, Renault prend le contrôle. Le choc pétrolier fait fondre les ventes. L’A310, plus grande et bientôt équipée d’un V6, remplace la berlinette, suivie de la GTA puis de l’A610.",
+        "Celle-ci n’est produite qu’à 818 exemplaires. Le 7 avril 1995, la dernière quitte Dieppe et le nom s’éteint. L’usine, elle, continue avec les Renault sportives."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "retour",
+      "title": "Le retour",
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 2020,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "En novembre 2012, Renault s’associe au Britannique Caterham pour relancer la marque. L’alliance ne tient pas deux ans, mais le projet survit. En 2017, la nouvelle A110 paraît au salon de Genève : un coupé léger, en aluminium, fidèle à l’esprit de l’ancienne.",
+        "Les 1 955 voitures de la première série, un clin d’œil à l’année de naissance de la marque, sont réservées en trois jours."
+      ],
+      "sources": [
+        "wikipedia",
+        "a1102017"
+      ]
+    },
+    {
+      "id": "electrique",
+      "title": "Le virage électrique",
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Depuis 2021, Alpine réunit toutes les activités sportives de Renault et donne son nom à l’écurie de Formule 1. La gamme passe à l’électrique avec l’A290 en 2024, puis l’A390, assemblée à Dieppe depuis 2025.",
+        "La dernière A110 à essence est sortie en juin 2026, après 28 701 exemplaires. La prochaine sera électrique, et construite au même endroit."
+      ],
+      "sources": [
+        "wikipedia",
+        "dieppe",
+        "autozine"
+      ]
+    }
+  ],
+  "sportStory": [
+    {
+      "id": "rallye",
+      "title": "Reines de la neige",
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "a110"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "a110"
+      },
+      "paragraphs": [
+        "Dans un rallye, la berlinette compense tout par la légèreté. En 1971, Ove Andersson gagne le Monte-Carlo avec elle.",
+        "Deux ans plus tard, Jean-Claude Andruet récidive et trois A110 occupent le podium. C’est aussi la première année d’un vrai championnat du monde des rallyes. Alpine l’emporte avec 155 points, loin devant Fiat, qui en compte 89."
+      ],
+      "sources": [
+        "a110",
+        "redele"
+      ]
+    },
+    {
+      "id": "lemans",
+      "title": "Une victoire, et on s’en va",
+      "from": {
+        "value": 1978,
+        "verified": true,
+        "source": "lm78"
+      },
+      "to": {
+        "value": 1978,
+        "verified": true,
+        "source": "lm78"
+      },
+      "paragraphs": [
+        "Renault veut Le Mans et confie l’affaire à Alpine. En juin 1978, l’A442B à moteur turbo de Didier Pironi et Jean-Pierre Jaussaud l’emporte avec cinq tours d’avance sur la première Porsche.",
+        "« Mission accomplie », déclare le directeur général de Renault. L’équipe se retire aussitôt, pour se consacrer à la Formule 1."
+      ],
+      "sources": [
+        "lm78"
+      ]
+    },
+    {
+      "id": "f1",
+      "title": "En bleu en Formule 1",
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "f1"
+      },
+      "paragraphs": [
+        "L’écurie Renault de Formule 1 prend le nom d’Alpine en 2021. La même saison, Esteban Ocon gagne le Grand Prix de Hongrie. C’est, à ce jour, la seule victoire sous ce nom.",
+        "La suite est plus dure : quatrième en 2022, l’équipe tombe à la dernière place en 2025. Renault cesse de produire son moteur de F1 et Alpine roule avec un Mercedes depuis 2026."
+      ],
+      "sources": [
+        "f1"
+      ],
+      "links": [
+        {
+          "label": "Alpine en Formule 1",
+          "href": "https://archive-sport-auto.vercel.app/f1/ecuries/alpine"
+        }
+      ]
+    },
+    {
+      "id": "endurance",
+      "title": "L’A424 et Fuji",
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "a424"
+      },
+      "to": {
+        "value": 2026,
+        "verified": true,
+        "source": "a424"
+      },
+      "paragraphs": [
+        "Alpine revient en endurance dans la catégorie reine en 2024, avec l’A424. L’équipe marque des points dès sa première course, au Qatar.",
+        "Elle gagne les 6 Heures de Fuji en 2025. Ce sera sa seule victoire : l’aventure se termine en 2026, à Monza."
+      ],
+      "sources": [
+        "a424"
+      ],
+      "links": [
+        {
+          "label": "Alpine en Endurance",
+          "href": "https://archive-sport-auto.vercel.app/wec/constructeurs/alpine"
+        }
+      ]
+    }
+  ],
+  "factories": [
+    {
+      "id": "pasteur",
+      "name": "Atelier de l’avenue Pasteur",
+      "city": "Dieppe",
+      "country": "FR",
+      "coords": {
+        "lat": 49.918,
+        "lng": 1.078
+      },
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "A106",
+        "A108",
+        "A110"
+      ],
+      "note": "Les débuts, autour du garage de Jean Rédélé."
+    },
+    {
+      "id": "breaute",
+      "name": "Manufacture Alpine Dieppe Jean Rédélé",
+      "city": "Dieppe",
+      "country": "FR",
+      "coords": {
+        "lat": 49.905,
+        "lng": 1.075
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "dieppe"
+      },
+      "models": [
+        "A110",
+        "A310",
+        "GTA",
+        "A610",
+        "A110 (2017)",
+        "A390"
+      ],
+      "note": "35 450 A110 y ont été construites en tout. On y a aussi assemblé des Renault sportives."
+    }
+  ],
   "sources": [
     {
       "id": "wikipedia",
-      "title": "Alpine",
+      "title": "Automobiles Alpine",
       "publisher": "Wikipédia (en anglais)",
       "url": "https://en.wikipedia.org/wiki/Automobiles_Alpine",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "redele",
+      "title": "Jean Rédélé",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Jean_R%C3%A9d%C3%A9l%C3%A9",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "a110",
+      "title": "Alpine A110",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "a1102017",
+      "title": "Alpine A110 (2017)",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "dieppe",
+      "title": "La manufacture de Dieppe",
+      "publisher": "Renault Group",
+      "url": "https://www.renaultgroup.com/en/group/locations/dieppe-plant",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "autozine",
+      "title": "L’usine Alpine se prépare pour la nouvelle A110",
+      "publisher": "Autozine",
+      "url": "https://www.autozine.nl/alpine/nieuws/alpine-fabriek-klaar-voor-a110",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "lm78",
+      "title": "24 Heures du Mans 1978",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/1978_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "f1",
+      "title": "Alpine F1 Team",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "a424",
+      "title": "Alpine A424",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A424",
       "accessed": "2026-12-30"
     }
   ]

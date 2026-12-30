@@ -46,3 +46,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   sans générations garde `generations: []`. Note « Environ… » sur une donnée = affichée avec ≈.
 - `node scripts/a-verifier.mjs` réécrit A_VERIFIER.md (toutes les données vides) : à relancer
   après chaque changement dans data/.
+- Ferrari, Alpine et Aston Martin : fiches marque complètes. Alpine a deux modèles séparés, la
+  Berlinette (1963-1977) et l'A110 (2017-2026).
+- Mini-carte des usines : les numéros trop proches s'écartent tout seuls (CarteUsines.tsx).

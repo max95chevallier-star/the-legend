@@ -1,7 +1,7 @@
 {
   "slug": "aston-martin",
   "name": "Aston Martin",
-  "completeness": "squelette",
+  "completeness": "complete",
   "status": "active",
   "country": "GB",
   "city": "Gaydon",
@@ -43,15 +43,374 @@
     ],
     "ratio": 1
   },
-  "history": [],
-  "sportStory": [],
-  "factories": [],
+  "history": [
+    {
+      "id": "colline",
+      "title": "Une colline et un nom",
+      "from": {
+        "value": 1913,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1946,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Lionel Martin et Robert Bamford vendent des Singer à Londres. Martin court aussi, sur la côte d’Aston Hill. Quand ils fondent leur marque en 1913, le nom est tout trouvé.",
+        "La suite est moins poétique. Une première faillite en 1924, une vente forcée l’année suivante : sept fois dans son histoire, Aston Martin fera faillite. Elle s’en relèvera toujours."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "brown",
+      "title": "Les années David Brown",
+      "from": {
+        "value": 1947,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1972,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "En 1947, l’industriel David Brown achète l’entreprise, puis la marque Lagonda. Ses initiales donnent leur nom à une lignée : DB2, DB4, DB5. L’usine s’installe à Newport Pagnell, chez le carrossier Tickford.",
+        "En 1964, la DB5 devient la voiture de James Bond dans Goldfinger. La gloire ne remplit pas les caisses. En 1972, Brown efface les dettes et cède la maison pour 101 livres."
+      ],
+      "sources": [
+        "wikipedia",
+        "tickford"
+      ]
+    },
+    {
+      "id": "survie",
+      "title": "Sur le fil",
+      "from": {
+        "value": 1974,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "À la fin de 1974, l’entreprise est placée sous administration. Elle est rachetée pour un peu plus d’un million de livres au printemps suivant.",
+        "Victor Gauntlett entre au capital en 1980, prend les commandes en 1981 et maintient l’atelier en vie."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "ford",
+      "title": "Ford, la DB7 et Gaydon",
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Ford prend 75 % du capital en 1987, puis le reste. L’argent permet enfin de voir plus grand. La DB7 est construite dans une usine à elle, à Bloxham, à partir de 1994.",
+        "En 2003, Aston Martin ouvre à Gaydon la première usine de son histoire bâtie pour elle."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "stroll",
+      "title": "Seule à nouveau",
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "En 2007, un groupe mené par David Richards, le patron de Prodrive, rachète la marque pour 475 millions de livres. La même année, Newport Pagnell assemble sa dernière voiture, une Vanquish S.",
+        "L’entrée en Bourse de 2018 ne règle rien, et l’homme d’affaires Lawrence Stroll prend les rênes en 2020. Un SUV, le DBX, est construit au pays de Galles. L’équilibre reste fragile : en 2025, la perte nette atteint 493 millions de livres, et la première électrique est repoussée à 2030."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "sportStory": [
+    {
+      "id": "nurburgring",
+      "title": "La DBR1",
+      "from": {
+        "value": 1957,
+        "verified": true,
+        "source": "dbr1"
+      },
+      "to": {
+        "value": 1958,
+        "verified": true,
+        "source": "dbr1"
+      },
+      "paragraphs": [
+        "David Brown veut gagner Le Mans. Son arme s’appelle DBR1. Elle s’impose d’abord au Nürburgring, en 1957 avec Tony Brooks et Noël Cunningham-Reid, puis en 1958 avec Stirling Moss et Jack Brabham."
+      ],
+      "sources": [
+        "dbr1"
+      ]
+    },
+    {
+      "id": "1959",
+      "title": "L’année parfaite",
+      "from": {
+        "value": 1959,
+        "verified": true,
+        "source": "dbr1"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "dbr1"
+      },
+      "paragraphs": [
+        "En juin 1959, Roy Salvadori et le Texan Carroll Shelby gagnent les 24 Heures du Mans. Une autre DBR1 termine deuxième, et le troisième est à vingt-cinq tours.",
+        "Le titre mondial se joue à Goodwood. Pendant un ravitaillement, la voiture de tête prend feu et ravage le stand. Un concurrent privé, Graham Whitehead, retire la sienne pour prêter son emplacement. Moss change de voiture, repart et gagne. Aston Martin est championne du monde, pour la seule fois de son histoire."
+      ],
+      "sources": [
+        "dbr1"
+      ]
+    },
+    {
+      "id": "f1",
+      "title": "La Formule 1, deux essais",
+      "from": {
+        "value": 1959,
+        "verified": true,
+        "source": "f1"
+      },
+      "paragraphs": [
+        "Les monoplaces de 1959 et 1960 arrivent trop tard : aucun point, et l’équipe s’en va. Le nom revient en 2021, sur l’ancienne écurie Racing Point. Sebastian Vettel monte sur le premier podium à Bakou.",
+        "En 2023, Fernando Alonso aide l’équipe à finir cinquième. Adrian Newey la rejoint en 2025, Honda fournit le moteur en 2026. Mais l’année est difficile, et la première victoire se fait toujours attendre."
+      ],
+      "sources": [
+        "f1"
+      ]
+    },
+    {
+      "id": "valkyrie",
+      "title": "Un V12 au Mans",
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "lmh"
+      },
+      "paragraphs": [
+        "Depuis 2025, la Valkyrie court en endurance. Son V12 de 6,5 litres sans turbo ni moteur électrique tranche au milieu des hybrides. À Petit Le Mans, en octobre, elle prend la deuxième place, à cinq secondes du vainqueur. C’est son premier podium.",
+        "Au Mans, elle termine douzième en 2025 et huitième en 2026."
+      ],
+      "sources": [
+        "lmh",
+        "racer"
+      ],
+      "links": [
+        {
+          "label": "Aston Martin en Endurance",
+          "href": "https://archive-sport-auto.vercel.app/wec/constructeurs/aston-martin"
+        },
+        {
+          "label": "Aston Martin en Formule 1",
+          "href": "https://archive-sport-auto.vercel.app/f1/ecuries/aston-martin"
+        }
+      ]
+    }
+  ],
+  "factories": [
+    {
+      "id": "kensington",
+      "name": "Abingdon Road",
+      "city": "Londres",
+      "country": "GB",
+      "coords": {
+        "lat": 51.5,
+        "lng": -0.195
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": 1925,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "Bamford & Martin"
+      ],
+      "note": "Les tout premiers ateliers, dans le quartier de Kensington."
+    },
+    {
+      "id": "newport",
+      "name": "Newport Pagnell, Tickford Street",
+      "city": "Newport Pagnell",
+      "country": "GB",
+      "coords": {
+        "lat": 52.087,
+        "lng": -0.717
+      },
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 2007,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "DB4",
+        "Virage",
+        "Vanquish"
+      ],
+      "note": "Près de 13 000 voitures en un demi-siècle. L’atelier de restauration de la marque y est toujours."
+    },
+    {
+      "id": "bloxham",
+      "name": "Bloxham",
+      "city": "Bloxham",
+      "country": "GB",
+      "coords": {
+        "lat": 52.018,
+        "lng": -1.374
+      },
+      "from": {
+        "value": 1994,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      },
+      "models": [
+        "DB7"
+      ],
+      "note": "Ouverte par Ford pour la DB7."
+    },
+    {
+      "id": "gaydon",
+      "name": "Siège et usine de Gaydon",
+      "city": "Gaydon",
+      "country": "GB",
+      "coords": {
+        "lat": 52.187,
+        "lng": -1.484
+      },
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "DB9",
+        "Vantage",
+        "Valkyrie"
+      ],
+      "note": "La première usine construite pour la marque."
+    },
+    {
+      "id": "graz",
+      "name": "Magna Steyr",
+      "city": "Graz",
+      "country": "AT",
+      "coords": {
+        "lat": 47.03,
+        "lng": 15.47
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "Rapide"
+      ],
+      "note": "Production confiée à un partenaire, puis ramenée à Gaydon."
+    },
+    {
+      "id": "st-athan",
+      "name": "St Athan",
+      "city": "St Athan",
+      "country": "GB",
+      "coords": {
+        "lat": 51.405,
+        "lng": -3.436
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "DBX"
+      ],
+      "note": "D’anciens hangars, convertis pour le SUV de la marque."
+    }
+  ],
   "sources": [
     {
       "id": "wikipedia",
       "title": "Aston Martin",
       "publisher": "Wikipédia (en anglais)",
       "url": "https://en.wikipedia.org/wiki/Aston_Martin",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "tickford",
+      "title": "Tickford Works, 1955-2007",
+      "publisher": "astonmartins.com",
+      "url": "https://astonmartins.com/factory-guide/tickford-works-1955-2007/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "dbr1",
+      "title": "Aston Martin DBR1",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DBR1",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "f1",
+      "title": "Aston Martin en Formule 1",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "lmh",
+      "title": "Aston Martin Valkyrie AMR-LMH",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie_AMR-LMH",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "racer",
+      "title": "La Valkyrie sur le podium de Petit Le Mans",
+      "publisher": "Racer",
+      "url": "https://racer.com/2025/10/13/valkyrie-proves-itself-with-petit-le-mans-podium",
       "accessed": "2026-12-30"
     }
   ]

@@ -1,0 +1,544 @@
+{
+  "slug": "berlinette",
+  "brand": "alpine",
+  "name": "A110 Berlinette",
+  "tagline": "Championne du monde des rallyes",
+  "summary": "Une coque en fibre de verre, un moteur Renault à l’arrière et presque rien d’autre. Avec cette recette, la petite voiture de Dieppe devient en 1973 la première championne du monde des rallyes.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1963,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "yearEnd": {
+    "value": 1977,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "designers": {
+    "value": [
+      "giovanni-michelotti"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "story": [
+    {
+      "id": "naissance",
+      "title": "Peu de puissance, encore moins de poids",
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "L’A110 succède à l’A108 et emprunte sa mécanique à la Renault 8. Une poutre d’acier au milieu, une peau en fibre de verre autour : au début, l’ensemble pèse environ 620 kg. Avec 51 ch à peine, elle se faufile là où les grosses voitures s’essoufflent.",
+        "Les moteurs grandissent ensuite d’année en année, de 956 cm³ à 1,6 litre. L’A110 est aussi fabriquée sous licence, au Mexique, en Espagne et même en Bulgarie."
+      ],
+      "sources": [
+        "wikipedia",
+        "automobiles"
+      ]
+    },
+    {
+      "id": "monte-carlo",
+      "title": "Trois bleues sur le podium",
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Dans la neige du Monte-Carlo, tout le poids est sur les roues qui poussent. C’est l’atout de la berlinette. Ove Andersson gagne en 1971, Jean-Claude Andruet en 1973, avec trois A110 aux trois premières places.",
+        "Cette année-là naît le championnat du monde des rallyes. Alpine est la première à l’inscrire à son palmarès."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "fin",
+      "title": "Bleue, forcément",
+      "from": {
+        "value": 1974,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "La crise pétrolière et l’arrivée de l’A310 la poussent vers la sortie. La production s’arrête à Dieppe en juillet 1977, après 7 176 voitures.",
+        "Quarante-deux ans plus tard, en 2019, l’A110 moderne atteint à son tour ce chiffre."
+      ],
+      "sources": [
+        "wikipedia",
+        "automobiles",
+        "dieppe"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "956",
+      "name": "A110 956",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 956,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 55,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "SAE brut"
+    },
+    {
+      "id": "1100-100",
+      "name": "A110 1100 « 100 »",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1108,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 95,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1965,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1968,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "SAE brut"
+    },
+    {
+      "id": "1300s",
+      "name": "A110 1300 S",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1296,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 120,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1966,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "SAE brut"
+    },
+    {
+      "id": "v85",
+      "name": "A110 1300 V85",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1289,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 68,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "DIN"
+    },
+    {
+      "id": "1600s",
+      "name": "A110 1600 S",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1565,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 125,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 210,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "DIN"
+    },
+    {
+      "id": "1600s-1605",
+      "name": "A110 1600 S (1 605 cm³)",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1605,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 126.5,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1975,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "DIN"
+    },
+    {
+      "id": "1600sx",
+      "name": "A110 1600 SX",
+      "layout": {
+        "value": "4 en ligne, arrière",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1647,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerCh": {
+        "value": 93,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1976,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "powerStandard": "DIN"
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "dinalpin",
+      "name": "Dinalpin",
+      "kind": "serie-limitee",
+      "year": {
+        "value": 1965,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "L’A110 construite sous licence au Mexique par DINA, jusqu’en 1974."
+    },
+    {
+      "slug": "bulgaralpine",
+      "name": "Bulgaralpine",
+      "kind": "serie-limitee",
+      "year": {
+        "value": 1967,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "La version bulgare, assemblée de 1967 à 1969."
+    }
+  ],
+  "production": {
+    "value": 7176,
+    "verified": true,
+    "source": "wikipedia",
+    "note": "à Dieppe, sans les voitures sous licence"
+  },
+  "posterEngine": "1600s",
+  "images": [
+    {
+      "src": "/voitures/berlinette",
+      "width": 1679,
+      "height": 937,
+      "alt": "Alpine A110 Berlinette bleu nuit de 1974, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1974_Renault_Alpine_A110.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#93a5c9",
+        "#2f4f8c"
+      ],
+      "wheels": [
+        [
+          36,
+          99.5
+        ],
+        [
+          5,
+          59
+        ],
+        [
+          94,
+          82
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wikipedia",
+      "title": "Alpine A110",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "automobiles",
+      "title": "Automobiles Alpine",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Automobiles_Alpine",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "dieppe",
+      "title": "La manufacture de Dieppe",
+      "publisher": "Renault Group",
+      "url": "https://www.renaultgroup.com/en/group/locations/dieppe-plant",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

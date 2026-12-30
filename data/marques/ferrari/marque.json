@@ -1,7 +1,7 @@
 {
   "slug": "ferrari",
   "name": "Ferrari",
-  "completeness": "squelette",
+  "completeness": "complete",
   "status": "active",
   "country": "IT",
   "city": "Maranello",
@@ -42,15 +42,314 @@
     ],
     "ratio": 1
   },
-  "history": [],
-  "sportStory": [],
-  "factories": [],
+  "history": [
+    {
+      "id": "modene",
+      "title": "Un homme sous contrat",
+      "from": {
+        "value": 1929,
+        "verified": true,
+        "source": "enzo"
+      },
+      "to": {
+        "value": 1946,
+        "verified": true,
+        "source": "enzo"
+      },
+      "paragraphs": [
+        "Enzo Ferrari a couru pour Alfa Romeo avant de faire courir les autres. En 1929, il fonde à Modène la Scuderia Ferrari, une écurie qui engage des Alfa. Dix ans plus tard, il claque la porte. Une clause lui interdit pendant quatre ans de concevoir ou d’engager des voitures de course.",
+        "Il crée donc Auto Avio Costruzioni, et construit quand même deux voitures pour les Mille Miglia de 1940. En 1943, sous la menace des bombardements, l’atelier quitte Modène pour un village voisin : Maranello."
+      ],
+      "sources": [
+        "enzo",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "125s",
+      "title": "La première à porter le nom",
+      "from": {
+        "value": 1947,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "enzo"
+      },
+      "paragraphs": [
+        "En 1947 sort la 125 S, première voiture à s’appeler Ferrari. Elle gagne six des dix courses auxquelles elle participe cette année-là. L’idée de départ ne changera plus : la course d’abord, la route pour la financer.",
+        "La décennie suivante apporte les titres mondiaux, et un deuil. En 1956, Enzo Ferrari perd son fils Dino, emporté par la maladie."
+      ],
+      "sources": [
+        "wikipedia",
+        "enzo",
+        "scuderia"
+      ]
+    },
+    {
+      "id": "ford",
+      "title": "Non à Ford, oui à Fiat",
+      "from": {
+        "value": 1961,
+        "verified": true,
+        "source": "enzo"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "enzo"
+      },
+      "paragraphs": [
+        "En 1961, plusieurs cadres sont renvoyés d’un coup, dont les ingénieurs Carlo Chiti et Giotto Bizzarrini. Ils fondent une marque rivale. Deux ans plus tard, Ford propose 18 millions de dollars pour racheter l’entreprise. Enzo Ferrari se retire quand il comprend qu’il ne serait plus maître de son écurie de course.",
+        "Il trouve en 1969 l’accord qu’il cherchait : Fiat prend la moitié du capital, et lui laisse la compétition. Entre-temps, la petite Dino 206 GT a installé le moteur derrière les sièges d’une voiture de route."
+      ],
+      "sources": [
+        "enzo",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "apres-enzo",
+      "title": "Après Enzo",
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "enzosdream"
+      },
+      "to": {
+        "value": 2014,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Le 21 juillet 1987, à Maranello, le fondateur présente la F40, pour les quarante ans de la marque. Interrogé sur ce qu’il en pense, il répond que c’est une vraie Ferrari. Il meurt le 14 août 1988, à 90 ans. Fiat porte sa part à 90 %.",
+        "Luca di Montezemolo prend la présidence en 1991 et la garde jusqu’en 2014."
+      ],
+      "sources": [
+        "enzosdream",
+        "enzo",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "bourse",
+      "title": "La Bourse, puis le courant",
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Ferrari entre en Bourse à New York en octobre 2015, à 52 dollars l’action, puis se sépare de Fiat Chrysler. Benedetto Vigna dirige l’entreprise depuis 2021.",
+        "Un nouveau bâtiment, l’« e-building », ouvre à Maranello en juin 2024. Il assemble côte à côte des modèles thermiques, hybrides et électriques. Dévoilée en mai 2026, la Luce est la première Ferrari électrique, et la première à cinq places. Elle a été dessinée avec Jony Ive, l’ancien designer d’Apple."
+      ],
+      "sources": [
+        "wikipedia",
+        "ebuilding",
+        "luce"
+      ]
+    }
+  ],
+  "sportStory": [
+    {
+      "id": "silverstone",
+      "title": "Débuts à Monaco",
+      "from": {
+        "value": 1950,
+        "verified": true,
+        "source": "scuderia"
+      },
+      "to": {
+        "value": 1964,
+        "verified": true,
+        "source": "scuderia"
+      },
+      "paragraphs": [
+        "Ferrari débute en Formule 1 au Grand Prix de Monaco 1950. La première victoire tombe un an plus tard, en Grande-Bretagne. Alberto Ascari enchaîne avec deux titres mondiaux, en 1952 et 1953.",
+        "Fangio, Hawthorn, Phil Hill : chacun ajoute une couronne. En 1964, c’est John Surtees."
+      ],
+      "sources": [
+        "scuderia"
+      ]
+    },
+    {
+      "id": "lauda",
+      "title": "Lauda, Scheckter, Villeneuve",
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "scuderia"
+      },
+      "to": {
+        "value": 1983,
+        "verified": true,
+        "source": "scuderia"
+      },
+      "paragraphs": [
+        "Il faut attendre onze ans. Niki Lauda ramène le titre à Maranello en 1975, puis à nouveau en 1977. Jody Scheckter lui succède en 1979.",
+        "À ses côtés roule Gilles Villeneuve, que les tifosi adorent. En 1982, après une dispute avec son équipier à Imola, il se tue aux qualifications du Grand Prix de Belgique. Ferrari gagne malgré tout le titre des constructeurs, cette année-là et la suivante. Puis plus rien pendant seize ans."
+      ],
+      "sources": [
+        "scuderia"
+      ]
+    },
+    {
+      "id": "schumacher",
+      "title": "Cinq titres de suite",
+      "from": {
+        "value": 1999,
+        "verified": true,
+        "source": "scuderia"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "scuderia"
+      },
+      "paragraphs": [
+        "Le titre des constructeurs revient en 1999. L’année suivante, Michael Schumacher devient champion du monde. Il le sera cinq fois d’affilée, jusqu’en 2004.",
+        "Kimi Räikkönen coiffe la couronne en 2007. C’est, à ce jour, le quinzième et dernier titre d’un pilote Ferrari. Le seizième titre des constructeurs suit en 2008."
+      ],
+      "sources": [
+        "scuderia"
+      ]
+    },
+    {
+      "id": "lemans",
+      "title": "Le Mans, cinquante-huit ans après",
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "fia"
+      },
+      "paragraphs": [
+        "En 1965, une Ferrari gagne Le Mans au classement général. Puis la marque laisse le terrain aux autres. Elle revient avec la 499P et s’impose du premier coup, en 2023, avec Antonio Giovinazzi, Alessandro Pier Guidi et James Calado.",
+        "Elle recommence en 2024, puis en 2025 avec Robert Kubica, Yifei Ye et Phil Hanson. La saison 2025 rapporte aussi les titres mondiaux des constructeurs et des pilotes. En 2026, la série s’arrête : la meilleure 499P termine cinquième."
+      ],
+      "sources": [
+        "fia",
+        "499p"
+      ],
+      "links": [
+        {
+          "label": "Ferrari en Formule 1",
+          "href": "https://archive-sport-auto.vercel.app/f1/ecuries/ferrari"
+        },
+        {
+          "label": "Ferrari en Endurance",
+          "href": "https://archive-sport-auto.vercel.app/wec/constructeurs/ferrari"
+        },
+        {
+          "label": "L’histoire des 24 Heures du Mans",
+          "href": "https://archive-sport-auto.vercel.app/wec/24-heures-du-mans/histoire"
+        }
+      ]
+    }
+  ],
+  "factories": [
+    {
+      "id": "modene",
+      "name": "Premier atelier",
+      "city": "Modène",
+      "country": "IT",
+      "coords": {
+        "lat": 44.647,
+        "lng": 10.925
+      },
+      "from": {
+        "value": 1939,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1943,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "Auto Avio Costruzioni 815"
+      ],
+      "note": "Le berceau, quitté à cause des bombardements."
+    },
+    {
+      "id": "maranello",
+      "name": "Usine de Maranello",
+      "city": "Maranello",
+      "country": "IT",
+      "coords": {
+        "lat": 44.531,
+        "lng": 10.864
+      },
+      "from": {
+        "value": 1943,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "125 S",
+        "F40",
+        "Luce"
+      ],
+      "note": "Le siège de la marque. L’e-building y a ouvert en juin 2024."
+    }
+  ],
   "sources": [
     {
       "id": "wikipedia",
       "title": "Ferrari",
       "publisher": "Wikipédia (en anglais)",
       "url": "https://en.wikipedia.org/wiki/Ferrari",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "enzo",
+      "title": "Enzo Ferrari",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Enzo_Ferrari",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "scuderia",
+      "title": "Scuderia Ferrari",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "enzosdream",
+      "title": "1987 : le rêve d’Enzo",
+      "publisher": "Ferrari",
+      "url": "https://ferrari.com/en-ET/history/moments/1987/enzos-dream",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "ebuilding",
+      "title": "Inauguration de l’e-building",
+      "publisher": "Ferrari",
+      "url": "https://ferrari.com/en-EN/corporate/articles/inauguration-of-the-ferrari-e-building-in-the-presence-of-the-president-of-the-italian-republic-corporate",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "luce",
+      "title": "Ferrari lance la Luce, sa première électrique",
+      "publisher": "RTÉ",
+      "url": "https://www.rte.ie/news/business/2026/0526/1575266-ferrari-luce-launch/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "fia",
+      "title": "Le triplé de Ferrari au Mans",
+      "publisher": "FIA",
+      "url": "https://www.fia.com/news/wec-ferrari-completes-le-mans-hypercar-hat-trick",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "499p",
+      "title": "Ferrari 499P",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_499P",
       "accessed": "2026-12-30"
     }
   ]

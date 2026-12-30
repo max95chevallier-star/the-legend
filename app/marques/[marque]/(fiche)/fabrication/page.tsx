@@ -35,7 +35,7 @@ export default async function Fabrication({ params }: Props) {
             <div>
               <h3 className="text-xl font-semibold">{u.name}</h3>
               <p className="mt-1 text-discret">
-                {u.city}, {PAYS[u.country]} <span className="chiffres whitespace-nowrap">({periode(u.from, u.to)})</span>
+                {u.city}, {PAYS[u.country]} {(u.from.verified || u.to?.verified) && <span className="chiffres whitespace-nowrap">({periode(u.from, u.to) ?? `jusqu’en ${u.to?.value}`})</span>}
               </p>
               {u.note && <p className="mt-3 leading-relaxed">{u.note}</p>}
               <p className="mt-2 leading-relaxed">Modèles : {u.models.join(", ")}</p>

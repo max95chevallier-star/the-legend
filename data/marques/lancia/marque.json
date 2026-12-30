@@ -40,5 +40,17 @@
       "url": "https://en.wikipedia.org/wiki/Lancia",
       "accessed": "2026-12-30"
     }
-  ]
+  ],
+  "logo": {
+    "src": "/logos/lancia.svg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_2023.svg",
+    "license": "Domaine public",
+    "box": [
+      0,
+      0,
+      1000,
+      120
+    ],
+    "ratio": 8.3333
+  }
 }

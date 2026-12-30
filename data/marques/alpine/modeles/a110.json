@@ -3,7 +3,7 @@
   "brand": "alpine",
   "name": "A110",
   "tagline": "La légèreté, retrouvée",
-  "summary": "Révélée à Genève en mars 2017, elle fait renaître un nom mythique dans l’usine historique de Dieppe.",
+  "summary": "Révélée à Genève en mars 2017, l’A110 fait renaître un nom mythique dans l’usine de Dieppe. Son arme n’est pas la puissance, mais la balance : environ 1 100 kg.",
   "types": [
     "sportive",
     "coupe"
@@ -27,13 +27,395 @@
     "verified": true,
     "source": "a110"
   },
-  "story": [],
+  "story": [
+    {
+      "id": "attente",
+      "title": "Vingt-deux ans de silence",
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "automobiles"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "automobiles"
+      },
+      "paragraphs": [
+        "La dernière Alpine avait quitté Dieppe en 1995. L’idée d’un retour prend forme en 2012, d’abord avec Caterham, puis sans lui. En février 2016, une étude presque définitive est dévoilée à Monte-Carlo, là où la berlinette avait construit sa légende."
+      ],
+      "sources": [
+        "automobiles"
+      ]
+    },
+    {
+      "id": "geneve",
+      "title": "Trois jours pour tout vendre",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "a110"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "a110"
+      },
+      "paragraphs": [
+        "Les réservations de la Première Édition ouvrent le 7 décembre 2016, avant même que le public ait vu la voiture. Les 1 955 exemplaires partent en moins de trois jours.",
+        "Le modèle définitif paraît à Genève en mars 2017. Structure en aluminium, moteur de 1,8 litre derrière les sièges, 252 ch. Rien d’extraordinaire sur le papier. Mais la voiture pèse environ 1 100 kg, et c’est là que tout se joue."
+      ],
+      "sources": [
+        "a110"
+      ]
+    },
+    {
+      "id": "radicale",
+      "title": "Toujours plus légère",
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "dieppe"
+      },
+      "to": {
+        "value": 2026,
+        "verified": true,
+        "source": "dieppe"
+      },
+      "paragraphs": [
+        "La S, puis la R, avec son capot et ses jantes en carbone, poussent l’idée plus loin. L’année 2023 est la meilleure : 4 708 voitures sortent de Dieppe.",
+        "La dernière, une A110 R 70, est terminée en juin 2026. Total : 28 701 exemplaires, quatre fois plus que la berlinette d’origine. La remplaçante sera électrique."
+      ],
+      "sources": [
+        "a110",
+        "dieppe",
+        "autozine"
+      ]
+    }
+  ],
   "generations": [],
-  "engines": [],
-  "specialEditions": [],
+  "engines": [
+    {
+      "id": "a110",
+      "name": "A110",
+      "layout": {
+        "value": "4 en ligne, turbo",
+        "verified": true,
+        "source": "a110"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1798,
+        "verified": true,
+        "source": "a110"
+      },
+      "powerCh": {
+        "value": 252,
+        "verified": true,
+        "source": "a110"
+      },
+      "torqueNm": {
+        "value": 320,
+        "verified": true,
+        "source": "a110"
+      },
+      "gearbox": {
+        "value": "Double embrayage, 7 rapports",
+        "verified": true,
+        "source": "a110"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "a110"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "a110"
+      },
+      "weightKg": {
+        "value": 1103,
+        "verified": true,
+        "source": "a110"
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "a110"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "a110-s",
+      "name": "A110 S",
+      "layout": {
+        "value": "4 en ligne, turbo",
+        "verified": true,
+        "source": "a110"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1798,
+        "verified": true,
+        "source": "a110"
+      },
+      "powerCh": {
+        "value": 292,
+        "verified": true,
+        "source": "a110"
+      },
+      "torqueNm": {
+        "value": 320,
+        "verified": true,
+        "source": "a110"
+      },
+      "gearbox": {
+        "value": "Double embrayage, 7 rapports",
+        "verified": true,
+        "source": "a110"
+      },
+      "zeroToHundredS": {
+        "value": 4.4,
+        "verified": true,
+        "source": "a110"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "a110"
+      },
+      "weightKg": {
+        "value": 1114,
+        "verified": true,
+        "source": "a110"
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "a110-r",
+      "name": "A110 R",
+      "layout": {
+        "value": "4 en ligne, turbo",
+        "verified": true,
+        "source": "a110"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1798,
+        "verified": true,
+        "source": "a110"
+      },
+      "powerCh": {
+        "value": 304,
+        "verified": true,
+        "source": "a110"
+      },
+      "torqueNm": {
+        "value": 340,
+        "verified": true,
+        "source": "a110"
+      },
+      "gearbox": {
+        "value": "Double embrayage, 7 rapports",
+        "verified": true,
+        "source": "a110"
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "a110"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "a110"
+      },
+      "weightKg": {
+        "value": 1082,
+        "verified": true,
+        "source": "a110"
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "ultime",
+      "name": "A110 R Ultime",
+      "layout": {
+        "value": "4 en ligne, turbo",
+        "verified": true,
+        "source": "a110"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1798,
+        "verified": true,
+        "source": "a110"
+      },
+      "powerCh": {
+        "value": 345,
+        "verified": true,
+        "source": "a110"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "a110"
+      },
+      "gearbox": {
+        "value": "Double embrayage, 7 rapports",
+        "verified": true,
+        "source": "a110"
+      },
+      "zeroToHundredS": {
+        "value": 3.8,
+        "verified": true,
+        "source": "a110"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "a110"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "premiere",
+      "name": "A110 Première Édition",
+      "kind": "serie-limitee",
+      "engine": "a110",
+      "year": {
+        "value": 2017,
+        "verified": true,
+        "source": "a110"
+      },
+      "units": {
+        "value": 1955,
+        "verified": true,
+        "source": "a110"
+      },
+      "summary": "La série de lancement, numérotée d’après l’année de naissance de la marque. Prix annoncé : 58 500 €."
+    },
+    {
+      "slug": "a110-r-carbone",
+      "name": "A110 R",
+      "kind": "version-sportive",
+      "engine": "a110-r",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "summary": "Capot, jantes et sièges en carbone, 285 km/h : la plus affûtée de la gamme courante.",
+      "image": {
+        "src": "/voitures/a110-r",
+        "width": 1767,
+        "height": 1039,
+        "alt": "Alpine A110 R bleu mat à capot en carbone, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_Alpine_A110_R.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "r-ultime",
+      "name": "A110 R Ultime",
+      "kind": "serie-limitee",
+      "engine": "ultime",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 110,
+        "verified": true,
+        "source": "a110"
+      },
+      "summary": "345 ch et 420 Nm, dont quinze voitures en finition LeBleu."
+    },
+    {
+      "slug": "san-remo",
+      "name": "A110 San Remo 73",
+      "kind": "serie-limitee",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 200,
+        "verified": true,
+        "source": "a110"
+      },
+      "summary": "Un hommage à la saison du titre mondial."
+    },
+    {
+      "slug": "tour-de-corse",
+      "name": "A110 Tour de Corse 75",
+      "kind": "serie-limitee",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 150,
+        "verified": true,
+        "source": "a110"
+      },
+      "summary": "Une livrée inspirée des rallyes des années 1970."
+    },
+    {
+      "slug": "alonso",
+      "name": "A110 R Fernando Alonso",
+      "kind": "serie-limitee",
+      "engine": "a110-r",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 32,
+        "verified": true,
+        "source": "a110"
+      },
+      "summary": "Trente-deux voitures au nom du double champion du monde de Formule 1."
+    }
+  ],
   "production": {
-    "value": null,
-    "verified": false
+    "value": 28701,
+    "verified": true,
+    "source": "dieppe"
   },
   "images": [
     {
@@ -71,14 +453,41 @@
     {
       "id": "a110",
       "title": "Alpine A110 (2017)",
-      "publisher": "Wikipedia (en)",
-      "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)"
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A110_(2017)",
+      "accessed": "2026-12-30"
     },
     {
-      "id": "largus",
-      "title": "Nouvelle Alpine 2017 : les dix choses à savoir",
-      "publisher": "L’argus",
-      "url": "https://www.largus.fr/geneve/nouvelle-alpine-2017-10-choses-a-savoir-sur-lalpine-a110-8431407.html"
+      "id": "automobiles",
+      "title": "Automobiles Alpine",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Automobiles_Alpine",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "dieppe",
+      "title": "La manufacture de Dieppe",
+      "publisher": "Renault Group",
+      "url": "https://www.renaultgroup.com/en/group/locations/dieppe-plant",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "autozine",
+      "title": "L’usine Alpine se prépare pour la nouvelle A110",
+      "publisher": "Autozine",
+      "url": "https://www.autozine.nl/alpine/nieuws/alpine-fabriek-klaar-voor-a110",
+      "accessed": "2026-12-30"
     }
-  ]
+  ],
+  "launchPrice": {
+    "value": {
+      "amount": 58500,
+      "currency": "EUR",
+      "year": 2016
+    },
+    "verified": true,
+    "source": "a110",
+    "note": "Première Édition"
+  },
+  "posterEngine": "a110"
 }

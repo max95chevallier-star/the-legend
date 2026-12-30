@@ -3,7 +3,7 @@
   "brand": "aston-martin",
   "name": "Valkyrie",
   "tagline": "La Formule 1 avec une plaque d’immatriculation",
-  "summary": "Née avec Red Bull Racing autour d’un V12 hybride, elle applique à la route les idées de la Formule 1.",
+  "summary": "Un V12 atmosphérique qui grimpe à 11 100 tr/min, l’appui d’un moteur électrique, et la signature d’Adrian Newey. La Valkyrie applique à la route les idées de la Formule 1.",
   "types": [
     "supercar"
   ],
@@ -26,14 +26,190 @@
     "verified": true,
     "source": "valkyrie"
   },
-  "story": [],
+  "story": [
+    {
+      "id": "nebula",
+      "title": "Nom de code : Nebula",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "to": {
+        "value": 2017,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "paragraphs": [
+        "Adrian Newey dessine les Formule 1 de Red Bull et rêve d’une voiture de route sans compromis. Aston Martin cherche un symbole. Les deux se trouvent. Le projet porte d’abord un nom de code, Nebula, fait des initiales de chacun : Newey, Red Bull, Aston Martin Lagonda.",
+        "La maquette grandeur nature est montrée à Gaydon en juillet 2016. Elle reçoit en mars 2017 son vrai nom, Valkyrie."
+      ],
+      "sources": [
+        "valkyrie"
+      ]
+    },
+    {
+      "id": "cosworth",
+      "title": "Le V12 de Cosworth",
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "to": {
+        "value": 2021,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "paragraphs": [
+        "Pas de turbo. Le moteur de 6,5 litres, mis au point avec Cosworth, donne environ 1 000 ch à lui seul. Un moteur électrique en ajoute 160.",
+        "La première voiture d’un client est terminée en novembre 2021, dans un atelier réservé à Gaydon. Chacune demande plus de 2 000 heures de travail."
+      ],
+      "sources": [
+        "valkyrie",
+        "aston"
+      ]
+    },
+    {
+      "id": "piste",
+      "title": "De la route à la course",
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "paragraphs": [
+        "Un Spider suit, puis l’AMR Pro, réservée à la piste. La fabrication du coupé s’achève en décembre 2024, après 150 exemplaires.",
+        "L’histoire aurait pu s’arrêter là. En 2025, une Valkyrie de course prend le départ du championnat du monde d’endurance. Son V12 y roule sans aucun système hybride."
+      ],
+      "sources": [
+        "valkyrie",
+        "lmh"
+      ]
+    }
+  ],
   "generations": [],
-  "engines": [],
-  "specialEditions": [],
+  "engines": [
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "layout": {
+        "value": "V12 atmosphérique, hybride",
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "energy": "hybride",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 1155,
+        "verified": true,
+        "source": "aston"
+      },
+      "torqueNm": {
+        "value": 900,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "gearbox": {
+        "value": "Robotisée, 7 rapports",
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "zeroToHundredS": {
+        "value": 2.6,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false,
+        "note": "Les sources vont de 1 030 kg annoncés à 1 355 kg en ordre de marche"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "valkyrie"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "spider",
+      "name": "Valkyrie Spider",
+      "kind": "serie-limitee",
+      "year": {
+        "value": 2022,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "units": {
+        "value": 85,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "summary": "La version découverte, annoncée en août 2021 et produite à partir du second semestre 2022.",
+      "image": {
+        "src": "/voitures/valkyrie-spider",
+        "width": 1764,
+        "height": 739,
+        "alt": "Aston Martin Valkyrie Spider violet foncé, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Aston_Martin_Valkyrie_Spider_SCD_24.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "amr-pro",
+      "name": "Valkyrie AMR Pro",
+      "kind": "course",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 40,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "summary": "Réservée aux circuits. Prévue à 25 voitures, la série est portée à 40."
+    },
+    {
+      "slug": "lm",
+      "name": "Valkyrie LM",
+      "kind": "course",
+      "year": {
+        "value": 2025,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "units": {
+        "value": 10,
+        "verified": true,
+        "source": "valkyrie"
+      },
+      "summary": "Une Valkyrie de piste proche de la voiture du Mans, annoncée en juin 2025."
+    }
+  ],
   "production": {
-    "value": null,
-    "verified": false,
-    "note": "150 annoncés par la marque, total final à confirmer"
+    "value": 275,
+    "verified": true,
+    "source": "valkyrie",
+    "note": "150 coupés, 85 Spider et 40 AMR Pro"
   },
   "images": [
     {
@@ -71,14 +247,24 @@
     {
       "id": "valkyrie",
       "title": "Aston Martin Valkyrie",
-      "publisher": "Wikipedia (en)",
-      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie",
+      "accessed": "2026-12-30"
     },
     {
       "id": "aston",
-      "title": "First Aston Martin Valkyrie customer car complete",
+      "title": "La première Valkyrie d’un client",
       "publisher": "Aston Martin",
-      "url": "https://www.astonmartin.com/en/our-world/news/2021/11/4/first-aston-martin-valkyrie-customer-car-complete"
+      "url": "https://www.astonmartin.com/en/our-world/news/2021/11/4/first-aston-martin-valkyrie-customer-car-complete",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "lmh",
+      "title": "Aston Martin Valkyrie AMR-LMH",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie_AMR-LMH",
+      "accessed": "2026-12-30"
     }
-  ]
+  ],
+  "posterEngine": "valkyrie"
 }

@@ -6,22 +6,45 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 ### A110
 
-- Général : exemplaires produits
+- Moteur A110 : fin
+- Moteur A110 S : début, fin
+- Moteur A110 R : début, fin
+- Moteur A110 R Ultime : poids, début, fin
+- Édition A110 R : année
+- Édition A110 R Ultime : année
+- Édition A110 San Remo 73 : année
+- Édition A110 Tour de Corse 75 : année
+- Édition A110 R Fernando Alonso : année
+
+### A110 Berlinette
+
 - Général : prix de lancement
+- Moteur A110 956 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur A110 1100 « 100 » : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur A110 1300 S : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur A110 1300 V85 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur A110 1600 S : couple, boîte, 0 à 100 km/h, poids
+- Moteur A110 1600 S (1 605 cm³) : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur A110 1600 SX : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
 
 ## Aston Martin
 
+- Usine Abingdon Road : début
+- Usine Bloxham : fin
+
 ### Valkyrie
 
-- Général : exemplaires produits (150 annoncés par la marque, total final à confirmer)
 - Général : prix de lancement
+- Moteur Valkyrie : cylindrée, vitesse maximale, poids (Les sources vont de 1 030 kg annoncés à 1 355 kg en ordre de marche)
+- Édition Valkyrie AMR Pro : année
 
 ## Ferrari
 
 ### F40
 
-- Général : exemplaires produits
-- Général : prix de lancement
+- Édition F40 LM : année
+- Édition F40 Competizione : année
+- Édition F40 Valeo : année
 
 ## Jaguar
 
@@ -127,3 +150,4 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Michael Mauer : nationalité
 - Erwin Komenda : nationalité
 - Hakan Saracoğlu : nationalité
+- Giovanni Michelotti : nationalité

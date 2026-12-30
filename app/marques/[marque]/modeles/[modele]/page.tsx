@@ -55,8 +55,8 @@ export default async function FicheModele({ params }: Props) {
         courte={Boolean(affiche)}
         haut={
           <div className="flex items-start justify-between gap-6">
-            <div>
-              <h1 className="titre text-2xl min-[390px]:text-3xl md:max-w-[33vw] md:text-5xl">
+            <div className="md:max-w-[33vw]">
+              <h1 className="titre text-2xl min-[390px]:text-3xl md:text-5xl">
                 <Link href={liens.marque(b.slug)} className="underline-offset-8 hover:underline">
                   {b.name}
                 </Link>{" "}

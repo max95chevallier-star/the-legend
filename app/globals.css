@@ -384,6 +384,9 @@ body {
   height: auto;
   font-size: min(20cqw, 18svh, calc(66cqw / var(--lettres)));
 }
+.vitrine-fiche .vitrine-logo-nom {
+  font-size: min(18svh, calc(50cqw / var(--lettres)));
+}
 .vitrine-numero {
   position: absolute;
   inset-inline: 0;
