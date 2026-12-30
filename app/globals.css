@@ -357,7 +357,7 @@ body {
   position: absolute;
   z-index: -2;
   left: 50%;
-  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) - var(--haut-logo) * 0.26);
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) - var(--haut-logo) * 0.42);
   height: var(--haut-logo);
   width: calc(var(--haut-logo) * var(--forme, 1));
   translate: -50% 0;

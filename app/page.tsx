@@ -69,7 +69,7 @@ export default function Accueil() {
                   haut={
                     <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
                       <p className="titre chiffres text-5xl md:text-7xl">{d.decade}</p>
-                      <div className="max-w-sm max-md:-mx-3 max-md:bg-fond/85 max-md:px-3 max-md:py-2">
+                      <div className="max-w-sm bg-fond/85 px-3 py-2 max-md:-mx-3 md:-mr-3">
                         <h3 className="text-xl font-semibold text-accent md:text-2xl">
                           {b.name} {m.name}
                         </h3>
