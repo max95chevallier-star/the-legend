@@ -68,5 +68,9 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Accueil d'une marque (demande de Max) : le logo seul, sans voiture ni néons, devant un mur d'éclats blancs en 3D qui s'ouvre et
   laisse passer une lumière aux couleurs de la marque (components/marque/FondCouleurs.tsx, WebGL ; couleurs dans `glow` de
   marque.json : principale, claire, profonde). Inspiré d'une vidéo Pinterest envoyée par Max, recréé, jamais copié.
-- Néons des fiches modèle : Max les trouve moyens et cherche mieux ; à garder tant qu'il n'a pas choisi autre chose.
+- Fiches modèle (idée de Max) : plus de néons. Haut de page, générations et éditions montrent la voiture sur un sol brillant, avec
+  derrière elle le logo teinté à la couleur de la voiture, un halo et une lumière qui fait le tour du contour
+  (components/vitrine/LogoHalo.tsx et SceneVoiture.tsx). Les néons restent sur la vue des décennies de l'accueil.
+  Toute photo détourée doit donc avoir `neons` (teintes de la voiture) et `wheels`. Contours : data/contours.json, refait par
+  `node scripts/contours/dessiner.mjs <dossier>` puis `python3 scripts/contours/contours.py <dossier>` si un logo change.
 - FondCouleurs : sans carte graphique, le dégradé fixe de `.fond-couleurs` reste affiché (volontaire, vitesse). Lighthouse mesure donc ce cas-là.

@@ -346,7 +346,25 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_Alpine_A110_R.jpg",
-        "edits": "détourée"
+        "edits": "détourée",
+        "neons": [
+          "#68c8f5",
+          "#0a86e0"
+        ],
+        "wheels": [
+          [
+            39.5,
+            94.5
+          ],
+          [
+            5.5,
+            55.5
+          ],
+          [
+            96,
+            93
+          ]
+        ]
       }
     },
     {

@@ -119,7 +119,7 @@ export default async function FicheModele({ params }: Props) {
             )}
           </section>
           <div className="conteneur py-16 md:py-28">
-            <ListeGenerations modele={m} />
+            <ListeGenerations marque={b} modele={m} />
           </div>
         </>
       )}
@@ -130,7 +130,7 @@ export default async function FicheModele({ params }: Props) {
       )}
       {m.specialEditions.length > 0 && (
         <Section id="editions" titre="Éditions spéciales">
-          <Editions editions={m.specialEditions} />
+          <Editions marque={b} editions={m.specialEditions} />
         </Section>
       )}
       {(!enTravaux || m.production || m.launchPrice) && (

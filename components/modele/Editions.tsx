@@ -1,7 +1,7 @@
-import type { Edition } from "../../lib/types";
+import type { Brand, Edition } from "../../lib/types";
 import Donnee from "../Donnee";
 import Credit from "../vitrine/Credit";
-import Voiture from "../vitrine/Voiture";
+import SceneVoiture from "../vitrine/SceneVoiture";
 
 const GENRES: Record<Edition["kind"], string> = {
   "serie-limitee": "Série limitée",
@@ -11,16 +11,14 @@ const GENRES: Record<Edition["kind"], string> = {
 };
 
 // Éditions spéciales : la première qui a une photo s'étale sur toute la largeur.
-export default function Editions({ editions }: { editions: Edition[] }) {
+export default function Editions({ marque, editions }: { marque: Brand; editions: Edition[] }) {
   return (
     <div className="grid gap-x-10 gap-y-14 md:grid-cols-2">
       {editions.map((e) => (
         <article key={e.slug} id={`edition-${e.slug}`} className={e.image ? "grid items-end gap-8 md:col-span-2 lg:grid-cols-[1.25fr_1fr] lg:gap-14" : ""}>
           {e.image && (
             <div>
-              <div className="bg-gradient-to-b from-surface to-filet px-6 pt-12 pb-8 md:px-12">
-                <Voiture image={e.image} sizes="(min-width: 1024px) 620px, 92vw" />
-              </div>
+              <SceneVoiture marque={marque} image={e.image} sizes="(min-width: 1024px) 620px, 92vw" />
               <Credit image={e.image} className="mt-2" />
             </div>
           )}

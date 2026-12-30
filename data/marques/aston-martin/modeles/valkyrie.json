@@ -170,7 +170,25 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Aston_Martin_Valkyrie_Spider_SCD_24.jpg",
-        "edits": "détourée"
+        "edits": "détourée",
+        "neons": [
+          "#8f8bc4",
+          "#3b3a72"
+        ],
+        "wheels": [
+          [
+            27,
+            99
+          ],
+          [
+            3,
+            77
+          ],
+          [
+            96,
+            94
+          ]
+        ]
       }
     },
     {

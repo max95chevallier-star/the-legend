@@ -19,16 +19,17 @@ export default function Vitrine({
   marque: Brand;
   modele: Model;
   priorite?: boolean;
-  fiche?: boolean; // le titre de la page dit déjà le nom du modèle
+  fiche?: boolean; // page du modèle : pas de néons, logo à la couleur de la voiture ; le titre dit déjà le nom
   courte?: boolean; // laisse voir le début de la suite sous la vitrine
   haut?: ReactNode;
   bas?: ReactNode;
 }) {
   const image = modele.images.find((i) => i.kind === "detouree");
+  const couleurs: [string, string] = image?.neons ?? [marque.accentColor, marque.accentColor];
   return (
-    <div className={`vitrine vitrine-modele ${haut ? "vitrine-titree" : ""} ${fiche ? "vitrine-fiche" : ""} ${courte ? "vitrine-courte" : ""}`} style={{ "--accent": marque.accentColor, "--lettres": modele.name.length, "--ratio": image ? image.width / image.height : 2.6 } as CSSProperties}>
-      <Galerie neons={image?.neons ?? [marque.accentColor, marque.accentColor]} />
-      <LogoGeant marque={marque} />
+    <div className={`vitrine vitrine-modele ${haut ? "vitrine-titree" : ""} ${fiche ? "vitrine-fiche" : ""} ${courte ? "vitrine-courte" : ""}`} style={{ "--accent": marque.accentColor, "--vif": couleurs[1], "--lettres": modele.name.length, "--ratio": image ? image.width / image.height : 2.6 } as CSSProperties}>
+      {!fiche && <Galerie neons={couleurs} />}
+      <LogoGeant marque={marque} couleurs={fiche ? couleurs : undefined} />
       <div className="vitrine-voiture">{image && <VoitureAuSol image={image} priorite={priorite} />}</div>
       {!fiche && (
         <p aria-hidden="true" className="titre vitrine-numero">

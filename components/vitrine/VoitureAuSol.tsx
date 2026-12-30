@@ -6,7 +6,7 @@ import Voiture from "./Voiture";
 // Une photo de trois quarts ne se reflète pas en la retournant d'un bloc : la
 // roue arrière, plus haute dans l'image, décollerait. On retourne donc chaque
 // côté autour de la ligne qui relie ses roues (image.wheels).
-export default function VoitureAuSol({ image, priorite = false }: { image: Image; priorite?: boolean }) {
+export default function VoitureAuSol({ image, priorite = false, sizes }: { image: Image; priorite?: boolean; sizes?: string }) {
   const { width: l, height: h } = image;
   const [avant, arriere, avantLoin] = image.wheels ?? [[20, 99], [80, 99]];
 
@@ -43,7 +43,7 @@ export default function VoitureAuSol({ image, priorite = false }: { image: Image
       <div className="vitrine-reflet" aria-hidden="true">
         {reflets.map((style, i) => (
           <div key={i} style={style}>
-            <Voiture image={image} decoratif />
+            <Voiture image={image} sizes={sizes} decoratif />
           </div>
         ))}
       </div>
@@ -53,7 +53,7 @@ export default function VoitureAuSol({ image, priorite = false }: { image: Image
         ))}
       </svg>
       <div className="relative">
-        <Voiture image={image} priorite={priorite} />
+        <Voiture image={image} priorite={priorite} sizes={sizes} />
       </div>
     </>
   );

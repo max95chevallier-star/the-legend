@@ -806,3 +806,107 @@ body {
 @keyframes attaches {
   from { opacity: 0; }
 }
+
+/* ---------- Logo à la couleur de la voiture (components/vitrine/LogoHalo.tsx) ----------
+   Halo, logo teinté, et deux lumières qui font le tour du contour. */
+.logo-halo {
+  overflow: visible;
+}
+.logo-halo path {
+  fill: none;
+  stroke: var(--vif);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.logo-halo .logo-halo-lueur {
+  fill: var(--clair);
+  stroke: var(--clair);
+  opacity: 0.5;
+  filter: blur(26px);
+}
+.logo-halo .logo-halo-fond {
+  fill: color-mix(in srgb, white 72%, transparent);
+  stroke: none;
+}
+.logo-halo .logo-halo-ligne {
+  opacity: 0.28;
+}
+.logo-halo-course {
+  animation: tour 9s linear infinite;
+}
+/* chaque trait est calé sur la même tête, sa traînée derrière */
+@keyframes tour {
+  from {
+    stroke-dashoffset: calc(var(--l) * 1px);
+  }
+  to {
+    stroke-dashoffset: calc(var(--l) * 1px - 100px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-halo-course {
+    animation: none;
+  }
+}
+.logo-halo.vitrine-logo {
+  opacity: 1;
+  scale: 0.9; /* place du contour */
+}
+@media (max-width: 767px) {
+  .logo-halo.vitrine-logo-large {
+    scale: 0.84;
+    transform-origin: 50% 100%;
+  }
+}
+/* mur clair et sol brillant, sans néons */
+:is(.scene, .vitrine-fiche) {
+  --horizon: 40%;
+  background: radial-gradient(70% 60% at 50% 42%, white, transparent), linear-gradient(var(--filet), var(--surface) 60%);
+}
+:is(.scene, .vitrine-fiche)::before {
+  content: "";
+  position: absolute;
+  z-index: -3;
+  inset: auto 0 0;
+  height: var(--horizon);
+  background:
+    radial-gradient(46% 60% at 50% 38%, color-mix(in srgb, var(--vif) 16%, transparent), transparent),
+    linear-gradient(white, var(--surface) 40%, var(--filet));
+}
+.scene {
+  --plein: 100cqw;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  overflow: hidden;
+  aspect-ratio: 1;
+  content-visibility: auto;
+}
+.scene > * {
+  --sol: 13%;
+  --largeur: min(88cqw, calc(45cqw * var(--ratio)));
+  --haut-logo: min(38cqw, calc(66cqw / var(--forme, 1)));
+}
+.scene > .vitrine-voiture {
+  --sol: 13%;
+  --largeur: min(88cqw, calc(45cqw * var(--ratio)));
+}
+.scene-logo {
+  position: absolute;
+  z-index: -2;
+  left: 50%;
+  bottom: calc(var(--sol) + var(--largeur) / var(--ratio) - var(--haut-logo) * var(--cache));
+  height: var(--haut-logo);
+  width: calc(var(--haut-logo) * var(--forme, 1));
+  translate: -50% 0;
+}
+@media (min-width: 768px) {
+  .scene {
+    aspect-ratio: 5 / 4;
+  }
+  .scene > *,
+  .scene > .vitrine-voiture {
+    --largeur: min(80cqw, calc(37cqw * var(--ratio)));
+    --haut-logo: min(31cqw, calc(56cqw / var(--forme, 1)));
+  }
+}

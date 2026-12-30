@@ -171,7 +171,25 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:2014_Porsche_918_Spyder_-_Weissach_Package.jpg",
-        "edits": "détourée"
+        "edits": "détourée",
+        "neons": [
+          "#e08a98",
+          "#b3324a"
+        ],
+        "wheels": [
+          [
+            70.5,
+            93
+          ],
+          [
+            95.5,
+            54.5
+          ],
+          [
+            8,
+            84
+          ]
+        ]
       }
     },
     {

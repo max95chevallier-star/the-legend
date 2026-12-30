@@ -227,7 +227,25 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_959_Sport_%2852681356638%29.jpg",
-        "edits": "détourée"
+        "edits": "détourée",
+        "neons": [
+          "#c3cedb",
+          "#8496ac"
+        ],
+        "wheels": [
+          [
+            71.5,
+            97
+          ],
+          [
+            96,
+            59
+          ],
+          [
+            6,
+            82
+          ]
+        ]
       }
     },
     {

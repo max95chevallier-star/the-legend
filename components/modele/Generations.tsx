@@ -1,9 +1,10 @@
 import { designersPar } from "../../lib/donnees";
 import { periode } from "../../lib/format";
-import type { Generation, Model } from "../../lib/types";
+import type { Brand, Generation, Model } from "../../lib/types";
 import Apparition from "../Apparition";
 import Donnee from "../Donnee";
 import Credit from "../vitrine/Credit";
+import SceneVoiture from "../vitrine/SceneVoiture";
 import Voiture from "../vitrine/Voiture";
 import { NomsDesigners } from "./Designers";
 import PanneauxObliques from "./PanneauxObliques";
@@ -30,7 +31,7 @@ export function SelecteurGenerations({ generations }: { generations: Generation[
 }
 
 // Chaque génération : photo, ce qu'elle est, puis ses étapes datées.
-export function ListeGenerations({ modele }: { modele: Model }) {
+export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Model }) {
   return (
     <div className="grid gap-24 md:gap-36">
       {modele.generations.map((g) => {
@@ -42,9 +43,7 @@ export function ListeGenerations({ modele }: { modele: Model }) {
                 <div className="lg:order-2">
                   {g.image && (
                     <>
-                      <div className="bg-gradient-to-b from-surface to-filet px-6 pt-12 pb-8 md:px-12">
-                        <Voiture image={g.image} sizes="(min-width: 1024px) 620px, 92vw" />
-                      </div>
+                      <SceneVoiture marque={marque} image={g.image} sizes="(min-width: 1024px) 620px, 92vw" />
                       <Credit image={g.image} className="mt-2" />
                     </>
                   )}

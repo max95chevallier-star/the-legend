@@ -333,7 +333,25 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_917-30_Spyder_%281973%29_Solitude_Revival_2022_1X7A0123.jpg",
-        "edits": "détourée"
+        "edits": "détourée",
+        "neons": [
+          "#f06a7c",
+          "#cc1f35"
+        ],
+        "wheels": [
+          [
+            62,
+            97
+          ],
+          [
+            90,
+            83
+          ],
+          [
+            4,
+            98
+          ]
+        ]
       }
     }
   ],
