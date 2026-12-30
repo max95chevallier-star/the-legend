@@ -1,0 +1,267 @@
+{
+  "slug": "918",
+  "brand": "porsche",
+  "name": "918 Spyder",
+  "tagline": "Trois moteurs pour un tour de circuit",
+  "summary": "Un V8 de course, deux moteurs électriques et 887 ch. En 2013, la 918 Spyder devient la première voiture de série à passer sous les sept minutes sur la grande boucle du Nürburgring.",
+  "types": [
+    "supercar",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2013,
+    "verified": true,
+    "source": "fin"
+  },
+  "yearEnd": {
+    "value": 2015,
+    "verified": true,
+    "source": "fin"
+  },
+  "designers": {
+    "value": [
+      "michael-mauer",
+      "hakan-saracoglu"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "story": [
+    {
+      "id": "geneve",
+      "title": "Un oui rapide",
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "dixans"
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "dixans"
+      },
+      "paragraphs": [
+        "En mars 2010, au salon de Genève, Porsche expose une étude qui surprend : une supercar hybride que l’on branche. L’enthousiasme du public est immédiat. Dès l’été, le conseil de surveillance donne son accord pour la série.",
+        "Trois ans plus tard, la voiture définitive est à Francfort. Sa production est fixée d’avance à 918 exemplaires."
+      ],
+      "sources": [
+        "dixans",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "trois-moteurs",
+      "title": "Brancher une voiture de course",
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "dixans"
+      },
+      "paragraphs": [
+        "Le V8 de 4,6 litres vient d’une voiture d’endurance, la RS Spyder. Il donne à lui seul 608 ch. Un moteur électrique l’épaule à l’arrière, un autre entraîne les roues avant. Ensemble, ils totalisent 887 ch.",
+        "Sur batterie seule, la 918 peut rouler une trentaine de kilomètres en silence. Un bouton rotatif au volant choisit parmi cinq façons de mélanger les énergies."
+      ],
+      "sources": [
+        "dixans",
+        "fin"
+      ]
+    },
+    {
+      "id": "nordschleife",
+      "title": "6 minutes 57",
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "fin"
+      },
+      "to": {
+        "value": 2015,
+        "verified": true,
+        "source": "fin"
+      },
+      "paragraphs": [
+        "En septembre 2013, une 918 boucle la Nordschleife en 6 minutes et 57 secondes. Aucune voiture homologuée pour la route n’était descendue sous les sept minutes.",
+        "La dernière sort de l’atelier de Zuffenhausen en juin 2015, à la date prévue, après vingt et un mois de production."
+      ],
+      "sources": [
+        "fin",
+        "dixans"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "918",
+      "name": "918 Spyder",
+      "layout": {
+        "value": "V8 et 2 moteurs électriques",
+        "verified": true,
+        "source": "fin"
+      },
+      "energy": "hybride",
+      "displacementCc": {
+        "value": 4592,
+        "verified": true,
+        "source": "fiche"
+      },
+      "powerCh": {
+        "value": 887,
+        "verified": true,
+        "source": "fiche"
+      },
+      "torqueNm": {
+        "value": 1280,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "fiche"
+      },
+      "zeroToHundredS": {
+        "value": 2.6,
+        "verified": true,
+        "source": "fiche"
+      },
+      "topSpeedKmh": {
+        "value": 345,
+        "verified": true,
+        "source": "fiche"
+      },
+      "weightKg": {
+        "value": 1634,
+        "verified": true,
+        "source": "fiche",
+        "note": "Wikipedia donne de 1 634 à 1 720 kg selon l’équipement"
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "fin"
+      },
+      "to": {
+        "value": 2015,
+        "verified": true,
+        "source": "fin"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "weissach",
+      "name": "918 Spyder Pack Weissach",
+      "kind": "version-sportive",
+      "engine": "918",
+      "year": {
+        "value": 2013,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "Un ensemble d’options qui allège la voiture et soigne son aérodynamique. C’est la version du record du Nürburgring.",
+      "image": {
+        "src": "/voitures/918-weissach",
+        "width": 1694,
+        "height": 909,
+        "alt": "Porsche 918 Spyder Pack Weissach blanche et rouge, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Edvvc",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2014_Porsche_918_Spyder_-_Weissach_Package.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "concept",
+      "name": "918 Spyder, le prototype",
+      "kind": "one-off",
+      "year": {
+        "value": 2010,
+        "verified": true,
+        "source": "dixans"
+      },
+      "summary": "L’étude présentée à Genève, dont l’accueil décide de la mise en production."
+    }
+  ],
+  "production": {
+    "value": 918,
+    "verified": true,
+    "source": "dixans"
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 781000,
+      "currency": "EUR",
+      "year": 2013
+    },
+    "verified": true,
+    "source": "wikipedia",
+    "note": "Environ"
+  },
+  "posterEngine": "918",
+  "images": [
+    {
+      "src": "/voitures/918",
+      "width": 1759,
+      "height": 846,
+      "alt": "Porsche 918 Spyder jaune, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2015_Porsche_918_Spyder_LC24.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#f6e36a",
+        "#eec800"
+      ],
+      "wheels": [
+        [
+          58,
+          96
+        ],
+        [
+          95,
+          59
+        ],
+        [
+          14,
+          96
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dixans",
+      "title": "Dix ans de 918 Spyder",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/de/pressemappen/Media-Drive-Cayenne-E-Performance/10-Jahre-Porsche-918-Spyder.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "fin",
+      "title": "La numéro 918 quitte l’atelier",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-918-spyder-manufaktory-end-of-production-11123.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "fiche",
+      "title": "Fiche technique de la 918 Spyder",
+      "publisher": "Musée Porsche",
+      "url": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/12-datenblatt-porsche-918-spyder-7081-1299.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Porsche 918 Spyder",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_918",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

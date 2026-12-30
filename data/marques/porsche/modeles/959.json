@@ -1,0 +1,350 @@
+{
+  "slug": "959",
+  "brand": "porsche",
+  "name": "959",
+  "tagline": "Le futur, livré en 1987",
+  "summary": "Quatre roues motrices pilotées par l’électronique, deux turbos qui se relaient, pression des pneus surveillée : la 959 réunit au milieu des années 1980 ce que les autres mettront des années à proposer.",
+  "types": [
+    "supercar",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1987,
+    "verified": true,
+    "source": "kit"
+  },
+  "yearEnd": {
+    "value": 1988,
+    "verified": true,
+    "source": "kit"
+  },
+  "designers": {
+    "value": null,
+    "verified": false,
+    "note": "Wikipedia cite l’ingénieur Helmuth Bott ; auteur du dessin à confirmer"
+  },
+  "story": [
+    {
+      "id": "groupe-b",
+      "title": "Une idée pour le Groupe B",
+      "from": {
+        "value": 1981,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1985,
+        "verified": true,
+        "source": "kit"
+      },
+      "paragraphs": [
+        "Tout part d’une catégorie de rallye, le Groupe B, qui autorise presque tout. Porsche s’en sert pour faire courir la 911 dans une autre dimension, avec quatre roues motrices. Une étude baptisée « Groupe B » est exposée à Francfort à l’automne 1983. La 959 définitive y est présentée deux ans plus tard.",
+        "Entre-temps, la catégorie est condamnée. La 959 n’a plus de championnat, mais elle a une clientèle."
+      ],
+      "sources": [
+        "kit",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "desert",
+      "title": "Le désert pour laboratoire",
+      "from": {
+        "value": 1984,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "kit"
+      },
+      "paragraphs": [
+        "Le système à quatre roues motrices gagne le Paris-Dakar dès 1984, monté dans une 911 modifiée, la 953. L’année suivante, trois voitures à carrosserie de 959 prennent le départ. Aucune ne voit l’arrivée.",
+        "En 1986, la revanche est complète : René Metge et Jacky Ickx terminent premier et deuxième. La même année, une version de circuit, la 961, se classe septième au Mans. C’est la première voiture à quatre roues motrices à y courir."
+      ],
+      "sources": [
+        "wikipedia",
+        "kit"
+      ]
+    },
+    {
+      "id": "cadeau",
+      "title": "Un cadeau très cher",
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "kit"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "kit"
+      },
+      "paragraphs": [
+        "Les premières voitures sont livrées en 1987. Le six cylindres à plat de 2,85 litres utilise un petit turbo à bas régime, puis un second plus haut, pour que la poussée ne se fasse plus attendre. La 959 dépasse 315 km/h : aucune voiture de série ne va plus vite à ce moment-là.",
+        "Elle coûte 420 000 marks. Helmuth Bott, le directeur du développement, parle du cadeau publicitaire le plus cher que Porsche ait jamais fait à ses clients."
+      ],
+      "sources": [
+        "kit",
+        "ams",
+        "stories"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "959-confort",
+      "name": "959 Confort",
+      "layout": {
+        "value": "6 à plat, biturbo",
+        "verified": true,
+        "source": "ams"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 2849,
+        "verified": true,
+        "source": "stories"
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "kit"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "zeroToHundredS": {
+        "value": 3.7,
+        "verified": true,
+        "source": "stories"
+      },
+      "topSpeedKmh": {
+        "value": 317,
+        "verified": true,
+        "source": "ams",
+        "note": "Porsche indique 315 km/h dans un document plus récent"
+      },
+      "weightKg": {
+        "value": 1450,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "kit"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "kit"
+      }
+    },
+    {
+      "id": "959-s",
+      "name": "959 S",
+      "layout": {
+        "value": "6 à plat, biturbo",
+        "verified": true,
+        "source": "ams"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 515,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 339,
+        "verified": true,
+        "source": "wikipedia",
+        "note": "Mesuré par auto motor und sport à Nardò en 1988"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "959-sport",
+      "name": "959 S",
+      "kind": "version-sportive",
+      "engine": "959-s",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 29,
+        "verified": true,
+        "source": "ams"
+      },
+      "summary": "Environ 100 kg de moins : pas de climatisation, pas de vitres électriques, pas de sièges arrière. Des turbos plus gros portent la puissance à 515 ch.",
+      "image": {
+        "src": "/voitures/959-s",
+        "width": 1396,
+        "height": 831,
+        "alt": "Porsche 959 S blanche, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Alexandre Prevot",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_959_Sport_%2852681356638%29.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "paris-dakar",
+      "name": "959 Paris-Dakar",
+      "kind": "course",
+      "year": {
+        "value": 1986,
+        "verified": true,
+        "source": "kit"
+      },
+      "summary": "Première et deuxième du rallye-raid, après une répétition générale au rallye des Pharaons à l’automne 1985."
+    },
+    {
+      "slug": "961",
+      "name": "961",
+      "kind": "course",
+      "year": {
+        "value": 1986,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "La 959 de circuit : première de sa catégorie et septième au général aux 24 Heures du Mans."
+    },
+    {
+      "slug": "1992",
+      "name": "Les huit de 1992",
+      "kind": "serie-limitee",
+      "year": {
+        "value": 1992,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "units": {
+        "value": 8,
+        "verified": true,
+        "source": "ams"
+      },
+      "summary": "Quatre rouges et quatre argentées, assemblées à partir de pièces de rechange et vendues 747 500 marks chacune."
+    }
+  ],
+  "production": {
+    "value": 292,
+    "verified": true,
+    "source": "kit",
+    "note": "série 1987-1988"
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 420000,
+      "currency": "DEM",
+      "year": 1987
+    },
+    "verified": true,
+    "source": "ams"
+  },
+  "posterEngine": "959-confort",
+  "images": [
+    {
+      "src": "/voitures/959",
+      "width": 1576,
+      "height": 748,
+      "alt": "Porsche 959 rouge de 1988, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_959_NEC26.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#f08d8d",
+        "#d6151f"
+      ],
+      "wheels": [
+        [
+          51,
+          99.5
+        ],
+        [
+          11,
+          67
+        ],
+        [
+          92,
+          92
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kit",
+      "title": "959 : une pionnière qui a marqué la série",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/press-kits/Exhibition-Kit-2025/40Y-959.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "ams",
+      "title": "La 959 dans l’essai original de 1987",
+      "publisher": "auto motor und sport",
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-959-im-original-test-von-1987-420-000-mark-fuer-317-km-h/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "stories",
+      "title": "La légende de la 959",
+      "publisher": "Porsche",
+      "url": "https://www.porsche.com/stories/innovation/the-story-of-the-959-the-brilliant-classic-porsche-supercar",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Porsche 959",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_959",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

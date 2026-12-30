@@ -1,0 +1,246 @@
+{
+  "slug": "550",
+  "brand": "porsche",
+  "name": "550 Spyder",
+  "tagline": "La petite qui battait les grandes",
+  "summary": "La première Porsche conçue d’emblée pour la course. Un moteur de 1,5 litre au milieu, une coque d’aluminium et environ 550 kg : de quoi inquiéter des voitures bien plus puissantes.",
+  "types": [
+    "sportive",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1953,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "yearEnd": {
+    "value": 1956,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "designers": {
+    "value": [
+      "erwin-komenda"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "story": [
+    {
+      "id": "glockler",
+      "title": "L’idée d’un concessionnaire",
+      "from": {
+        "value": 1950,
+        "verified": true,
+        "source": "motor1"
+      },
+      "to": {
+        "value": 1953,
+        "verified": true,
+        "source": "motor1"
+      },
+      "paragraphs": [
+        "Walter Glöckler vend des Volkswagen et court pour le plaisir. En 1950, il construit sa propre voiture autour d’un moteur Porsche et gagne le championnat d’Allemagne des voitures de sport de 1 100 cm³. À Stuttgart, on regarde ses machines avec intérêt, puis on décide d’en faire une à la maison.",
+        "La 550 débute au Nürburgring le 31 mai 1953, sous la pluie. Elle gagne. Quelques semaines plus tard, elle remporte sa catégorie au Mans."
+      ],
+      "sources": [
+        "motor1",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "moteur",
+      "title": "Quatre arbres à cames",
+      "from": {
+        "value": 1953,
+        "verified": true,
+        "source": "motor1"
+      },
+      "to": {
+        "value": 1954,
+        "verified": true,
+        "source": "musee"
+      },
+      "paragraphs": [
+        "Le vrai moteur de la 550 est l’œuvre d’Ernst Fuhrmann : un quatre cylindres à plat de 1,5 litre, avec quatre arbres à cames en tête. Il donne 110 ch, quand les anciens quatre cylindres de la marque en donnent environ 80.",
+        "En 1954, sur les routes du Mexique, la 550 gagne sa catégorie à la Carrera Panamericana et se classe troisième au général, derrière des voitures de plus grosse cylindrée. La même année, aux Mille Miglia, Hans Herrmann passe à toute vitesse sous une barrière de passage à niveau qui se ferme. Il fallait une voiture aussi basse que celle-là."
+      ],
+      "sources": [
+        "motor1",
+        "wikipedia",
+        "musee"
+      ]
+    },
+    {
+      "id": "legende",
+      "title": "La gloire et le drame",
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1956,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Le 30 septembre 1955, l’acteur James Dean se tue au volant de sa 550, numéro 130, à un carrefour de Californie. La voiture entre dans la légende par la mauvaise porte.",
+        "L’année suivante, elle y entre par la bonne. Une version allégée et plus rigide, la 550 A, remporte la Targa Florio au classement général, en Sicile."
+      ],
+      "sources": [
+        "wikipedia",
+        "motor1"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "550-1500rs",
+      "name": "550 / 1500 RS",
+      "layout": {
+        "value": "4 à plat, 4 arbres à cames",
+        "verified": true,
+        "source": "motor1"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1498,
+        "verified": true,
+        "source": "musee"
+      },
+      "powerCh": {
+        "value": 110,
+        "verified": true,
+        "source": "musee"
+      },
+      "torqueNm": {
+        "value": 121,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "gearbox": {
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 220,
+        "verified": true,
+        "source": "musee"
+      },
+      "weightKg": {
+        "value": 550,
+        "verified": true,
+        "source": "wikipedia",
+        "note": "Environ"
+      },
+      "from": {
+        "value": 1953,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1956,
+        "verified": true,
+        "source": "wikipedia"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "coupe-1953",
+      "name": "550 Coupé",
+      "kind": "course",
+      "year": {
+        "value": 1953,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "units": {
+        "value": 3,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "Les premiers prototypes, assemblés à la main, portent un toit rigide démontable."
+    },
+    {
+      "slug": "550-a",
+      "name": "550 A",
+      "kind": "course",
+      "year": {
+        "value": 1956,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "summary": "Un châssis en treillis de tubes, plus léger et plus rigide, et une boîte à cinq rapports. Elle gagne la Targa Florio l’année de sa naissance."
+    }
+  ],
+  "production": {
+    "value": 90,
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "posterEngine": "550-1500rs",
+  "images": [
+    {
+      "src": "/voitures/550",
+      "width": 1731,
+      "height": 868,
+      "alt": "Porsche 550 Spyder argentée numéro 39, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1954_Porsche_550_RS_Spyder_Le_Mans.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#cdc0b1",
+        "#94795c"
+      ],
+      "wheels": [
+        [
+          60,
+          99.5
+        ],
+        [
+          92,
+          56
+        ],
+        [
+          10,
+          86
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "musee",
+      "title": "Fiche technique de la 550 Spyder Panamericana",
+      "publisher": "Musée Porsche",
+      "url": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/02-1954-550-spyder-panamericana-2000.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "motor1",
+      "title": "550 Spyder : la première aventure d’usine de Porsche",
+      "publisher": "Motor1",
+      "url": "https://fr.motor1.com/news/661263/porsche-550-spyder-course-victoire/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Porsche 550",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_550",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

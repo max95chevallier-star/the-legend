@@ -42,3 +42,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   Le nom du modèle est en petit devant la voiture ;
   sur téléphone, le texte se lit dessous, sans fond. Pour chaque photo mise
   en vitrine, remplir `neons` et `wheels` (points de contact des pneus, voir lib/types.ts).
+- Fiches Porsche (étape 8) : 356, 550, 917, 959, Carrera GT, 918 sur le modèle de la 911. Une voiture
+  sans générations garde `generations: []`. Note « Environ… » sur une donnée = affichée avec ≈.
+- `node scripts/a-verifier.mjs` réécrit A_VERIFIER.md (toutes les données vides) : à relancer
+  après chaque changement dans data/.

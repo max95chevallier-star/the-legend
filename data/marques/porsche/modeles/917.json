@@ -1,0 +1,432 @@
+{
+  "slug": "917",
+  "brand": "porsche",
+  "name": "917",
+  "tagline": "Douze cylindres et aucune prudence",
+  "summary": "Construite en dix mois pour profiter d’une ligne du règlement, la 917 offre à Porsche sa première victoire au classement général du Mans, en 1970. Trois ans plus tard, sa version turbo dépasse les 1 000 ch.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1969,
+    "verified": true,
+    "source": "dev"
+  },
+  "yearEnd": {
+    "value": 1973,
+    "verified": true,
+    "source": "g30"
+  },
+  "designers": {
+    "value": null,
+    "verified": false,
+    "note": "Carrosserie mise au point en soufflerie par une équipe ; auteurs précis à confirmer"
+  },
+  "story": [
+    {
+      "id": "pari",
+      "title": "Vingt-cinq voitures ou rien",
+      "from": {
+        "value": 1968,
+        "verified": true,
+        "source": "dev"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "dev"
+      },
+      "paragraphs": [
+        "Le règlement de 1968 limite les prototypes à trois litres, mais tolère cinq litres pour les voitures de sport produites à 25 exemplaires. Ferdinand Piëch, jeune patron du développement, y voit une ouverture. Hans Mezger dessine le moteur, un douze cylindres refroidi par air. Helmuth Bott s’occupe du châssis, un treillis d’aluminium de 45 kg.",
+        "La voiture se montre au salon de Genève en mars 1969. Le 21 avril, le délégué de la fédération vient compter les exemplaires. Le 1er mai, la 917 a le droit de courir."
+      ],
+      "sources": [
+        "dev",
+        "stories"
+      ]
+    },
+    {
+      "id": "peur",
+      "title": "La voiture qui faisait peur",
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "dev"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "dev"
+      },
+      "paragraphs": [
+        "La première année est rude. À haute vitesse, la 917 se soulève et devient presque impossible à tenir. Au Mans, le pilote britannique John Woolfe se tue dès le premier tour. Une autre 917 mène de six tours après vingt et une heures, puis casse sa boîte.",
+        "La première victoire vient en août, en Autriche, avec Jo Siffert et Kurt Ahrens. L’hiver suivant, l’arrière est redessiné, plus court et relevé. La voiture tient enfin la route : c’est la 917 K, pour « Kurz », courte."
+      ],
+      "sources": [
+        "dev",
+        "stories",
+        "lemans"
+      ]
+    },
+    {
+      "id": "mans",
+      "title": "Enfin Le Mans",
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "lemans"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "lemans"
+      },
+      "paragraphs": [
+        "En juin 1970, sous un déluge, Hans Herrmann et Richard Attwood amènent la 917 K rouge et blanche numéro 23 à l’arrivée après 343 tours. Porsche gagne Le Mans pour la première fois au classement général.",
+        "En 1971, Helmut Marko et Gijs van Lennep recommencent, et parcourent 5 335 km à 222 km/h de moyenne. Ce record de distance tiendra jusqu’en 2010."
+      ],
+      "sources": [
+        "stories",
+        "lemans",
+        "kh"
+      ]
+    },
+    {
+      "id": "canam",
+      "title": "Plus de mille chevaux",
+      "from": {
+        "value": 1972,
+        "verified": true,
+        "source": "stories"
+      },
+      "to": {
+        "value": 1975,
+        "verified": true,
+        "source": "g30"
+      },
+      "paragraphs": [
+        "Le règlement change et la 917 perd le droit de courir en Europe dans sa catégorie. Elle part en Amérique, dans le championnat Can-Am, où la puissance est libre. Avec deux turbos, elle gagne le titre en 1972. En 1973, la 917/30 de Mark Donohue remporte six des huit courses, les deux autres revenant à une 917/10.",
+        "En août 1975, Donohue la ramène une dernière fois sur l’ovale de Talladega. Il y tourne à près de 356 km/h de moyenne."
+      ],
+      "sources": [
+        "stories",
+        "g30"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "917-45",
+      "name": "917 4.5",
+      "layout": {
+        "value": "12 cylindres à 180°, air",
+        "verified": true,
+        "source": "dev"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 4494,
+        "verified": true,
+        "source": "dev"
+      },
+      "powerCh": {
+        "value": 580,
+        "verified": true,
+        "source": "dev",
+        "note": "Environ, mesuré en avril 1969 ; Porsche annonçait 520 ch"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "dev"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "917k-49",
+      "name": "917 K 4.9",
+      "layout": {
+        "value": "12 cylindres à 180°, air",
+        "verified": true,
+        "source": "dev"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 4907,
+        "verified": true,
+        "source": "kh"
+      },
+      "powerCh": {
+        "value": 600,
+        "verified": true,
+        "source": "kh"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 360,
+        "verified": true,
+        "source": "kh"
+      },
+      "weightKg": {
+        "value": 800,
+        "verified": true,
+        "source": "kh"
+      },
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "kh",
+        "note": "Voiture victorieuse au Mans"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "917-30",
+      "name": "917/30",
+      "layout": {
+        "value": "12 cylindres à 180°, biturbo",
+        "verified": true,
+        "source": "g30"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 5374,
+        "verified": true,
+        "source": "g30"
+      },
+      "powerCh": {
+        "value": 1100,
+        "verified": true,
+        "source": "g30"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 385,
+        "verified": true,
+        "source": "g30"
+      },
+      "weightKg": {
+        "value": 800,
+        "verified": true,
+        "source": "g30"
+      },
+      "from": {
+        "value": 1972,
+        "verified": true,
+        "source": "g3072"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "917-lh",
+      "name": "917 LH",
+      "kind": "course",
+      "year": {
+        "value": 1969,
+        "verified": true,
+        "source": "dev"
+      },
+      "summary": "« Langheck », longue queue : une carrosserie étirée pour les lignes droites du Mans. Deuxième en 1970, elle n’y gagnera jamais."
+    },
+    {
+      "slug": "917-20",
+      "name": "917/20 « Cochon rose »",
+      "kind": "course",
+      "year": {
+        "value": 1971,
+        "verified": true,
+        "source": "stories"
+      },
+      "units": {
+        "value": 1,
+        "verified": true,
+        "source": "stories"
+      },
+      "summary": "Une carrosserie élargie, peinte en rose. Elle termine cinquième au Mans et ne court plus jamais."
+    },
+    {
+      "slug": "917k-magnesium",
+      "name": "917 K à châssis magnésium",
+      "kind": "course",
+      "engine": "917k-49",
+      "year": {
+        "value": 1971,
+        "verified": true,
+        "source": "kh"
+      },
+      "summary": "Le treillis de tubes passe de l’aluminium au magnésium, bien plus léger. C’est la voiture qui gagne Le Mans en 1971."
+    },
+    {
+      "slug": "917-30-spyder",
+      "name": "917/30 Spyder",
+      "kind": "course",
+      "engine": "917-30",
+      "year": {
+        "value": 1973,
+        "verified": true,
+        "source": "g30"
+      },
+      "summary": "De 0 à 200 km/h en 5,4 secondes. Réglée à 1 230 ch pour le record de Talladega.",
+      "image": {
+        "src": "/voitures/917-30",
+        "width": 1424,
+        "height": 512,
+        "alt": "Porsche 917/30 Spyder rouge et blanche en course, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_917-30_Spyder_%281973%29_Solitude_Revival_2022_1X7A0123.jpg",
+        "edits": "détourée"
+      }
+    }
+  ],
+  "production": {
+    "value": 65,
+    "verified": true,
+    "source": "stories",
+    "note": "environ, dont 25 pour l’homologation"
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 140000,
+      "currency": "DEM",
+      "year": 1969
+    },
+    "verified": true,
+    "source": "dev"
+  },
+  "posterEngine": "917k-49",
+  "images": [
+    {
+      "src": "/voitures/917",
+      "width": 1727,
+      "height": 695,
+      "alt": "Porsche 917 K argentée, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1971_Porsche_917K_FOS25.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#b3c5d8",
+        "#5c7fa3"
+      ],
+      "wheels": [
+        [
+          49.5,
+          90
+        ],
+        [
+          10,
+          54
+        ],
+        [
+          84,
+          104
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dev",
+      "title": "La 917 : développement, technique et courses en 1969",
+      "publisher": "Musée Porsche",
+      "url": "https://presskit.porsche.de/museum/en/2019/topic/anniversaries/porsche-celebrates-50-years-of-the-917/porsche-917-development-technology-and-racing-in-1969.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "stories",
+      "title": "La 917 est-elle la plus grande voiture de course ?",
+      "publisher": "Porsche",
+      "url": "https://www.porsche.com/stories/innovation/why-the-porsche-917-is-a-gamechanger/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "lemans",
+      "title": "Vainqueurs du Mans : la 917 KH de 1970",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/motorsports/porsche-motorsports-history-le-mans-winners-1970-porsche-917-kh-coupe-23-11062.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "kh",
+      "title": "Fiche technique de la 917 KH de 1971",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:f4ee0730-e7ea-4bfe-9fd9-2592ef47b762/Datenblatt%20Porsche%20917_KH_%232031.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "g30",
+      "title": "Fiche technique de la 917/30 Spyder",
+      "publisher": "Musée Porsche",
+      "url": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/17-datenblatt-porsche-917-30-spyder-2034.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "g3072",
+      "title": "1972 : Porsche 917/30",
+      "publisher": "Musée Porsche",
+      "url": "https://presskit.porsche.de/museum/en/2019/topic/anniversaries/porsche-celebrates-50-years-of-the-917/porsche-917-10-types-and-their-successes/1972-porsche-917-30.html",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

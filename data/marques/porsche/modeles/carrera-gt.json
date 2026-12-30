@@ -3,7 +3,7 @@
   "brand": "porsche",
   "name": "Carrera GT",
   "tagline": "Un V10 né pour la course",
-  "summary": "Un V10 atmosphérique de 5,7 litres et 1 270 exemplaires assemblés à Leipzig.",
+  "summary": "Un V10 prévu pour Le Mans, une coque en carbone et une boîte manuelle. La Carrera GT est produite à 1 270 exemplaires.",
   "types": [
     "supercar",
     "cabriolet"
@@ -20,14 +20,152 @@
     "source": "cgt"
   },
   "designers": {
-    "value": null,
-    "verified": false,
-    "note": "Équipe de Harm Lagaay, chef du design Porsche : auteurs précis à confirmer"
+    "value": [
+      "harm-lagaay",
+      "tony-hatter"
+    ],
+    "verified": true,
+    "source": "cgt"
   },
-  "story": [],
+  "story": [
+    {
+      "id": "orpheline",
+      "title": "Un moteur sans voiture",
+      "from": {
+        "value": 1998,
+        "verified": true,
+        "source": "cgt"
+      },
+      "to": {
+        "value": 1999,
+        "verified": true,
+        "source": "cgt25"
+      },
+      "paragraphs": [
+        "À la fin des années 1990, Porsche prépare son retour au Mans avec un prototype à moteur V10. La voiture est terminée, mais ne courra jamais : en 1999, la marque arrête le programme pour se concentrer sur ses modèles de série.",
+        "Reste un moteur de 5,5 litres et de 165 kg, capable de tourner à 8 900 tr/min. Trop beau pour finir sur une étagère."
+      ],
+      "sources": [
+        "cgt",
+        "cgt25"
+      ]
+    },
+    {
+      "id": "louvre",
+      "title": "Paris, sous la pluie",
+      "from": {
+        "value": 2000,
+        "verified": true,
+        "source": "cgt"
+      },
+      "to": {
+        "value": 2003,
+        "verified": true,
+        "source": "cgt"
+      },
+      "paragraphs": [
+        "Le 28 septembre 2000, avant le Mondial de l’automobile, Walter Röhrl descend de l’Arc de triomphe au Louvre au volant d’un prototype ouvert. Il pleut. La presse attend au bout.",
+        "L’accueil est tel que Porsche décide de la construire. Le V10 passe à 5,7 litres et 612 ch, la voiture de série se montre à Genève en 2003."
+      ],
+      "sources": [
+        "cgt",
+        "cgt25"
+      ]
+    },
+    {
+      "id": "carbone",
+      "title": "Du carbone et du hêtre",
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "cgt"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "cgt"
+      },
+      "paragraphs": [
+        "Coque et support du moteur sont en fibre de carbone, une première sur une Porsche de route. Walter Röhrl, double champion du monde des rallyes, mène la mise au point du châssis. L’embrayage est en céramique, et la boîte reste manuelle.",
+        "Au milieu de cette technique, le pommeau du levier est en lamelles de hêtre, clin d’œil aux Porsche de course d’autrefois. L’assemblage a lieu à Leipzig, jusqu’en 2006."
+      ],
+      "sources": [
+        "cgt",
+        "cgt25"
+      ]
+    }
+  ],
   "generations": [],
-  "engines": [],
-  "specialEditions": [],
+  "engines": [
+    {
+      "id": "cgt",
+      "name": "Carrera GT",
+      "layout": {
+        "value": "V10 à 68°",
+        "verified": true,
+        "source": "cgt"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 5733,
+        "verified": true,
+        "source": "cgt"
+      },
+      "powerCh": {
+        "value": 612,
+        "verified": true,
+        "source": "cgt"
+      },
+      "torqueNm": {
+        "value": 590,
+        "verified": true,
+        "source": "cgt"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "cgt"
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "cgt"
+      },
+      "topSpeedKmh": {
+        "value": 330,
+        "verified": true,
+        "source": "cgt"
+      },
+      "weightKg": {
+        "value": 1380,
+        "verified": true,
+        "source": "cgt"
+      },
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "cgt"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "cgt"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "concept",
+      "name": "Carrera GT, le prototype",
+      "kind": "one-off",
+      "year": {
+        "value": 2000,
+        "verified": true,
+        "source": "cgt"
+      },
+      "summary": "La voiture dévoilée à Paris, avec le V10 de 5,5 litres issu du prototype du Mans."
+    }
+  ],
   "production": {
     "value": 1270,
     "verified": true,
@@ -68,9 +206,27 @@
   "sources": [
     {
       "id": "cgt",
-      "title": "Celebrating 20 years of the Porsche Carrera GT",
+      "title": "Les vingt ans de la Carrera GT",
       "publisher": "Porsche Newsroom",
-      "url": "https://newsroom.porsche.com/en_US/products/porsche-klassik-20-years-carrera-gt-22859.html"
+      "url": "https://newsroom.porsche.com/en_US/products/porsche-klassik-20-years-carrera-gt-22859.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "cgt25",
+      "title": "Carrera GT : vingt-cinq ans après la première mondiale",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AU/2025/history/porsche-25-years-world-premiere-carrera-gt-40648.html",
+      "accessed": "2026-12-30"
     }
-  ]
+  ],
+  "launchPrice": {
+    "value": {
+      "amount": 452690,
+      "currency": "EUR",
+      "year": 2003
+    },
+    "verified": true,
+    "source": "cgt"
+  },
+  "posterEngine": "cgt"
 }

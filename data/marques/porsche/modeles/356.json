@@ -1,0 +1,912 @@
+{
+  "slug": "356",
+  "brand": "porsche",
+  "name": "356",
+  "tagline": "La première à porter le nom",
+  "summary": "Née dans une scierie autrichienne en 1948, la 356 est la première voiture vendue sous le nom de Porsche. Un petit quatre cylindres derrière les roues arrière, une carrosserie toute ronde, et dix-sept ans pour bâtir une réputation.",
+  "types": [
+    "sportive",
+    "coupe",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1948,
+    "verified": true,
+    "source": "classic"
+  },
+  "yearEnd": {
+    "value": 1965,
+    "verified": true,
+    "source": "classic",
+    "note": "Millésime des dernières voitures ; les toutes dernières livraisons ont lieu en mai 1966."
+  },
+  "designers": {
+    "value": [
+      "erwin-komenda"
+    ],
+    "verified": true,
+    "source": "wikipedia"
+  },
+  "story": [
+    {
+      "id": "gmund",
+      "title": "Une voiture à soi",
+      "from": {
+        "value": 1947,
+        "verified": true,
+        "source": "no1"
+      },
+      "to": {
+        "value": 1949,
+        "verified": true,
+        "source": "histoire1950"
+      },
+      "paragraphs": [
+        "À l’été 1947, dans le bureau d’études replié à Gmünd, en Autriche, Ferry Porsche lance le dessin d’une petite voiture de sport. Le moteur vient de la Volkswagen et gagne dix chevaux au passage. Le châssis est un treillis de tubes d’acier, la carrosserie est battue à la main dans l’aluminium.",
+        "Le roadster « N° 1 » reçoit son autorisation de circuler le 8 juin 1948. Son moteur est placé devant l’essieu arrière. Il restera seul de son espèce : pour la série, le moteur passe derrière les roues, là où il laisse de la place aux bagages et à deux petits sièges."
+      ],
+      "sources": [
+        "no1",
+        "classic"
+      ]
+    },
+    {
+      "id": "reutter",
+      "title": "Vingt millimètres de trop",
+      "from": {
+        "value": 1950,
+        "verified": true,
+        "source": "histoire1950"
+      },
+      "to": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "paragraphs": [
+        "Au retour à Stuttgart, le carrossier Reutter est chargé de fabriquer la coque, désormais en acier. En mars 1950, Ferdinand Porsche examine la première. Il s’assoit devant, la regarde longuement et juge qu’elle n’est pas symétrique. On mesure : elle est décalée de vingt millimètres vers la droite.",
+        "La carrosserie est corrigée. À la fin de l’année, 317 voitures ont quitté Zuffenhausen. Le pare-brise en deux morceaux des débuts laisse la place à une vitre d’une seule pièce, pliée au milieu."
+      ],
+      "sources": [
+        "histoire1950",
+        "classic"
+      ]
+    },
+    {
+      "id": "evolution",
+      "title": "A, B, C",
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "classic"
+      },
+      "paragraphs": [
+        "La 356 A arrive en septembre 1955 avec un pare-brise bombé, un châssis revu et un moteur qui passe à 1,6 litre. Pour les plus pressés, la Carrera reçoit un moteur à quatre arbres à cames dessiné par l’ingénieur Ernst Fuhrmann.",
+        "La 356 B, en 1959, relève ses phares et ses pare-chocs. La 356 C, en 1963, adopte quatre freins à disque. Au même moment, la 911 se montre à Francfort. Les deux se croisent quelques mois dans la gamme, puis la 356 s’efface."
+      ],
+      "sources": [
+        "a",
+        "b",
+        "c",
+        "classic"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "pre-a",
+      "name": "356 « pré-A »",
+      "from": {
+        "value": 1948,
+        "verified": true,
+        "source": "classic"
+      },
+      "to": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "summary": "Les premières 356, d’abord en aluminium à Gmünd, puis en acier à Stuttgart. On les reconnaît à leur pare-brise en deux parties, puis plié en son milieu.",
+      "phases": [
+        {
+          "name": "Pare-brise plié",
+          "year": {
+            "value": 1952,
+            "verified": true,
+            "source": "classic"
+          },
+          "changes": [
+            "Une seule vitre, avec une pliure au centre",
+            "Pare-chocs séparés de la carrosserie"
+          ]
+        },
+        {
+          "name": "Speedster",
+          "year": {
+            "value": 1954,
+            "verified": true,
+            "source": "hagerty"
+          },
+          "changes": [
+            "Version ouverte et dépouillée, pensée pour l’Amérique"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/356-prea",
+        "width": 1775,
+        "height": 833,
+        "alt": "Porsche 356 1500 Super noire de 1952, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1952_Porsche_356_1500_Super_in_Black_%28Greenwich%29%2C_front_right.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "a",
+      "name": "356 A",
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "b"
+      },
+      "summary": "Un pare-brise panoramique, un comportement plus sûr et cinq moteurs au choix dès le lancement, de 44 à 100 ch.",
+      "phases": [
+        {
+          "name": "Programme T2",
+          "year": {
+            "value": 1957,
+            "verified": true,
+            "source": "a"
+          },
+          "changes": [
+            "Fin des moteurs 1300",
+            "Feux arrière en goutte d’eau"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/356",
+        "width": 1809,
+        "height": 672,
+        "alt": "Porsche 356 bleu pétrole de 1957, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Rex Gray",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1957_Porsche_356_-_fvl.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "b",
+      "name": "356 B",
+      "from": {
+        "value": 1959,
+        "verified": true,
+        "source": "b"
+      },
+      "to": {
+        "value": 1963,
+        "verified": true,
+        "source": "c"
+      },
+      "summary": "Le pare-chocs avant remonte d’une dizaine de centimètres et les phares se redressent. C’est la plus produite des 356.",
+      "phases": [
+        {
+          "name": "Carrosserie T6",
+          "year": {
+            "value": 1961,
+            "verified": true,
+            "source": "b"
+          },
+          "changes": [
+            "Capot avant élargi vers le bas",
+            "Trappe à essence dans l’aile droite",
+            "Deux grilles sur le capot moteur"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/356-b",
+        "width": 1825,
+        "height": 1119,
+        "alt": "Porsche 356 B Carrera 2 bleu nuit de 1963, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1963_Porsche_356_B_Carrera_2.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "c",
+      "name": "356 C",
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "c"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "classic"
+      },
+      "summary": "La dernière évolution, avec quatre freins à disque de série et des enjoliveurs plus plats. Le petit moteur de 60 ch disparaît.",
+      "phases": [],
+      "image": {
+        "src": "/voitures/356-c",
+        "width": 1714,
+        "height": 1008,
+        "alt": "Porsche 356 ivoire de 1966, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1966_Porsche_356_1600_Coupe.jpg",
+        "edits": "détourée"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "356a-1300",
+      "name": "356 A 1300",
+      "generation": "a",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 44,
+        "verified": true,
+        "source": "a"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "to": {
+        "value": 1957,
+        "verified": true,
+        "source": "a"
+      }
+    },
+    {
+      "id": "356a-1600",
+      "name": "356 A 1600",
+      "generation": "a",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 60,
+        "verified": true,
+        "source": "a"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "b"
+      }
+    },
+    {
+      "id": "356a-1600s",
+      "name": "356 A 1600 Super",
+      "generation": "a",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1582,
+        "verified": true,
+        "source": "az"
+      },
+      "powerCh": {
+        "value": 75,
+        "verified": true,
+        "source": "az"
+      },
+      "torqueNm": {
+        "value": 117,
+        "verified": true,
+        "source": "az"
+      },
+      "gearbox": {
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "az"
+      },
+      "zeroToHundredS": {
+        "value": 14.5,
+        "verified": true,
+        "source": "az"
+      },
+      "topSpeedKmh": {
+        "value": 175,
+        "verified": true,
+        "source": "az"
+      },
+      "weightKg": {
+        "value": 850,
+        "verified": true,
+        "source": "az"
+      },
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "az"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "az"
+      }
+    },
+    {
+      "id": "356a-carrera",
+      "name": "356 A 1500 GS Carrera",
+      "generation": "a",
+      "layout": {
+        "value": "4 à plat, 4 arbres à cames",
+        "verified": true,
+        "source": "c"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 100,
+        "verified": true,
+        "source": "a"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1955,
+        "verified": true,
+        "source": "a"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "356b-1600",
+      "name": "356 B 1600",
+      "generation": "b",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 60,
+        "verified": true,
+        "source": "b"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1959,
+        "verified": true,
+        "source": "b"
+      },
+      "to": {
+        "value": 1963,
+        "verified": true,
+        "source": "b"
+      }
+    },
+    {
+      "id": "356b-carrera2",
+      "name": "356 B 2000 GS-GT Carrera 2",
+      "generation": "b",
+      "layout": {
+        "value": "4 à plat, 4 arbres à cames",
+        "verified": true,
+        "source": "b"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 140,
+        "verified": true,
+        "source": "b"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "356c-1600",
+      "name": "356 C 1600",
+      "generation": "c",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 75,
+        "verified": true,
+        "source": "c"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "c"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "c"
+      }
+    },
+    {
+      "id": "356c-1600sc",
+      "name": "356 C 1600 SC",
+      "generation": "c",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 95,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "c"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "c"
+      }
+    },
+    {
+      "id": "356c-carrera2",
+      "name": "356 C 2000 GS Carrera",
+      "generation": "c",
+      "layout": {
+        "value": "4 à plat, 4 arbres à cames",
+        "verified": true,
+        "source": "c"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 130,
+        "verified": true,
+        "source": "c"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "c"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "numero-1",
+      "name": "356 « N° 1 » Roadster",
+      "kind": "one-off",
+      "year": {
+        "value": 1948,
+        "verified": true,
+        "source": "no1"
+      },
+      "units": {
+        "value": 1,
+        "verified": true,
+        "source": "no1"
+      },
+      "summary": "35 ch, 585 kg et 135 km/h. Le tout premier exemplaire, à moteur central."
+    },
+    {
+      "slug": "speedster",
+      "name": "356 Speedster",
+      "kind": "version-sportive",
+      "year": {
+        "value": 1954,
+        "verified": true,
+        "source": "hagerty"
+      },
+      "units": {
+        "value": 4722,
+        "verified": true,
+        "source": "hagerty",
+        "note": "Le total varie selon les sources"
+      },
+      "summary": "L’importateur américain Max Hoffman réclame une 356 à moins de 3 000 dollars. Pare-brise bas, vitres latérales amovibles, tableau de bord réduit à l’essentiel : elle s’affiche à 2 995 dollars à New York.",
+      "image": {
+        "src": "/voitures/356-speedster",
+        "width": 1810,
+        "height": 1012,
+        "alt": "Porsche 356 Speedster blanche à sellerie rouge, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Porsche_356_Speedster.jpg",
+        "edits": "détourée"
+      }
+    },
+    {
+      "slug": "carrera-gtl-abarth",
+      "name": "356 B 1600 GS Carrera GTL Abarth",
+      "kind": "course",
+      "generation": "b",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 21,
+        "verified": true,
+        "source": "elferspot"
+      },
+      "summary": "Une base de Carrera, habillée pour la compétition avec Abarth."
+    },
+    {
+      "slug": "carrera-2",
+      "name": "356 C 2000 GS Carrera 2",
+      "kind": "version-sportive",
+      "generation": "c",
+      "engine": "356c-carrera2",
+      "year": {
+        "value": 1963,
+        "verified": true,
+        "source": "c"
+      },
+      "units": {
+        "value": 126,
+        "verified": true,
+        "source": "elferspot"
+      },
+      "summary": "Deux litres, quatre arbres à cames et 130 ch : le moteur le plus puissant de la gamme C."
+    }
+  ],
+  "production": {
+    "value": 78316,
+    "verified": true,
+    "source": "elferspot",
+    "note": "le total varie un peu selon les sources"
+  },
+  "posterEngine": "356a-1600s",
+  "images": [
+    {
+      "src": "/voitures/356",
+      "width": 1809,
+      "height": 672,
+      "alt": "Porsche 356 bleu pétrole de 1957, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Rex Gray",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1957_Porsche_356_-_fvl.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#86aabf",
+        "#1f5f86"
+      ],
+      "wheels": [
+        [
+          43,
+          93
+        ],
+        [
+          88,
+          99.5
+        ],
+        [
+          16,
+          85
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "classic",
+      "title": "356, les premières années",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/356/356/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "a",
+      "title": "356 A",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/356/356-a/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "b",
+      "title": "356 B",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/356/356-b/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "c",
+      "title": "356 C",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/356/356-c/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "no1",
+      "title": "Fiche technique de la 356 « N° 1 » Roadster",
+      "publisher": "Musée Porsche",
+      "url": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/01-datenblatt-porsche-356-nr-1-roadster-1000.pdf",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "histoire1950",
+      "title": "1950 : l’instant du perfectionniste",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/history/porsche-history-356-1950-12267.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "az",
+      "title": "356 A 1600 Super Coupé : essai et fiche technique",
+      "publisher": "Auto Zeitung",
+      "url": "https://www.autozeitung.de/porsche-356-fahrbericht-bilder-technische-daten-80188.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "hagerty",
+      "title": "Le Speedster, un succès à petit prix",
+      "publisher": "Hagerty",
+      "url": "https://www.hagerty.com/media/?p=2051",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "elferspot",
+      "title": "Combien de 356 ont été construites ?",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/?p=3654143",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Porsche 356",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_356",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

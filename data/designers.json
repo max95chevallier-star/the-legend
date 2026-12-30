@@ -257,13 +257,20 @@
       "source": "hatter"
     },
     "studios": [],
-    "bio": "Né à Newcastle, il se rêve chez Porsche à 17 ans, après avoir vu le film « Le Mans ». Il passe par Opel et rejoint Stuttgart en 1986. Il signe la 993, puis les 911 GT1 de course, et prend sa retraite en 2020.",
+    "bio": "Né à Newcastle, il se rêve chez Porsche à 17 ans, après avoir vu le film « Le Mans ». Il passe par Opel et rejoint Stuttgart en 1986. Il signe la 993, puis les 911 GT1 de course et l’extérieur de la Carrera GT, et prend sa retraite en 2020.",
     "sources": [
       {
         "id": "hatter",
         "title": "Tony Hatter, témoin de son époque",
         "publisher": "Porsche Newsroom",
         "url": "https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/Contemporary-witness---Tony-Hatter.html"
+      },
+      {
+        "id": "cgt25",
+        "title": "Carrera GT : vingt-cinq ans après la première mondiale",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en_AU/2025/history/porsche-25-years-world-premiere-carrera-gt-40648.html",
+        "accessed": "2026-12-30"
       }
     ]
   },
@@ -300,13 +307,20 @@
       "verified": false
     },
     "studios": [],
-    "bio": "Néerlandais, il travaille auprès d’Anatole Lapine de 1971 à 1977, puis lui succède à la tête du style de Porsche en 1989. Les 993, 996 et 997 naissent sous sa direction. La 997 est présentée juste avant son départ, en 2004.",
+    "bio": "Néerlandais, il travaille auprès d’Anatole Lapine de 1971 à 1977, puis lui succède à la tête du style de Porsche en 1989. Les 993, 996 et 997 naissent sous sa direction. La 997 est présentée juste avant son départ, en 2004. L’équipe qui dessine la Carrera GT travaille aussi pour lui.",
     "sources": [
       {
         "id": "designers",
         "title": "Une icône, quatre designers",
         "publisher": "Porsche Newsroom",
         "url": "https://newsroom.porsche.com/en/products/one-icon-four-designers-10714.html"
+      },
+      {
+        "id": "cgt",
+        "title": "Les vingt ans de la Carrera GT",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en_US/products/porsche-klassik-20-years-carrera-gt-22859.html",
+        "accessed": "2026-12-30"
       }
     ]
   },
@@ -337,6 +351,56 @@
         "title": "Une icône, quatre designers",
         "publisher": "Porsche Newsroom",
         "url": "https://newsroom.porsche.com/en/products/one-icon-four-designers-10714.html"
+      }
+    ]
+  },
+  {
+    "slug": "erwin-komenda",
+    "name": "Erwin Komenda",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "born": {
+      "value": 1904,
+      "verified": true,
+      "source": "wikikomenda"
+    },
+    "died": {
+      "value": 1966,
+      "verified": true,
+      "source": "wikikomenda"
+    },
+    "studios": [],
+    "bio": "Né en Autriche, il passe par Steyr puis par Daimler-Benz avant de rejoindre le bureau de Ferdinand Porsche en 1931. Il y dirige la carrosserie jusqu’à sa mort. La Coccinelle, la 356 et la 550 lui doivent leurs formes.",
+    "sources": [
+      {
+        "id": "wikikomenda",
+        "title": "Erwin Komenda",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Erwin_Komenda",
+        "accessed": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "slug": "hakan-saracoglu",
+    "name": "Hakan Saracoğlu",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Entré chez Porsche en 1998, il travaille sur les 911 GT2 et GT2 RS de la génération 997, sur le Boxster et le Cayman, puis sur la 918 Spyder. En 2013, il part diriger le studio de Chery à Shanghai.",
+    "sources": [
+      {
+        "id": "autoblog",
+        "title": "Chery recrute Saracoğlu, venu de Porsche",
+        "publisher": "Autoblog",
+        "url": "https://www.autoblog.com/2013/02/27/chery-hires-porsches-saracoglu-as-new-head-of-design-studio-in/",
+        "accessed": "2026-12-30"
       }
     ]
   }

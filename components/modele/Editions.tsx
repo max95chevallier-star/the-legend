@@ -33,7 +33,7 @@ export default function Editions({ editions }: { editions: Edition[] }) {
             <p className="mt-3 max-w-[55ch] leading-relaxed">{e.summary}</p>
             {e.units && (
               <p className="titre mt-5 text-3xl md:text-4xl">
-                <Donnee fait={e.units} unite="exemplaires" />
+                <Donnee fait={e.units} unite={e.units?.value === 1 ? "exemplaire" : "exemplaires"} />
               </p>
             )}
             {e.units?.note && <p className="mt-2 text-sm text-discret">{e.units.note}</p>}
