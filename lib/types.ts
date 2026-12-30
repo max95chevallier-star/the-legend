@@ -7,11 +7,15 @@ export type Fact<T> =
 export type Source = {
   id: string; title: string; publisher?: string; url?: string; accessed?: string;
 };
+/** Position dans une photo, en % de sa largeur et de sa hauteur. */
+export type Point = [x: number, y: number];
 export type Image = {
   src: string; width: number; height: number; alt: string;
   kind: "photo" | "detouree" | "blueprint";
   author: string; license: string; licenseUrl?: string; pageUrl: string;
   edits?: string; // ex. « détourée » : à signaler pour les licences CC BY et BY-SA
+  neons?: [string, string]; // vitrine : teinte claire puis intense de la carrosserie
+  wheels?: Point[]; // où les pneus touchent le sol : avant et arrière du côté visible, puis avant de l'autre côté (photo de trois quarts)
 };
 export type Logo = { src: string; pageUrl: string; author?: string; license: string };
 export type Chapter = {

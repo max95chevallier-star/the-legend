@@ -1998,7 +1998,25 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:1964_Porsche_911_-_yellow_-_fvl.jpg",
-      "edits": "détourée"
+      "edits": "détourée",
+      "neons": [
+        "#e3c78c",
+        "#d59a22"
+      ],
+      "wheels": [
+        [
+          41,
+          99.5
+        ],
+        [
+          87,
+          74.5
+        ],
+        [
+          10,
+          88
+        ]
+      ]
     }
   ],
   "sources": [

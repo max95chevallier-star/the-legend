@@ -50,7 +50,25 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP400_IMG_2827b.jpg",
-      "edits": "détourée"
+      "edits": "détourée",
+      "neons": [
+        "#ffdc4a",
+        "#f5be00"
+      ],
+      "wheels": [
+        [
+          61,
+          99.5
+        ],
+        [
+          93,
+          71
+        ],
+        [
+          12,
+          96
+        ]
+      ]
     }
   ],
   "sources": [

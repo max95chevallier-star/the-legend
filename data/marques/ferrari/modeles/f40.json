@@ -49,7 +49,21 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:Red_Ferrari_F40_Side_View.jpg",
-      "edits": "détourée"
+      "edits": "détourée",
+      "neons": [
+        "#ff6072",
+        "#d8000f"
+      ],
+      "wheels": [
+        [
+          76,
+          99
+        ],
+        [
+          20,
+          99.5
+        ]
+      ]
     }
   ],
   "sources": [

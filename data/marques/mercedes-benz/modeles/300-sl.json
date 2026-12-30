@@ -41,7 +41,25 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W198_300_SL_Gullwing_Genf_2019_1Y7A4986.jpg",
-      "edits": "détourée"
+      "edits": "détourée",
+      "neons": [
+        "#b8698c",
+        "#85123d"
+      ],
+      "wheels": [
+        [
+          50,
+          99
+        ],
+        [
+          12,
+          75
+        ],
+        [
+          88,
+          92
+        ]
+      ]
     }
   ],
   "sources": [

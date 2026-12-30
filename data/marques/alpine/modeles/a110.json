@@ -46,7 +46,25 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Alpine_A110_Premiere_Edition_Auto_(31415).jpg",
-      "edits": "détourée"
+      "edits": "détourée",
+      "neons": [
+        "#5fb0ff",
+        "#0a6de6"
+      ],
+      "wheels": [
+        [
+          64,
+          100
+        ],
+        [
+          96,
+          64
+        ],
+        [
+          8,
+          102
+        ]
+      ]
     }
   ],
   "sources": [

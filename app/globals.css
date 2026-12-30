@@ -282,22 +282,31 @@ body {
   width: var(--largeur);
   translate: -50% 0;
 }
-/* ombre portée au sol */
-.vitrine-voiture::before {
-  content: "";
+/* ombre au sol : large sous la caisse, serrée sous les pneus */
+.vitrine-ombre {
   position: absolute;
-  inset: auto 3% -3%;
-  height: 34%;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--texte) 38%, transparent), transparent);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: var(--texte);
+  stroke: var(--texte);
+  opacity: 0.34;
+  filter: blur(calc(var(--largeur) * 0.012));
+}
+.vitrine-contact {
+  opacity: 0.7;
+  filter: blur(calc(var(--largeur) * 0.004));
 }
 .vitrine-reflet {
   position: absolute;
-  inset-inline: 0;
-  top: 97%;
-  transform: scaleY(-1);
-  opacity: 0.2;
-  -webkit-mask-image: linear-gradient(0deg, #000 0%, transparent 28%);
-  mask-image: linear-gradient(0deg, #000 0%, transparent 28%);
+  inset: 0;
+  opacity: 0.3;
+  filter: blur(1px);
+}
+.vitrine-reflet > div {
+  position: absolute;
+  inset: 0;
 }
 @media (max-width: 767px) {
   :is(.vitrine-geant, .vitrine-voiture) {
@@ -312,10 +321,6 @@ body {
   }
   .vitrine-decor {
     height: 86%;
-  }
-  .vitrine-podium {
-    transform: scale(0.385, 0.6);
-    transform-origin: 800px 812px;
   }
 }
 /* la rampe des décennies occupe le bas de l'écran */
@@ -376,9 +381,6 @@ body {
     min-height: 74svh;
   }
 }
-.vitrine-anneau {
-  stroke-dasharray: 1;
-}
 [data-allumee="non"] .vitrine-neon {
   opacity: 0;
 }
@@ -394,10 +396,7 @@ body {
 [data-allumee="oui"] .vitrine-voiture {
   animation: entre 1300ms cubic-bezier(0.16, 1, 0.3, 1) 450ms both;
 }
-[data-allumee="oui"] .vitrine-anneau {
-  animation: trace 1400ms var(--ease-doux) 700ms both;
-}
-@keyframes neon {
+[data-allumee="oui"] @keyframes neon {
   0% { opacity: 0; }
   35% { opacity: 0.9; }
   50% { opacity: 0.4; }
@@ -408,9 +407,6 @@ body {
 }
 @keyframes entre {
   from { opacity: 0; transform: translateX(16%); }
-}
-@keyframes trace {
-  from { stroke-dashoffset: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

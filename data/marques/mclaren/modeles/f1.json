@@ -47,7 +47,21 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:1995_McLaren_F1_in_Orange_Kandy,_right_side.jpg",
-      "edits": "détourée"
+      "edits": "détourée",
+      "neons": [
+        "#ff9c52",
+        "#e85008"
+      ],
+      "wheels": [
+        [
+          78,
+          99
+        ],
+        [
+          13,
+          98
+        ]
+      ]
     }
   ],
   "sources": [

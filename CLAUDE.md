@@ -35,3 +35,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   par génération (`image`). Note « Plus de » sur une donnée = la source donne un minimum.
 - Onglet Modèles : filtres dans components/modele/ExplorateurModeles.tsx, affichés dès
   que la marque a deux modèles.
+- Décor de la vitrine (demande de Max) : pas de podium, un sol complet et brillant où la
+  voiture est posée, avec un léger reflet. Les néons ont la couleur de la voiture : le plus
+  grand presque transparent, de plus en plus intenses vers le fond. Pour chaque photo mise
+  en vitrine, remplir `neons` et `wheels` (points de contact des pneus, voir lib/types.ts).
