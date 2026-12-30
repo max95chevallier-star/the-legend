@@ -17,6 +17,7 @@ export type Logo = { src: string; pageUrl: string; author?: string; license: str
 export type Chapter = {
   id: string; title: string; from?: Fact<number>; to?: Fact<number>;
   paragraphs: string[]; image?: Image; sources: string[];
+  links?: { label: string; href: string }[]; // ex. vers archive-sport-auto
 };
 export type Continent =
   | "europe" | "amerique-du-nord" | "asie" | "oceanie" | "amerique-du-sud";
@@ -42,7 +43,7 @@ export type Factory = {
   id: string; name: string; city: string; country: string;
   coords: { lat: number; lng: number };
   from: Fact<number>; to?: Fact<number>; // pas de « to » = toujours en activité
-  models: string[];
+  models: string[]; note?: string;
 };
 
 // ---------- Modèle ----------

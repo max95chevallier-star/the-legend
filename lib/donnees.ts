@@ -1,10 +1,14 @@
 // Lecture des fichiers de data/ (à la construction du site uniquement).
 import { readFileSync, readdirSync } from "fs";
 import path from "path";
+import type { OngletMarque } from "./liens";
 import type { BodyType, Brand, Designer, HomeData, Model, ModelRef } from "./types";
 
 const racine = path.join(process.cwd(), "data");
-const lire = <T,>(...morceaux: string[]): T => JSON.parse(readFileSync(path.join(racine, ...morceaux), "utf-8"));
+// typographie française : espaces insécables devant : ; ? ! » % et dans les nombres
+const insecables = (t: string) => t.replace(/ (?=[:;?!»%€])|(?<=«) |(?<=\d) (?=\d{3}(?!\d))/g, "\u00a0");
+const lire = <T,>(...morceaux: string[]): T =>
+  JSON.parse(readFileSync(path.join(racine, ...morceaux), "utf-8"), (_, v) => (typeof v === "string" ? insecables(v) : v));
 const slugs = (...morceaux: string[]) => readdirSync(path.join(racine, ...morceaux)).sort();
 
 export const marques: Brand[] = slugs("marques").map((m) => lire<Brand>("marques", m, "marque.json"));
@@ -29,4 +33,19 @@ export const TYPES: Record<BodyType, string> = {
   berline: "Berline", coupe: "Coupé", sportive: "Sportive", supercar: "Supercar",
   gt: "GT", cabriolet: "Cabriolet", suv: "SUV", break: "Break",
 };
-export const PAYS: Record<string, string> = { DE: "Allemagne", FR: "France", GB: "Royaume-Uni", IT: "Italie", JP: "Japon", SE: "Suède", US: "États-Unis" };
+export const PAYS: Record<string, string> = {
+  DE: "Allemagne", FR: "France", GB: "Royaume-Uni", IT: "Italie", JP: "Japon", SE: "Suède", US: "États-Unis",
+  AT: "Autriche", FI: "Finlande", SK: "Slovaquie" };
+
+/** Onglets d'une fiche marque : ceux qui n'ont encore rien à montrer sont cachés. */
+export function ongletsDe(b: Brand): { cle: OngletMarque; label: string }[] {
+  const tous: { cle: OngletMarque; label: string; plein: boolean }[] = [
+    { cle: "histoire", label: "Histoire", plein: true },
+    { cle: "modeles", label: "Modèles", plein: modelesDe(b.slug).length > 0 },
+    { cle: "sport", label: "Sport", plein: b.sportStory.length > 0 },
+    { cle: "fabrication", label: "Fabrication", plein: b.factories.length > 0 },
+  ];
+  return tous.filter((o) => o.plein).map(({ cle, label }) => ({ cle, label }));
+}
+/** Marques dont un onglet existe, pour ne construire que des pages utiles. */
+export const marquesAvec = (cle: OngletMarque) => marques.filter((b) => ongletsDe(b).some((o) => o.cle === cle)).map((b) => ({ marque: b.slug }));

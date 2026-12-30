@@ -285,6 +285,26 @@ body {
     padding-top: 72px;
   }
 }
+/* fiche marque : une vitrine un peu moins haute, les onglets se voient */
+.vitrine-marque {
+  min-height: 88svh;
+}
+@media (min-width: 768px) {
+  .vitrine-marque :is(.vitrine-geant, .vitrine-voiture) {
+    --largeur: min(74cqw, 118svh, calc(33svh * var(--ratio)));
+  }
+  .vitrine-marque .vitrine-geant {
+    font-size: min(27cqw, 24svh, calc(118cqw / var(--lettres)));
+  }
+}
+.vitrine-vide .vitrine-geant {
+  bottom: calc(var(--sol) + 0.05em);
+}
+@media (max-width: 767px) {
+  .vitrine-marque {
+    min-height: 74svh;
+  }
+}
 .vitrine-anneau {
   stroke-dasharray: 1;
 }

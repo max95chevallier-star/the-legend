@@ -1,7 +1,7 @@
 {
   "slug": "porsche",
   "name": "Porsche",
-  "completeness": "squelette",
+  "completeness": "complete",
   "status": "active",
   "country": "DE",
   "city": "Stuttgart",
@@ -36,15 +36,554 @@
     "author": "Simple Icons",
     "license": "CC0 1.0"
   },
-  "history": [],
-  "sportStory": [],
-  "factories": [],
+  "history": [
+    {
+      "id": "bureau",
+      "title": "Un bureau d’études, pas encore un constructeur",
+      "from": {
+        "value": 1931,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1943,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Ferdinand Porsche ouvre son bureau à Stuttgart en 1931, avec Adolf Rosenberger et Anton Piëch. On y vend des idées et des calculs, pas des voitures. La commande la plus lourde de conséquences vient de l’État allemand : une « voiture du peuple », la future Coccinelle.",
+        "Le bureau s’installe à Zuffenhausen en 1938. Pendant la guerre, il travaille pour l’armée : des dérivés militaires de la Volkswagen, des chars lourds, et une production qui recourt au travail forcé."
+      ],
+      "sources": [
+        "wikipedia",
+        "zuffenhausen"
+      ]
+    },
+    {
+      "id": "gmund",
+      "title": "La scierie de Gmünd",
+      "from": {
+        "value": 1944,
+        "verified": true,
+        "source": "gmund"
+      },
+      "to": {
+        "value": 1949,
+        "verified": true,
+        "source": "gmund"
+      },
+      "paragraphs": [
+        "Pour échapper aux bombardements, l’entreprise se replie en 1944 dans une ancienne scierie de Carinthie, en Autriche, avec environ 300 personnes. Après la guerre, Ferdinand Porsche est interné par les Français de décembre 1945 à 1947. Son fils Ferry tient la maison.",
+        "C’est là que naît la première voiture à porter leur nom. Le roadster 356 « No. 1 » reçoit son autorisation de circuler le 8 juin 1948 et restera unique. Les coupés et cabriolets qui le suivent sont fabriqués à la main, en aluminium : 52 en tout."
+      ],
+      "sources": [
+        "gmund",
+        "zuffenhausen"
+      ]
+    },
+    {
+      "id": "zuffenhausen",
+      "title": "Retour à Stuttgart",
+      "from": {
+        "value": 1950,
+        "verified": true,
+        "source": "zuffenhausen"
+      },
+      "to": {
+        "value": 1962,
+        "verified": true,
+        "source": "zuffenhausen"
+      },
+      "paragraphs": [
+        "Le 6 avril 1950, la première 356 allemande est terminée à Zuffenhausen, dans un atelier loué au carrossier Reutter. À la fin de l’année, 317 voitures sont sorties. Ferdinand Porsche meurt en janvier 1951 : il aura à peine vu le début.",
+        "La suite va vite. Une deuxième usine ouvre en 1952, l’entreprise récupère ses propres bâtiments fin 1955, et la 356 finira sa carrière en 1965 avec environ 78 000 exemplaires."
+      ],
+      "sources": [
+        "zuffenhausen",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "911",
+      "title": "La 911 prend la relève",
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "zuffenhausen"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "zuffenhausen"
+      },
+      "paragraphs": [
+        "Il faut un jour remplacer la 356. La nouvelle venue se montre en 1963 sous le nom de 901 et entre en production l’année suivante, rebaptisée 911. Porsche rachète au même moment la carrosserie Reutter et son millier d’employés.",
+        "En 1969, une voiture plus abordable, la 914, est développée avec Volkswagen."
+      ],
+      "sources": [
+        "zuffenhausen",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "direction",
+      "title": "La famille passe la main",
+      "from": {
+        "value": 1972,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 1989,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "En 1972, Porsche devient une société par actions et la plupart des membres de la famille quittent la direction. Ernst Fuhrmann en prend la tête. La gamme s’éloigne du moteur arrière : la 924 arrive en 1976, assemblée dans l’usine Audi de Neckarsulm.",
+        "Les années 1980 commencent bien et finissent mal. À partir de 1986, la chute du dollar frappe une entreprise qui vend beaucoup aux États-Unis."
+      ],
+      "sources": [
+        "wikipedia",
+        "boxster1993"
+      ]
+    },
+    {
+      "id": "crise",
+      "title": "Au bord du gouffre",
+      "from": {
+        "value": 1990,
+        "verified": true,
+        "source": "boxster1993"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "boxster1993"
+      },
+      "paragraphs": [
+        "Sur l’exercice 1991, Porsche ne vend qu’environ 23 000 voitures, moins de la moitié de ses ventes cinq ans plus tôt. Fin 1992, les pertes atteignent 240 millions de marks et beaucoup s’attendent à un rachat.",
+        "Deux choses changent la donne en 1993. Wendelin Wiedeking prend la direction et réorganise les ateliers avec des méthodes apprises de Toyota. Et au salon de Detroit, un petit roadster à moteur central, le concept Boxster, fait sensation."
+      ],
+      "sources": [
+        "boxster1993",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "renaissance",
+      "title": "Le Boxster, puis le Cayenne",
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "boxster"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "boxster"
+      },
+      "paragraphs": [
+        "Le Boxster de série arrive fin 1996. Il partage de nombreuses pièces avec les autres Porsche, coûte moins cher à produire et devient le modèle le plus vendu de la marque.",
+        "En 2002, Porsche ose un SUV, le Cayenne, et lui construit une usine à Leipzig. Le modèle dépasse aussitôt le Boxster. C’est aussi à Leipzig que sont assemblées les 1 270 Carrera GT, entre 2003 et 2006."
+      ],
+      "sources": [
+        "boxster",
+        "leipzig",
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "groupe",
+      "title": "Dans le groupe Volkswagen",
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "to": {
+        "value": 2021,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Porsche avait tenté de prendre le contrôle de Volkswagen ; c’est l’inverse qui se produit. En 2009, les deux entreprises décident de réunir leurs activités automobiles et Wendelin Wiedeking s’en va.",
+        "La gamme s’élargit avec la Panamera en 2009, puis le Macan en 2014. Le 11 mai 2017, la millionième 911 sort de Zuffenhausen. Deux ans plus tard, la même usine lance la Taycan, première Porsche électrique de série."
+      ],
+      "sources": [
+        "wikipedia",
+        "leipzig",
+        "zuffenhausen"
+      ]
+    },
+    {
+      "id": "bourse",
+      "title": "La Bourse et le doute électrique",
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "paragraphs": [
+        "Le 29 septembre 2022, Porsche entre à la Bourse de Francfort. L’élan retombe vite : en 2025, l’entreprise revient sur une partie de ses projets électriques, inscrit 3,9 milliards d’euros de charges et voit son bénéfice d’exploitation fondre d’environ 98 %.",
+        "Depuis le 1er janvier 2026, c’est Michael Leiters qui dirige la marque."
+      ],
+      "sources": [
+        "wikipedia"
+      ]
+    }
+  ],
+  "sportStory": [
+    {
+      "id": "petites",
+      "title": "L’art de battre plus gros que soi",
+      "from": {
+        "value": 1951,
+        "verified": true,
+        "source": "course75"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "course75"
+      },
+      "paragraphs": [
+        "Porsche arrive au Mans en 1951 avec une 356 en aluminium et repart avec une victoire de catégorie. La méthode est trouvée : une voiture légère, qui s’arrête peu et ne casse pas, peut humilier des machines bien plus puissantes.",
+        "La démonstration la plus éclatante a lieu en Sicile. Le 10 juin 1956, Umberto Maglioli gagne la Targa Florio au volant d’une petite 550 A Spyder, devant des Ferrari et des Maserati. Les routes de montagne siciliennes deviennent un terrain de chasse : Porsche y gagnera onze fois jusqu’en 1973.",
+        "La Formule 1, elle, ne sera qu’une parenthèse. Dan Gurney offre à la marque son unique victoire de constructeur le 8 juillet 1962 à Rouen, au Grand Prix de France.",
+        "Il manque toujours Le Mans. En 1969, la victoire échappe à Porsche pour environ 75 mètres, après vingt-quatre heures de course."
+      ],
+      "sources": [
+        "course75",
+        "lemans1970",
+        "sport"
+      ]
+    },
+    {
+      "id": "917",
+      "title": "La 917 et le grand jour",
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "lemans1970"
+      },
+      "to": {
+        "value": 1981,
+        "verified": true,
+        "source": "lemans1970"
+      },
+      "paragraphs": [
+        "Le 14 juin 1970, au bout d’une course noyée sous la pluie et marquée par les abandons, la 917 numéro 23 franchit la ligne en tête. Hans Herrmann et Richard Attwood ont couvert 343 tours. Porsche a enfin gagné Le Mans.",
+        "La 917 recommence en 1971 avec Helmut Marko et Gijs van Lennep. Puis la 936 prend le relais et Jacky Ickx s’impose avec elle en 1976, 1977 et 1981. Entre-temps, en 1979, c’est une 935, dérivée de la 911, qui remporte la course."
+      ],
+      "sources": [
+        "lemans1970",
+        "lemans19",
+        "sport"
+      ]
+    },
+    {
+      "id": "956",
+      "title": "Une décennie sans partage",
+      "from": {
+        "value": 1982,
+        "verified": true,
+        "source": "956"
+      },
+      "to": {
+        "value": 1987,
+        "verified": true,
+        "source": "956"
+      },
+      "paragraphs": [
+        "Le règlement du Groupe C entre en vigueur en 1982 et Porsche y répond avec la 956 : une coque en aluminium et un dessous de caisse qui plaque la voiture au sol. Au Mans, elle prend les trois premières places dès sa première participation. L’année suivante, les huit premières.",
+        "Avec la 962 qui lui succède, la famille gagne six fois de suite, de 1982 à 1987. En 1983, Stefan Bellof boucle un tour du Nürburgring en 6 min 11 s 13 : ce record tiendra trente-cinq ans.",
+        "Pendant ce temps, un moteur conçu par Porsche et financé par TAG pousse les McLaren de Formule 1. Il gagne 25 Grands Prix et porte trois pilotes au titre mondial, en 1984, 1985 et 1986."
+      ],
+      "sources": [
+        "956",
+        "lemans19",
+        "sport"
+      ]
+    },
+    {
+      "id": "ailleurs",
+      "title": "Le désert et la neige",
+      "from": {
+        "value": 1968,
+        "verified": true,
+        "source": "dakar"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "dakar"
+      },
+      "paragraphs": [
+        "La 911 n’a pas été dessinée pour le rallye, ce qui ne l’a pas empêchée de gagner Monte-Carlo trois fois de suite, de 1968 à 1970, puis encore en 1978.",
+        "Plus improbable : le Paris-Dakar. En 1984, René Metge et Dominique Lemoyne l’emportent avec une 911 à quatre roues motrices préparée pour le sable. Les deux hommes gagnent à nouveau en 1986, devant l’autre Porsche de Jacky Ickx et Claude Brasseur."
+      ],
+      "sources": [
+        "dakar",
+        "sport"
+      ]
+    },
+    {
+      "id": "retours",
+      "title": "Partir, revenir, gagner",
+      "from": {
+        "value": 1994,
+        "verified": true,
+        "source": "lemans19"
+      },
+      "paragraphs": [
+        "Même quand l’usine regarde ailleurs, des Porsche gagnent au Mans : une 962 adaptée pour la route en 1994, un prototype ouvert à moteur Porsche en 1996 et 1997. En 1998, la 911 GT1 signe un doublé.",
+        "Il faut ensuite attendre la 919 Hybrid, qui gagne trois fois de suite, en 2015, 2016 et 2017. La dernière est la plus folle : retardée de dix-huit tours en début de course, la voiture d’Earl Bamber, Timo Bernhard et Brendon Hartley remonte tout le peloton.",
+        "C’était la dix-neuvième victoire de Porsche au classement général. La 963, engagée depuis 2023, a donné à ses pilotes le titre mondial Hypercar en 2024, mais pas encore la vingtième."
+      ],
+      "sources": [
+        "lemans19",
+        "course75",
+        "sport"
+      ],
+      "links": [
+        {
+          "label": "Porsche en Endurance",
+          "href": "https://archive-sport-auto.vercel.app/wec/constructeurs/porsche"
+        },
+        {
+          "label": "L’histoire des 24 Heures du Mans",
+          "href": "https://archive-sport-auto.vercel.app/wec/24-heures-du-mans/histoire"
+        },
+        {
+          "label": "Porsche en Formule 1",
+          "href": "https://archive-sport-auto.vercel.app/f1/ecuries/porsche"
+        }
+      ]
+    }
+  ],
+  "factories": [
+    {
+      "id": "gmund",
+      "name": "Ancienne scierie",
+      "city": "Gmünd",
+      "country": "AT",
+      "coords": {
+        "lat": 46.907,
+        "lng": 13.529
+      },
+      "from": {
+        "value": 1948,
+        "verified": true,
+        "source": "gmund"
+      },
+      "to": {
+        "value": 1950,
+        "verified": true,
+        "source": "gmund"
+      },
+      "models": [
+        "356 (aluminium)"
+      ],
+      "note": "52 coupés et cabriolets assemblés à la main."
+    },
+    {
+      "id": "zuffenhausen",
+      "name": "Zuffenhausen, usine principale",
+      "city": "Stuttgart",
+      "country": "DE",
+      "coords": {
+        "lat": 48.834,
+        "lng": 9.152
+      },
+      "from": {
+        "value": 1950,
+        "verified": true,
+        "source": "zuffenhausen"
+      },
+      "models": [
+        "356",
+        "911",
+        "928",
+        "Boxster",
+        "Taycan"
+      ],
+      "note": "Le siège et le berceau de la 911. Les moteurs six cylindres à plat y sont aussi fabriqués."
+    },
+    {
+      "id": "uusikaupunki",
+      "name": "Valmet Automotive",
+      "city": "Uusikaupunki",
+      "country": "FI",
+      "coords": {
+        "lat": 60.8,
+        "lng": 21.408
+      },
+      "from": {
+        "value": 1997,
+        "verified": true,
+        "source": "boxster"
+      },
+      "to": {
+        "value": 2011,
+        "verified": true,
+        "source": "boxster"
+      },
+      "models": [
+        "Boxster",
+        "Cayman"
+      ],
+      "note": "Production confiée à un partenaire finlandais."
+    },
+    {
+      "id": "leipzig",
+      "name": "Usine de Leipzig",
+      "city": "Leipzig",
+      "country": "DE",
+      "coords": {
+        "lat": 51.34,
+        "lng": 12.371
+      },
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "leipzig"
+      },
+      "models": [
+        "Cayenne",
+        "Carrera GT",
+        "Panamera",
+        "Macan"
+      ],
+      "note": "Construite pour le Cayenne, agrandie cinq fois depuis."
+    },
+    {
+      "id": "osnabruck",
+      "name": "Usine Volkswagen d’Osnabrück",
+      "city": "Osnabrück",
+      "country": "DE",
+      "coords": {
+        "lat": 52.273,
+        "lng": 8.05
+      },
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "boxster"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "boxster"
+      },
+      "models": [
+        "Boxster",
+        "Cayman"
+      ],
+      "note": "Site du groupe Volkswagen, en renfort de Zuffenhausen."
+    },
+    {
+      "id": "bratislava",
+      "name": "Usine Volkswagen de Bratislava",
+      "city": "Bratislava",
+      "country": "SK",
+      "coords": {
+        "lat": 48.148,
+        "lng": 17.107
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "models": [
+        "Cayenne"
+      ],
+      "note": "Assemblage final du Cayenne, transféré de Leipzig."
+    }
+  ],
   "sources": [
     {
       "id": "wikipedia",
       "title": "Porsche",
       "publisher": "Wikipédia (en anglais)",
       "url": "https://en.wikipedia.org/wiki/Porsche",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "zuffenhausen",
+      "title": "75 ans de production à Zuffenhausen",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_SG/2025/history/porsche-75-years-zuffenhausen-production-anniversary-39059.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "gmund",
+      "title": "Made in Austria : la 356 de Gmünd",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2019/history/porsche-911-magazine-episode-13-sports-car-dna-356-gmuend-19078.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "leipzig",
+      "title": "Les 20 ans de l’usine de Leipzig",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2022/company/porsche-leipzig-20-year-production-anniversary-29469.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "boxster1993",
+      "title": "1993 : le moment du changement",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/history/porsche-history-boxster-concept-car-detroit-motor-show-1993-12400.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "boxster",
+      "title": "Porsche Boxster and Cayman",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "sport",
+      "title": "Porsche in motorsport",
+      "publisher": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_in_motorsport",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "course75",
+      "title": "75 ans de Porsche : les grandes victoires",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AE/2023/history/porsche-75-years-porsche-sports-car-motorsports-history-31940.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "lemans1970",
+      "title": "Il y a 50 ans, la première victoire au Mans",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2020/history/porsche-le-mans-first-overall-victory-50-years-ago-917-kh-anniversary-weekend-21080.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "lemans19",
+      "title": "Les 19 victoires au classement général",
+      "publisher": "Porsche",
+      "url": "https://www.porsche.com/international/aboutporsche/porschemuseum/successstorylemans/champions/overall/",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "956",
+      "title": "La 956, légende de l’endurance",
+      "publisher": "Porsche",
+      "url": "https://porsche.com/stories/innovation/how-the-porsche-956-became-an-endurance-racing-legend",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "dakar",
+      "title": "911 Dakar : l’histoire",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/press-kits/911-Dakar/The-history.html",
       "accessed": "2026-12-30"
     }
   ]

@@ -26,3 +26,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   (public/carte/monde.svg). Grand écran : logos écartés et reliés à leur ville ;
   téléphone et vue monde : grappes. Logos dans public/logos/, jamais modifiés :
   Simple Icons (CC0) ou Wikimedia ; sans logo libre, le nom dans la police du site.
+- Fiche marque : app/marques/[marque]/(fiche)/ (cadre commun + un dossier par onglet).
+  Un onglet sans contenu est caché (ongletsDe dans lib/donnees.ts). Porsche est le
+  modèle à suivre pour les textes : récit rédigé, chaque date rattachée à une source.
