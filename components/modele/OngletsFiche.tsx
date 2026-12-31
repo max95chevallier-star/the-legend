@@ -97,11 +97,11 @@ export default function OngletsFiche({ label, onglets }: { label: string; onglet
             {o.contenu}
             {suite && (
               <div className="conteneur pb-10">
-                <button type="button" onClick={() => choisir(suite.id)} className="group flex min-h-16 w-full cursor-pointer items-center justify-between gap-6 border-y border-filet text-left transition-colors hover:border-texte">
+                <button type="button" onClick={() => choisir(suite.id)} className="group flex min-h-18 w-full cursor-pointer items-center justify-between gap-6 bg-texte px-5 text-left text-lg text-fond md:px-8">
                   <span>
-                    <span className="text-discret">Suite :</span> <span className="font-semibold">{suite.label}</span>
+                    Suite : <span className="font-semibold">{suite.label}</span>
                   </span>
-                  <ArrowRight size={20} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
+                  <ArrowRight size={24} aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-2" />
                 </button>
               </div>
             )}
