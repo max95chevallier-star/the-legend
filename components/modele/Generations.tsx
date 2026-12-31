@@ -39,7 +39,7 @@ export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Mo
         return (
           <article key={g.slug} id={ancreGeneration(g)} aria-labelledby={`${ancreGeneration(g)}-titre`} className="scroll-mt-10">
             <Apparition>
-              <div className="grid items-end gap-8 lg:grid-cols-[1fr_1.25fr] lg:gap-14">
+              <div className={`grid items-end gap-8 lg:grid-cols-[1fr_1.25fr] lg:gap-14 ${g.image ? "photo-large" : ""}`}>
                 <div className="lg:order-2">
                   {g.image && (
                     <>
@@ -62,7 +62,7 @@ export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Mo
                 </div>
               </div>
               {g.phases.length > 0 && (
-                <ol className="mt-10 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+                <ol className="mt-10 grid lg:mt-16 gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
                   {g.phases.map((p) => (
                     <li key={p.name} className="border-t border-contour pt-4">
                       <p className="titre text-2xl">

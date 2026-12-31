@@ -898,6 +898,77 @@ body {
   aspect-ratio: 1;
   content-visibility: auto;
 }
+/* ordinateur (demande de Max) : le décor va d'un bord à l'autre de l'écran,
+   derrière le texte et le crédit ; la voiture et le texte ne bougent pas */
+@media (min-width: 1024px) {
+  .photo-large {
+    --bord: calc(max(0px, (100vw - 80rem) / 2) + 2.5rem);
+    --loin: calc(100vw - var(--bord) - 100cqw);
+    --bas: 52px;
+    position: relative;
+  }
+  .photo-large > * {
+    position: relative;
+  }
+  /* le texte passe devant le décor */
+  .photo-large > :not(:has(.scene)) {
+    z-index: 1;
+  }
+  .photo-large .scene {
+    --gauche: var(--loin);
+    --droite: var(--bord);
+    --texte-cote: right;
+    overflow: visible;
+    content-visibility: visible;
+    clip-path: inset(0 -100vw calc(var(--bas) * -1));
+    background: none;
+  }
+  .photo-a-gauche .scene {
+    --gauche: var(--bord);
+    --droite: var(--loin);
+    --texte-cote: left;
+  }
+  .photo-large .scene + * {
+    position: relative;
+  }
+  .photo-large .scene::after,
+  .photo-large .scene::before,
+  .photo-large .horizon {
+    left: calc(var(--gauche) * -1);
+    right: calc(var(--droite) * -1);
+  }
+  .photo-large .scene::after {
+    content: "";
+    position: absolute;
+    z-index: -4;
+    top: 0;
+    bottom: calc(var(--bas) * -1);
+    background: radial-gradient(75cqw 48cqw at calc(var(--gauche) + 50cqw) 38%, white, transparent), linear-gradient(var(--filet), var(--surface) 60%);
+  }
+  .photo-large .scene::before {
+    bottom: calc(var(--bas) * -1);
+    height: calc(var(--horizon) + var(--bas));
+    background:
+      radial-gradient(48cqw 22cqw at calc(var(--gauche) + 50cqw) 34%, color-mix(in srgb, var(--vif) 16%, transparent), transparent),
+      linear-gradient(white, var(--surface) 40%, var(--filet));
+  }
+  /* la ligne lumineuse s'adoucit derrière le texte */
+  .photo-large .horizon {
+    mask-image: linear-gradient(to var(--texte-cote), rgb(0 0 0 / 0.22) calc(var(--loin) - 90px), #000 calc(var(--loin) + 40px));
+  }
+  .photo-large .horizon::after {
+    width: 30%;
+    animation-name: horizon-large;
+  }
+}
+@keyframes horizon-large {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(285%);
+  }
+}
 .scene > * {
   --sol: 13%;
   --largeur: min(88cqw, calc(45cqw * var(--ratio)));

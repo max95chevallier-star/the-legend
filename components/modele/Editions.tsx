@@ -15,7 +15,7 @@ export default function Editions({ marque, editions }: { marque: Brand; editions
   return (
     <div className="grid gap-x-10 gap-y-14 md:grid-cols-2">
       {editions.map((e) => (
-        <article key={e.slug} id={`edition-${e.slug}`} className={e.image ? "grid items-end gap-8 md:col-span-2 lg:grid-cols-[1.25fr_1fr] lg:gap-14" : ""}>
+        <article key={e.slug} id={`edition-${e.slug}`} className={e.image ? "photo-large photo-a-gauche grid items-end gap-8 lg:mb-8 md:col-span-2 lg:grid-cols-[1.25fr_1fr] lg:gap-14" : ""}>
           {e.image && (
             <div>
               <SceneVoiture marque={marque} image={e.image} sizes="(min-width: 1024px) 620px, 92vw" />

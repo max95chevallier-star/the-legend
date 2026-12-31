@@ -72,4 +72,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   derrière elle le logo en noir (LogoNoir.tsx, SceneVoiture.tsx) et, sur la ligne d'horizon, une lumière mobile à la couleur de la
   voiture (`.horizon`). Sur téléphone, le logo remplit la place entre le titre et la voiture (`.vitrine-place`). Les néons restent sur la vue des décennies de l'accueil.
   Toute photo détourée doit donc avoir `neons` (teintes de la voiture) et `wheels`.
+- Ordinateur (demande de Max) : le décor des photos de générations et d'éditions prend toute la largeur de l'écran, derrière le
+  texte (`.photo-large`, dès 1024 px) ; sur téléphone et tablette, il reste dans son cadre.
 - FondCouleurs : sans carte graphique, le dégradé fixe de `.fond-couleurs` reste affiché (volontaire, vitesse). Lighthouse mesure donc ce cas-là.
