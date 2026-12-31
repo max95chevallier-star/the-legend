@@ -347,8 +347,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1290,
+        "verified": true,
+        "source": "r13"
       },
       "powerCh": {
         "value": 44,
@@ -356,24 +357,29 @@
         "source": "a"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 81,
+        "verified": true,
+        "source": "r13"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "r13"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 22.0,
+        "verified": true,
+        "source": "r13"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 145,
+        "verified": true,
+        "source": "r13"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 850,
+        "verified": true,
+        "source": "r13"
       },
       "from": {
         "value": 1955,
@@ -397,8 +403,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1582,
+        "verified": true,
+        "source": "ua"
       },
       "powerCh": {
         "value": 60,
@@ -406,24 +413,28 @@
         "source": "a"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 110,
+        "verified": true,
+        "source": "ua"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "ua"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 163,
+        "verified": true,
+        "source": "ua"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 850,
+        "verified": true,
+        "source": "ua"
       },
       "from": {
         "value": 1955,
@@ -503,8 +514,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1498,
+        "verified": true,
+        "source": "uac"
       },
       "powerCh": {
         "value": 100,
@@ -512,24 +524,28 @@
         "source": "a"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 119,
+        "verified": true,
+        "source": "uac"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "uac"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 201,
+        "verified": true,
+        "source": "uac"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 850,
+        "verified": true,
+        "source": "uac"
       },
       "from": {
         "value": 1955,
@@ -552,8 +568,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1582,
+        "verified": true,
+        "source": "sb"
       },
       "powerCh": {
         "value": 60,
@@ -561,8 +578,115 @@
         "source": "b"
       },
       "torqueNm": {
+        "value": 110,
+        "verified": true,
+        "source": "sb"
+      },
+      "gearbox": {
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "sb"
+      },
+      "zeroToHundredS": {
         "value": null,
         "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 156,
+        "verified": true,
+        "source": "sb"
+      },
+      "weightKg": {
+        "value": 900,
+        "verified": true,
+        "source": "sb"
+      },
+      "from": {
+        "value": 1959,
+        "verified": true,
+        "source": "b"
+      },
+      "to": {
+        "value": 1963,
+        "verified": true,
+        "source": "b"
+      }
+    },
+    {
+      "id": "356b-1600s",
+      "name": "356 B 1600 Super",
+      "generation": "b",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1582,
+        "verified": true,
+        "source": "ubs"
+      },
+      "powerCh": {
+        "value": 75,
+        "verified": true,
+        "source": "ubs"
+      },
+      "torqueNm": {
+        "value": 119,
+        "verified": true,
+        "source": "ubs"
+      },
+      "gearbox": {
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "ubs"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "356b-super90",
+      "name": "356 B 1600 Super 90",
+      "generation": "b",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "wikipedia"
+      },
+      "energy": "essence",
+      "displacementCc": {
+        "value": 1582,
+        "verified": true,
+        "source": "s90"
+      },
+      "powerCh": {
+        "value": 90,
+        "verified": true,
+        "source": "s90"
+      },
+      "torqueNm": {
+        "value": 121,
+        "verified": true,
+        "source": "s90"
       },
       "gearbox": {
         "value": null,
@@ -583,12 +707,12 @@
       "from": {
         "value": 1959,
         "verified": true,
-        "source": "b"
+        "source": "s90"
       },
       "to": {
         "value": 1963,
         "verified": true,
-        "source": "b"
+        "source": "s90"
       }
     },
     {
@@ -602,8 +726,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1966,
+        "verified": true,
+        "source": "uc2"
       },
       "powerCh": {
         "value": 140,
@@ -615,8 +740,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "uc2"
       },
       "zeroToHundredS": {
         "value": null,
@@ -650,8 +776,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1582,
+        "verified": true,
+        "source": "usc"
       },
       "powerCh": {
         "value": 75,
@@ -659,24 +786,28 @@
         "source": "c"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 123,
+        "verified": true,
+        "source": "rc"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "rc"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 174,
+        "verified": true,
+        "source": "rc"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 935,
+        "verified": true,
+        "source": "rc"
       },
       "from": {
         "value": 1963,
@@ -700,8 +831,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1582,
+        "verified": true,
+        "source": "usc"
       },
       "powerCh": {
         "value": 95,
@@ -713,8 +845,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "usc"
       },
       "zeroToHundredS": {
         "value": null,
@@ -750,8 +883,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1966,
+        "verified": true,
+        "source": "uc2"
       },
       "powerCh": {
         "value": 130,
@@ -759,24 +893,28 @@
         "source": "c"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 161,
+        "verified": true,
+        "source": "uc2"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "uc2"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 200,
+        "verified": true,
+        "source": "uc2"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1012,
+        "verified": true,
+        "source": "uc2"
       },
       "from": {
         "value": 1963,
@@ -997,6 +1135,97 @@
       "publisher": "Wikipedia (en)",
       "url": "https://en.wikipedia.org/wiki/Porsche_356",
       "accessed": "2026-12-30"
+    },
+    {
+      "id": "r13",
+      "title": "356 A 1300, fiche technique",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-all-road-going-porsches/porsche-356a-1300",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ua",
+      "title": "356 A 1600, fiche technique",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/17567/Porsche-356--1600.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sas",
+      "title": "356 A 1600 Super, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=450673",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "uac",
+      "title": "356 A 1500 GS Carrera, fiche technique",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/14895/Porsche-356--1500-Carrera.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rb",
+      "title": "356 B 1600, fiche technique",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-all-road-going-porsches/porsche-356b-1600",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sb",
+      "title": "356 B 1600, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=450242",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ubs",
+      "title": "356 B 1600 Super, fiche technique",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/17551/Porsche-356-B-1600S-Super.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s90",
+      "title": "356 B Super 90, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-356-b-1600-super-90-1959-1963/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "uc2",
+      "title": "356 Carrera 2, fiche technique",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/17874/Porsche-356--Carrera-2.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rc",
+      "title": "356 C 1600, fiche technique",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-all-road-going-porsches/porsche-356c-1600",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "usc",
+      "title": "356 SC, fiche technique",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/21210/Porsche-356-1600-SC.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d9",
+      "title": "Disque de frein avant de la 356 C, dimensions",
+      "publisher": "Design 911",
+      "url": "https://www.design911.co.uk/porsche/356-1950-65/brake-disc-standard/?ol=es",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "Nuanciers de la 356",
+      "publisher": "Der Whites 356 Literature",
+      "url": "https://derwhites356literature.com/Porsche356Colors.html",
+      "accessed": "2026-12-31"
     }
   ]
 }

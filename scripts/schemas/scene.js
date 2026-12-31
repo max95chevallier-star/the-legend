@@ -33,6 +33,8 @@ window.dessiner = function (cv, W, H, f, o) {
     for (let i = 0; i < 5; i++) for (const e of [-0.13, 0.13]) { const a = (i * Math.PI * 2) / 5 + 0.3 + e, k = new T.Mesh(new T.BoxGeometry(J * 0.86, 0.026, 0.03), m("jantes", clair)); k.position.set(x + Math.cos(a) * J * 0.54, R + Math.sin(a) * J * 0.54, z + c * l * 0.36); k.rotation.z = a; g.add(k); }
     add(new T.CylinderGeometry(0.05, 0.05, 0.05, 24), m("jantes", clair), x, R, z + c * l * 0.36, Math.PI / 2);
     add(new T.TorusGeometry(J * 0.98, 0.011, 10, 60), m("jantes", clair), x, R, z + c * l * 0.44);
+    // freins à tambour (356 A et B) : un cylindre fermé, à ailettes, sans étrier
+    if (o.tambours) { for (const [r, e, d] of [[1, 0.075, 0], [1.06, 0.012, -0.024], [1.06, 0.012, 0], [1.06, 0.012, 0.024]]) add(new T.CylinderGeometry((disque / 2000) * r, (disque / 2000) * r, e, 48), m("freins", metal), x, R, z - c * (l * 0.02 + d), Math.PI / 2); return; }
     add(new T.CylinderGeometry(disque / 2000, disque / 2000, 0.035, 48), m("freins", metal), x, R, z - c * l * 0.02, Math.PI / 2);
     const et = add(new T.TorusGeometry((disque / 2000) * 0.86, 0.036, 10, 20, av ? 1.15 : 0.8), m("freins", sombre), x, R, z + c * l * 0.02); et.rotation.z = av ? -0.55 : Math.PI - 0.4;
   };
@@ -55,8 +57,8 @@ window.dessiner = function (cv, W, H, f, o) {
     const zb = c * 0.55, x0 = x + (av ? 0.02 : 0.1), am = m("suspension", metal);
     cyl([x0, 0.26, zb], [x0, 0.76, zb], 0.024, am);
     if (o.pneumatique) { add(new T.CylinderGeometry(0.075, 0.066, 0.2, 28), m("suspension", sombre), x0, 0.62, zb); for (const y of [0.55, 0.62, 0.69]) add(new T.TorusGeometry(0.074, 0.011, 8, 32), m("suspension", metal), x0, y, zb, Math.PI / 2); }
-    // barres de torsion des 911 anciennes : en long à l'avant, en travers à l'arrière
-    else if (o.torsion) { if (av) cyl([x + 0.05, 0.23, c * 0.4], [x + 0.72, 0.23, c * 0.4], 0.02, m("suspension", metal)); else cyl([x - 0.42, 0.3, c * 0.06], [x - 0.42, 0.3, c * 0.62], 0.032, m("suspension", metal)); }
+    // barres de torsion des 911 anciennes : en long à l'avant, en travers à l'arrière. "travers" = 356, "avant" = 914 (ressorts à l'arrière)
+    else if (o.torsion && (av || o.torsion !== "avant")) { if (av && o.torsion === "travers") cyl([x - 0.1, 0.3, c * 0.03], [x - 0.1, 0.3, c * 0.6], 0.032, m("suspension", metal)); else if (av) cyl([x + 0.05, 0.23, c * 0.4], [x + 0.72, 0.23, c * 0.4], 0.02, m("suspension", metal)); else cyl([x - 0.42, 0.3, c * 0.06], [x - 0.42, 0.3, c * 0.62], 0.032, m("suspension", metal)); }
     else { const P = []; for (let i = 0; i <= 90; i++) { const a = (i / 90) * Math.PI * 12; P.push([x0 + Math.cos(a) * 0.066, 0.42 + (i / 90) * 0.32, zb + Math.sin(a) * 0.066]); } g.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(P.map((p) => new T.Vector3(...p))), 260, 0.011, 8), m("suspension", metal))); }
   }
   if (o.barres) for (const x of [XF - 0.2, XR + 0.24]) { cyl([x, 0.36, -0.46], [x, 0.36, 0.46], 0.022, m("suspension", metal)); cyl([x, 0.36, -0.11], [x, 0.36, 0.11], 0.05, m("suspension", metal)); }
@@ -114,7 +116,7 @@ window.dessiner = function (cv, W, H, f, o) {
       box(L, 0.15, 0.09, ms, mx, my, c * 0.32);
       tube(central ? [[mx - 0.15, 0.24, c * 0.36], [mx + 0.2, 0.2, c * 0.36], [XR + 0.3, 0.22, c * 0.32], [XR + 0.62, 0.27, c * 0.24]] : [[mx - 0.15, 0.24, c * 0.36], [mx + 0.1, 0.2, c * 0.34], [mx + 0.36, 0.24, c * 0.2]], 0.026, metal);
     }
-    if (o.refroidiAir) { add(new T.TorusGeometry(0.15, 0.022, 12, 40), ms, mx + 0.24, 0.64, 0, 0, Math.PI / 2); for (let i = 0; i < 9; i++) { const a = (i * Math.PI * 2) / 9, k = add(new T.BoxGeometry(0.03, 0.12, 0.04), mc, mx + 0.24, 0.64 + Math.cos(a) * 0.08, Math.sin(a) * 0.08); k.rotation.x = a; } }
+    if (o.refroidiAir) { const mv = mx + (central ? -0.27 : 0.24); add(new T.TorusGeometry(0.15, 0.022, 12, 40), ms, mv, 0.64, 0, 0, Math.PI / 2); for (let i = 0; i < 9; i++) { const a = (i * Math.PI * 2) / 9, k = add(new T.BoxGeometry(0.03, 0.12, 0.04), mc, mv, 0.64 + Math.cos(a) * 0.08, Math.sin(a) * 0.08); k.rotation.x = a; } }
     box(0.36, 0.1, 0.36, mc, mx - 0.05, my + 0.2, 0);
     const sx = central ? XR + 0.64 : mx + 0.42; cyl([sx, 0.27, -0.31], [sx, 0.27, 0.31], 0.075, metal);
     // boîte et demi-arbres

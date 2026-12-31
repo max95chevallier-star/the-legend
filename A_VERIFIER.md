@@ -81,15 +81,27 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 ### 356
 
 - Général : prix de lancement
-- Moteur 356 A 1300 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 356 A 1600 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 356 A 1500 GS Carrera : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
-- Moteur 356 B 1600 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 356 B 2000 GS-GT Carrera 2 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, début, fin
-- Moteur 356 C 1600 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 356 C 1600 SC : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 356 C 2000 GS Carrera : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur 356 A 1600 : 0 à 100 km/h
+- Moteur 356 A 1500 GS Carrera : 0 à 100 km/h, fin
+- Moteur 356 B 1600 : 0 à 100 km/h
+- Moteur 356 B 1600 Super : 0 à 100 km/h, vitesse maximale, poids, début, fin
+- Moteur 356 B 1600 Super 90 : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 356 B 2000 GS-GT Carrera 2 : couple, 0 à 100 km/h, vitesse maximale, poids, début, fin
+- Moteur 356 C 1600 : 0 à 100 km/h
+- Moteur 356 C 1600 SC : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 356 C 2000 GS Carrera : 0 à 100 km/h, fin
 - Édition 356 B 1600 GS Carrera GTL Abarth : année
+- Comparaison 356 A 1300 (a) : places, suspension, direction, braquage, hauteur, voies, par, pistons, etriers, sieges, interieur, photo libre
+- Comparaison 356 A 1600 (a) : places, suspension, direction, braquage, voies, pav, par, pistons, etriers, sieges, interieur
+- Comparaison 356 A 1600 Super (a) : places, suspension, direction, braquage, hauteur, par, disques, pistons, etriers, sieges, interieur
+- Comparaison 356 A 1500 GS Carrera (a) : places, suspension, direction, braquage, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 356 B 1600 (b) : places, suspension, direction, braquage, par, pistons, etriers, sieges, interieur
+- Comparaison 356 B 1600 Super (b) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 356 B 1600 Super 90 (b) : places, direction, braquage, hauteur, voies, pav, par, disques, pistons, etriers, sieges, interieur
+- Comparaison 356 B 2000 GS-GT Carrera 2 (b) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 356 C 1600 (c) : places, suspension, direction, braquage, hauteur, voies, par, pistons, etriers, exterieur, sieges
+- Comparaison 356 C 1600 SC (c) : places, suspension, direction, braquage, jantes, pav, par, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 356 C 2000 GS Carrera (c) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
 
 ### 550 Spyder
 
@@ -312,8 +324,13 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 - Général : prix de lancement
 - Moteur 914 1.8 : fin
-- Moteur 914 2.0 : poids, fin
-- Moteur 914-6 GT : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur 914 2.0 : fin
+- Moteur 914-6 GT : couple, boîte, 0 à 100 km/h, vitesse maximale, fin
+- Comparaison 914-6 (914) : suspension, direction, braquage, par, etriers, sieges
+- Comparaison 914 1.7 (914) : suspension, direction, braquage, par, etriers, sieges, interieur
+- Comparaison 914 1.8 (914) : suspension, direction, braquage, par, etriers, sieges, interieur
+- Comparaison 914 2.0 (914) : suspension, direction, braquage, par, etriers, sieges, interieur
+- Comparaison 914-6 GT (914) : suspension, direction, braquage, hauteur, voies, jantes, pav, par, pistons, etriers, sieges, interieur
 
 ### 917
 

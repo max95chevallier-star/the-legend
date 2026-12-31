@@ -109,3 +109,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   La base de 2018 fait 180 kW en Europe : 245 ch (lancement européen de Porsche), pas 253.
 - Comparaison des 924, 944, 968 et 928 : une période par modèle, sauf la 928 (« 928 et 928 S » / « S4, GT et GTS »). Silhouettes par `transaxle()` dans formes.mjs : moteur à l'avant,
   boîte devant l'essieu arrière. Les fiches de Philip Raby recopient des freins de 282 / 289 mm partout : pour les S2, Turbo et 928, suivre les tableaux EBC, Design 911 et Excellence.
+- Comparaison de la 356 (groupes a, b, c ; base = la 1600, la 1300 n'ayant duré que deux ans) et de la 914 (une seule période). Silhouettes `goutte()` et `porsche-914` dans formes.mjs ;
+  options `tambours` (freins à tambour), `torsion: "travers"` (356) ou `"avant"` (914). La photo `356-b` est une Carrera 2. Sans tableau fiable, une case reste vide : ne pas la remplir par déduction.

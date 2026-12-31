@@ -247,8 +247,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 970,
+        "verified": true,
+        "source": "x20"
       },
       "from": {
         "value": 1973,
@@ -327,8 +328,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1991,
+        "verified": true,
+        "source": "revs"
       },
       "powerCh": {
         "value": 210,
@@ -352,8 +354,9 @@
         "verified": false
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 898,
+        "verified": true,
+        "source": "revs"
       },
       "from": {
         "value": 1970,
@@ -463,6 +466,55 @@
       "title": "Porsche 914",
       "publisher": "Wikipedia (de)",
       "url": "https://de.wikipedia.org/wiki/Porsche_914",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x17",
+      "title": "914 1.7 de 1970, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/361",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x18",
+      "title": "914 1.8 de 1974, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/365",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x20",
+      "title": "914 2.0 de 1974, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/368",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x6",
+      "title": "914-6 de 1972, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/360",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pc",
+      "title": "914 et 914-6",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/914/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "revs",
+      "title": "914-6 GT de 1970",
+      "publisher": "Revs Institute",
+      "url": "https://revsinstitute.org/vehicle/1970-porsche-9146-gt",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "911 et 914, nuancier officiel 1973",
+      "publisher": "Porsche, chez Turbosition",
+      "url": "https://www.turbosition.com/_files/brochures/1973_-_Porsche_911_-_914_-_Colors.pdf",
       "accessed": "2026-12-31"
     }
   ]

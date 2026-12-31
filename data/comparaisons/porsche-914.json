@@ -1,0 +1,756 @@
+{
+ "generations": [
+  {
+   "slug": "914",
+   "base": "17",
+   "nom": "914",
+   "forme": "porsche-914",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "note": "Nuancier 1973 ; les métallisées et le noir étaient en option.",
+    "liste": [
+     {
+      "nom": "Light Ivory",
+      "teinte": "#efe8d5"
+     },
+     {
+      "nom": "Bahia Red",
+      "teinte": "#c8261f"
+     },
+     {
+      "nom": "Phoenix Red",
+      "teinte": "#d8431f"
+     },
+     {
+      "nom": "Signal Orange",
+      "teinte": "#ec6a1c"
+     },
+     {
+      "nom": "Saturn Yellow",
+      "teinte": "#f0b51e"
+     },
+     {
+      "nom": "Sunflower Yellow",
+      "teinte": "#e9c21c"
+     },
+     {
+      "nom": "Olympic Blue",
+      "teinte": "#1c5fa8"
+     },
+     {
+      "nom": "Ravenna Green",
+      "teinte": "#5a7d3a"
+     },
+     {
+      "nom": "Zambezi Green",
+      "teinte": "#1f7a45"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Delphi Green Metallic",
+      "teinte": "#5f7f5a"
+     },
+     {
+      "nom": "Marathon Blue Metallic",
+      "teinte": "#2b62a6"
+     },
+     {
+      "nom": "Alaska Blue Metallic",
+      "teinte": "#7fa6bd"
+     }
+    ]
+   },
+   "versions": {
+    "6": {
+     "sources": [
+      "x6",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 230 mm",
+      "voies": "1 361 / 1 382 mm",
+      "jantes": "15 pouces, 5,5J",
+      "pav": "165 R15",
+      "par": null,
+      "disques": "282 / 286 mm",
+      "pistons": "2 / 2",
+      "etriers": null,
+      "exterieur": "Pare-chocs chromés, cinq écrous de roue, ailes élargies en option",
+      "sieges": null,
+      "interieur": "Contact à gauche du volant"
+     },
+     "reperes": {
+      "moteur": "6-cylindres 2,0 litres atmosphérique, 110 ch, au lieu du 4-cylindres 1,7 litre atmosphérique de 80 ch",
+      "freins": "Disques de 282 et 286 mm, ventilés à l’avant, étriers à deux pistons",
+      "jantes": "Jantes de 5,5 pouces de large au lieu de 4,5, pneus de 165 mm"
+     },
+     "schema": {
+      "rayon": 0.323,
+      "jante": 0.591,
+      "pneus": [
+       0.165,
+       0.165
+      ],
+      "disques": [
+       282,
+       286
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ],
+      "refroidiAir": true,
+      "torsion": "avant",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       60.9,
+       51.7
+      ],
+      "turbos": [
+       58.5,
+       74.1
+      ],
+      "hybride": [
+       35.3,
+       42.5
+      ],
+      "integrale": [
+       47.8,
+       53.6
+      ],
+      "boite": [
+       77.1,
+       70.8
+      ],
+      "aileron": [
+       16,
+       51.9
+      ],
+      "moteurArriere": [
+       70.2,
+       60.8
+      ],
+      "moteurAvant": [
+       32.6,
+       33.9
+      ],
+      "batterie": [
+       41.5,
+       61.7
+      ],
+      "freins": [
+       59.8,
+       77.5
+      ],
+      "jantes": [
+       21.3,
+       56.7
+      ],
+      "suspension": [
+       79.4,
+       48.7
+      ],
+      "directionArriere": [
+       72.4,
+       79
+      ],
+      "sieges": [
+       43.2,
+       33
+      ]
+     },
+     "image": {
+      "src": "/voitures/914",
+      "width": 1778,
+      "height": 742,
+      "alt": "Porsche 914-6 bleue de 1972, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_914-6_%281972%29_Classic-Gala_2021_1X7A0179.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#9ab3c1",
+       "#516e8e"
+      ],
+      "wheels": [
+       [
+        51,
+        99.5
+       ],
+       [
+        93,
+        86
+       ],
+       [
+        14,
+        91
+       ]
+      ]
+     }
+    },
+    "17": {
+     "sources": [
+      "x17",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 230 mm",
+      "voies": "1 337 / 1 374 mm",
+      "jantes": "15 pouces, 4,5J",
+      "pav": "155 R15",
+      "par": null,
+      "disques": "279 / 281 mm",
+      "pistons": "1 / 1",
+      "etriers": null,
+      "exterieur": "Pare-chocs chromés, noir mat à partir de 1973 ; quatre écrous de roue",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.319,
+      "jante": 0.598,
+      "pneus": [
+       0.155,
+       0.165
+      ],
+      "disques": [
+       279,
+       281
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "torsion": "avant",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       60.9,
+       51.7
+      ],
+      "turbos": [
+       58.5,
+       74.1
+      ],
+      "hybride": [
+       35.3,
+       42.5
+      ],
+      "integrale": [
+       47.8,
+       53.6
+      ],
+      "boite": [
+       77.1,
+       70.8
+      ],
+      "aileron": [
+       16,
+       51.9
+      ],
+      "moteurArriere": [
+       70.2,
+       61
+      ],
+      "moteurAvant": [
+       32.6,
+       34.1
+      ],
+      "batterie": [
+       41.5,
+       61.7
+      ],
+      "freins": [
+       59.8,
+       77.7
+      ],
+      "jantes": [
+       21.3,
+       56.8
+      ],
+      "suspension": [
+       79.4,
+       48.7
+      ],
+      "directionArriere": [
+       72.4,
+       79
+      ],
+      "sieges": [
+       43.2,
+       33
+      ]
+     },
+     "image": {
+      "src": "/voitures/914-17",
+      "width": 1861,
+      "height": 746,
+      "alt": "Porsche 914 1.7 argent de 1973, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1973_Porsche_914_1.7_in_Silver%2C_front_left_side.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a1b2c2",
+       "#838990"
+      ],
+      "wheels": [
+       [
+        39,
+        99
+       ],
+       [
+        88,
+        72
+       ]
+      ]
+     }
+    },
+    "18": {
+     "sources": [
+      "x18",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 230 mm",
+      "voies": "1 343 / 1 383 mm",
+      "jantes": "15 pouces, 4,5J",
+      "pav": "155 R15",
+      "par": null,
+      "disques": "279 / 281 mm",
+      "pistons": "1 / 1",
+      "etriers": null,
+      "exterieur": "Butoirs noirs à partir de 1975",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 1,8 litre atmosphérique, 86 ch, au lieu du 4-cylindres 1,7 litre atmosphérique de 80 ch"
+     },
+     "schema": {
+      "rayon": 0.319,
+      "jante": 0.598,
+      "pneus": [
+       0.155,
+       0.165
+      ],
+      "disques": [
+       279,
+       281
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "avant",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       60.9,
+       51.7
+      ],
+      "turbos": [
+       58.5,
+       74.1
+      ],
+      "hybride": [
+       35.3,
+       42.5
+      ],
+      "integrale": [
+       47.8,
+       53.6
+      ],
+      "boite": [
+       77.1,
+       70.8
+      ],
+      "aileron": [
+       16,
+       51.9
+      ],
+      "moteurArriere": [
+       70.2,
+       61
+      ],
+      "moteurAvant": [
+       32.6,
+       34.1
+      ],
+      "batterie": [
+       41.5,
+       61.7
+      ],
+      "freins": [
+       59.8,
+       77.7
+      ],
+      "jantes": [
+       21.3,
+       56.8
+      ],
+      "suspension": [
+       79.4,
+       48.7
+      ],
+      "directionArriere": [
+       72.4,
+       79
+      ],
+      "sieges": [
+       43.2,
+       33
+      ]
+     },
+     "image": {
+      "src": "/voitures/914-18",
+      "width": 1814,
+      "height": 850,
+      "alt": "Porsche 914 1.8 verte de 1974, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "SG2012",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_914_1.8_%281974%29_-_20310675120.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6eac85",
+       "#216933"
+      ],
+      "wheels": [
+       [
+        43,
+        99
+       ],
+       [
+        5,
+        65
+       ]
+      ]
+     }
+    },
+    "20": {
+     "sources": [
+      "x20",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 230 mm",
+      "voies": "1 343 / 1 383 mm",
+      "jantes": "15 pouces, 4,5J",
+      "pav": "155 R15",
+      "par": null,
+      "disques": "279 / 281 mm",
+      "pistons": "1 / 1",
+      "etriers": null,
+      "exterieur": "Butoirs noirs à partir de 1975",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres atmosphérique, 101 ch, au lieu du 4-cylindres 1,7 litre atmosphérique de 80 ch"
+     },
+     "schema": {
+      "rayon": 0.319,
+      "jante": 0.598,
+      "pneus": [
+       0.155,
+       0.165
+      ],
+      "disques": [
+       279,
+       281
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "avant",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       60.9,
+       51.7
+      ],
+      "turbos": [
+       58.5,
+       74.1
+      ],
+      "hybride": [
+       35.3,
+       42.5
+      ],
+      "integrale": [
+       47.8,
+       53.6
+      ],
+      "boite": [
+       77.1,
+       70.8
+      ],
+      "aileron": [
+       16,
+       51.9
+      ],
+      "moteurArriere": [
+       70.2,
+       61
+      ],
+      "moteurAvant": [
+       32.6,
+       34.1
+      ],
+      "batterie": [
+       41.5,
+       61.7
+      ],
+      "freins": [
+       59.8,
+       77.7
+      ],
+      "jantes": [
+       21.3,
+       56.8
+      ],
+      "suspension": [
+       79.4,
+       48.7
+      ],
+      "directionArriere": [
+       72.4,
+       79
+      ],
+      "sieges": [
+       43.2,
+       33
+      ]
+     },
+     "image": {
+      "src": "/voitures/914-20",
+      "width": 1689,
+      "height": 851,
+      "alt": "Porsche 914 2.0 jaune de 1974, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Andrew Bone",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_914_2.0_%281974%29_%2851185963884%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#dffc64",
+       "#c6dd75"
+      ],
+      "wheels": [
+       [
+        39,
+        99
+       ],
+       [
+        92,
+        43
+       ]
+      ]
+     }
+    },
+    "6gt": {
+     "sources": [
+      "revs"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": "Ceux de la 911 S",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Élargisseurs d’ailes en acier, capots et pare-chocs en fibre de verre",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "6-cylindres 2,0 litres atmosphérique, 210 ch, au lieu du 4-cylindres 1,7 litre atmosphérique de 80 ch",
+      "freins": "Freins de la 911 S"
+     },
+     "schema": {
+      "rayon": 0.319,
+      "jante": 0.598,
+      "pneus": [
+       0.19,
+       0.22
+      ],
+      "disques": [
+       282,
+       290
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins"
+      ],
+      "refroidiAir": true,
+      "torsion": "avant",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       60.9,
+       51.7
+      ],
+      "turbos": [
+       58.5,
+       74.1
+      ],
+      "hybride": [
+       35.3,
+       42.5
+      ],
+      "integrale": [
+       47.8,
+       53.6
+      ],
+      "boite": [
+       77.1,
+       70.8
+      ],
+      "aileron": [
+       16,
+       51.9
+      ],
+      "moteurArriere": [
+       70.2,
+       61
+      ],
+      "moteurAvant": [
+       32.6,
+       34.1
+      ],
+      "batterie": [
+       41.5,
+       61.7
+      ],
+      "freins": [
+       59.8,
+       77.7
+      ],
+      "jantes": [
+       21.3,
+       56.8
+      ],
+      "suspension": [
+       79.4,
+       48.7
+      ],
+      "directionArriere": [
+       72.4,
+       79
+      ],
+      "sieges": [
+       43.2,
+       33
+      ]
+     },
+     "image": {
+      "src": "/voitures/914-6-gt",
+      "width": 1793,
+      "height": 786,
+      "alt": "Porsche 914-6 GT orange, numéro 3, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Stefan Kemmerling",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_914_6_GT_Porsche_Museum_Stuttgart_September_2019.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ca6029",
+       "#b14b1d"
+      ],
+      "wheels": [
+       [
+        44,
+        99
+       ],
+       [
+        94,
+        68
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

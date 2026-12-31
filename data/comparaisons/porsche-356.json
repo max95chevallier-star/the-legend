@@ -1,0 +1,1655 @@
+{
+ "generations": [
+  {
+   "slug": "a",
+   "base": "356a-1600",
+   "forme": "porsche-356-a",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "note": "Nuancier de 1956 et 1957.",
+    "liste": [
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Ruby Red",
+      "teinte": "#8c1a24"
+     },
+     {
+      "nom": "Meissen Blue",
+      "teinte": "#5b7690"
+     },
+     {
+      "nom": "Ivory",
+      "teinte": "#ece3cb"
+     },
+     {
+      "nom": "Fjord Green",
+      "teinte": "#6f8f7c"
+     },
+     {
+      "nom": "Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Aquamarine Blue",
+      "teinte": "#3f7f9a"
+     }
+    ]
+   },
+   "versions": {
+    "356a-1300": {
+     "sources": [
+      "a",
+      "r13"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "15 pouces, 4,5J, en acier",
+      "pav": "5.90 x 15",
+      "par": null,
+      "disques": "Aucun, tambours de 280 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Sans baguettes de bas de caisse",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 1,3 litre atmosphérique, 44 ch, au lieu du 4-cylindres 1,6 litre atmosphérique de 60 ch"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       72,
+       60.8
+      ],
+      "turbos": [
+       70,
+       84.6
+      ],
+      "hybride": [
+       35.8,
+       44.5
+      ],
+      "integrale": [
+       45.7,
+       53.7
+      ],
+      "boite": [
+       58.2,
+       59
+      ],
+      "aileron": [
+       16.2,
+       53.6
+      ],
+      "moteurArriere": [
+       64.7,
+       57.9
+      ],
+      "moteurAvant": [
+       33.1,
+       35.3
+      ],
+      "batterie": [
+       39.4,
+       61.7
+      ],
+      "freins": [
+       54,
+       74.2
+      ],
+      "jantes": [
+       21.6,
+       58.2
+      ],
+      "suspension": [
+       73.9,
+       46.8
+      ],
+      "directionArriere": [
+       66.7,
+       76.4
+      ],
+      "sieges": [
+       41.1,
+       33.2
+      ]
+     }
+    },
+    "356a-1600": {
+     "sources": [
+      "a",
+      "ua",
+      "r13"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 295 mm",
+      "voies": null,
+      "jantes": "15 pouces, 4,5J, en acier",
+      "pav": null,
+      "par": null,
+      "disques": "Aucun, tambours de 280 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Baguettes de bas de caisse, sorties d’échappement dans les butoirs",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       72,
+       60.8
+      ],
+      "turbos": [
+       70,
+       84.6
+      ],
+      "hybride": [
+       35.8,
+       44.5
+      ],
+      "integrale": [
+       45.7,
+       53.7
+      ],
+      "boite": [
+       58.2,
+       59
+      ],
+      "aileron": [
+       16.2,
+       53.6
+      ],
+      "moteurArriere": [
+       64.7,
+       57.9
+      ],
+      "moteurAvant": [
+       33.1,
+       35.3
+      ],
+      "batterie": [
+       39.4,
+       61.7
+      ],
+      "freins": [
+       54,
+       74.2
+      ],
+      "jantes": [
+       21.6,
+       58.2
+      ],
+      "suspension": [
+       73.9,
+       46.8
+      ],
+      "directionArriere": [
+       66.7,
+       76.4
+      ],
+      "sieges": [
+       41.1,
+       33.2
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-a-1600",
+      "width": 1553,
+      "height": 785,
+      "alt": "Porsche 356 A 1600 décapotable bleu clair de 1959, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_356_A_1600_%281959%29_%2852228471547%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#9fc4d7",
+       "#80a8b8"
+      ],
+      "wheels": [
+       [
+        43,
+        99
+       ],
+       [
+        8,
+        62
+       ]
+      ]
+     }
+    },
+    "356a-1600s": {
+     "sources": [
+      "a",
+      "sas"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": "1 306 / 1 272 mm",
+      "jantes": "15 pouces, 4,5J, en acier",
+      "pav": "5.60 x 15",
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Baguettes de bas de caisse, comme la 1600",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 4-cylindres 1,6 litre atmosphérique passe de 60 à 75 ch"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       72,
+       60.8
+      ],
+      "turbos": [
+       70,
+       84.6
+      ],
+      "hybride": [
+       35.8,
+       44.5
+      ],
+      "integrale": [
+       45.7,
+       53.7
+      ],
+      "boite": [
+       58.2,
+       59
+      ],
+      "aileron": [
+       16.2,
+       53.6
+      ],
+      "moteurArriere": [
+       64.7,
+       57.9
+      ],
+      "moteurAvant": [
+       33.1,
+       35.3
+      ],
+      "batterie": [
+       39.4,
+       61.7
+      ],
+      "freins": [
+       54,
+       74.2
+      ],
+      "jantes": [
+       21.6,
+       58.2
+      ],
+      "suspension": [
+       73.9,
+       46.8
+      ],
+      "directionArriere": [
+       66.7,
+       76.4
+      ],
+      "sieges": [
+       41.1,
+       33.2
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-a-1600s",
+      "width": 1523,
+      "height": 1243,
+      "alt": "Porsche 356 A 1600 Super cabriolet vert foncé, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alf van Beem",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nationale_oldtimerdag_Zandvoort_2010%2C_PORSCHE_356A_1600S%2C_80-88-GJ_pic2.JPG",
+      "edits": "détourée",
+      "neons": [
+       "#68757f",
+       "#3a4f45"
+      ],
+      "wheels": [
+       [
+        28,
+        90
+       ],
+       [
+        17,
+        65
+       ]
+      ]
+     }
+    },
+    "356a-carrera": {
+     "sources": [
+      "a",
+      "uac"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 295 mm",
+      "voies": "1 308 / 1 270 mm",
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 1,5 litre à quatre arbres à cames, 100 ch, au lieu du 1,6 litre de 60 ch"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       72,
+       60.8
+      ],
+      "turbos": [
+       70,
+       84.6
+      ],
+      "hybride": [
+       35.8,
+       44.5
+      ],
+      "integrale": [
+       45.7,
+       53.7
+      ],
+      "boite": [
+       58.2,
+       59
+      ],
+      "aileron": [
+       16.2,
+       53.6
+      ],
+      "moteurArriere": [
+       64.7,
+       57.9
+      ],
+      "moteurAvant": [
+       33.1,
+       35.3
+      ],
+      "batterie": [
+       39.4,
+       61.7
+      ],
+      "freins": [
+       54,
+       74.2
+      ],
+      "jantes": [
+       21.6,
+       58.2
+      ],
+      "suspension": [
+       73.9,
+       46.8
+      ],
+      "directionArriere": [
+       66.7,
+       76.4
+      ],
+      "sieges": [
+       41.1,
+       33.2
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-a-carrera",
+      "width": 1614,
+      "height": 889,
+      "alt": "Porsche 356 A 1500 GS Carrera verte de 1956, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alf van Beem",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nationale_oldtimerdag_Zandvoort_2010%2C_1956_PORSCHE_356A_1500_GS_CARRERA%2C_AL-42-19_pic1.JPG",
+      "edits": "détourée",
+      "neons": [
+       "#718d94",
+       "#47595a"
+      ],
+      "wheels": [
+       [
+        42,
+        99
+       ],
+       [
+        6,
+        66
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "b",
+   "base": "356b-1600",
+   "forme": "porsche-356-b",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "note": "Nuanciers de 1960 à 1963 : certaines teintes n’ont duré que deux ans.",
+    "liste": [
+     {
+      "nom": "Slate Grey",
+      "teinte": "#5e6468"
+     },
+     {
+      "nom": "Ruby Red",
+      "teinte": "#8c1a24"
+     },
+     {
+      "nom": "Aetna Blue",
+      "teinte": "#7fa3ae"
+     },
+     {
+      "nom": "Oslo Blue",
+      "teinte": "#2f4a63"
+     },
+     {
+      "nom": "Royal Blue",
+      "teinte": "#1f3a72"
+     },
+     {
+      "nom": "Bali Blue",
+      "teinte": "#26405e"
+     },
+     {
+      "nom": "Ivory",
+      "teinte": "#ece3cb"
+     },
+     {
+      "nom": "Champagne Yellow",
+      "teinte": "#ecdfa6"
+     },
+     {
+      "nom": "Condor Yellow",
+      "teinte": "#e3c25a"
+     },
+     {
+      "nom": "Fjord Green",
+      "teinte": "#6f8f7c"
+     },
+     {
+      "nom": "Smyrna Green",
+      "teinte": "#4f6e4b"
+     },
+     {
+      "nom": "Heron Grey",
+      "teinte": "#a5a698"
+     },
+     {
+      "nom": "Signal Red",
+      "teinte": "#c4161c"
+     },
+     {
+      "nom": "Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     }
+    ]
+   },
+   "versions": {
+    "356b-1600": {
+     "sources": [
+      "b",
+      "rb",
+      "sb"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 330 mm",
+      "voies": "1 306 / 1 272 mm",
+      "jantes": "15 pouces, 4,5J, en acier",
+      "pav": "5.60 x 15",
+      "par": null,
+      "disques": "Aucun, tambours de 280 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Pare-chocs relevés, phares plus hauts, pare-brise d’une seule pièce",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-b-1600",
+      "width": 1641,
+      "height": 658,
+      "alt": "Porsche 356 B cabriolet bleue, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_356_B_Classic-Gala_2021_1X7A0119.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#37a4c8",
+       "#0b7e9d"
+      ],
+      "wheels": [
+       [
+        55,
+        99
+       ],
+       [
+        15,
+        95
+       ],
+       [
+        87,
+        92
+       ]
+      ]
+     }
+    },
+    "356b-1600s": {
+     "sources": [
+      "ubs"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 4-cylindres 1,6 litre atmosphérique passe de 60 à 75 ch"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-b-1600s",
+      "width": 1826,
+      "height": 1119,
+      "alt": "Porsche 356 B 1600 Super cabriolet crème de 1959, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1959_Porsche_356_B_1600_Super.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d9c5a3",
+       "#b5a88e"
+      ],
+      "wheels": [
+       [
+        36,
+        99
+       ],
+       [
+        6,
+        62
+       ]
+      ]
+     }
+    },
+    "356b-super90": {
+     "sources": [
+      "b",
+      "s90"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressort compensateur à l’arrière, amortisseurs Koni",
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "15 pouces, 4,5J, en acier",
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Celui de la 1600, « 90 » ajouté au logo arrière",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 4-cylindres 1,6 litre atmosphérique passe de 60 à 90 ch",
+      "suspension": "Ressort compensateur à l’arrière, amortisseurs Koni"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       280,
+       280
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "suspension"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false,
+      "tambours": true
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-b-super-90",
+      "width": 1316,
+      "height": 964,
+      "alt": "Porsche 356 B Super 90 grise de 1963, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_356_B_1600_Super_90_Coup%C3%A9_%281963%29_%2855672524837%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7f7d7b",
+       "#443f3c"
+      ],
+      "wheels": [
+       [
+        57,
+        95
+       ],
+       [
+        94,
+        47
+       ]
+      ]
+     }
+    },
+    "356b-carrera2": {
+     "sources": [
+      "b",
+      "uc2"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": "Disques aux quatre roues",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2 litres à quatre arbres à cames, 140 ch, au lieu du 1,6 litre de 60 ch",
+      "freins": "Disques aux quatre roues au lieu des tambours"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       274,
+       285
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-b",
+      "width": 1825,
+      "height": 1119,
+      "alt": "Porsche 356 B Carrera 2 bleu nuit de 1963, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1963_Porsche_356_B_Carrera_2.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6c82b8",
+       "#263a75"
+      ],
+      "wheels": [
+       [
+        34.5,
+        98
+       ],
+       [
+        8,
+        61
+       ],
+       [
+        92,
+        93
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "c",
+   "base": "356c-1600",
+   "forme": "porsche-356-b",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "note": "Nuancier de 1963 à 1965.",
+    "liste": [
+     {
+      "nom": "Slate Grey",
+      "teinte": "#5e6468"
+     },
+     {
+      "nom": "Ruby Red",
+      "teinte": "#8c1a24"
+     },
+     {
+      "nom": "Sky Blue",
+      "teinte": "#7fa8c4"
+     },
+     {
+      "nom": "Light Ivory",
+      "teinte": "#efe8d5"
+     },
+     {
+      "nom": "Champagne Yellow",
+      "teinte": "#ecdfa6"
+     },
+     {
+      "nom": "Irish Green",
+      "teinte": "#0f6b3c"
+     },
+     {
+      "nom": "Signal Red",
+      "teinte": "#c4161c"
+     },
+     {
+      "nom": "Dolphin Grey",
+      "teinte": "#8d9290"
+     },
+     {
+      "nom": "Togo Brown",
+      "teinte": "#5a4032"
+     },
+     {
+      "nom": "Bali Blue",
+      "teinte": "#26405e"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     }
+    ]
+   },
+   "versions": {
+    "356c-1600": {
+     "sources": [
+      "c",
+      "rc",
+      "d9"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "15 pouces, 4,5J, en acier",
+      "pav": "5.60 x 15",
+      "par": null,
+      "disques": "274,5 / 285 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": "Planche de bord redessinée"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       274,
+       285
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-c",
+      "width": 1714,
+      "height": 1008,
+      "alt": "Porsche 356 ivoire de 1966, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1966_Porsche_356_1600_Coupe.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d9d3b8",
+       "#b5ab84"
+      ],
+      "wheels": [
+       [
+        67.5,
+        99.5
+       ],
+       [
+        94,
+        65.5
+       ],
+       [
+        9,
+        86
+       ]
+      ]
+     }
+    },
+    "356c-1600sc": {
+     "sources": [
+      "c",
+      "usc",
+      "rc",
+      "d9"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 314 mm",
+      "voies": "1 308 / 1 270 mm",
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": "274,5 / 285 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 4-cylindres 1,6 litre atmosphérique passe de 75 à 95 ch"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       274,
+       285
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-sc",
+      "width": 1562,
+      "height": 860,
+      "alt": "Porsche 356 SC jaune clair de 1964, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Greg Gjerdingen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1964_Porsche_356SC_Reutter_Coupe_%2834856741505%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#eee2b1",
+       "#cebe87"
+      ],
+      "wheels": [
+       [
+        60,
+        99
+       ],
+       [
+        93,
+        68
+       ]
+      ]
+     }
+    },
+    "356c-carrera2": {
+     "sources": [
+      "c",
+      "uc2"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2 litres à quatre arbres à cames, 130 ch, au lieu du 1,6 litre de 75 ch"
+     },
+     "schema": {
+      "rayon": 0.338,
+      "jante": 0.564,
+      "pneus": [
+       0.15,
+       0.15
+      ],
+      "disques": [
+       274,
+       285
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "torsion": "travers",
+      "deuxPlaces": false
+     },
+     "points": {
+      "moteur": [
+       71.4,
+       60.4
+      ],
+      "turbos": [
+       69.4,
+       84.2
+      ],
+      "hybride": [
+       35.4,
+       44.2
+      ],
+      "integrale": [
+       45.3,
+       53.4
+      ],
+      "boite": [
+       57.7,
+       58.6
+      ],
+      "aileron": [
+       15.9,
+       53.3
+      ],
+      "moteurArriere": [
+       64.1,
+       57.6
+      ],
+      "moteurAvant": [
+       32.7,
+       35
+      ],
+      "batterie": [
+       39,
+       61.4
+      ],
+      "freins": [
+       53.5,
+       73.8
+      ],
+      "jantes": [
+       21.2,
+       57.9
+      ],
+      "suspension": [
+       73.3,
+       46.5
+      ],
+      "directionArriere": [
+       66.1,
+       76
+      ],
+      "sieges": [
+       40.6,
+       32.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/356-c-carrera-2",
+      "width": 1654,
+      "height": 1137,
+      "alt": "Porsche 356 Carrera 2 grise, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Brett Weinstein",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SC06_Porsche_356_Carrera_2_Coupe.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7d848a",
+       "#5b6265"
+      ],
+      "wheels": [
+       [
+        75,
+        95
+       ],
+       [
+        97,
+        58
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

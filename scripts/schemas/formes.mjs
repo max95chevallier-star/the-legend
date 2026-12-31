@@ -13,6 +13,21 @@ const classique = ({ longueur: l, large: w, empattement = 2.272 }) => ({
   },
 });
 
+// 356 : tout en rondeurs, quatre cylindres à plat derrière l'essieu arrière.
+const goutte = ({ longueur: l, large: w, haut: h, phare = 0.6 }) => ({
+  moteur: "boxer", empattement: 2.1, decale: 0.82 - l / 2 + 1.05, voie: 1.42, rayon: 0.33, siegeArriere: 0.46, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.5, 0], angle: 13.8,
+  carrosserie: {
+    longueur: l, demiToit: 0.56, ceinture: 0.86, portes: [1.42, 2.4],
+    haut: [[0, 0.38], [0.05, 0.5], [0.2, 0.61], [0.55, 0.74], [1.0, 0.83], [1.5, 0.88], [2.5, 0.89], [3.0, 0.85], [3.4, 0.75], [l - 0.22, 0.6], [l - 0.05, 0.46], [l, 0.38]],
+    bas: [[0, 0.28], [0.08, 0.21], [0.4, 0.18], [3.4, 0.19], [l - 0.2, 0.26], [l, 0.33]],
+    largeur: [[0, 0.42], [0.05, 0.56], [0.22, 0.7], [0.8, w - 0.03], [1.4, w - 0.02], [2.2, w], [2.9, w - 0.01], [3.35, w - 0.06], [l - 0.25, 0.64], [l - 0.06, 0.46], [l, 0.34]],
+    ailes: [[0.55, 0.6, 0.09, 0.46], [2.9, 0.64, 0.05, 0.5]],
+    toit: [[1.1, 0.82], [1.24, 0.98], [1.46, h - 0.13], [1.75, h - 0.02], [2.05, h], [2.45, h - 0.06], [2.85, h - 0.2], [3.25, h - 0.39], [3.6, h - 0.6]],
+    phareRond: true, phares: [0.24, phare, 0.6], feux: [l - 0.12, 0.5, 0.52],
+    aileron: { becquet: [3.5, 0.8], fixe: [3.6, 0.85], haut: [3.6, 1.0] },
+  },
+});
+
 // Boxster et Cayman : moteur au centre, deux places. `coupe` = toit du Cayman, sinon capote fermée.
 const centrale = ({ longueur: l, large: w, empattement: e, coupe }) => ({
   moteur: "central", empattement: e, decale: 0.9 - l / 2 + e / 2, voie: 2 * w - 0.27, rayon: 0.32, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.48, 0], angle: 14.2,
@@ -137,6 +152,22 @@ export const formes = {
   "porsche-macan-xab": suv({ longueur: 4.784, large: 0.969, haut: 1.622, empattement: 2.893, avant: 0.89, moteur: null, coule: 0.13 }),
   "porsche-panamera-970": berline({ longueur: 4.97, large: 0.965, haut: 1.418, empattement: 2.92 }),
   "porsche-panamera-971": berline({ longueur: 5.049, large: 0.968, haut: 1.423, empattement: 2.95, fuite: 0.03 }),
+  "porsche-356-a": goutte({ longueur: 3.95, large: 0.835, haut: 1.295 }),
+  "porsche-356-b": goutte({ longueur: 4.01, large: 0.835, haut: 1.32, phare: 0.65 }),
+  // 914 : moteur central, capots plats, arceau et toit amovible
+  "porsche-914": {
+    moteur: "central", empattement: 2.45, decale: 0.8 - 3.985 / 2 + 2.45 / 2, voie: 1.4, rayon: 0.315, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.46, 0], angle: 13.8,
+    carrosserie: {
+      longueur: 3.985, demiToit: 0.6, ceinture: 0.82, carre: 0.4, hayon: 0.62, portes: [1.45, 2.4],
+      haut: [[0, 0.42], [0.04, 0.54], [0.18, 0.61], [0.6, 0.69], [1.1, 0.77], [1.5, 0.82], [2.4, 0.84], [3.1, 0.83], [3.6, 0.8], [3.85, 0.76], [3.95, 0.64], [3.985, 0.5]],
+      bas: [[0, 0.32], [0.06, 0.22], [0.35, 0.16], [3.4, 0.17], [3.85, 0.26], [3.985, 0.36]],
+      largeur: [[0, 0.62], [0.05, 0.7], [0.22, 0.77], [0.8, 0.815], [1.5, 0.81], [2.4, 0.815], [3.1, 0.825], [3.6, 0.8], [3.85, 0.76], [3.95, 0.7], [3.985, 0.62]],
+      ailes: [[0.55, 0.68, 0.07, 0.5], [3.1, 0.72, 0.03, 0.5]],
+      toit: [[1.12, 0.77], [1.3, 0.97], [1.52, 1.15], [1.72, 1.22], [2.1, 1.23], [2.4, 1.22], [2.62, 1.18], [2.74, 1.04], [2.84, 0.82]],
+      phares: [0.22, 0.6, 0.6], feux: [3.95, 0.66, 0.68],
+      aileron: { becquet: [3.7, 0.85], fixe: [3.7, 0.95], haut: [3.7, 1.1] },
+    },
+  },
   // les quatre Porsche à boîte arrière
   "porsche-924": transaxle({ longueur: 4.213, large: 0.843, haut: 1.27, empattement: 2.4 }),
   "porsche-944": transaxle({ longueur: 4.2, large: 0.868, haut: 1.275, empattement: 2.4 }),
