@@ -4,12 +4,9 @@ import FriseHistoire from "../components/marque/FriseHistoire";
 import FilmAccueil from "../components/vitrine/FilmAccueil";
 import Observateur from "../components/vitrine/Observateur";
 import Passage from "../components/vitrine/Passage";
-import { designers, designersDe, histoire, marques, modeles, TYPES } from "../lib/donnees";
+import { designers, designersDe, histoire, marques, modeles } from "../lib/donnees";
 import { nombre } from "../lib/format";
 import { liens } from "../lib/liens";
-import type { BodyType } from "../lib/types";
-
-const TYPES_ACCUEIL: BodyType[] = ["berline", "coupe", "sportive", "supercar", "cabriolet", "suv", "gt"];
 
 export default function Accueil() {
   const chiffres = [
@@ -96,34 +93,6 @@ export default function Accueil() {
           ))}
         </ul>
       </section>
-      <section aria-labelledby="types" className="mt-24 border-t border-filet md:mt-40">
-        <h2 id="types" className="sr-only">
-          Explorer par type
-        </h2>
-        <ul>
-          {TYPES_ACCUEIL.map((t) => {
-            const n = modeles.filter((m) => m.types.includes(t)).length;
-            const ligne = "conteneur flex items-baseline justify-between gap-6 py-4 md:py-6";
-            const nom = "titre text-[clamp(36px,7.5vw,112px)]";
-            return (
-              <li key={t} className="border-b border-filet">
-                {n > 0 ? (
-                  <Link href={liens.type(t)} className={`${ligne} group transition-colors duration-300 hover:bg-texte hover:text-fond focus-visible:-outline-offset-4`}>
-                    <span className={`${nom} transition-transform duration-500 ease-doux group-hover:translate-x-3`}>{TYPES[t]}</span>
-                    <span className="chiffres text-lg md:text-2xl">{n}</span>
-                  </Link>
-                ) : (
-                  <span className={`${ligne} text-discret`}>
-                    <span className={`${nom}`}>{TYPES[t]}</span>
-                    <span className="text-sm">Bientôt</span>
-                  </span>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
       </Passage>
     </>
   );

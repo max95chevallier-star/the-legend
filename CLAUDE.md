@@ -45,8 +45,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Mini-carte des usines : les numéros trop proches s'écartent tout seuls (CarteUsines.tsx).
 - Site en ligne : https://the-legend-gamma.vercel.app (Vercel republie à chaque envoi sur la branche par défaut).
 - Accueil (demande de Max : sobriété) : film, chiffres, histoire de l'automobile électrique et thermique
-  (data/histoire.json, même frise que « Son histoire »), designers (un nom chacun), types. Ne pas remettre d'écran de
-  voiture (décennies, 911, légende du jour) : retirés à sa demande.
+  (data/histoire.json, même frise que « Son histoire »), designers (un nom chacun). Ne pas remettre d'écran de
+  voiture (décennies, 911, légende du jour) ni la liste des types : retirés à sa demande.
 - Pas de doublon d'appellation (demande de Max) : le carrossier n'est pas répété s'il est déjà cité comme designer.
 - Défilement (demande de Max) : sur toute page avec une image en haut, l'entourer de `<Passage image={…}>`
   (components/vitrine/Passage.tsx) : l'image reste fixe et s'efface, le texte glisse par-dessus. Ne pas mettre
