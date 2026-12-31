@@ -1,0 +1,467 @@
+{
+ "generations": [
+  {
+   "slug": "968",
+   "base": "968",
+   "nom": "968",
+   "couleurs": {
+    "sources": [
+     "pcs",
+     "sts"
+    ],
+    "note": "Teintes des Club Sport et Turbo S.",
+    "liste": [
+     {
+      "nom": "Grand Prix White",
+      "teinte": "#f1f0ea"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Speed Yellow",
+      "teinte": "#f6c500"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Blood Orange",
+      "teinte": "#d8401f"
+     },
+     {
+      "nom": "Silver",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Maritime Blue",
+      "teinte": "#1d3f9c"
+     },
+     {
+      "nom": "Midnight Blue",
+      "teinte": "#1b2547"
+     }
+    ]
+   },
+   "versions": {
+    "968": {
+     "sources": [
+      "a",
+      "ams",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 275 mm",
+      "voies": "1 472 / 1 450 mm",
+      "jantes": "16 pouces",
+      "pav": "205/55 R16",
+      "par": "225/50 R16",
+      "disques": "298 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": "Réglages électriques",
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.643,
+      "pneus": [
+       0.205,
+       0.225
+      ],
+      "disques": [
+       298,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       30.9,
+       20.6
+      ],
+      "turbos": [
+       27.8,
+       45.3
+      ],
+      "hybride": [
+       73.9,
+       56.3
+      ],
+      "integrale": [
+       47.2,
+       49.6
+      ],
+      "boite": [
+       60.6,
+       56.2
+      ],
+      "aileron": [
+       14.9,
+       50.1
+      ],
+      "moteurArriere": [
+       67.4,
+       59.3
+      ],
+      "moteurAvant": [
+       32.1,
+       34
+      ],
+      "batterie": [
+       40.2,
+       60.2
+      ],
+      "freins": [
+       56.8,
+       75.8
+      ],
+      "jantes": [
+       20.6,
+       56.4
+      ],
+      "suspension": [
+       76.4,
+       47.3
+      ],
+      "directionArriere": [
+       69.5,
+       76.5
+      ],
+      "sieges": [
+       41.9,
+       32.5
+      ]
+     },
+     "image": {
+      "src": "/voitures/968",
+      "width": 1838,
+      "height": 848,
+      "alt": "Porsche 968 jaune de 1995, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1995_Porsche_968_Coup%C3%A9_in_Speed_Yellow%2C_front_right.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#eeddae",
+       "#d3b55c"
+      ],
+      "wheels": [
+       [
+        48,
+        99.5
+       ],
+       [
+        8,
+        72
+       ],
+       [
+        85,
+        91
+       ]
+      ]
+     }
+    },
+    "cs": {
+     "sources": [
+      "fcs",
+      "scs",
+      "pcs",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Plus ferme, caisse abaissée de 20 mm",
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "17 pouces, Cup, couleur carrosserie, 7,5J et 9J",
+      "pav": null,
+      "par": null,
+      "disques": "298 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Grand logo « Club Sport » sur les portes",
+      "sieges": "Baquets Recaro, dossier couleur carrosserie",
+      "interieur": "Volant à trois branches, vitres manuelles, moquette allégée"
+     },
+     "reperes": {
+      "suspension": "Suspension plus ferme, caisse abaissée de 20 mm",
+      "jantes": "Jantes Cup de 17 pouces au lieu de 16, couleur carrosserie",
+      "sieges": "Baquets Recaro à l’avant, plus de places arrière"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.69,
+      "pneus": [
+       0.225,
+       0.255
+      ],
+      "disques": [
+       298,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "suspension",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       30.9,
+       20.6
+      ],
+      "turbos": [
+       27.8,
+       45.3
+      ],
+      "hybride": [
+       73.9,
+       56.3
+      ],
+      "integrale": [
+       47.2,
+       49.6
+      ],
+      "boite": [
+       60.6,
+       56.2
+      ],
+      "aileron": [
+       14.9,
+       50.1
+      ],
+      "moteurArriere": [
+       67.4,
+       59.3
+      ],
+      "moteurAvant": [
+       32.1,
+       34
+      ],
+      "batterie": [
+       40.2,
+       60.2
+      ],
+      "freins": [
+       56.8,
+       75.8
+      ],
+      "jantes": [
+       20.6,
+       56.4
+      ],
+      "suspension": [
+       76.4,
+       47.3
+      ],
+      "directionArriere": [
+       69.5,
+       76.5
+      ],
+      "sieges": [
+       41.9,
+       32.5
+      ]
+     },
+     "image": {
+      "src": "/voitures/968-cs",
+      "width": 1568,
+      "height": 855,
+      "alt": "Porsche 968 Club Sport blanche de 1994, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1994_Porsche_968_Clubsport.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ccd7d9",
+       "#b6c3cb"
+      ],
+      "wheels": [
+       [
+        64,
+        97
+       ],
+       [
+        96,
+        59
+       ]
+      ]
+     }
+    },
+    "turbos": {
+     "sources": [
+      "sts",
+      "ats"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Châssis Sport réglable, caisse abaissée de 20 mm",
+      "direction": null,
+      "braquage": "10,9 m",
+      "hauteur": "1 275 mm",
+      "voies": "1 470 / 1 450 mm",
+      "jantes": "18 pouces, Speedline en trois parties, 8J et 10J",
+      "pav": "235/40 R18",
+      "par": "265/35 R18",
+      "disques": "322 / 299 mm, percés",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "Baquets Recaro, dossier couleur carrosserie",
+      "interieur": "Celui de la Club Sport, noir seulement"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 3,0 litres turbo, 305 ch, au lieu du 4-cylindres 3,0 litres atmosphérique de 240 ch",
+      "turbos": "Un turbocompresseur",
+      "boite": "Boîte manuelle renforcée, différentiel Torsen",
+      "suspension": "Châssis Sport réglable, caisse abaissée de 20 mm",
+      "freins": "Disques percés de 322 mm à l’avant au lieu de 298, étriers rouges",
+      "jantes": "Jantes de 18 pouces au lieu de 16, pneus de 235 et 265 mm de large",
+      "sieges": "Baquets Recaro à l’avant, plus de places arrière"
+     },
+     "schema": {
+      "rayon": 0.322,
+      "jante": 0.71,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       322,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "boite",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       30.9,
+       20.6
+      ],
+      "turbos": [
+       27.8,
+       45.3
+      ],
+      "hybride": [
+       73.9,
+       56.3
+      ],
+      "integrale": [
+       47.2,
+       49.6
+      ],
+      "boite": [
+       60.6,
+       56.2
+      ],
+      "aileron": [
+       14.9,
+       50.1
+      ],
+      "moteurArriere": [
+       67.4,
+       59
+      ],
+      "moteurAvant": [
+       32.1,
+       33.7
+      ],
+      "batterie": [
+       40.2,
+       60.2
+      ],
+      "freins": [
+       56.8,
+       75.5
+      ],
+      "jantes": [
+       20.6,
+       56.1
+      ],
+      "suspension": [
+       76.4,
+       47.3
+      ],
+      "directionArriere": [
+       69.5,
+       76.5
+      ],
+      "sieges": [
+       41.9,
+       32.5
+      ]
+     },
+     "image": {
+      "src": "/voitures/968-turbo-s",
+      "width": 1833,
+      "height": 955,
+      "alt": "Porsche 968 Turbo S grise de 1993, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1993_Porsche_968_Turbo_S_in_Zermattsilber%2C_front_right.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c1c0c0",
+       "#84847e"
+      ],
+      "wheels": [
+       [
+        39,
+        96
+       ],
+       [
+        6,
+        63
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

@@ -108,8 +108,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1984,
+        "verified": true,
+        "source": "a20"
       },
       "powerCh": {
         "value": 125,
@@ -117,8 +118,9 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 165,
+        "verified": true,
+        "source": "a20"
       },
       "gearbox": {
         "value": null,
@@ -160,8 +162,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2479,
+        "verified": true,
+        "source": "as"
       },
       "powerCh": {
         "value": 150,
@@ -176,8 +179,9 @@
         "note": "210 Nm en 1988."
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports ou automatique",
+        "verified": true,
+        "source": "rs"
       },
       "zeroToHundredS": {
         "value": 8.5,
@@ -216,8 +220,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1984,
+        "verified": true,
+        "source": "at"
       },
       "powerCh": {
         "value": 170,
@@ -247,8 +252,9 @@
         "note": "230 km/h à partir de 1981."
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1200,
+        "verified": true,
+        "source": "at"
       },
       "from": {
         "value": 1979,
@@ -272,8 +278,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1984,
+        "verified": true,
+        "source": "gt"
       },
       "powerCh": {
         "value": 210,
@@ -285,8 +292,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "gt"
       },
       "zeroToHundredS": {
         "value": 6.9,
@@ -325,8 +333,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1984,
+        "verified": true,
+        "source": "rgts"
       },
       "powerCh": {
         "value": 245,
@@ -334,20 +343,24 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 335,
+        "verified": true,
+        "source": "rgts"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "sgts"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.2,
+        "verified": true,
+        "source": "rgts"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 250,
+        "verified": true,
+        "source": "rgts"
       },
       "weightKg": {
         "value": 1121,
@@ -375,8 +388,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1984,
+        "verified": true,
+        "source": "w"
       },
       "powerCh": {
         "value": 270,
@@ -424,8 +438,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1984,
+        "verified": true,
+        "source": "ugtr"
       },
       "powerCh": {
         "value": 375,
@@ -433,20 +448,23 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 405,
+        "verified": true,
+        "source": "ugtr"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "ugtr"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 290,
+        "verified": true,
+        "source": "ugtr"
       },
       "weightKg": {
         "value": 930,
@@ -592,6 +610,97 @@
       "title": "Quand la 924 redéfinit Porsche",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/de_CH/2026/historie/porsche-transaxle-modelle-924-neuausrichtung-42963.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a20",
+      "title": "924 2.0, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-924-2.0-125hp-6700",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "at",
+      "title": "924 Turbo, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-924-2.0-turbo-170hp-6696",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as",
+      "title": "924 S, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-924-2.5-s-150hp-6698",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "agt",
+      "title": "924 Carrera GT, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-924-2.0-carrera-gt-209hp-6695",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x78",
+      "title": "924 de 1978, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/339",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ebc",
+      "title": "Disques de frein des 924, 944, 968 et 928, tableau des diamètres",
+      "publisher": "EBC, chez Design 911",
+      "url": "https://www.design911.co.uk/porsche/944-1982-91/ebc-standard-brake-disc/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs",
+      "title": "924 S, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-924s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rgts",
+      "title": "924 Carrera GTS, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-924-gts",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ptu",
+      "title": "924 Turbo",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/germany/accessoriesandservice/classic/models/924/924-turbo/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt",
+      "title": "924 Carrera GT, caractéristiques",
+      "publisher": "924gt.com",
+      "url": "https://924gt.com/specification.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sgts",
+      "title": "924 Carrera GTS, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/porsche-924-carrera-gts-specs",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ptr",
+      "title": "924 Carrera GTS Clubsport",
+      "publisher": "Petrolicious",
+      "url": "https://petrolicious.com/is-the-924-carrera-gts-clubsport-the-ultimate-front-engined-porsche-driver-s-car",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ugtr",
+      "title": "924 Carrera GTR, fiche technique",
+      "publisher": "Ultimatecarpage",
+      "url": "https://www.ultimatecarpage.com/spec/6604/Porsche-924-Carrera-GTR.html",
       "accessed": "2026-12-31"
     }
   ]

@@ -59,6 +59,20 @@ const berline = ({ longueur: l, large: w, haut: h, empattement: e, avant = 0.93,
   },
 });
 
+// Coupé à moteur avant et boîte arrière (924, 944, 968, 928) : nez plongeant, grande lunette. `rond` = nez plus bombé.
+const transaxle = ({ longueur: l, large: w, haut: h, empattement: e, avant = 0.86, rayon = 0.31, nez = 0, rond = 0 }) => ({
+  moteur: "avant", transaxle: true, empattement: e, decale: avant - l / 2 + e / 2, voie: 2 * w - 0.27, rayon, siegeArriere: 0.44, camera: [5.9, 4.0, 6.6], vise: [0.04, 0.46, 0], angle: 14.2,
+  carrosserie: {
+    longueur: l, demiToit: 0.6, ceinture: 0.86, portes: [1.62, 2.7],
+    haut: [[0, 0.44], [0.05, 0.54 + rond], [0.25, 0.62 + rond], [0.7, 0.72 + rond], [1.25, 0.82], [1.7, 0.87], [2.7, 0.9], [3.3, 0.91], [l - 0.35, 0.89], [l - 0.12, 0.85], [l - 0.03, 0.7], [l, 0.52]],
+    bas: [[0, 0.3], [0.1, 0.2], [0.45, 0.15], [l - 0.7, 0.16], [l - 0.2, 0.26], [l, 0.38]],
+    largeur: [[0, 0.56 + nez], [0.06, 0.68 + nez], [0.28, 0.79], [avant, w - 0.01], [1.6, w - 0.035], [2.5, w - 0.03], [avant + e, w], [l - 0.4, w - 0.05], [l - 0.08, 0.72], [l, 0.6]],
+    ailes: [[avant - 0.1, 0.68, 0.07, 0.55], [avant + e - 0.05, 0.74, 0.05, 0.55]],
+    toit: [[1.3, 0.83], [1.52, 0.98], [1.85, 1.17], [2.12, h - 0.02], [2.4, h], [2.75, h - 0.04], [3.2, h - 0.14], [3.65, h - 0.27], [l - 0.32, 0.92]],
+    phares: [0.42, 0.66 + rond, 0.6], feux: [l - 0.05, 0.72, 0.56],
+  },
+});
+
 // Silhouettes et cadrage : une par modèle (cotes en mètres, x = 0 à l'avant).
 export const formes = {
   "porsche-taycan": {
@@ -123,4 +137,10 @@ export const formes = {
   "porsche-macan-xab": suv({ longueur: 4.784, large: 0.969, haut: 1.622, empattement: 2.893, avant: 0.89, moteur: null, coule: 0.13 }),
   "porsche-panamera-970": berline({ longueur: 4.97, large: 0.965, haut: 1.418, empattement: 2.92 }),
   "porsche-panamera-971": berline({ longueur: 5.049, large: 0.968, haut: 1.423, empattement: 2.95, fuite: 0.03 }),
+  // les quatre Porsche à boîte arrière
+  "porsche-924": transaxle({ longueur: 4.213, large: 0.843, haut: 1.27, empattement: 2.4 }),
+  "porsche-944": transaxle({ longueur: 4.2, large: 0.868, haut: 1.275, empattement: 2.4 }),
+  "porsche-968": transaxle({ longueur: 4.32, large: 0.868, haut: 1.275, empattement: 2.4, avant: 0.9, rond: 0.03 }),
+  "porsche-928": transaxle({ longueur: 4.447, large: 0.918, haut: 1.3, empattement: 2.5, avant: 0.93, rayon: 0.33, rond: 0.05 }),
+  "porsche-928-s4": transaxle({ longueur: 4.52, large: 0.918, haut: 1.282, empattement: 2.5, avant: 0.98, rayon: 0.325, rond: 0.05, nez: 0.05 }),
 };

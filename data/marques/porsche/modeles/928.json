@@ -308,20 +308,24 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports ou automatique",
+        "verified": true,
+        "source": "a"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.2,
+        "verified": true,
+        "source": "a"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "a"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1450,
+        "verified": true,
+        "source": "a"
       },
       "from": {
         "value": 1977,
@@ -360,8 +364,9 @@
         "source": "de"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports ou automatique",
+        "verified": true,
+        "source": "as"
       },
       "zeroToHundredS": {
         "value": 6.6,
@@ -414,16 +419,19 @@
         "source": "de"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports ou automatique",
+        "verified": true,
+        "source": "as2"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.2,
+        "verified": true,
+        "source": "as2"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 255,
+        "verified": true,
+        "source": "as2"
       },
       "weightKg": {
         "value": null,
@@ -461,12 +469,14 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 430,
+        "verified": true,
+        "source": "as4"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports ou automatique",
+        "verified": true,
+        "source": "x89"
       },
       "zeroToHundredS": {
         "value": 5.9,
@@ -479,8 +489,9 @@
         "source": "de"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1580,
+        "verified": true,
+        "source": "as4"
       },
       "from": {
         "value": 1987,
@@ -514,25 +525,29 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 430,
+        "verified": true,
+        "source": "agt"
       },
       "gearbox": {
-        "value": "Manuelle",
+        "value": "Manuelle, 5 rapports",
         "verified": true,
-        "source": "de"
+        "source": "agt"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.8,
+        "verified": true,
+        "source": "agt"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 275,
+        "verified": true,
+        "source": "agt"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1580,
+        "verified": true,
+        "source": "agt"
       },
       "from": {
         "value": 1989,
@@ -566,24 +581,30 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 500,
+        "verified": true,
+        "source": "agts"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports ou automatique",
+        "verified": true,
+        "source": "x93"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.7,
+        "verified": true,
+        "source": "agts"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 275,
+        "verified": true,
+        "source": "agts"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1620,
+        "verified": true,
+        "source": "agts",
+        "note": "Environ, 1 600 à 1 630 kg selon les sources."
       },
       "from": {
         "value": 1992,
@@ -691,6 +712,104 @@
       "title": "Quand la 924 redéfinit Porsche",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/de_CH/2026/historie/porsche-transaxle-modelle-924-neuausrichtung-42963.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a",
+      "title": "928, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-928-4.5-v8-240hp-6732",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as",
+      "title": "928 S, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-928-4.7-s-300hp-6733",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as2",
+      "title": "928 S de 310 ch, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-928-4.7-s-v8-310hp-6734",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as4",
+      "title": "928 S4, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-928-5.0-s4-320hp-6736",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "agt",
+      "title": "928 GT, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-928-5.0-gt-v8-330hp-6737",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "agts",
+      "title": "928 GTS, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-928-5.4-gts-v8-350hp-6739",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x89",
+      "title": "928 S4 de 1989, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/271",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "x93",
+      "title": "928 GTS de 1993, fiche technique",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/276",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d9",
+      "title": "Disques de frein de la 928, tableau des diamètres",
+      "publisher": "Design 911",
+      "url": "https://www.design911.com/porsche/928-1978-95/brake-disc-standard/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ebc",
+      "title": "Disques de frein des 924, 944, 968 et 928, tableau des diamètres",
+      "publisher": "EBC, chez Design 911",
+      "url": "https://www.design911.co.uk/porsche/944-1982-91/ebc-standard-brake-disc/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs",
+      "title": "928 S, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-928/porsche-928s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs2",
+      "title": "928 S de 1984 à 1986, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-928/porsche-928-s2",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pc",
+      "title": "928, 928 S et 928 S4",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/928/928/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pg",
+      "title": "928 GT et 928 GTS",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/middle-east/_bahrain_/accessoriesandservice/classic/models/928/928-gt-gts/",
       "accessed": "2026-12-31"
     }
   ]

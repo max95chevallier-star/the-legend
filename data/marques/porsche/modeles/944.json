@@ -129,12 +129,14 @@
         "source": "de"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 220,
+        "verified": true,
+        "source": "fp"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1180,
+        "verified": true,
+        "source": "fp"
       },
       "from": {
         "value": 1982,
@@ -157,8 +159,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2681,
+        "verified": true,
+        "source": "r27"
       },
       "powerCh": {
         "value": 165,
@@ -183,8 +186,9 @@
         "verified": false
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1290,
+        "verified": true,
+        "source": "r27"
       },
       "from": {
         "value": 1988,
@@ -208,8 +212,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2479,
+        "verified": true,
+        "source": "as"
       },
       "powerCh": {
         "value": 190,
@@ -217,16 +222,19 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "rs"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "as"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.9,
+        "verified": true,
+        "source": "rs"
       },
       "topSpeedKmh": {
         "value": 232,
@@ -262,8 +270,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2990,
+        "verified": true,
+        "source": "as2"
       },
       "powerCh": {
         "value": 211,
@@ -276,8 +285,9 @@
         "source": "de"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "as2"
       },
       "zeroToHundredS": {
         "value": 6.8,
@@ -315,8 +325,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2479,
+        "verified": true,
+        "source": "at"
       },
       "powerCh": {
         "value": 220,
@@ -324,12 +335,14 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 330,
+        "verified": true,
+        "source": "at"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "at"
       },
       "zeroToHundredS": {
         "value": null,
@@ -341,8 +354,9 @@
         "source": "de"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1280,
+        "verified": true,
+        "source": "zp"
       },
       "from": {
         "value": 1985,
@@ -366,8 +380,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2479,
+        "verified": true,
+        "source": "ats"
       },
       "powerCh": {
         "value": 250,
@@ -380,12 +395,14 @@
         "source": "de"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "ats"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.7,
+        "verified": true,
+        "source": "rts"
       },
       "topSpeedKmh": {
         "value": 260,
@@ -421,8 +438,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2479,
+        "verified": true,
+        "source": "ats"
       },
       "powerCh": {
         "value": 250,
@@ -430,12 +448,14 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 350,
+        "verified": true,
+        "source": "ats"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "ats"
       },
       "zeroToHundredS": {
         "value": null,
@@ -587,6 +607,111 @@
       "title": "Porsche 944",
       "publisher": "Wikipedia (de)",
       "url": "https://de.wikipedia.org/wiki/Porsche_944",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fp",
+      "title": "Porsche 944 Coupé, fiche technique officielle",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:6d881b1d-040a-416e-b48e-4dd7ab061e65/Datenblatt%20Porsche%20944%20Coup%C3%A9_%231244.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a25",
+      "title": "944 2.5, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-944-2.5-163hp-6682",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as",
+      "title": "944 S, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-944-2.5-s-190hp-6683",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as2",
+      "title": "944 S2, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-944-3.0-s2-cat-211hp-6687",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "at",
+      "title": "944 Turbo, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-944-2.5-turbo-220hp-6684",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ats",
+      "title": "944 Turbo S, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-944-2.5-turbo-s-cat-250hp-6685",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "r25",
+      "title": "944 2.5, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-944-2-5-litre",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "r27",
+      "title": "944 2.7, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-944-2-7-litre",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs",
+      "title": "944 S, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-944s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs2",
+      "title": "944 S2, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-944-s2",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rt",
+      "title": "944 Turbo, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-944-turbo-220bhp",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rts",
+      "title": "944 Turbo S, fiche et histoire",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-924-944-and-968/porsche-944-turbo-s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ebc",
+      "title": "Disques de frein des 924, 944, 968 et 928, tableau des diamètres",
+      "publisher": "EBC, chez Design 911",
+      "url": "https://www.design911.co.uk/porsche/944-1982-91/ebc-standard-brake-disc/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "zp",
+      "title": "944 Turbo, mesures",
+      "publisher": "Zeperfs",
+      "url": "https://zeperfs.com/en/fiche1105-porsche-944-turbo",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "944, les couleurs par année",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=417119",
       "accessed": "2026-12-31"
     }
   ]

@@ -1,0 +1,839 @@
+{
+ "generations": [
+  {
+   "slug": "928",
+   "base": "928",
+   "nom": "928 et 928 S (1977-1986)",
+   "forme": "porsche-928",
+   "versions": {
+    "928": {
+     "sources": [
+      "a",
+      "d9",
+      "ebc",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "11,5 m",
+      "hauteur": "1 313 mm",
+      "voies": "1 551 / 1 530 mm",
+      "jantes": "15 ou 16 pouces",
+      "pav": "225/50 R16",
+      "par": "225/50 R16",
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Sans becquet",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.644,
+      "pneus": [
+       0.225,
+       0.225
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       30.5,
+       20.3
+      ],
+      "turbos": [
+       27.3,
+       45
+      ],
+      "hybride": [
+       75.1,
+       57.1
+      ],
+      "integrale": [
+       46.7,
+       49.2
+      ],
+      "boite": [
+       61.7,
+       57
+      ],
+      "aileron": [
+       14.2,
+       49.6
+      ],
+      "moteurArriere": [
+       68.6,
+       60.1
+      ],
+      "moteurAvant": [
+       31.6,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       60.4
+      ],
+      "freins": [
+       57.2,
+       77.5
+      ],
+      "jantes": [
+       19.4,
+       56.6
+      ],
+      "suspension": [
+       77.6,
+       48
+      ],
+      "directionArriere": [
+       70.7,
+       77.4
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/928",
+      "width": 1872,
+      "height": 708,
+      "alt": "Porsche 928 brune de 1978, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1978_Porsche_928_in_Copper_Brown_Metallic%2C_front_right.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#b4b5c7",
+       "#665d63"
+      ],
+      "wheels": [
+       [
+        54,
+        99
+       ],
+       [
+        9,
+        77
+       ],
+       [
+        86,
+        90
+       ]
+      ]
+     }
+    },
+    "s300": {
+     "sources": [
+      "as",
+      "rs",
+      "d9",
+      "ebc",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 280 mm",
+      "voies": "1 550 / 1 520 mm",
+      "jantes": "16 pouces, à fentes, 7J",
+      "pav": "225/50 R16",
+      "par": "225/50 R16",
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Becquets noirs à l’avant et à l’arrière",
+      "sieges": "Réglages électriques",
+      "interieur": "Climatisation à thermostat, volant à quatre branches"
+     },
+     "reperes": {
+      "moteur": "V8 4,7 litres atmosphérique, 300 ch, au lieu du V8 4,5 litres atmosphérique de 240 ch",
+      "sieges": "Sièges avant à réglages électriques"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.644,
+      "pneus": [
+       0.225,
+       0.225
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       30.5,
+       20.3
+      ],
+      "turbos": [
+       27.3,
+       45
+      ],
+      "hybride": [
+       75.1,
+       57.1
+      ],
+      "integrale": [
+       46.7,
+       49.2
+      ],
+      "boite": [
+       61.7,
+       57
+      ],
+      "aileron": [
+       14.2,
+       49.6
+      ],
+      "moteurArriere": [
+       68.6,
+       60.1
+      ],
+      "moteurAvant": [
+       31.6,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       60.4
+      ],
+      "freins": [
+       57.2,
+       77.5
+      ],
+      "jantes": [
+       19.4,
+       56.6
+      ],
+      "suspension": [
+       77.6,
+       48
+      ],
+      "directionArriere": [
+       70.7,
+       77.4
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/928-s-300",
+      "width": 1731,
+      "height": 845,
+      "alt": "Porsche 928 S rouge de 1983, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1983_Porsche_928_S_Auto.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#cb1a24",
+       "#ed7f7f"
+      ],
+      "wheels": [
+       [
+        66,
+        97
+       ],
+       [
+        96,
+        63
+       ]
+      ]
+     }
+    },
+    "s310": {
+     "sources": [
+      "as2",
+      "rs2",
+      "d9",
+      "ebc",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "11,5 m",
+      "hauteur": "1 282 mm",
+      "voies": "1 549 / 1 521 mm",
+      "jantes": "16 pouces, 7J",
+      "pav": "225/50 R16",
+      "par": "225/50 R16",
+      "disques": "282 / 289 mm, puis 304 / 299 mm en 1986",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Becquets noirs à l’avant et à l’arrière",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,7 litres atmosphérique, 310 ch, au lieu du V8 4,5 litres atmosphérique de 240 ch",
+      "freins": "Quatre pistons et disques de 304 / 299 mm à partir de 1986, ABS"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.644,
+      "pneus": [
+       0.225,
+       0.225
+      ],
+      "disques": [
+       304,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       30.5,
+       20.3
+      ],
+      "turbos": [
+       27.3,
+       45
+      ],
+      "hybride": [
+       75.1,
+       57.1
+      ],
+      "integrale": [
+       46.7,
+       49.2
+      ],
+      "boite": [
+       61.7,
+       57
+      ],
+      "aileron": [
+       14.2,
+       49.6
+      ],
+      "moteurArriere": [
+       68.6,
+       60.1
+      ],
+      "moteurAvant": [
+       31.6,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       60.4
+      ],
+      "freins": [
+       57.2,
+       77.5
+      ],
+      "jantes": [
+       19.4,
+       56.6
+      ],
+      "suspension": [
+       77.6,
+       48
+      ],
+      "directionArriere": [
+       70.7,
+       77.4
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/928-s-310",
+      "width": 1792,
+      "height": 882,
+      "alt": "Porsche 928 S grise de 1986, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Rutger van der Maar",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1986_Porsche_928_S_Automatic_front.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#959599",
+       "#4f4b4b"
+      ],
+      "wheels": [
+       [
+        47,
+        99
+       ],
+       [
+        7,
+        64
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "s4",
+   "base": "s4",
+   "nom": "928 S4, GT et GTS (1987-1995)",
+   "forme": "porsche-928-s4",
+   "versions": {
+    "s4": {
+     "sources": [
+      "as4",
+      "x89",
+      "pc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "11,7 m",
+      "hauteur": "1 282 mm",
+      "voies": "1 551 / 1 546 mm",
+      "jantes": "16 pouces",
+      "pav": "225/50 R16",
+      "par": "245/45 R16",
+      "disques": "304 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Nez arrondi, bas de caisse et baguettes couleur carrosserie, aileron noir",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.315,
+      "jante": 0.646,
+      "pneus": [
+       0.225,
+       0.245
+      ],
+      "disques": [
+       304,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       30.7,
+       20.4
+      ],
+      "turbos": [
+       27.5,
+       45.2
+      ],
+      "hybride": [
+       75.4,
+       57.2
+      ],
+      "integrale": [
+       46.9,
+       49.4
+      ],
+      "boite": [
+       61.9,
+       57.1
+      ],
+      "aileron": [
+       13.8,
+       49.2
+      ],
+      "moteurArriere": [
+       68.8,
+       60.3
+      ],
+      "moteurAvant": [
+       31.8,
+       33.8
+      ],
+      "batterie": [
+       40.7,
+       60.6
+      ],
+      "freins": [
+       57.4,
+       77.8
+      ],
+      "jantes": [
+       19.6,
+       56.8
+      ],
+      "suspension": [
+       77.8,
+       48.2
+      ],
+      "directionArriere": [
+       70.9,
+       77.6
+      ],
+      "sieges": [
+       42.3,
+       32.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/928-s4",
+      "width": 1833,
+      "height": 752,
+      "alt": "Porsche 928 S4 blanche de 1988, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_928_S4_in_Grand_Prix_White%2C_Front_Right%2C_07-27-2023.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ccd3d9",
+       "#959697"
+      ],
+      "wheels": [
+       [
+        55,
+        99.5
+       ],
+       [
+        10,
+        74
+       ],
+       [
+        89,
+        89
+       ]
+      ]
+     }
+    },
+    "gt": {
+     "sources": [
+      "agt",
+      "pg",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 282 mm",
+      "voies": null,
+      "jantes": "16 pouces, dessin propre à la GT",
+      "pav": "225/50 R16",
+      "par": "245/45 R16",
+      "disques": "304 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Aileron noir, bas de caisse couleur carrosserie",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le V8 5,0 litres atmosphérique passe de 320 à 330 ch",
+      "boite": "Boîte manuelle uniquement, différentiel autobloquant de série",
+      "jantes": "Jantes de 16 pouces au dessin propre à la GT"
+     },
+     "schema": {
+      "rayon": 0.315,
+      "jante": 0.646,
+      "pneus": [
+       0.225,
+       0.245
+      ],
+      "disques": [
+       304,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "boite",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       30.7,
+       20.4
+      ],
+      "turbos": [
+       27.5,
+       45.2
+      ],
+      "hybride": [
+       75.4,
+       57.2
+      ],
+      "integrale": [
+       46.9,
+       49.4
+      ],
+      "boite": [
+       61.9,
+       57.1
+      ],
+      "aileron": [
+       13.8,
+       49.2
+      ],
+      "moteurArriere": [
+       68.8,
+       60.3
+      ],
+      "moteurAvant": [
+       31.8,
+       33.8
+      ],
+      "batterie": [
+       40.7,
+       60.6
+      ],
+      "freins": [
+       57.4,
+       77.8
+      ],
+      "jantes": [
+       19.6,
+       56.8
+      ],
+      "suspension": [
+       77.8,
+       48.2
+      ],
+      "directionArriere": [
+       70.9,
+       77.6
+      ],
+      "sieges": [
+       42.3,
+       32.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/928-gt",
+      "width": 1717,
+      "height": 723,
+      "alt": "Porsche 928 GT rouge de 1990, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "nakhon100",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_928_GT_%2814069244337%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e45966",
+       "#aa1216"
+      ],
+      "wheels": [
+       [
+        93,
+        63
+       ],
+       [
+        44,
+        99
+       ]
+      ]
+     }
+    },
+    "gts": {
+     "sources": [
+      "agts",
+      "x93",
+      "pg"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "11,7 m",
+      "hauteur": "1 282 mm",
+      "voies": "1 551 / 1 616 mm",
+      "jantes": "17 pouces, Cup, 7,5J et 9J",
+      "pav": "225/45 R17",
+      "par": "255/40 R17",
+      "disques": "322 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Ailes arrière élargies, aileron couleur carrosserie, bandeau rouge entre les feux, rétroviseurs Cup",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 5,4 litres atmosphérique, 350 ch, au lieu du V8 5,0 litres atmosphérique de 320 ch",
+      "freins": "Disques de 322 / 299 mm au lieu de 304 / 299",
+      "jantes": "Jantes de 17 pouces au lieu de 16, pneus de 225 et 255 mm de large"
+     },
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.68,
+      "pneus": [
+       0.225,
+       0.255
+      ],
+      "disques": [
+       322,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       30.7,
+       20.4
+      ],
+      "turbos": [
+       27.5,
+       45.2
+      ],
+      "hybride": [
+       75.4,
+       57.2
+      ],
+      "integrale": [
+       46.9,
+       49.4
+      ],
+      "boite": [
+       61.9,
+       57.1
+      ],
+      "aileron": [
+       13.8,
+       49.2
+      ],
+      "moteurArriere": [
+       68.8,
+       60.1
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.7,
+       60.6
+      ],
+      "freins": [
+       57.4,
+       77.6
+      ],
+      "jantes": [
+       19.6,
+       56.7
+      ],
+      "suspension": [
+       77.8,
+       48.2
+      ],
+      "directionArriere": [
+       70.9,
+       77.6
+      ],
+      "sieges": [
+       42.3,
+       32.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/928-gts",
+      "width": 1855,
+      "height": 784,
+      "alt": "Porsche 928 GTS verte de 1993, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1993_Porsche_928_GTS_in_Wimbledon_Green%2C_front_right.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#89b0b8",
+       "#576b75"
+      ],
+      "wheels": [
+       [
+        49,
+        99.5
+       ],
+       [
+        7,
+        72
+       ],
+       [
+        88,
+        92
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

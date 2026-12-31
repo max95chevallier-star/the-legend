@@ -107,3 +107,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Comparaison de la Panamera : groupes 970-1, 970-2, 971, 976. Silhouettes par `berline()` dans formes.mjs ; `integrale: false` dans `schema` dessine une voiture à roues arrière motrices.
 - Comparaison du Macan : groupes 95b-1, 95b-2, 95b-3 (essence), xab (électrique, avec `reperes` propres : moteurs, batterie). `cylindres: 4` avec un moteur avant dessine un quatre-cylindres en ligne.
   La base de 2018 fait 180 kW en Europe : 245 ch (lancement européen de Porsche), pas 253.
+- Comparaison des 924, 944, 968 et 928 : une période par modèle, sauf la 928 (« 928 et 928 S » / « S4, GT et GTS »). Silhouettes par `transaxle()` dans formes.mjs : moteur à l'avant,
+  boîte devant l'essieu arrière. Les fiches de Philip Raby recopient des freins de 282 / 289 mm partout : pour les S2, Turbo et 928, suivre les tableaux EBC, Design 911 et Excellence.

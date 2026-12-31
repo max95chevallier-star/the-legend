@@ -101,8 +101,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2990,
+        "verified": true,
+        "source": "ams"
       },
       "powerCh": {
         "value": 240,
@@ -130,9 +131,9 @@
         "source": "de"
       },
       "weightKg": {
-        "value": 1400,
+        "value": 1370,
         "verified": true,
-        "source": "de"
+        "source": "a"
       },
       "from": {
         "value": 1991,
@@ -158,8 +159,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2990,
+        "verified": true,
+        "source": "fcs"
       },
       "powerCh": {
         "value": 240,
@@ -167,21 +169,25 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 305,
+        "verified": true,
+        "source": "ams",
+        "note": "Même moteur que la 968."
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "scs"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.5,
+        "verified": true,
+        "source": "fcs"
       },
       "topSpeedKmh": {
-        "value": 260,
+        "value": 252,
         "verified": true,
-        "source": "de"
+        "source": "fcs"
       },
       "weightKg": {
         "value": 1320,
@@ -209,8 +215,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2990,
+        "verified": true,
+        "source": "ats"
       },
       "powerCh": {
         "value": 305,
@@ -223,8 +230,9 @@
         "source": "de"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "sts"
       },
       "zeroToHundredS": {
         "value": 5.0,
@@ -237,8 +245,9 @@
         "source": "de"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1300,
+        "verified": true,
+        "source": "sts"
       },
       "from": {
         "value": 1993,
@@ -404,6 +413,62 @@
       "title": "Porsche 968",
       "publisher": "Wikipedia (de)",
       "url": "https://de.wikipedia.org/wiki/Porsche_968",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a",
+      "title": "968, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-968-3.0-240hp-6689",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ats",
+      "title": "968 Turbo S, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-968-3.0-8v-turbo-s-305hp-6690",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ebc",
+      "title": "Disques de frein des 924, 944, 968 et 928, tableau des diamètres",
+      "publisher": "EBC, chez Design 911",
+      "url": "https://www.design911.co.uk/porsche/944-1982-91/ebc-standard-brake-disc/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "scs",
+      "title": "968 Club Sport, histoire et caractéristiques",
+      "publisher": "Supercar Nostalgia",
+      "url": "https://supercarnostalgia.com/blog/porsche-968-club-sport",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sts",
+      "title": "968 Turbo S, histoire et caractéristiques",
+      "publisher": "Supercar Nostalgia",
+      "url": "https://supercarnostalgia.com/blog/porsche-968-turbo-s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pcs",
+      "title": "Guide de la 968 Club Sport",
+      "publisher": "Porsche",
+      "url": "https://www.porsche.com/stories/innovation/a-guide-to-the-porsche-968-club-sport/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fcs",
+      "title": "Porsche 968 CS Coupé, fiche technique officielle",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:0c352d6c-18d5-488e-b9a1-b095e8cb927e/Datenblatt%20Porsche%20968%20CS%20Coup%C3%A9_%231310.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ams",
+      "title": "924, 944, 968 et 928, données techniques",
+      "publisher": "auto motor und sport",
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-924-944-968-und-928-im-fahrbericht-kurven-stars-transaxle-porsche/technische-daten/",
       "accessed": "2026-12-31"
     }
   ]

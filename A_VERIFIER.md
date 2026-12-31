@@ -333,24 +333,32 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 ### 924
 
 - Général : exemplaires produits
-- Moteur 924 2.0 : cylindrée, couple, boîte, fin
-- Moteur 924 S : cylindrée, boîte
-- Moteur 924 Turbo : cylindrée, poids
-- Moteur 924 Carrera GT : cylindrée, couple, boîte
-- Moteur 924 Carrera GTS : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, fin
-- Moteur 924 Carrera GTS Clubsport : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, début, fin
-- Moteur 924 Carrera GTR : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, début, fin
+- Moteur 924 2.0 : boîte, fin
+- Moteur 924 Carrera GT : couple
+- Moteur 924 Carrera GTS : fin
+- Moteur 924 Carrera GTS Clubsport : couple, boîte, 0 à 100 km/h, vitesse maximale, début, fin
+- Moteur 924 Carrera GTR : 0 à 100 km/h, début, fin
+- Comparaison 924 2.0 (924) : places, suspension, direction, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 924 Turbo (924) : places, suspension, direction, pistons, etriers, sieges, interieur
+- Comparaison 924 S (924) : places, suspension, direction, braquage, pistons, etriers, sieges
+- Comparaison 924 Carrera GT (924) : places, direction, braquage, pistons, etriers, sieges
+- Comparaison 924 Carrera GTS (924) : places, suspension, direction, braquage, hauteur, voies, disques, pistons, etriers, sieges
+- Comparaison 924 Carrera GTS Clubsport (924) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers
+- Comparaison 924 Carrera GTR (924) : places, suspension, direction, braquage, hauteur, pav, par, disques, pistons, etriers, sieges, interieur
 
 ### 928
 
 - Général : prix de lancement
-- Moteur 928 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 928 S : boîte, poids
-- Moteur 928 S (310 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 928 S4 : couple, boîte, poids
-- Moteur 928 GT : couple, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 928 GTS : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 928 : couple
+- Moteur 928 S : poids
+- Moteur 928 S (310 ch) : poids
 - Édition 928 SE : année
+- Comparaison 928 (928) : places, suspension, direction, pistons, etriers, sieges, interieur
+- Comparaison 928 S (928) : places, suspension, direction, braquage, pistons, etriers
+- Comparaison 928 S (310 ch) (928) : places, suspension, direction, pistons, etriers, sieges, interieur
+- Comparaison 928 S4 (s4) : places, suspension, direction, etriers, sieges, interieur
+- Comparaison 928 GT (s4) : places, suspension, direction, braquage, voies, etriers, sieges, interieur
+- Comparaison 928 GTS (s4) : places, suspension, direction, etriers, sieges, interieur
 
 ### 935
 
@@ -372,13 +380,20 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 ### 944
 
-- Moteur 944 2.5 : vitesse maximale, poids, fin
-- Moteur 944 2.7 : cylindrée, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 944 S : cylindrée, couple, boîte, 0 à 100 km/h, fin
-- Moteur 944 S2 : cylindrée, boîte, poids
-- Moteur 944 Turbo : cylindrée, couple, boîte, 0 à 100 km/h, poids
-- Moteur 944 Turbo S : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur 944 Turbo (250 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 944 2.5 : fin
+- Moteur 944 2.7 : boîte, 0 à 100 km/h, vitesse maximale
+- Moteur 944 S : fin
+- Moteur 944 S2 : poids
+- Moteur 944 Turbo : 0 à 100 km/h
+- Moteur 944 Turbo S : poids
+- Moteur 944 Turbo (250 ch) : 0 à 100 km/h, vitesse maximale, poids
+- Comparaison 944 2.5 (944) : places, suspension, direction, par, pistons, etriers, sieges
+- Comparaison 944 2.7 (944) : places, suspension, direction, braquage, hauteur, voies, par, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 944 S (944) : places, suspension, direction, pav, par, pistons, etriers, sieges, interieur
+- Comparaison 944 S2 (944) : places, suspension, direction, etriers, sieges
+- Comparaison 944 Turbo (944) : places, direction, etriers, sieges
+- Comparaison 944 Turbo S (944) : places, direction, etriers
+- Comparaison 944 Turbo (250 ch) (944) : places, suspension, direction, braquage, voies, pav, par, etriers, exterieur, sieges, interieur
 
 ### 956
 
@@ -409,10 +424,11 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 ### 968
 
-- Moteur 968 : cylindrée
-- Moteur 968 Club Sport : cylindrée, couple, boîte, 0 à 100 km/h
-- Moteur 968 Turbo S : cylindrée, boîte, poids, fin
+- Moteur 968 Turbo S : fin
 - Édition 968 Turbo RS : année
+- Comparaison 968 (968) : suspension, direction, braquage, etriers, exterieur, interieur
+- Comparaison 968 Club Sport (968) : direction, braquage, hauteur, voies, pav, par, etriers
+- Comparaison 968 Turbo S (968) : direction, exterieur
 
 ### Boxster
 

@@ -1,0 +1,996 @@
+{
+ "generations": [
+  {
+   "slug": "924",
+   "base": "20",
+   "nom": "924",
+   "couleurs": {
+    "sources": [
+     "gt"
+    ],
+    "note": "Teintes de la Carrera GT, les seules proposées sur cette version.",
+    "liste": [
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Silver",
+      "teinte": "#b9bbba"
+     }
+    ]
+   },
+   "versions": {
+    "20": {
+     "sources": [
+      "a20",
+      "x78"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "10,1 m",
+      "hauteur": "1 270 mm",
+      "voies": "1 418 / 1 372 mm",
+      "jantes": "14 pouces, 5,5J",
+      "pav": "165/80 R14",
+      "par": "165/80 R14",
+      "disques": "257 mm, tambours de 229 mm à l’arrière",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.31,
+      "jante": 0.574,
+      "pneus": [
+       0.165,
+       0.165
+      ],
+      "disques": [
+       257,
+       229
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.7
+      ],
+      "moteurAvant": [
+       32.2,
+       34.3
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       75.9
+      ],
+      "jantes": [
+       21.1,
+       56.4
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924",
+      "width": 1808,
+      "height": 718,
+      "alt": "Porsche 924 rouge de 1981, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1981_Porsche_924_2.0_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#f86069",
+       "#e72930"
+      ],
+      "wheels": [
+       [
+        46,
+        99.5
+       ],
+       [
+        90,
+        87
+       ],
+       [
+        14,
+        86
+       ]
+      ]
+     }
+    },
+    "turbo": {
+     "sources": [
+      "at",
+      "ebc",
+      "ptu"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "10,3 m",
+      "hauteur": "1 270 mm",
+      "voies": "1 418 / 1 392 mm",
+      "jantes": "15 pouces, à rayons fins, 6J",
+      "pav": "185/70 R15",
+      "par": "185/70 R15",
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Quatre ouvertures entre les phares, prise d’air NACA sur le capot, becquet noir",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres turbo, 170 ch, au lieu du 4-cylindres 2,0 litres atmosphérique de 125 ch",
+      "turbos": "Un turbocompresseur",
+      "freins": "Quatre disques ventilés, 282 / 289 mm, au lieu de tambours à l’arrière",
+      "jantes": "Jantes de 15 pouces au lieu de 14, pneus de 185 mm de large"
+     },
+     "schema": {
+      "rayon": 0.32,
+      "jante": 0.595,
+      "pneus": [
+       0.185,
+       0.185
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.2
+      ],
+      "moteurAvant": [
+       32.2,
+       33.9
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       75.4
+      ],
+      "jantes": [
+       21.1,
+       56
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924-turbo",
+      "width": 1719,
+      "height": 784,
+      "alt": "Porsche 924 Turbo bleue de 1981, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1981_Porsche_924_Turbo.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6a798c",
+       "#323e4f"
+      ],
+      "wheels": [
+       [
+        50,
+        98
+       ],
+       [
+        8,
+        64
+       ]
+      ]
+     }
+    },
+    "s": {
+     "sources": [
+      "as",
+      "ebc",
+      "rs"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 275 mm",
+      "voies": "1 419 / 1 393 mm",
+      "jantes": "15 pouces, 6J",
+      "pav": "195/65 R15",
+      "par": "195/65 R15",
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Logo « 924S » à l’arrière",
+      "sieges": null,
+      "interieur": "Planche de bord de la 924 d’origine"
+     },
+     "reperes": {
+      "moteur": "Le 4-cylindres 2,5 litres de la 944, 150 ch, au lieu du 2 litres de 125 ch",
+      "freins": "Quatre disques ventilés, 282 / 289 mm, au lieu de tambours à l’arrière",
+      "jantes": "Jantes de 15 pouces au lieu de 14, pneus de 195 mm de large"
+     },
+     "schema": {
+      "rayon": 0.317,
+      "jante": 0.6,
+      "pneus": [
+       0.195,
+       0.195
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.4
+      ],
+      "moteurAvant": [
+       32.2,
+       34
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       75.6
+      ],
+      "jantes": [
+       21.1,
+       56.2
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924-s",
+      "width": 1655,
+      "height": 588,
+      "alt": "Porsche 924 S rouge de 1987, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Vetatur Fumare",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1987_Porsche_924S_%289666061819%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d62e30",
+       "#851618"
+      ],
+      "wheels": [
+       [
+        10,
+        91
+       ],
+       [
+        55,
+        99
+       ],
+       [
+        82,
+        96
+       ]
+      ]
+     }
+    },
+    "gt": {
+     "sources": [
+      "agt",
+      "gt"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Bras arrière renforcés",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 275 mm",
+      "voies": "1 477 / 1 451 mm",
+      "jantes": "Fuchs de 15 pouces à l’avant, 16 à l’arrière",
+      "pav": "215/60 R15",
+      "par": "225/50 R16",
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Ailes élargies en polyuréthane, prise d’air sur le capot",
+      "sieges": null,
+      "interieur": "Vitres et rétroviseurs électriques"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres turbo, 210 ch, au lieu du 4-cylindres 2,0 litres atmosphérique de 125 ch",
+      "turbos": "Un turbocompresseur, avec refroidissement de l’air",
+      "freins": "Quatre disques ventilés, 282 / 289 mm, au lieu de tambours à l’arrière",
+      "jantes": "Jantes de 15 pouces à l’avant et 16 à l’arrière, pneus de 215 et 225 mm de large"
+     },
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.62,
+      "pneus": [
+       0.215,
+       0.225
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.3
+      ],
+      "moteurAvant": [
+       32.2,
+       34
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       75.5
+      ],
+      "jantes": [
+       21.1,
+       56.1
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924-gt",
+      "width": 1675,
+      "height": 712,
+      "alt": "Porsche 924 Carrera GT noire de 1980, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1980_Porsche_924_Carrera_GT_RHD.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a3b3bd",
+       "#484a4b"
+      ],
+      "wheels": [
+       [
+        45.5,
+        99.5
+       ],
+       [
+        7,
+        76
+       ],
+       [
+        84,
+        93
+       ]
+      ]
+     }
+    },
+    "gts": {
+     "sources": [
+      "rgts",
+      "sgts"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "16 pouces, 7J et 8J",
+      "pav": "205/55 R16",
+      "par": "225/50 R16",
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Carrosserie en fibre de verre, phares fixes",
+      "sieges": null,
+      "interieur": "Allégé, dépouillé"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres turbo, 245 ch, au lieu du 4-cylindres 2,0 litres atmosphérique de 125 ch",
+      "turbos": "Pression du turbo portée à 1 bar",
+      "jantes": "Jantes de 16 pouces au lieu de 14, pneus de 205 et 225 mm de large"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.643,
+      "pneus": [
+       0.205,
+       0.225
+      ],
+      "disques": [
+       282,
+       290
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.4
+      ],
+      "moteurAvant": [
+       32.2,
+       34.1
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       75.6
+      ],
+      "jantes": [
+       21.1,
+       56.2
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924-gts",
+      "width": 1821,
+      "height": 766,
+      "alt": "Porsche 924 Carrera GTS blanche, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_924_Carrera_GTS_1X7A0029.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d9d2ca",
+       "#8f8e87"
+      ],
+      "wheels": [
+       [
+        54,
+        99
+       ],
+       [
+        12,
+        79
+       ]
+      ]
+     }
+    },
+    "gtscs": {
+     "sources": [
+      "ptr"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Fibre de verre, vitres en Plexiglas",
+      "sieges": "Sièges de la 935",
+      "interieur": "Arceau en aluminium"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres turbo, 270 ch, au lieu du 4-cylindres 2,0 litres atmosphérique de 125 ch",
+      "turbos": "Un turbocompresseur",
+      "boite": "Différentiel autobloquant",
+      "freins": "Freins de la 911 Turbo",
+      "sieges": "Sièges de la Porsche 935, arceau en aluminium"
+     },
+     "schema": {
+      "rayon": 0.31,
+      "jante": 0.65,
+      "pneus": [
+       0.205,
+       0.225
+      ],
+      "disques": [
+       304,
+       309
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "boite",
+       "freins",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.7
+      ],
+      "moteurAvant": [
+       32.2,
+       34.3
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       75.9
+      ],
+      "jantes": [
+       21.1,
+       56.4
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924-gts-cs",
+      "width": 1516,
+      "height": 906,
+      "alt": "Porsche 924 Carrera GTS Clubsport orange de 1981, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_924_GTS_Clubsport_%281981%29_%2852874810410%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#fc540b",
+       "#d7633c"
+      ],
+      "wheels": [
+       [
+        63,
+        96
+       ],
+       [
+        95,
+        57
+       ]
+      ]
+     }
+    },
+    "gtr": {
+     "sources": [
+      "ugtr"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": "1 534 / 1 504 mm",
+      "jantes": "16 pouces, 11,75J",
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Carrosserie de course élargie",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres turbo, 375 ch, au lieu du 4-cylindres 2,0 litres atmosphérique de 125 ch",
+      "turbos": "Un turbocompresseur",
+      "jantes": "Roues de course de 16 pouces, pneus de 275 et 300 mm de large"
+     },
+     "schema": {
+      "rayon": 0.308,
+      "jante": 0.66,
+      "pneus": [
+       0.275,
+       0.3
+      ],
+      "disques": [
+       304,
+       309
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "jantes"
+      ],
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       31.1,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.2,
+       56.4
+      ],
+      "integrale": [
+       47.4,
+       49.7
+      ],
+      "boite": [
+       60.8,
+       56.4
+      ],
+      "aileron": [
+       15.5,
+       50.6
+      ],
+      "moteurArriere": [
+       67.7,
+       59.8
+      ],
+      "moteurAvant": [
+       32.2,
+       34.4
+      ],
+      "batterie": [
+       40.4,
+       60.4
+      ],
+      "freins": [
+       57.4,
+       76
+      ],
+      "jantes": [
+       21.1,
+       56.5
+      ],
+      "suspension": [
+       76.6,
+       47.5
+      ],
+      "directionArriere": [
+       69.7,
+       76.7
+      ],
+      "sieges": [
+       42.1,
+       32.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/924-gtr",
+      "width": 1527,
+      "height": 904,
+      "alt": "Porsche 924 Carrera GTR grise de 1981, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "dave_7",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1981_Porsche_924_GTR_%287387089932%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ada19a",
+       "#887d75"
+      ],
+      "wheels": [
+       [
+        5,
+        47
+       ],
+       [
+        28,
+        94
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

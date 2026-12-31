@@ -1,0 +1,1059 @@
+{
+ "generations": [
+  {
+   "slug": "944",
+   "base": "25",
+   "nom": "944",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "note": "Proposées entre 1985 et 1991.",
+    "liste": [
+     {
+      "nom": "Alpine White",
+      "teinte": "#f0f0ea"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Azurite Blue",
+      "teinte": "#2a5a8c"
+     },
+     {
+      "nom": "Copenhagen Blue",
+      "teinte": "#1f3f7a"
+     },
+     {
+      "nom": "Pastel Beige",
+      "teinte": "#e3d8bd"
+     },
+     {
+      "nom": "Zermatt Silver Metallic",
+      "teinte": "#b4b5b3"
+     },
+     {
+      "nom": "Slate Grey Metallic",
+      "teinte": "#5b5f63"
+     },
+     {
+      "nom": "Sapphire Metallic",
+      "teinte": "#31557f"
+     },
+     {
+      "nom": "Garnet Red Metallic",
+      "teinte": "#6f1f2a"
+     },
+     {
+      "nom": "Nougat Brown Metallic",
+      "teinte": "#6b5040"
+     },
+     {
+      "nom": "Glacier Metallic",
+      "teinte": "#a7bcc6"
+     },
+     {
+      "nom": "Velvet Red Metallic",
+      "teinte": "#7a2333"
+     },
+     {
+      "nom": "Dove Blue Metallic",
+      "teinte": "#7d93a8"
+     },
+     {
+      "nom": "Linen Metallic",
+      "teinte": "#c4b9a3"
+     },
+     {
+      "nom": "Titan Metallic",
+      "teinte": "#6d6a66"
+     },
+     {
+      "nom": "Panthero Metallic",
+      "teinte": "#24262a"
+     },
+     {
+      "nom": "Cobalt Blue Metallic",
+      "teinte": "#27468a"
+     }
+    ]
+   },
+   "versions": {
+    "25": {
+     "sources": [
+      "fp",
+      "a25",
+      "r25",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "10,3 m",
+      "hauteur": "1 275 mm",
+      "voies": "1 477 / 1 451 mm",
+      "jantes": "15 pouces, 7J",
+      "pav": "185/70 R15",
+      "par": null,
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Ailes élargies",
+      "sieges": null,
+      "interieur": "Planche de bord « ovale » à partir de 1985"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.321,
+      "jante": 0.593,
+      "pneus": [
+       0.185,
+       0.165
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.3
+      ],
+      "moteurAvant": [
+       32.3,
+       34
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       75.9
+      ],
+      "jantes": [
+       20.8,
+       56.4
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944",
+      "width": 1578,
+      "height": 813,
+      "alt": "Porsche 944 rouge de 1986, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1986_Porsche_944_%2846751%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e6737f",
+       "#cc161d"
+      ],
+      "wheels": [
+       [
+        36,
+        99
+       ],
+       [
+        5,
+        69
+       ],
+       [
+        83,
+        93
+       ]
+      ]
+     }
+    },
+    "27": {
+     "sources": [
+      "r27",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "15 pouces, 7J",
+      "pav": "185/70 R15",
+      "par": null,
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,7 litres atmosphérique, 165 ch, au lieu du 4-cylindres 2,5 litres atmosphérique de 163 ch"
+     },
+     "schema": {
+      "rayon": 0.321,
+      "jante": 0.593,
+      "pneus": [
+       0.185,
+       0.165
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.3
+      ],
+      "moteurAvant": [
+       32.3,
+       34
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       75.9
+      ],
+      "jantes": [
+       20.8,
+       56.4
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944-27",
+      "width": 1845,
+      "height": 934,
+      "alt": "Porsche 944 2.7 rouge foncé de 1989, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1989_Porsche_944_in_Indischrot%2C_front_right.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#b63e59",
+       "#77223f"
+      ],
+      "wheels": [
+       [
+        45,
+        98
+       ],
+       [
+        6,
+        62
+       ]
+      ]
+     }
+    },
+    "s": {
+     "sources": [
+      "as",
+      "rs"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "10,3 m",
+      "hauteur": "1 275 mm",
+      "voies": "1 477 / 1 451 mm",
+      "jantes": "15 pouces, 7J, ou 16 en option",
+      "pav": null,
+      "par": null,
+      "disques": "282 / 289 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Logos « 944S » et « 16 Ventiler »",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Culasse à seize soupapes : le 2,5 litres passe de 163 à 190 ch"
+     },
+     "schema": {
+      "rayon": 0.321,
+      "jante": 0.593,
+      "pneus": [
+       0.185,
+       0.165
+      ],
+      "disques": [
+       282,
+       289
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.3
+      ],
+      "moteurAvant": [
+       32.3,
+       34
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       75.9
+      ],
+      "jantes": [
+       20.8,
+       56.4
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944-s",
+      "width": 1649,
+      "height": 774,
+      "alt": "Porsche 944 S noire de 1988, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "hugh llewelyn",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_944S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6d84a8",
+       "#2b2e39"
+      ],
+      "wheels": [
+       [
+        49,
+        99
+       ],
+       [
+        7,
+        66
+       ]
+      ]
+     }
+    },
+    "s2": {
+     "sources": [
+      "as2",
+      "rs2",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "10,75 m",
+      "hauteur": "1 275 mm",
+      "voies": "1 472 / 1 451 mm",
+      "jantes": "16 pouces, 7J et 8J",
+      "pav": "205/55 R16",
+      "par": "225/50 R16",
+      "disques": "298 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Boucliers lisses de la Turbo",
+      "sieges": null,
+      "interieur": "Comme la 944 S"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 3,0 litres atmosphérique, 211 ch, au lieu du 4-cylindres 2,5 litres atmosphérique de 163 ch",
+      "freins": "Disques de 298 / 299 mm au lieu de 282 / 289",
+      "jantes": "Jantes de 16 pouces au lieu de 15, pneus de 205 et 225 mm de large"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.643,
+      "pneus": [
+       0.205,
+       0.225
+      ],
+      "disques": [
+       298,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.5
+      ],
+      "moteurAvant": [
+       32.3,
+       34.1
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       76.1
+      ],
+      "jantes": [
+       20.8,
+       56.6
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944-s2",
+      "width": 1603,
+      "height": 932,
+      "alt": "Porsche 944 S2 noire de 1990, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1990_Porsche_944_S2_%2884139%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#9ba9af",
+       "#585a50"
+      ],
+      "wheels": [
+       [
+        28,
+        99
+       ],
+       [
+        5,
+        59
+       ]
+      ]
+     }
+    },
+    "turbo": {
+     "sources": [
+      "at",
+      "rt",
+      "ebc",
+      "zp"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Barres antiroulis plus épaisses",
+      "direction": null,
+      "braquage": "10,3 m",
+      "hauteur": "1 275 mm",
+      "voies": "1 477 / 1 451 mm",
+      "jantes": "16 pouces, 7J et 8J",
+      "pav": "205/55 R16",
+      "par": "225/50 R16",
+      "disques": "298 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Boucliers lisses, jupe sous le pare-chocs arrière",
+      "sieges": null,
+      "interieur": "Planche de bord « ovale », jauge de pression du turbo"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,5 litres turbo, 220 ch, au lieu du 4-cylindres 2,5 litres atmosphérique de 163 ch",
+      "turbos": "Un turbocompresseur, avec refroidissement de l’air",
+      "suspension": "Barres antiroulis plus épaisses",
+      "freins": "Disques de 298 / 299 mm au lieu de 282 / 289",
+      "jantes": "Jantes de 16 pouces au lieu de 15, pneus de 205 et 225 mm de large"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.643,
+      "pneus": [
+       0.205,
+       0.225
+      ],
+      "disques": [
+       298,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.5
+      ],
+      "moteurAvant": [
+       32.3,
+       34.1
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       76.1
+      ],
+      "jantes": [
+       20.8,
+       56.6
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944-turbo-220",
+      "width": 1417,
+      "height": 719,
+      "alt": "Porsche 944 Turbo noire de 1986, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Daniel J. Leivick",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1986_Porsche_944_Turbo.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#515666",
+       "#131b2a"
+      ],
+      "wheels": [
+       [
+        60,
+        98
+       ],
+       [
+        96,
+        68
+       ]
+      ]
+     }
+    },
+    "turbos": {
+     "sources": [
+      "ats",
+      "rts",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Amortisseurs Koni réglables",
+      "direction": null,
+      "braquage": "10,75 m",
+      "hauteur": "1 275 mm",
+      "voies": "1 457 / 1 451 mm",
+      "jantes": "16 pouces, 7J et 9J",
+      "pav": "225/50 R16",
+      "par": "245/45 R16",
+      "disques": "304 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Livrée Silver Rose de lancement, logo « Turbo » sur l’aile",
+      "sieges": "Électriques, chauffants",
+      "interieur": "Tissu Studio à carreaux avec la livrée Silver Rose"
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,5 litres turbo, 250 ch, au lieu du 4-cylindres 2,5 litres atmosphérique de 163 ch",
+      "turbos": "Un turbo plus gros que sur la Turbo de 220 ch",
+      "boite": "Boîte renforcée, différentiel autobloquant de série",
+      "suspension": "Amortisseurs Koni réglables",
+      "freins": "Disques de 304 / 299 mm au lieu de 282 / 289",
+      "jantes": "Jantes de 16 pouces au lieu de 15, pneus de 225 et 245 mm de large",
+      "sieges": "Sièges électriques et chauffants"
+     },
+     "schema": {
+      "rayon": 0.315,
+      "jante": 0.646,
+      "pneus": [
+       0.225,
+       0.245
+      ],
+      "disques": [
+       304,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "boite",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.5
+      ],
+      "moteurAvant": [
+       32.3,
+       34.2
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       76.1
+      ],
+      "jantes": [
+       20.8,
+       56.6
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944-turbo-s",
+      "width": 1315,
+      "height": 807,
+      "alt": "Porsche 944 Turbo S rouge de 1989, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_944_Turbo_S_%281989%29_%2852228778137%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d34232",
+       "#f5736c"
+      ],
+      "wheels": [
+       [
+        5,
+        80
+       ],
+       [
+        27,
+        99
+       ],
+       [
+        91,
+        88
+       ]
+      ]
+     }
+    },
+    "turbo250": {
+     "sources": [
+      "ats",
+      "ebc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 275 mm",
+      "voies": null,
+      "jantes": "16 pouces",
+      "pav": null,
+      "par": null,
+      "disques": "304 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,5 litres turbo, 250 ch, au lieu du 4-cylindres 2,5 litres atmosphérique de 163 ch",
+      "turbos": "Le gros turbo de la Turbo S, monté de série",
+      "freins": "Disques de 304 / 299 mm au lieu de 282 / 289",
+      "jantes": "Jantes de 16 pouces au lieu de 15"
+     },
+     "schema": {
+      "rayon": 0.321,
+      "jante": 0.66,
+      "pneus": [
+       0.225,
+       0.245
+      ],
+      "disques": [
+       304,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       31.2,
+       20.7
+      ],
+      "turbos": [
+       28,
+       45.5
+      ],
+      "hybride": [
+       74.3,
+       56.5
+      ],
+      "integrale": [
+       47.5,
+       49.8
+      ],
+      "boite": [
+       60.9,
+       56.4
+      ],
+      "aileron": [
+       15.6,
+       50.7
+      ],
+      "moteurArriere": [
+       67.8,
+       59.3
+      ],
+      "moteurAvant": [
+       32.3,
+       34
+      ],
+      "batterie": [
+       40.5,
+       60.5
+      ],
+      "freins": [
+       57.1,
+       75.9
+      ],
+      "jantes": [
+       20.8,
+       56.4
+      ],
+      "suspension": [
+       76.7,
+       47.5
+      ],
+      "directionArriere": [
+       69.8,
+       76.8
+      ],
+      "sieges": [
+       42.1,
+       32.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/944-turbo",
+      "width": 1880,
+      "height": 819,
+      "alt": "Porsche 944 Turbo rouge de 1989, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1989_Porsche_944_Turbo%2C_front_left%2C_07-05-2024.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#eb8297",
+       "#b00f1d"
+      ],
+      "wheels": [
+       [
+        49,
+        99.5
+       ],
+       [
+        93,
+        76
+       ],
+       [
+        13,
+        87
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

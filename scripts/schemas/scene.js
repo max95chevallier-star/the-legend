@@ -155,12 +155,20 @@ window.dessiner = function (cv, W, H, f, o) {
     if (!ligne) box(L * 0.75, 0.09, 0.26, mc, mx, my + 0.36, 0);
     // boîte, transmission aux quatre roues, réservoir
     const bx = mx + L / 2 + (o.hybride ? 0.2 : 0.05);
+    // boîte-pont (« transaxle ») : boîte devant l'essieu arrière, reliée au moteur par un tube
+    if (f.transaxle) {
+      cyl([bx, my, 0], [bx + 0.12, my, 0], 0.17, metal); cyl([bx + 0.12, my - 0.04, 0], [XR - 0.62, 0.36, 0], 0.055, metal);
+      box(0.4, 0.23, 0.25, m("boite", metal), XR - 0.42, 0.36, 0); cyl([XR - 0.2, 0.36, 0], [XR + 0.1, 0.36, 0], 0.15, m("boite", metal)); cyl([XR - 0.66, 0.36, 0], [XR - 0.6, 0.36, 0], 0.13, m("boite", metal));
+      cyl([XR, R, -V + 0.12], [XR, R, V - 0.12], 0.024, sombre); box(0.34, 0.2, 0.8, clair, XR + 0.34, 0.5, 0);
+    }
+    else {
     cyl([bx, 0.46, 0], [bx + 0.14, 0.46, 0], 0.17, m("boite", metal)); box(0.62, 0.24, 0.26, m("boite", metal), bx + 0.42, 0.43, 0);
     const mi = m("integrale", metal), quatre = o.integrale !== false;
     cyl([bx + 0.7, 0.38, 0], [XR - 0.1, 0.38, 0], 0.036, metal); box(0.26, 0.2, 0.26, metal, XR, 0.38, 0);
     if (quatre) { box(0.2, 0.2, 0.34, mi, bx + 0.82, 0.4, 0); cyl([bx + 0.75, 0.33, 0.14], [XF, 0.35, 0.14], 0.03, mi); box(0.16, 0.16, 0.2, mi, XF, 0.35, 0.14); }
     for (const x of quatre ? [XF, XR] : [XR]) cyl([x, R, -V + 0.12], [x, R, V - 0.12], 0.024, sombre);
     box(0.42, 0.2, 0.95, clair, XR - 0.52, 0.5, 0);
+    }
     const mt = m("turbos", metal);
     for (const c of o.turbos === 2 ? [1, -1] : o.turbos === 1 ? [1] : []) {
       const z = c * 0.42, x = mx + 0.2;
@@ -179,5 +187,5 @@ window.dessiner = function (cv, W, H, f, o) {
   // où tombent les organes sur l'image, en pourcentage : départ des flèches
   const ou = (p) => { const v = new T.Vector3(...p).project(cam); return [+(((v.x + 1) / 2) * 100).toFixed(1), +(((1 - v.y) / 2) * 100).toFixed(1)]; };
   const ail = o.aileron ? C.aileron[o.aileron] : [0, 0];
-  return { moteur: ou([mx - 0.05, devant ? 0.9 : 0.6, 0]), turbos: ou([mx + 0.22, devant ? 0.44 : 0.32, 0.5]), hybride: ou(devant ? [XR + 0.34, 0.7, 0] : [XF + 0.3, 0.44, 0.1]), integrale: ou(devant ? [mx + 1.13, 0.42, 0] : [-0.15 + f.decale, 0.33, 0]), boite: ou(devant ? [mx + 0.7, 0.56, 0] : [XR + (central ? 0.36 : -0.4), 0.42, 0]), aileron: ou([DX + ail[0], ail[1] + 0.02, 0.5]), moteurArriere: ou([XR + 0.02, R + 0.24, 0.05]), moteurAvant: ou([XF, R + 0.24, 0]), batterie: ou([f.decale - 0.1, 0.3, 0.5]), freins: ou([XR, R + 0.1, V + 0.06]), jantes: ou([XF, R - 0.12, V + 0.1]), suspension: ou([XR + 0.1, 0.68, -0.55]), directionArriere: ou([XR + 0.26, 0.27, 0.2]), sieges: ou([-0.1 + f.decale, 0.95 + hs, 0.37]) };
+  return { moteur: ou([mx - 0.05, devant ? 0.9 : 0.6, 0]), turbos: ou([mx + 0.22, devant ? 0.44 : 0.32, 0.5]), hybride: ou(devant ? [XR + 0.34, 0.7, 0] : [XF + 0.3, 0.44, 0.1]), integrale: ou(devant ? [mx + 1.13, 0.42, 0] : [-0.15 + f.decale, 0.33, 0]), boite: ou(f.transaxle ? [XR - 0.42, 0.49, 0] : devant ? [mx + 0.7, 0.56, 0] : [XR + (central ? 0.36 : -0.4), 0.42, 0]), aileron: ou([DX + ail[0], ail[1] + 0.02, 0.5]), moteurArriere: ou([XR + 0.02, R + 0.24, 0.05]), moteurAvant: ou([XF, R + 0.24, 0]), batterie: ou([f.decale - 0.1, 0.3, 0.5]), freins: ou([XR, R + 0.1, V + 0.06]), jantes: ou([XF, R - 0.12, V + 0.1]), suspension: ou([XR + 0.1, 0.68, -0.55]), directionArriere: ou([XR + 0.26, 0.27, 0.2]), sieges: ou([-0.1 + f.decale, 0.95 + hs, 0.37]) };
 };
