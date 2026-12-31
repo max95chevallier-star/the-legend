@@ -103,5 +103,6 @@ export type Designer = {
 export type ModelRef = { brand: string; model: string };
 export type HomeData = {
   hero: ModelRef; legends: ModelRef[];
-  decades: ({ decade: number } & ModelRef)[];
 };
+/** Grande frise de l'accueil (data/histoire.json). */
+export type History = { title: string; intro: string; chapters: Chapter[]; sources: Source[] };

@@ -1,15 +1,14 @@
 import Link from "next/link";
 import Bouton from "../components/Bouton";
-import { NomsDesigners } from "../components/modele/Designers";
+import FriseHistoire from "../components/marque/FriseHistoire";
 import FilmAccueil from "../components/vitrine/FilmAccueil";
 import LegendeDuJour from "../components/vitrine/LegendeDuJour";
 import Observateur from "../components/vitrine/Observateur";
 import Passage from "../components/vitrine/Passage";
-import RampeDecennies from "../components/vitrine/RampeDecennies";
 import Vitrine from "../components/vitrine/Vitrine";
 import Voiture from "../components/vitrine/Voiture";
-import { accueil, designers, designersDe, marque, marques, modele, modeles, TYPES } from "../lib/donnees";
-import { nombre, periode } from "../lib/format";
+import { accueil, designers, designersDe, histoire, marque, marques, modele, modeles, TYPES } from "../lib/donnees";
+import { nombre } from "../lib/format";
 import { liens } from "../lib/liens";
 import type { BodyType } from "../lib/types";
 
@@ -22,7 +21,11 @@ export default function Accueil() {
     { valeur: modeles.length, libelle: "modèles" },
     { valeur: designers.length, libelle: "designers" },
   ];
-  const signatures = modeles.flatMap((m) => designersDe(m).map((d) => ({ d, m })));
+  // un nom par designer, avec toutes ses voitures ; le lien ouvre la première
+  const signatures = designers
+    .map((d) => ({ d, siens: modeles.filter((m) => designersDe(m).includes(d)) }))
+    .filter((s) => s.siens.length > 0)
+    .sort((a, b) => a.d.name.localeCompare(b.d.name, "fr"));
 
   return (
     <>
@@ -76,49 +79,6 @@ export default function Accueil() {
         />
       </section>
 
-      <section aria-labelledby="decennies" className="pt-20 md:pt-32">
-        <h2 id="decennies" className="titre conteneur pb-12 text-[clamp(32px,6vw,84px)] text-balance md:pb-20">
-          Une décennie, une légende
-        </h2>
-        <div className="decennies relative">
-          {accueil.decades.map((d) => {
-            const m = modele(d);
-            const b = marque(d.brand);
-            return (
-              <section key={d.decade} id={`annees${d.decade}`} aria-label={`Années ${d.decade}`} className="scroll-mt-0">
-                <Vitrine
-                  marque={b}
-                  modele={m}
-                  haut={
-                    <>
-                      <p className="titre chiffres text-5xl md:text-7xl">{d.decade}</p>
-                      {/* à l'écran, le logo et le nom sous la voiture suffisent */}
-                      <h3 className="sr-only">
-                        {b.name} {m.name}
-                      </h3>
-                    </>
-                  }
-                  bas={
-                    <div className="bas-vitrine gap-4 max-md:mb-1 max-md:flex max-md:flex-col max-md:items-center max-md:text-center">
-                      <p className="chiffres text-balance max-md:order-1">
-                        {periode(m.yearStart, m.yearEnd)}
-                        <br />
-                        <NomsDesigners modele={m} designers={designersDe(m)} />
-                      </p>
-                      <p className="max-w-lg leading-relaxed text-balance md:col-start-3 md:row-span-2 md:row-start-1 md:justify-self-end">{m.summary}</p>
-                      <div className="max-md:order-2 md:col-start-1">
-                        <Bouton href={liens.modele(b.slug, m.slug)}>{/^[AEIOU]/.test(m.name) ? "Découvrir l’" : "Découvrir la "}{m.name}</Bouton>
-                      </div>
-                    </div>
-                  }
-                />
-              </section>
-            );
-          })}
-          <RampeDecennies decennies={accueil.decades.map((d) => d.decade)} />
-        </div>
-      </section>
-
       <section aria-labelledby="jour" className="conteneur py-24 md:py-40">
         <h2 id="jour" className="text-lg text-discret md:text-xl">
           La légende du jour
@@ -146,7 +106,43 @@ export default function Accueil() {
         />
       </section>
 
-      <section aria-labelledby="types" className="border-t border-filet">
+      <section aria-labelledby="histoire" className="conteneur border-t border-filet pt-20 md:pt-32">
+        <h2 id="histoire" className="titre text-[clamp(32px,6vw,84px)] text-balance">
+          {histoire.title}
+        </h2>
+        <p className="mt-6 mb-14 max-w-[60ch] text-lg leading-relaxed md:mb-20 md:text-xl">{histoire.intro}</p>
+        <FriseHistoire chapitres={histoire.chapters} />
+        <details className="mt-12 text-sm">
+          <summary className="inline-flex min-h-11 cursor-pointer items-center text-discret">Sources de cette histoire</summary>
+          <ul className="mt-2 grid gap-2">
+            {histoire.sources.map((s) => (
+              <li key={s.id}>
+                <a href={s.url} className="underline decoration-contour underline-offset-4 hover:decoration-texte">
+                  {s.title}
+                </a>{" "}
+                <span className="text-discret">{s.publisher}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </section>
+
+      <section aria-labelledby="designers" className="conteneur pt-24 md:pt-40">
+        <h2 id="designers" className="text-lg text-discret md:text-xl">
+          Ils les ont dessinées
+        </h2>
+        <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-2 md:gap-x-12">
+          {signatures.map(({ d, siens }) => (
+            <li key={d.slug}>
+              <Link href={liens.designer(siens[0].brand, siens[0].slug, d.slug)} className="group inline-flex min-h-11 items-baseline gap-2">
+                <span className="titre-gamme text-2xl underline decoration-transparent underline-offset-8 transition-colors group-hover:decoration-texte md:text-4xl">{d.name}</span>
+                <span className="text-sm text-discret">{siens.map((m) => m.name).join(", ")}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section aria-labelledby="types" className="mt-24 border-t border-filet md:mt-40">
         <h2 id="types" className="sr-only">
           Explorer par type
         </h2>
@@ -174,21 +170,6 @@ export default function Accueil() {
         </ul>
       </section>
 
-      <section aria-labelledby="designers" className="conteneur pt-24 md:pt-40">
-        <h2 id="designers" className="text-lg text-discret md:text-xl">
-          Ils les ont dessinées
-        </h2>
-        <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-2 md:gap-x-12">
-          {signatures.map(({ d, m }) => (
-            <li key={d.slug}>
-              <Link href={liens.designer(m.brand, m.slug, d.slug)} className="group inline-flex min-h-11 items-baseline gap-2">
-                <span className="titre-gamme text-2xl underline decoration-transparent underline-offset-8 transition-colors group-hover:decoration-texte md:text-4xl">{d.name}</span>
-                <span className="text-sm text-discret">{m.name}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
       </Passage>
     </>
   );

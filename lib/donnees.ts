@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from "fs";
 import path from "path";
 import type { OngletMarque } from "./liens";
-import type { BodyType, Brand, Designer, Fact, HomeData, Model, ModelRef } from "./types";
+import type { BodyType, Brand, Designer, Fact, History, HomeData, Model, ModelRef } from "./types";
 
 const racine = path.join(process.cwd(), "data");
 // typographie française : espaces insécables devant : ; ? ! » % et dans les nombres
@@ -17,6 +17,7 @@ export const modeles: Model[] = marques.flatMap((m) =>
 );
 export const designers = lire<Designer[]>("designers.json");
 export const accueil = lire<HomeData>("accueil.json");
+export const histoire = lire<History>("histoire.json");
 
 function trouver<T>(v: T | undefined, quoi: string): T {
   if (!v) throw new Error(`Introuvable dans data/ : ${quoi}`);

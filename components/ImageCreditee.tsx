@@ -14,6 +14,7 @@ export default function ImageCreditee({ image, priorite = false }: { image: Type
         className="h-auto w-full bg-surface"
       />
       <figcaption className="mt-2 text-xs text-discret">
+        {image.alt}. Photo{"\u00a0"}:{" "}
         <a href={image.pageUrl} className="underline underline-offset-2 hover:text-texte">
           {image.author}
         </a>

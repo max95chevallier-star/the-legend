@@ -40,47 +40,5 @@
       "brand": "aston-martin",
       "model": "valkyrie"
     }
-  ],
-  "decades": [
-    {
-      "decade": 1950,
-      "brand": "mercedes-benz",
-      "model": "300-sl"
-    },
-    {
-      "decade": 1960,
-      "brand": "jaguar",
-      "model": "e-type"
-    },
-    {
-      "decade": 1970,
-      "brand": "lamborghini",
-      "model": "countach"
-    },
-    {
-      "decade": 1980,
-      "brand": "ferrari",
-      "model": "f40"
-    },
-    {
-      "decade": 1990,
-      "brand": "mclaren",
-      "model": "f1"
-    },
-    {
-      "decade": 2000,
-      "brand": "porsche",
-      "model": "carrera-gt"
-    },
-    {
-      "decade": 2010,
-      "brand": "alpine",
-      "model": "a110"
-    },
-    {
-      "decade": 2020,
-      "brand": "aston-martin",
-      "model": "valkyrie"
-    }
   ]
 }

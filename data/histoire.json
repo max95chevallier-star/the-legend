@@ -1,0 +1,382 @@
+{
+  "title": "L’électrique contre l’essence",
+  "intro": "On croit la voiture électrique récente. Elle a pourtant roulé avant la voiture à essence, transporté les clients des taxis de Londres et de New York, disparu, puis repris la route.",
+  "chapters": [
+    {
+      "id": "premiers-moteurs",
+      "title": "Un moteur avant la route",
+      "from": {
+        "value": 1828,
+        "verified": true,
+        "source": "ev"
+      },
+      "to": {
+        "value": 1839,
+        "verified": true,
+        "source": "ev"
+      },
+      "paragraphs": [
+        "Bien avant l’essence, il y a l’électricité. Vers 1828, le Hongrois Ányos Jedlik fait rouler un petit modèle de voiture avec un moteur de son invention. En 1834, dans le Vermont, le forgeron Thomas Davenport fait tourner le sien sur une voie circulaire électrifiée.",
+        "En Écosse, dans les années 1830, Robert Anderson met un moteur sur une vraie voiture à cheval. L’idée est là, mais les piles de l’époque ne se rechargent pas : une fois vides, il faut les remplacer."
+      ],
+      "sources": [
+        "ev"
+      ]
+    },
+    {
+      "id": "batterie",
+      "title": "La batterie, puis le tricycle",
+      "from": {
+        "value": 1859,
+        "verified": true,
+        "source": "ev"
+      },
+      "to": {
+        "value": 1881,
+        "verified": true,
+        "source": "ev"
+      },
+      "paragraphs": [
+        "En 1859, le Français Gaston Planté invente la batterie au plomb, que l’on peut enfin recharger. Camille Faure l’améliore nettement en 1881.",
+        "Cette même année, le 19 avril, Gustave Trouvé essaie un tricycle électrique rue de Valois, à Paris. L’électrique roule en ville, cinq ans avant le brevet de Benz."
+      ],
+      "sources": [
+        "ev"
+      ]
+    },
+    {
+      "id": "benz",
+      "title": "L’essence entre en scène",
+      "from": {
+        "value": 1886,
+        "verified": true,
+        "source": "auto"
+      },
+      "to": {
+        "value": 1888,
+        "verified": true,
+        "source": "auto"
+      },
+      "paragraphs": [
+        "En janvier 1886, Carl Benz dépose le brevet de son Motorwagen, un tricycle à moteur à essence. En août 1888, Bertha Benz prend le volant de Mannheim à Pforzheim, puis fait le retour. C’est le premier long trajet de l’histoire de l’automobile.",
+        "La même année, l’Allemand Andreas Flocken construit une voiture électrique à quatre roues. Les deux camps sont en place."
+      ],
+      "image": {
+        "src": "/histoire/benz.webp",
+        "width": 1040,
+        "height": 701,
+        "alt": "Tricycle à essence Benz Patent-Motorwagen de 1886, vu de profil",
+        "kind": "photo",
+        "author": "DaimlerChrysler AG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg"
+      },
+      "sources": [
+        "auto",
+        "ev"
+      ]
+    },
+    {
+      "id": "taxis",
+      "title": "Des taxis qui bourdonnent",
+      "from": {
+        "value": 1890,
+        "verified": true,
+        "source": "ev"
+      },
+      "to": {
+        "value": 1897,
+        "verified": true,
+        "source": "ev"
+      },
+      "paragraphs": [
+        "Vers 1890, dans l’Iowa, le chimiste William Morrison construit une voiture électrique à six places. Elle plafonne à 23 km/h, mais elle démarre sans manivelle, sans fumée et presque sans bruit.",
+        "La ville est son terrain. En 1897, Walter Bersey lance des taxis électriques à Londres, vite surnommés les « colibris » pour leur bourdonnement. New York a aussi les siens."
+      ],
+      "sources": [
+        "ev",
+        "doe"
+      ]
+    },
+    {
+      "id": "jamais-contente",
+      "title": "100 km/h, sur batterie",
+      "from": {
+        "value": 1899,
+        "verified": true,
+        "source": "jamais"
+      },
+      "to": {
+        "value": 1899,
+        "verified": true,
+        "source": "jamais"
+      },
+      "paragraphs": [
+        "Au printemps 1899, à Achères, près de Paris, le Belge Camille Jenatzy s’installe dans une torpille sur roues baptisée La Jamais Contente. Deux moteurs électriques, 68 ch, des pneus Michelin.",
+        "Il atteint 105,88 km/h. La première automobile à dépasser les 100 km/h est donc électrique. Le record précédent, 92,78 km/h, appartenait à une autre électrique, la Jeantaud du comte de Chasseloup-Laubat."
+      ],
+      "image": {
+        "src": "/histoire/jamais.webp",
+        "width": 1040,
+        "height": 779,
+        "alt": "La Jamais Contente, voiture de record électrique en forme de torpille, exposée au Touring Club de France",
+        "kind": "photo",
+        "author": "Agence Mondial, BnF",
+        "license": "Domaine public",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:La_%22jamais_contente%22_-_btv1b90529450.jpg"
+      },
+      "sources": [
+        "jamais",
+        "ev"
+      ]
+    },
+    {
+      "id": "trois-camps",
+      "title": "1900 : l’essence arrive dernière",
+      "from": {
+        "value": 1900,
+        "verified": true,
+        "source": "auto"
+      },
+      "to": {
+        "value": 1900,
+        "verified": true,
+        "source": "auto"
+      },
+      "paragraphs": [
+        "Au tournant du siècle, rien n’est joué. Aux États-Unis, 4 192 voitures sortent des ateliers en 1900 : 1 681 à vapeur, 1 575 électriques, et seulement 936 à essence.",
+        "À Vienne, un ingénieur de 25 ans loge les moteurs électriques dans les roues. Sa voiture est exposée à Paris, et plus de 300 exemplaires seront vendus avant 1906. Il s’appelle Ferdinand Porsche."
+      ],
+      "sources": [
+        "auto",
+        "lohner"
+      ]
+    },
+    {
+      "id": "ford-t",
+      "title": "Ford casse les prix",
+      "from": {
+        "value": 1908,
+        "verified": true,
+        "source": "ford"
+      },
+      "to": {
+        "value": 1914,
+        "verified": true,
+        "source": "ford"
+      },
+      "paragraphs": [
+        "Le 1er octobre 1908, Ford lance la production de la Model T. Le 7 octobre 1913, la chaîne d’assemblage se met en mouvement. Le montage d’une voiture passe de douze heures et demie à 93 minutes.",
+        "Le prix de la voiture baisse de près de moitié, et l’automobile cesse d’être un luxe. Plus de quinze millions de Model T seront construites jusqu’en 1927."
+      ],
+      "image": {
+        "src": "/histoire/ford.webp",
+        "width": 1040,
+        "height": 780,
+        "alt": "Ford Model T noire à calandre en laiton, lors d’un défilé",
+        "kind": "photo",
+        "author": "Jon Sullivan",
+        "license": "Domaine public",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ford_T_Jon_Sullivan.jpg"
+      },
+      "sources": [
+        "ford",
+        "auto"
+      ]
+    },
+    {
+      "id": "demarreur",
+      "title": "Le démarreur change tout",
+      "from": {
+        "value": 1912,
+        "verified": true,
+        "source": "doe"
+      },
+      "to": {
+        "value": 1935,
+        "verified": true,
+        "source": "doe"
+      },
+      "paragraphs": [
+        "L’essence gardait un gros défaut : la manivelle, pénible et dangereuse. En 1912, Charles Kettering introduit le démarreur électrique. Ironie de l’histoire, c’est un moteur électrique qui sauve le thermique.",
+        "La même année, une voiture à essence coûte 650 dollars, un roadster électrique 1 750. En 1914, Henry Ford et Thomas Edison cherchent encore à produire une électrique bon marché, sans suite. Vers 1935, elles ont presque toutes disparu."
+      ],
+      "image": {
+        "src": "/histoire/detroit.webp",
+        "width": 1040,
+        "height": 643,
+        "alt": "Voiture électrique Detroit Electric sur une route de montagne, en route vers le mont Rainier",
+        "kind": "photo",
+        "author": "Library of Congress",
+        "license": "Domaine public",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Detroit_Electric%22_auto_on_promotional_tour_through_mountains_from_%22Seattle_to_Mt._Rainier%22-_Man_standing_in_front_of_auto%2C_which_is_parked_on_mountain_road_LCCN2003653830.jpg",
+        "edits": "recadrée"
+      },
+      "sources": [
+        "doe"
+      ]
+    },
+    {
+      "id": "lune",
+      "title": "Électrique sur la Lune, thermique sur Terre",
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "doe"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "doe"
+      },
+      "paragraphs": [
+        "En 1971, la première voiture conduite sur la Lune est électrique. Sur Terre, le choc pétrolier de 1973 relance les recherches, et le Congrès américain vote une loi pour les financer en 1976.",
+        "La technique ne suit pas encore. Les électriques de cette décennie dépassent rarement 70 km/h, avec environ 65 km d’autonomie. L’Enfield 8000 britannique s’arrête à 112 exemplaires."
+      ],
+      "sources": [
+        "doe",
+        "ev"
+      ]
+    },
+    {
+      "id": "ev1",
+      "title": "L’EV1, un rendez-vous manqué",
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "ev"
+      },
+      "to": {
+        "value": 2003,
+        "verified": true,
+        "source": "ev"
+      },
+      "paragraphs": [
+        "Fin 1996, General Motors lance l’EV1, une électrique dessinée comme telle, et non une thermique convertie. GM en fabrique 1 117 en tout. L’aventure est close en 2003."
+      ],
+      "image": {
+        "src": "/histoire/ev1.webp",
+        "width": 1040,
+        "height": 780,
+        "alt": "General Motors EV1 bleue au bord d’une route du désert",
+        "kind": "photo",
+        "author": "RightBrainPhotography (Rick Rowen)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:EV1A014_%282%29.jpg"
+      },
+      "sources": [
+        "ev"
+      ]
+    },
+    {
+      "id": "retour",
+      "title": "Le retour par le sport",
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "ev"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "ev"
+      },
+      "paragraphs": [
+        "En 2008, une jeune marque californienne livre un roadster électrique, la Tesla Roadster. Environ 2 450 clients l’achètent jusqu’en 2012, et l’électrique cesse d’être triste.",
+        "En décembre 2010, la Nissan Leaf vise les familles, au Japon et aux États-Unis. Dix ans plus tard, elle passe les 500 000 ventes."
+      ],
+      "image": {
+        "src": "/histoire/tesla.webp",
+        "width": 1040,
+        "height": 719,
+        "alt": "Tesla Roadster grise de 2008, vue de trois quarts avant",
+        "kind": "photo",
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2008_Tesla_Roadster_front.jpg"
+      },
+      "sources": [
+        "ev"
+      ]
+    },
+    {
+      "id": "aujourdhui",
+      "title": "La bataille reprend",
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "ev"
+      },
+      "paragraphs": [
+        "En 2020, dix millions de voitures rechargeables ont été vendues depuis le début. En 2025, il s’en vend plus de vingt millions en une seule année, soit une voiture neuve sur quatre dans le monde, et plus d’une sur deux en Chine.",
+        "Le thermique n’a pas dit son dernier mot. L’Europe avait prévu de ne plus vendre que des voitures neuves sans émission en 2035. Le 15 décembre 2026, le Parlement européen a voté pour assouplir cette règle. Les États doivent encore se mettre d’accord : plus d’un siècle après 1900, le match n’est toujours pas fini."
+      ],
+      "sources": [
+        "ev",
+        "iea",
+        "ue"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ev",
+      "title": "Histoire du véhicule électrique",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_electric_vehicle",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "auto",
+      "title": "Histoire de l’automobile",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_automobile",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "doe",
+      "title": "Histoire de la voiture électrique",
+      "publisher": "Département de l’Énergie des États-Unis",
+      "url": "https://www.energy.gov/articles/history-electric-car",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "jamais",
+      "title": "La Jamais Contente",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/La_Jamais_Contente",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lohner",
+      "title": "Lohner-Porsche",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Lohner%E2%80%93Porsche",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ford",
+      "title": "Ford Model T",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Ford_Model_T",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "iea",
+      "title": "Global EV Outlook 2026",
+      "publisher": "Agence internationale de l’énergie",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ue",
+      "title": "Vote du Parlement européen sur 2035",
+      "publisher": "Brussels Signal",
+      "url": "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

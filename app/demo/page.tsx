@@ -124,7 +124,7 @@ export default function Demo() {
       <Section id="generations" titre="Générations" aide="Survolez une bande ou atteignez-la au clavier : elle s’élargit et prend sa couleur. Sur téléphone, les bandes deviennent des cartes.">
         <PanneauxObliques
           label="Générations (exemple)"
-          panneaux={accueil.decades.slice(0, 4).map(modele).map((m) => ({
+          panneaux={accueil.legends.slice(1, 5).map(modele).map((m) => ({
             href: "#generations",
             nom: m.name,
             detail: periode(m.yearStart, m.yearEnd) ?? "",

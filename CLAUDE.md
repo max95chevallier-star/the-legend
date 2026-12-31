@@ -51,6 +51,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Mini-carte des usines : les numéros trop proches s'écartent tout seuls (CarteUsines.tsx).
 - Site en ligne : https://the-legend-gamma.vercel.app (Vercel republie à chaque envoi sur la branche par défaut).
 - Galerie.tsx : décor dessiné une fois en texte et partagé (vitesse) ; ne pas le repasser en éléments React.
+- Accueil (demande de Max) : film, chiffres, 911, légende du jour, histoire de l'automobile électrique et thermique
+  (data/histoire.json, même frise que « Son histoire »), designers (un nom chacun), types. Plus d'écrans par décennie.
 - Pas de doublon d'appellation (demande de Max) : à l'accueil, seuls le logo et le nom sous la voiture
   identifient le modèle ; le carrossier n'est pas répété s'il est déjà cité comme designer.
 - Défilement (demande de Max) : sur toute page avec une image en haut, l'entourer de `<Passage image={…}>`
@@ -70,7 +72,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   marque.json : principale, claire, profonde). Inspiré d'une vidéo Pinterest envoyée par Max, recréé, jamais copié.
 - Fiches modèle (idée de Max) : plus de néons. Haut de page, générations et éditions montrent la voiture sur un sol brillant, avec
   derrière elle le logo en noir (LogoNoir.tsx, SceneVoiture.tsx) et, sur la ligne d'horizon, une lumière mobile à la couleur de la
-  voiture (`.horizon`). Sur téléphone, le logo remplit la place entre le titre et la voiture (`.vitrine-place`). Les néons restent sur la vue des décennies de l'accueil.
+  voiture (`.horizon`). Sur téléphone, le logo remplit la place entre le titre et la voiture (`.vitrine-place`). Les néons ne restent que sur la vitrine de la 911, à l'accueil.
   Toute photo détourée doit donc avoir `neons` (teintes de la voiture) et `wheels`.
 - Photos de générations et d'éditions (`.photo-large`, choix de Max, « variante B ») : décor sur toute la largeur de l'écran, titre
   agrandi au-dessus de l'horizon, récit en dessous, voiture vers le bord, grand logo derrière elle côté milieu (en miroir pour les
