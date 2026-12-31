@@ -95,6 +95,13 @@ export type Edition = {
   units?: Fact<number>; summary: string; image?: Image;
 };
 
+// ---------- Vidéos ----------
+/** Essai ou reportage en français sur YouTube (data/videos.json, par « marque/modèle »). */
+export type Video = {
+  youtube: string; title: string; channel: string; duration?: string; // « 14:37 »
+  about?: string; // version ou génération montrée, ex. « 964 »
+};
+
 // ---------- Designer ----------
 export type Designer = {
   slug: string; name: string; kind: "personne" | "studio"; nationality: Fact<string>;

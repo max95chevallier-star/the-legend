@@ -86,3 +86,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   en bas. Elles restent saisies dans chaque fichier de data/. Le crédit des photos (auteur, licence) reste sous chaque photo : les licences l'exigent.
 - Menu (demande de Max) : « Recherche » et « À propos ». « Marques » n'y est plus (bouton de l'accueil et pied de page).
 - Recherche : /recherche, tout se passe dans le navigateur (lib/recherche.ts, index dressé à la construction, corrige les fautes de frappe).
+- Vidéos (idée de Max) : `data/videos.json`, clé `marque/modele`, section « En vidéo » de la fiche modèle (cachée si vide). En français seulement,
+  chaîne reconnue ou passionné sérieux, jamais une réplique, un jeu ou une vidéo remise en ligne par un tiers. Titre et chaîne vérifiés sur YouTube.
+  Un lien vers YouTube, pas de lecteur intégré. `about` = génération ou version, avec le nom employé sur le site.

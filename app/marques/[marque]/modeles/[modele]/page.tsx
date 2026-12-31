@@ -10,11 +10,12 @@ import { ChapitreDesigners, NomsDesigners } from "../../../../../components/mode
 import Editions from "../../../../../components/modele/Editions";
 import { ListeGenerations, SelecteurGenerations } from "../../../../../components/modele/Generations";
 import SpecsAffiche from "../../../../../components/modele/SpecsAffiche";
+import Videos from "../../../../../components/modele/Videos";
 import Versions from "../../../../../components/modele/Versions";
 import Observateur from "../../../../../components/vitrine/Observateur";
 import Passage from "../../../../../components/vitrine/Passage";
 import Vitrine from "../../../../../components/vitrine/Vitrine";
-import { designersCites, designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS } from "../../../../../lib/donnees";
+import { designersCites, designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS, videosDe } from "../../../../../lib/donnees";
 import { periode, prix } from "../../../../../lib/format";
 import { liens } from "../../../../../lib/liens";
 
@@ -34,6 +35,7 @@ export default async function FicheModele({ params }: Props) {
   const m = lireModele({ brand: p.marque, model: p.modele });
   const b = lireMarque(m.brand);
   const designers = designersDe(m);
+  const videos = videosDe(m);
   const cites = designersCites(m);
   const affiche = m.engines.find((e) => e.id === m.posterEngine);
   const enTravaux = m.story.length === 0;
@@ -43,6 +45,7 @@ export default async function FicheModele({ params }: Props) {
     ["generations", "Générations", m.generations.length > 0],
     ["motorisations", "Versions et moteurs", m.engines.length > 0],
     ["editions", "Éditions spéciales", m.specialEditions.length > 0],
+    ["videos", "En vidéo", videos.length > 0],
     ["chiffres", "Chiffres clés", !enTravaux],
     ["designer", cites.length > 1 ? "Designers" : "Designer", cites.length > 0],
   ];
@@ -131,6 +134,11 @@ export default async function FicheModele({ params }: Props) {
       {m.specialEditions.length > 0 && (
         <Section id="editions" titre="Éditions spéciales">
           <Editions marque={b} editions={m.specialEditions} />
+        </Section>
+      )}
+      {videos.length > 0 && (
+        <Section id="videos" titre="En vidéo" aide="Des essais et des reportages en français. Chaque vidéo s’ouvre sur YouTube.">
+          <Videos videos={videos} />
         </Section>
       )}
       {(!enTravaux || m.production || m.launchPrice) && (
