@@ -139,6 +139,12 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
               </li>
             ))}
           </ol>
+          {reperes.length === 0 && (
+            <p className="mt-4">
+              Aucune différence mécanique relevée avec la {mb.name}.
+              {vv.valeurs.exterieur && <> À l’extérieur : {vv.valeurs.exterieur[0].toLowerCase() + vv.valeurs.exterieur.slice(1)}.</>}
+            </p>
+          )}
         </div>
       </section>
 

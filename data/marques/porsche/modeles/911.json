@@ -2918,8 +2918,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1320,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 1997,
@@ -2948,8 +2949,9 @@
         "source": "wiki996"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3596,
+        "verified": true,
+        "source": "pr996"
       },
       "powerCh": {
         "value": 320,
@@ -2957,8 +2959,9 @@
         "source": "wiki996"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 370,
+        "verified": true,
+        "source": "pr996"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -2976,8 +2979,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1345,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2001,
@@ -3005,8 +3009,9 @@
         "source": "wiki996"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3596,
+        "verified": true,
+        "source": "pr996"
       },
       "powerCh": {
         "value": 320,
@@ -3014,8 +3019,9 @@
         "source": "wiki996"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 370,
+        "verified": true,
+        "source": "pr9964s"
       },
       "gearbox": {
         "value": null,
@@ -3032,8 +3038,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1470,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2002,
@@ -3057,8 +3064,9 @@
         "source": "wiki996"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3596,
+        "verified": true,
+        "source": "pr996"
       },
       "powerCh": {
         "value": 320,
@@ -3066,12 +3074,14 @@
         "source": "wiki996"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 370,
+        "verified": true,
+        "source": "ad996ta"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "ad996ta"
       },
       "zeroToHundredS": {
         "value": 5.2,
@@ -3084,8 +3094,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1415,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2002,
@@ -3119,8 +3130,9 @@
         "source": "wiki996"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 370,
+        "verified": true,
+        "source": "ams996"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -3138,8 +3150,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1350,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 1999,
@@ -3173,8 +3186,9 @@
         "source": "wiki996"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 385,
+        "verified": true,
+        "source": "pr996gt3"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -3182,16 +3196,18 @@
         "source": "wiki996"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.5,
+        "verified": true,
+        "source": "pc996gt3"
       },
       "topSpeedKmh": {
         "value": null,
         "verified": false
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1380,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2003,
@@ -3225,8 +3241,9 @@
         "source": "wiki996"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 385,
+        "verified": true,
+        "source": "sc996rs"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -3244,8 +3261,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1360,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2003,
@@ -3299,8 +3317,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1440,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2001,
@@ -3357,8 +3376,9 @@
         "source": "turbo"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1540,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2000,
@@ -3414,8 +3434,9 @@
         "source": "wiki996"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1590,
+        "verified": true,
+        "source": "elf996"
       },
       "from": {
         "value": 2004,
@@ -7202,12 +7223,6 @@
       "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-911-964-1988/technische-daten/"
     },
     {
-      "id": "ams996",
-      "title": "Fiche technique de la 911 (996)",
-      "publisher": "auto motor und sport",
-      "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-911-996-1997-2006-staerken-schwaechen/technische-daten/"
-    },
-    {
       "id": "ams991",
       "title": "Fiche technique de la 911 (991)",
       "publisher": "auto motor und sport",
@@ -7895,6 +7910,104 @@
       "title": "911 Speedster (2010)",
       "publisher": "Cayman Compass",
       "url": "https://www.caymancompass.com/2010/10/08/the-porsche-911-speedster/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elf996",
+      "title": "Porsche 996, portrait et données techniques",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/magazine/porsche-996-portrait/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ams996",
+      "title": "Porsche 911 (996), données techniques",
+      "publisher": "auto motor und sport",
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-911-996-1997-2006-staerken-schwaechen/technische-daten/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fcp996",
+      "title": "Les freins de la Porsche 996",
+      "publisher": "FCP Euro",
+      "url": "https://blog.fcpeuro.com/the-definitive-guide-to-the-porsche-996-brakes",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wde996",
+      "title": "Porsche 996 (version allemande)",
+      "publisher": "Wikipédia",
+      "url": "https://de.wikipedia.org/wiki/Porsche_996",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad996gt3",
+      "title": "911 (996) GT3",
+      "publisher": "Auto-Data",
+      "url": "https://auto-data.net/en/porsche-911-996-gt3-3.6-360hp-6597",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad996ta",
+      "title": "911 Targa (996)",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-911-targa-996-facelift-2001-3.6-320hp-6605",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr996",
+      "title": "911 Carrera et Carrera 4 (996)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-911-cars-from-1997/porsche-911-carrera-and-carrera-4-996",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr9964s",
+      "title": "911 Carrera 4S (996)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-911-cars-from-1997/porsche-911-carrera-4s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr996gt3",
+      "title": "911 GT3 (996, 2003)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/directory-of-porsche-911-cars-from-1997/porsche-996-gt3-mk2",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pc996gt3",
+      "title": "911 GT3 (type 996)",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/996/996-gt3/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pc996t",
+      "title": "911 Turbo (type 996)",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/germany/accessoriesandservice/classic/models/996/996-turbo/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc996t",
+      "title": "911 Turbo (2000)",
+      "publisher": "Supercars.net",
+      "url": "https://www.supercars.net/blog/2000-porsche-911-turbo/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc996rs",
+      "title": "911 GT3 RS (2004)",
+      "publisher": "Supercars.net",
+      "url": "https://www.supercars.net/blog/2004-porsche-911-gt3-rs/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc996gt2",
+      "title": "911 GT2 (2001-2003)",
+      "publisher": "Supercars.net",
+      "url": "https://www.supercars.net/blog/2001%E2%86%922003-porsche-911-gt2/",
       "accessed": "2026-12-31"
     },
     {

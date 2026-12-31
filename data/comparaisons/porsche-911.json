@@ -1,6 +1,1507 @@
 {
  "generations": [
   {
+   "slug": "996-1",
+   "base": "996c",
+   "nom": "996, première série",
+   "couleurs": {
+    "sources": [
+     "coul992"
+    ],
+    "liste": [
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Speed Yellow",
+      "teinte": "#f2c200"
+     },
+     {
+      "nom": "Pastel Yellow",
+      "teinte": "#efe08a"
+     },
+     {
+      "nom": "Arctic Silver Metallic",
+      "teinte": "#b7bbbe"
+     },
+     {
+      "nom": "Arena Red Metallic",
+      "teinte": "#7b1f33"
+     },
+     {
+      "nom": "Ocean Blue Metallic",
+      "teinte": "#20365e"
+     },
+     {
+      "nom": "Midnight Blue Metallic",
+      "teinte": "#1a2236"
+     }
+    ]
+   },
+   "versions": {
+    "996c": {
+     "sources": [
+      "elf996",
+      "fcp996",
+      "ams996",
+      "wde996"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortisseurs à gaz",
+      "direction": "Non",
+      "braquage": "10,6 m",
+      "hauteur": "1 305 mm",
+      "voies": "1 455 / 1 500 mm",
+      "jantes": "17 pouces",
+      "pav": "205/50 ZR17",
+      "par": "255/40 ZR17",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.679,
+      "pneus": [
+       0.205,
+       0.255
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       58.9
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.2
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-carrera-34",
+      "width": 1746,
+      "height": 911,
+      "alt": "Porsche 911 Carrera grise type 996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Aethonatic",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_%28Y639_NLN%29_-_25_April_2026.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#8c8f96",
+       "#545456"
+      ],
+      "wheels": [
+       [
+        33,
+        99
+       ],
+       [
+        5,
+        69
+       ],
+       [
+        90,
+        88
+       ]
+      ]
+     }
+    },
+    "996gt3": {
+     "sources": [
+      "ams996",
+      "ad996gt3",
+      "pc996gt3"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": "1 270 mm",
+      "voies": "1 475 / 1 495 mm",
+      "jantes": "18 pouces, à dix branches",
+      "pav": "225/40 ZR18",
+      "par": "285/30 ZR18",
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Aileron fixe, lame de bouclier avant",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,6 litres atmosphérique, 360 ch, au lieu du 3,4 litres atmosphérique de 300 ch",
+      "aileron": "Aileron fixe",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 225 et 285 mm de large"
+     },
+     "schema": {
+      "rayon": 0.316,
+      "jante": 0.723,
+      "pneus": [
+       0.225,
+       0.285
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "jantes"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       73.1,
+       49.9
+      ],
+      "moteurArriere": [
+       64.7,
+       59
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.3
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-gt3",
+      "width": 1599,
+      "height": 785,
+      "alt": "Porsche 911 GT3 jaune type 996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_996_GT3_%2855167236692%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ecc873",
+       "#c69a4c"
+      ],
+      "wheels": [
+       [
+        66,
+        99
+       ],
+       [
+        93,
+        73
+       ],
+       [
+        12,
+        97
+       ]
+      ]
+     }
+    },
+    "996t": {
+     "sources": [
+      "elf996",
+      "fcp996",
+      "ams996",
+      "sc996t"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortisseurs à gaz",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": "1 295 mm",
+      "voies": null,
+      "jantes": "18 pouces",
+      "pav": "225/40 ZR18",
+      "par": "295/30 ZR18",
+      "disques": "330 / 330 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Carrosserie élargie, prises d’air dans les ailes arrière",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,6 litres biturbo, 420 ch, au lieu du 3,4 litres atmosphérique de 300 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 330 / 330 mm au lieu de 318 / 299, étriers rouges",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 225 et 295 mm de large"
+     },
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.719,
+      "pneus": [
+       0.225,
+       0.295
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       73.1,
+       49.9
+      ],
+      "moteurArriere": [
+       64.7,
+       58.9
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.2
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-turbo",
+      "width": 1851,
+      "height": 727,
+      "alt": "Porsche 911 Turbo gris-bleu type 996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2002_Porsche_911_Turbo_Coupe_in_Seal_Grey_Metallic%2C_Front_Left%2C_05-18-2023.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#979da3",
+       "#5a5d61"
+      ],
+      "wheels": [
+       [
+        47,
+        99
+       ],
+       [
+        88,
+        84
+       ],
+       [
+        10,
+        86
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "996-2",
+   "base": "996c36",
+   "nom": "996, seconde série",
+   "couleurs": {
+    "sources": [
+     "coul992"
+    ],
+    "liste": [
+     {
+      "nom": "Carrara White",
+      "teinte": "#eeeeea"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Speed Yellow",
+      "teinte": "#f2c200"
+     },
+     {
+      "nom": "Arctic Silver Metallic",
+      "teinte": "#b7bbbe"
+     },
+     {
+      "nom": "Polar Silver Metallic",
+      "teinte": "#b4bcc0"
+     },
+     {
+      "nom": "Atlas Grey Metallic",
+      "teinte": "#5f656b"
+     },
+     {
+      "nom": "Basalt Black Metallic",
+      "teinte": "#1c1d21"
+     },
+     {
+      "nom": "Midnight Blue Metallic",
+      "teinte": "#1a2236"
+     },
+     {
+      "nom": "Lapis Blue Metallic",
+      "teinte": "#2a4d8c"
+     },
+     {
+      "nom": "Forest Green Metallic",
+      "teinte": "#1f3b2f"
+     },
+     {
+      "nom": "Zanzibar Red Metallic",
+      "teinte": "#b5532e"
+     }
+    ]
+   },
+   "versions": {
+    "996c36": {
+     "sources": [
+      "pr996",
+      "fcp996"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortisseurs à gaz",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "17 pouces",
+      "pav": "205/50 ZR17",
+      "par": "255/40 ZR17",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.679,
+      "pneus": [
+       0.205,
+       0.255
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       58.9
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.2
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-carrera-36",
+      "width": 1920,
+      "height": 688,
+      "alt": "Porsche 911 Carrera 4 noire type 996, vue de profil",
+      "kind": "detouree",
+      "author": "nakhon100",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_%28996%29_Carrera_4_%2813828091705%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6c7278",
+       "#3f4750"
+      ],
+      "wheels": [
+       [
+        36,
+        99
+       ],
+       [
+        86,
+        83
+       ],
+       [
+        8,
+        84
+       ]
+      ]
+     },
+     "noteImage": "Photo : une Carrera 4, même carrosserie."
+    },
+    "9964s": {
+     "sources": [
+      "pr9964s",
+      "fcp996",
+      "ams996"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortisseurs à gaz, caisse abaissée de 10 mm",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": "1 295 mm",
+      "voies": "1 472 / 1 528 mm",
+      "jantes": "18 pouces, Turbo",
+      "pav": "225/40 ZR18",
+      "par": "295/30 ZR18",
+      "disques": "330 / 330 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Carrosserie large de la Turbo, bandeau réfléchissant à l’arrière",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Ressorts en acier, amortisseurs à gaz, caisse abaissée de 10 mm",
+      "freins": "Disques de 330 / 330 mm au lieu de 318 / 299, étriers rouges",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 225 et 295 mm de large"
+     },
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.719,
+      "pneus": [
+       0.225,
+       0.295
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 0,
+      "integrale": true,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       58.9
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.2
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-carrera-4s",
+      "width": 1870,
+      "height": 806,
+      "alt": "Porsche 911 Carrera 4S grise type 996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2003_Porsche_911_Carrera_4S_coupe%2C_front_left%2C_06-08-2024.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#96acc6",
+       "#59636c"
+      ],
+      "wheels": [
+       [
+        51,
+        99
+       ],
+       [
+        92,
+        79
+       ],
+       [
+        8,
+        90
+       ]
+      ]
+     }
+    },
+    "996ta": {
+     "sources": [
+      "ad996ta",
+      "elf996",
+      "fcp996"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortisseurs à gaz",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": "1 305 mm",
+      "voies": "1 465 / 1 500 mm",
+      "jantes": "17 pouces",
+      "pav": "205/50 ZR17",
+      "par": "255/40 ZR17",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": "Toit en verre coulissant",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.679,
+      "pneus": [
+       0.205,
+       0.255
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       58.9
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.2
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-targa",
+      "width": 1880,
+      "height": 1042,
+      "alt": "Porsche 911 Targa blanche type 996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_996_Targa_%2851984502970%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d5dbe7",
+       "#9aa3b0"
+      ],
+      "wheels": [
+       [
+        74,
+        99
+       ],
+       [
+        97,
+        79
+       ],
+       [
+        14,
+        89
+       ]
+      ]
+     }
+    },
+    "996gt32": {
+     "sources": [
+      "pr996gt3",
+      "pc996gt3"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2, sans places arrière",
+      "suspension": "Ressorts et amortisseurs plus fermes, caisse abaissée",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "18 pouces, à dix branches",
+      "pav": "235/40 ZR18",
+      "par": "295/30 ZR18",
+      "disques": "350 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Grand aileron fixe, bas de caisse élargis",
+      "sieges": "Sport",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 3,6 litres atmosphérique passe de 320 à 381 ch",
+      "aileron": "Grand aileron fixe",
+      "suspension": "Ressorts et amortisseurs plus fermes, caisse abaissée",
+      "freins": "Disques de 350 / 330 mm au lieu de 318 / 299, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 235 et 295 mm de large",
+      "sieges": "Places arrière supprimées"
+     },
+     "schema": {
+      "rayon": 0.32,
+      "jante": 0.715,
+      "pneus": [
+       0.235,
+       0.295
+      ],
+      "disques": [
+       350,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       73.1,
+       49.9
+      ],
+      "moteurArriere": [
+       64.7,
+       58.8
+      ],
+      "moteurAvant": [
+       31,
+       34.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.1
+      ],
+      "jantes": [
+       19.4,
+       56.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-gt3-2003",
+      "width": 1880,
+      "height": 840,
+      "alt": "Porsche 911 GT3 grise de 2004, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2004_Porsche_911_GT3%2C_front_left%2C_08-29-2026.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a0adc2",
+       "#607181"
+      ],
+      "wheels": [
+       [
+        55,
+        94
+       ],
+       [
+        94,
+        72
+       ],
+       [
+        10,
+        93
+       ]
+      ]
+     }
+    },
+    "996gt3rs": {
+     "sources": [
+      "elf996",
+      "sc996rs",
+      "pc996gt3"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": "1 275 mm",
+      "voies": "1 485 / 1 495 mm",
+      "jantes": "18 pouces, branches rouges ou bleues",
+      "pav": "235/40 ZR18",
+      "par": "295/30 ZR18",
+      "disques": "350 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": "Capot avant et aileron en carbone, lunette arrière en acrylique",
+      "sieges": "Baquets",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 3,6 litres atmosphérique passe de 320 à 381 ch",
+      "aileron": "Grand aileron en carbone",
+      "freins": "Disques de 350 / 330 mm au lieu de 318 / 299, six pistons à l’avant",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 235 et 295 mm de large",
+      "sieges": "Sièges baquets"
+     },
+     "schema": {
+      "rayon": 0.32,
+      "jante": 0.715,
+      "pneus": [
+       0.235,
+       0.295
+      ],
+      "disques": [
+       350,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "freins",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       74.1,
+       39.3
+      ],
+      "moteurArriere": [
+       64.7,
+       58.8
+      ],
+      "moteurAvant": [
+       31,
+       34.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.1
+      ],
+      "jantes": [
+       19.4,
+       56.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-gt3-rs",
+      "width": 1659,
+      "height": 909,
+      "alt": "Porsche 911 GT3 RS blanche à décor rouge, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_996_GT3_RS_%2851917848068%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e4e5e9",
+       "#aaabaf"
+      ],
+      "wheels": [
+       [
+        25,
+        99
+       ],
+       [
+        4,
+        82
+       ],
+       [
+        90,
+        95
+       ]
+      ]
+     }
+    },
+    "996gt2": {
+     "sources": [
+      "sc996gt2",
+      "elf996"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts et amortisseurs plus fermes, caisse abaissée de 20 mm",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": "1 275 mm",
+      "voies": "1 485 / 1 520 mm",
+      "jantes": "18 pouces",
+      "pav": "235/40 ZR18",
+      "par": "315/30 ZR18",
+      "disques": "350 / 350 mm, céramique",
+      "pistons": "6 / 4",
+      "etriers": "Jaunes",
+      "exterieur": "Aileron fixe, surélevé, qui alimente le moteur en air",
+      "sieges": "Baquets en fibre de verre",
+      "interieur": "Cuir"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,6 litres biturbo, 484 ch, au lieu du 3,6 litres atmosphérique de 320 ch",
+      "aileron": "Aileron fixe, surélevé",
+      "suspension": "Ressorts et amortisseurs plus fermes, caisse abaissée de 20 mm",
+      "freins": "Disques en céramique de 350 / 350 mm au lieu de 318 / 299, six pistons à l’avant, étriers jaunes",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 235 et 315 mm de large",
+      "sieges": "Sièges baquets"
+     },
+     "schema": {
+      "rayon": 0.323,
+      "jante": 0.708,
+      "pneus": [
+       0.235,
+       0.315
+      ],
+      "disques": [
+       350,
+       350
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       74.1,
+       39.3
+      ],
+      "moteurArriere": [
+       64.7,
+       58.7
+      ],
+      "moteurAvant": [
+       31,
+       34.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75
+      ],
+      "jantes": [
+       19.4,
+       56.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-gt2",
+      "width": 1826,
+      "height": 1129,
+      "alt": "Porsche 911 GT2 rouge type 996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT2_%28996%2C_2002%29_%2854804927603%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ff3b3c",
+       "#c03b40"
+      ],
+      "wheels": [
+       [
+        55,
+        86
+       ],
+       [
+        95,
+        49
+       ],
+       [
+        12,
+        92
+       ]
+      ]
+     }
+    },
+    "996ts": {
+     "sources": [
+      "elf996",
+      "pc996t"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortisseurs à gaz",
+      "direction": "Non",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "18 pouces, gris argent",
+      "pav": "225/40 ZR18",
+      "par": "295/30 ZR18",
+      "disques": "350 / 350 mm, céramique",
+      "pistons": "6 / 4",
+      "etriers": "Jaunes",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,6 litres biturbo, 450 ch, au lieu du 3,6 litres atmosphérique de 320 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques en céramique de 350 / 350 mm au lieu de 318 / 299, six pistons à l’avant, étriers jaunes",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 225 et 295 mm de large"
+     },
+     "schema": {
+      "rayon": 0.318,
+      "jante": 0.719,
+      "pneus": [
+       0.225,
+       0.295
+      ],
+      "disques": [
+       350,
+       350
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       73.1,
+       49.9
+      ],
+      "moteurArriere": [
+       64.7,
+       58.9
+      ],
+      "moteurAvant": [
+       31,
+       34.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       75.2
+      ],
+      "jantes": [
+       19.4,
+       56.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-996-turbo-s",
+      "width": 1687,
+      "height": 1188,
+      "alt": "Porsche 911 Turbo S noire type 996, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S%2C_TC_24%2C_Essen_%28TCE43025%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#797680",
+       "#353237"
+      ],
+      "wheels": [
+       [
+        83,
+        87
+       ],
+       [
+        97,
+        44
+       ],
+       [
+        15,
+        82
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
    "slug": "997-1",
    "base": "997c",
    "nom": "997, première série",

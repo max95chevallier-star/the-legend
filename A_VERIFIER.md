@@ -175,16 +175,13 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur GT2 : cylindrée, boîte, poids
 - Moteur Turbo : cylindrée, boîte, poids
 - Moteur Turbo S : cylindrée, couple, boîte, 0 à 100 km/h
-- Moteur Carrera 3.4 : poids
-- Moteur Carrera 3.6 : cylindrée, couple, poids
-- Moteur Carrera 4S : cylindrée, couple, boîte, poids, fin
-- Moteur Targa : cylindrée, couple, boîte, poids, fin
-- Moteur GT3 (1999) : couple, poids, fin
-- Moteur GT3 (2003) : couple, 0 à 100 km/h, vitesse maximale, poids, fin
-- Moteur GT3 RS : couple, poids, fin
-- Moteur GT2 : poids, fin
-- Moteur Turbo : poids
-- Moteur Turbo S : couple, boîte, poids, fin
+- Moteur Carrera 4S : boîte, fin
+- Moteur Targa : fin
+- Moteur GT3 (1999) : fin
+- Moteur GT3 (2003) : vitesse maximale, fin
+- Moteur GT3 RS : fin
+- Moteur GT2 : fin
+- Moteur Turbo S : couple, boîte, fin
 - Moteur Carrera S 3.8 : 0 à 100 km/h, vitesse maximale
 - Moteur Carrera (2008) : poids, fin
 - Moteur Carrera S (2008) : poids, fin
@@ -224,6 +221,16 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur GT3 RS : fin
 - Moteur Sport Classic : 0 à 100 km/h, vitesse maximale, poids, fin
 - Moteur S/T : fin
+- Comparaison Carrera 3.4 (996-1) : exterieur, sieges, interieur
+- Comparaison GT3 (1999) (996-1) : places, suspension, braquage, disques, pistons, etriers, sieges, interieur
+- Comparaison Turbo (996-1) : braquage, voies, sieges, interieur
+- Comparaison Carrera 3.6 (996-2) : braquage, hauteur, voies, exterieur, sieges, interieur
+- Comparaison Carrera 4S (996-2) : braquage, sieges, interieur
+- Comparaison Targa (996-2) : braquage, sieges, interieur
+- Comparaison GT3 (2003) (996-2) : braquage, hauteur, voies, interieur
+- Comparaison GT3 RS (996-2) : places, suspension, braquage, etriers, interieur
+- Comparaison GT2 (996-2) : places, braquage
+- Comparaison Turbo S (996-2) : braquage, hauteur, voies, exterieur, sieges, interieur
 - Comparaison Carrera 3.6 (997-1) : braquage, hauteur, exterieur, sieges, interieur
 - Comparaison Carrera S 3.8 (997-1) : braquage, hauteur, exterieur, sieges, interieur
 - Comparaison Targa 4 (997-1) : braquage, hauteur, voies, sieges, interieur
