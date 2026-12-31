@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { designersPar } from "../../lib/donnees";
 import { periode } from "../../lib/format";
 import type { Brand, Generation, Model } from "../../lib/types";
@@ -37,10 +38,15 @@ export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Mo
       {modele.generations.map((g) => {
         const designers = designersPar(g.designers);
         return (
-          <article key={g.slug} id={ancreGeneration(g)} aria-labelledby={`${ancreGeneration(g)}-titre`} className="scroll-mt-10">
+          <article
+            key={g.slug}
+            id={ancreGeneration(g)}
+            aria-labelledby={`${ancreGeneration(g)}-titre`}
+            className="scroll-mt-10"
+          >
             <Apparition>
-              <div className={`grid items-end gap-8 lg:grid-cols-[1fr_1.25fr] lg:gap-14 ${g.image ? "photo-large" : ""}`}>
-                <div className="lg:order-2">
+              <div className={`grid items-end gap-8 ${g.image ? "photo-large" : ""}`}>
+                <div>
                   {g.image && (
                     <>
                       <SceneVoiture marque={marque} image={g.image} sizes="(min-width: 1024px) 620px, 92vw" />
@@ -48,21 +54,25 @@ export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Mo
                     </>
                   )}
                 </div>
-                <div>
-                  <p className="chiffres text-lg text-discret">{periode(g.from, g.to) ?? "Dates à vérifier"}</p>
-                  <h3 id={`${ancreGeneration(g)}-titre`} className="titre-gamme mt-2 text-5xl md:text-7xl">
-                    {g.name}
-                  </h3>
-                  <p className="mt-5 max-w-[55ch] text-lg leading-relaxed">{g.summary}</p>
-                  {designers.length > 0 && (
-                    <p className="mt-4">
-                      <NomsDesigners modele={modele} designers={designers} intro={"Design\u00a0:"} />
-                    </p>
-                  )}
+                <div className="photo-texte" style={{ "--lettres": Math.max(5, g.name.length) } as CSSProperties}>
+                  <div className="photo-titre">
+                    <p className="chiffres text-lg text-discret">{periode(g.from, g.to) ?? "Dates à vérifier"}</p>
+                    <h3 id={`${ancreGeneration(g)}-titre`} className="titre-gamme mt-2 text-5xl md:text-7xl">
+                      {g.name}
+                    </h3>
+                  </div>
+                  <div className="photo-recit">
+                    <p className="mt-5 max-w-[55ch] text-lg leading-relaxed">{g.summary}</p>
+                    {designers.length > 0 && (
+                      <p className="mt-4">
+                        <NomsDesigners modele={modele} designers={designers} intro={"Design\u00a0:"} />
+                      </p>
+                    )}
+                  </div>
                 </div>
               </div>
               {g.phases.length > 0 && (
-                <ol className="mt-10 grid lg:mt-16 gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+                <ol className="mt-10 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
                   {g.phases.map((p) => (
                     <li key={p.name} className="border-t border-contour pt-4">
                       <p className="titre text-2xl">

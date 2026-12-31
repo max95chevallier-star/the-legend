@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* Un téléphone tourné à l'horizontale suit la mise en page d'ordinateur :
+   « md: » vaut dès 768 px de large, ou dès 560 px si l'écran est très bas. */
+@custom-variant md {
+  @media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
+    @slot;
+  }
+}
+@custom-variant max-md {
+  @media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
+    @slot;
+  }
+}
+
 /* ================================================================
    GUIDE GRAPHIQUE DE LEGENDS (thème clair, une galerie d'exposition)
    ----------------------------------------------------------------
@@ -90,7 +103,7 @@ body {
     margin-inline: auto;
     padding-inline: 1.25rem;
   }
-  @media (min-width: 768px) {
+  @media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
     .conteneur {
       padding-inline: 2.5rem;
     }
@@ -308,7 +321,7 @@ body {
   position: absolute;
   inset: 0;
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   :is(.vitrine-geant, .vitrine-voiture) {
     --sol: 28.5%;
     --largeur: min(96cqw, calc(25svh * var(--ratio)));
@@ -327,7 +340,7 @@ body {
 .decennies .vitrine {
   min-height: calc(100svh - 56px);
 }
-@media (min-width: 768px) {
+@media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
   /* un titre occupe le haut : le nom et la voiture lui laissent la place */
   .vitrine-titree :is(.vitrine-geant, .vitrine-voiture) {
     --largeur: min(74cqw, 118svh, calc(36svh * var(--ratio)));
@@ -336,7 +349,7 @@ body {
     font-size: min(27cqw, 30svh, calc(118cqw / var(--lettres)));
   }
 }
-@media (min-width: 768px) and (max-height: 780px) {
+@media (min-width: 768px) and (max-height: 780px), (min-width: 560px) and (max-height: 500px) {
   .vitrine-titree .vitrine-geant {
     font-size: min(27cqw, 22svh, calc(118cqw / var(--lettres)));
   }
@@ -371,7 +384,7 @@ body {
 }
 /* grand écran : le titre a sa colonne à gauche (--titre), le logo tient entre
    elle et son symétrique à droite. Ils ne se touchent jamais. */
-@media (min-width: 768px) {
+@media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
   .vitrine-titree {
     --titre: 266px;
     --place-logo: calc(100cqw - 2 * (max(2.5rem, (100cqw - 80rem) / 2 + 2.5rem) + var(--titre)));
@@ -390,7 +403,7 @@ body {
   }
 }
 /* écran bas : une voiture longue ne monte pas jusqu'aux textes */
-@media (min-width: 768px) and (max-height: 780px) {
+@media (min-width: 768px) and (max-height: 780px), (min-width: 560px) and (max-height: 500px) {
   .vitrine-fiche.vitrine-modele :is(.vitrine-voiture, .vitrine-logo) {
     --largeur: min(56cqw, 94svh, calc(32svh * var(--ratio)));
   }
@@ -399,7 +412,7 @@ body {
 .vitrine-logo-large {
   bottom: calc(var(--sol) + var(--largeur) / var(--ratio) + 2.5svh);
 }
-@media (min-width: 768px) {
+@media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
   /* et jamais coupé par le haut de l'écran */
   .vitrine-titree .vitrine-logo-large {
     --haut-logo: min(34svh - 60px, calc(min(44cqw, var(--place-logo)) / var(--forme, 1)));
@@ -431,7 +444,7 @@ body {
   line-height: 1;
 }
 /* textes du bas en deux colonnes : le milieu reste au nom du modèle */
-@media (min-width: 768px) {
+@media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
   .bas-vitrine {
     display: grid;
     grid-template-columns: 1fr 28cqw 1fr;
@@ -439,7 +452,7 @@ body {
   }
 }
 /* petits téléphones : la vitrine sans titre garde la place de son texte */
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .vitrine-modele:not(.vitrine-titree) {
     min-height: max(100svh, 720px);
   }
@@ -461,7 +474,7 @@ body {
   font-size: min(20cqw, calc(92cqw / var(--lettres)));
   line-height: 1;
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .marque-logo {
     height: min(30svh, calc(76cqw / var(--forme)));
     width: calc(min(30svh, 76cqw / var(--forme)) * var(--forme));
@@ -505,7 +518,7 @@ body {
   opacity: 1;
 }
 /* fiche modèle complète : la bande des chiffres clés se voit dès l'arrivée */
-@media (min-width: 768px) {
+@media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
   .vitrine-courte {
     min-height: calc(100svh - 150px);
   }
@@ -516,12 +529,12 @@ body {
     font-size: min(27cqw, 23svh, calc(118cqw / var(--lettres)));
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .vitrine-courte {
     min-height: max(84svh, 640px);
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .vitrine-modele > :is(.vitrine-voiture, .vitrine-logo) {
     --sol: 34%;
     --largeur: min(94cqw, calc(24svh * var(--ratio)));
@@ -562,7 +575,7 @@ body {
   }
 }
 /* petits téléphones : la voiture monte encore, le texte garde sa place */
-@media (max-width: 767px) and (max-height: 840px) {
+@media (max-width: 559px) and (max-height: 840px), (max-width: 767px) and (min-height: 501px) and (max-height: 840px) {
   .decennies .vitrine {
     min-height: max(700px, calc(100svh - 56px));
   }
@@ -593,7 +606,7 @@ body {
 .vitrine-fiche .vitrine-logo-entier {
   --haut-logo: min(32svh - 50px, calc(min(32cqw, var(--place-logo, 100cqw)) / var(--forme, 1)));
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .vitrine-modele .vitrine-logo-entier {
     --haut-logo: 16svh;
   }
@@ -601,7 +614,7 @@ body {
 .vitrine-vide .vitrine-geant {
   bottom: calc(var(--sol) + 0.05em);
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .vitrine-marque {
     min-height: 74svh;
   }
@@ -680,7 +693,7 @@ body {
   height: 44px;
   background: color-mix(in srgb, var(--fond) 82%, transparent);
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .film {
     bottom: auto;
     height: calc(100svh - 270px);
@@ -843,7 +856,7 @@ body {
 .vitrine-place {
   display: contents;
 }
-@media (max-width: 767px) {
+@media (max-width: 559px), (max-width: 767px) and (min-height: 501px) {
   .vitrine-fiche {
     --hauteur: 100svh;
     min-height: var(--hauteur);
@@ -869,7 +882,7 @@ body {
     inset: auto 0 0;
   }
 }
-@media (max-width: 767px) and (max-height: 840px) {
+@media (max-width: 559px) and (max-height: 840px), (max-width: 767px) and (min-height: 501px) and (max-height: 840px) {
   .vitrine-place {
     margin-bottom: calc(var(--hauteur) * 0.27 + var(--largeur) / var(--ratio));
   }
@@ -898,77 +911,6 @@ body {
   aspect-ratio: 1;
   content-visibility: auto;
 }
-/* ordinateur (demande de Max) : le décor va d'un bord à l'autre de l'écran,
-   derrière le texte et le crédit ; la voiture et le texte ne bougent pas */
-@media (min-width: 1024px) {
-  .photo-large {
-    --bord: calc(max(0px, (100vw - 80rem) / 2) + 2.5rem);
-    --loin: calc(100vw - var(--bord) - 100cqw);
-    --bas: 52px;
-    position: relative;
-  }
-  .photo-large > * {
-    position: relative;
-  }
-  /* le texte passe devant le décor */
-  .photo-large > :not(:has(.scene)) {
-    z-index: 1;
-  }
-  .photo-large .scene {
-    --gauche: var(--loin);
-    --droite: var(--bord);
-    --texte-cote: right;
-    overflow: visible;
-    content-visibility: visible;
-    clip-path: inset(0 -100vw calc(var(--bas) * -1));
-    background: none;
-  }
-  .photo-a-gauche .scene {
-    --gauche: var(--bord);
-    --droite: var(--loin);
-    --texte-cote: left;
-  }
-  .photo-large .scene + * {
-    position: relative;
-  }
-  .photo-large .scene::after,
-  .photo-large .scene::before,
-  .photo-large .horizon {
-    left: calc(var(--gauche) * -1);
-    right: calc(var(--droite) * -1);
-  }
-  .photo-large .scene::after {
-    content: "";
-    position: absolute;
-    z-index: -4;
-    top: 0;
-    bottom: calc(var(--bas) * -1);
-    background: radial-gradient(75cqw 48cqw at calc(var(--gauche) + 50cqw) 38%, white, transparent), linear-gradient(var(--filet), var(--surface) 60%);
-  }
-  .photo-large .scene::before {
-    bottom: calc(var(--bas) * -1);
-    height: calc(var(--horizon) + var(--bas));
-    background:
-      radial-gradient(48cqw 22cqw at calc(var(--gauche) + 50cqw) 34%, color-mix(in srgb, var(--vif) 16%, transparent), transparent),
-      linear-gradient(white, var(--surface) 40%, var(--filet));
-  }
-  /* la ligne lumineuse s'adoucit derrière le texte */
-  .photo-large .horizon {
-    mask-image: linear-gradient(to var(--texte-cote), rgb(0 0 0 / 0.22) calc(var(--loin) - 90px), #000 calc(var(--loin) + 40px));
-  }
-  .photo-large .horizon::after {
-    width: 30%;
-    animation-name: horizon-large;
-  }
-}
-@keyframes horizon-large {
-  from {
-    transform: translateX(-50%);
-  }
-  to {
-    transform: translateX(285%);
-  }
-}
 .scene > * {
   --sol: 13%;
   --largeur: min(88cqw, calc(45cqw * var(--ratio)));
@@ -987,7 +929,7 @@ body {
   width: calc(var(--haut-logo) * var(--forme, 1));
   translate: -50% 0;
 }
-@media (min-width: 768px) {
+@media (min-width: 768px), (min-width: 560px) and (max-height: 500px) {
   .scene {
     aspect-ratio: 5 / 4;
   }
@@ -995,5 +937,220 @@ body {
   .scene > .vitrine-voiture {
     --largeur: min(80cqw, calc(37cqw * var(--ratio)));
     --haut-logo: min(31cqw, calc(56cqw / var(--forme, 1)));
+  }
+}
+
+/* ---------- Photo en pleine largeur (choix de Max, variante B) ----------
+   Ordinateur et téléphone à l'horizontale : le décor va d'un bord à l'autre de
+   l'écran. Titre agrandi au-dessus de l'horizon, récit en dessous ; voiture vers
+   le bord, grand logo derrière elle, côté milieu. --s = largeur de la photo. */
+@media (min-width: 1024px), (min-width: 560px) and (max-height: 500px) {
+  .photo-large {
+    --ecart: 3.5rem;
+    --marge: 2.5rem;
+    --s: calc((min(100vw, 80rem) - 2 * var(--marge) - var(--ecart)) * 0.5556);
+    --bord: calc(max(0px, (100vw - 80rem) / 2) + var(--marge));
+    --loin: calc(100vw - var(--bord) - var(--s));
+    --vers: 1; /* le côté de la voiture : 1 à droite, -1 à gauche */
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    align-items: stretch;
+    gap: var(--ecart);
+    padding-bottom: 24px;
+    clip-path: inset(0 -100vw);
+  }
+  .photo-large > :has(.scene) {
+    order: 2;
+  }
+  .photo-large.photo-a-gauche {
+    --vers: -1;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+  .photo-a-gauche > :has(.scene) {
+    order: 0;
+  }
+  .photo-large + ol {
+    margin-top: 2.5rem;
+  }
+  /* textes */
+  .photo-texte {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 0;
+    padding: 0;
+  }
+  .photo-titre {
+    display: flex;
+    min-height: calc(var(--s) * 0.48 - 1rem);
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 1rem;
+  }
+  .photo-titre > h3 {
+    margin-top: 0.1em;
+    font-size: min(calc(var(--s) * 0.2), calc(var(--s) * 1.25 / var(--lettres)));
+  }
+  .photo-a-gauche .photo-titre > h3 {
+    font-size: clamp(1.5rem, calc(var(--s) * 0.085), 3.4rem);
+  }
+  .photo-recit {
+    padding-top: 2.25rem;
+  }
+  .photo-large .scene + * {
+    position: relative;
+    z-index: 1;
+  }
+  /* décor */
+  .photo-large .scene {
+    --gauche: var(--loin);
+    --droite: var(--bord);
+    --texte-cote: right;
+    aspect-ratio: 5 / 4;
+    overflow: visible;
+    content-visibility: visible;
+    background: none;
+    isolation: auto;
+  }
+  .photo-a-gauche .scene {
+    --gauche: var(--bord);
+    --droite: var(--loin);
+    --texte-cote: left;
+  }
+  .photo-large .scene::after,
+  .photo-large .scene::before,
+  .photo-large .horizon {
+    left: calc(var(--gauche) * -1);
+    right: calc(var(--droite) * -1);
+  }
+  .photo-large .scene::after {
+    content: "";
+    position: absolute;
+    z-index: -4;
+    top: 0;
+    height: 80cqw;
+    background:
+      radial-gradient(75cqw 48cqw at calc(var(--gauche) + 50cqw - 13cqw * var(--vers)) 38%, white, transparent),
+      linear-gradient(var(--filet), var(--surface) 60%);
+  }
+  .photo-large .scene::before {
+    inset-block: 60% auto;
+    height: 200vh;
+    background:
+      radial-gradient(48cqw 22cqw at calc(var(--gauche) + 50cqw + 15cqw * var(--vers)) 13cqw, color-mix(in srgb, var(--vif) 16%, transparent), transparent),
+      linear-gradient(white, var(--surface) 16cqw, var(--filet) 40cqw);
+  }
+  /* la ligne lumineuse s'adoucit derrière le texte */
+  .photo-large .horizon {
+    mask-image: linear-gradient(to var(--texte-cote), rgb(0 0 0 / 0.22) calc(var(--loin) - 90px), #000 calc(var(--loin) + 40px));
+  }
+  .photo-large .horizon::after {
+    width: 30%;
+    animation-name: horizon-large;
+  }
+  .photo-large .scene > .vitrine-voiture {
+    --largeur: min(80cqw, calc(37cqw * var(--ratio)));
+    translate: calc(-50% + 15cqw * var(--vers)) 0;
+  }
+  .photo-large .scene-logo {
+    --haut-logo: min(52cqw, calc(42cqw / var(--forme)));
+    bottom: 22.2cqw;
+    translate: calc(-50% - 26cqw * var(--vers)) 0;
+  }
+  /* logo tout en largeur : au-dessus de la voiture, sinon son nom serait caché */
+  .photo-large .scene-logo.logo-large {
+    --haut-logo: min(27cqw, calc(60cqw / var(--forme)));
+    bottom: 48cqw;
+    translate: calc(-50% - 10cqw * var(--vers)) 0;
+  }
+}
+@keyframes horizon-large {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(285%);
+  }
+}
+/* téléphone à l'horizontale : textes plus petits, tout tient sur un écran */
+@media (min-width: 560px) and (max-width: 1023px) and (max-height: 500px) {
+  .photo-large {
+    --ecart: 1.5rem;
+  }
+  .photo-recit {
+    padding-top: 1.5rem;
+    font-size: 0.875rem;
+  }
+  .photo-recit p:not(.titre) {
+    font-size: inherit;
+    line-height: 1.45;
+  }
+  .photo-recit p.titre {
+    margin-top: 0.75rem;
+    font-size: 1.35rem;
+  }
+  .photo-recit p:first-child {
+    margin-top: 0;
+  }
+}
+/* haut d'une fiche modèle, téléphone à l'horizontale : même présentation */
+@media (min-width: 560px) and (max-height: 500px) {
+  .vitrine-fiche.vitrine-modele {
+    --horizon: 38%;
+    min-height: max(100svh, 320px);
+  }
+  .vitrine-fiche > .vitrine-haut {
+    padding-top: 68px;
+  }
+  .vitrine-fiche .vitrine-haut h1 {
+    font-size: clamp(1.4rem, 3.4cqw, 2rem);
+  }
+  .vitrine-fiche .vitrine-haut p {
+    margin-top: 0.4rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+  .vitrine-fiche .vitrine-titre {
+    max-width: 38cqw;
+  }
+  .vitrine-fiche.vitrine-modele > .vitrine-voiture {
+    --sol: 18%;
+    --largeur: min(47cqw, calc(46svh * var(--ratio)));
+    left: 71%;
+  }
+  .vitrine-fiche.vitrine-modele .logo-noir {
+    --haut-logo: min(66svh, calc(26cqw / var(--forme)));
+    left: 53%;
+    bottom: 28%;
+    scale: none;
+  }
+  .vitrine-fiche.vitrine-modele .logo-noir.logo-large {
+    --haut-logo: min(30svh, calc(34cqw / var(--forme)));
+    left: 60%;
+    bottom: 62%;
+  }
+  .vitrine-fiche > .conteneur:last-child {
+    padding-bottom: 14px;
+  }
+  .vitrine-fiche > .conteneur:last-child > .titre-gamme {
+    max-width: 40cqw;
+    font-size: 1.15rem;
+    text-align: left;
+  }
+  .vitrine-fiche > .conteneur:last-child > :last-child {
+    margin-top: 0.4rem;
+  }
+}
+@media (min-width: 560px) and (max-width: 767px) and (max-height: 500px) {
+  .vitrine-fiche .vitrine-titre {
+    max-width: 33cqw;
+  }
+}
+@media (min-width: 560px) and (max-width: 1023px) and (max-height: 500px) {
+  .bas-vitrine .titre-gamme {
+    font-size: 1.15rem;
   }
 }

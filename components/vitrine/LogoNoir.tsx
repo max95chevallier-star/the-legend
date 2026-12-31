@@ -9,7 +9,12 @@ export default function LogoNoir({ marque: b, className = "" }: { marque: Brand;
   const [x, y, l, h] = b.logo.box;
   const cadre = { x, y, width: l, height: h };
   return (
-    <svg viewBox={`${x} ${y} ${l} ${h}`} aria-hidden="true" className={`logo-noir ${className}`} style={{ "--forme": l / h, "--cache": l / h > 1.8 || b.logo.whole ? -0.08 : 0.26 } as CSSProperties}>
+    <svg
+      viewBox={`${x} ${y} ${l} ${h}`}
+      aria-hidden="true"
+      className={`logo-noir ${l / h > 1.8 ? "logo-large" : ""} ${className}`}
+      style={{ "--forme": l / h, "--cache": l / h > 1.8 || b.logo.whole ? -0.08 : 0.26 } as CSSProperties}
+    >
       <mask id={id} maskUnits="userSpaceOnUse" {...cadre} style={{ maskType: "alpha" }}>
         <image href={b.logo.src} width="1000" height={1000 / (b.logo.ratio ?? 1)} />
       </mask>

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
 
-const TELEPHONE = "(max-width: 767px)";
+const TELEPHONE = "(max-width: 767px) and (orientation: portrait)";
 const BOUGE = "(prefers-reduced-motion: no-preference)";
 
 // Film de l'accueil, en boucle et sans son : une image fixe s'affiche tout de
