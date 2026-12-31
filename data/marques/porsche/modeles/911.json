@@ -965,12 +965,17 @@
       "id": "911-20",
       "name": "911 2.0",
       "generation": "origine",
+      "family": "Carrera",
+      "also": [
+        "Targa",
+        "911 L"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
         "source": "gen1"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 1991,
         "verified": true,
@@ -987,8 +992,9 @@
         "note": "Sources contradictoires"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
       },
       "zeroToHundredS": {
         "value": 9.1,
@@ -1011,28 +1017,31 @@
         "source": "gen1"
       },
       "to": {
-        "value": null,
-        "verified": false
+        "value": 1967,
+        "verified": true,
+        "source": "wikiclassic"
       }
     },
     {
-      "id": "911s-20",
-      "name": "911 S 2.0",
+      "id": "911t-20",
+      "name": "911 T 2.0",
       "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
-        "source": "gen1"
+        "source": "wikiclassic"
       },
-      "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1991,
+        "verified": true,
+        "source": "wikiclassic"
       },
       "powerCh": {
-        "value": 160,
+        "value": 110,
         "verified": true,
-        "source": "gen1"
+        "source": "wikiclassic"
       },
       "torqueNm": {
         "value": null,
@@ -1055,25 +1064,393 @@
         "verified": false
       },
       "from": {
+        "value": 1967,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911s-20",
+      "name": "911 S 2.0",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "gen1"
+      },
+      "displacementCc": {
+        "value": 1991,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 160,
+        "verified": true,
+        "source": "gen1"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
         "value": 1966,
         "verified": true,
         "source": "gen1"
       },
       "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911e-20",
+      "name": "911 E 2.0",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 1991,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 140,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
         "value": null,
         "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1968,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911t-22",
+      "name": "911 T 2.2",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2195,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 125,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911e-22",
+      "name": "911 E 2.2",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2195,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 155,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911s-22",
+      "name": "911 S 2.2",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2195,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 180,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911e-24",
+      "name": "911 E 2.4",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2341,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 165,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "911s-24",
+      "name": "911 S 2.4",
+      "generation": "origine",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2341,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 190,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1050,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikiclassic"
       }
     },
     {
       "id": "rs27",
       "name": "Carrera RS 2.7 Sport",
       "generation": "origine",
+      "family": "GT et RS",
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
         "source": "gen1"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 2687,
         "verified": true,
@@ -1090,8 +1467,9 @@
         "source": "rs27"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
       },
       "zeroToHundredS": {
         "value": 5.8,
@@ -1124,12 +1502,13 @@
       "id": "911-27",
       "name": "911 2.7",
       "generation": "g",
+      "family": "Carrera",
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
         "source": "gen1"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 2687,
         "verified": true,
@@ -1145,8 +1524,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
       },
       "zeroToHundredS": {
         "value": 8.5,
@@ -1173,18 +1553,290 @@
       }
     },
     {
+      "id": "911s-27",
+      "name": "911 S 2.7",
+      "generation": "g",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2687,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 175,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "car27",
+      "name": "Carrera 2.7",
+      "generation": "g",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2687,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 210,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1075,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "from": {
+        "value": 1973,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "rs30",
+      "name": "Carrera RS 3.0",
+      "generation": "g",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2993,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 230,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1974,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1974,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "car30",
+      "name": "Carrera 3.0",
+      "generation": "g",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2993,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 200,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": 255,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1120,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
+      "id": "sc",
+      "name": "911 SC 3.0",
+      "generation": "g",
+      "family": "Carrera",
+      "also": [
+        "Targa",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "displacementCc": {
+        "value": 2994,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "powerCh": {
+        "value": 180,
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1977,
+        "verified": true,
+        "source": "part2"
+      },
+      "to": {
+        "value": 1983,
+        "verified": true,
+        "source": "wikiclassic"
+      }
+    },
+    {
       "id": "turbo30",
       "name": "911 Turbo 3.0",
       "generation": "g",
+      "family": "Turbo",
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air, turbo",
         "verified": true,
         "source": "turbo"
       },
-      "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2994,
+        "verified": true,
+        "source": "wikiclassic"
       },
       "powerCh": {
         "value": 260,
@@ -1196,8 +1848,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "wikiclassic"
       },
       "zeroToHundredS": {
         "value": 5.4,
@@ -1229,12 +1882,13 @@
       "id": "turbo33",
       "name": "911 Turbo 3.3",
       "generation": "g",
+      "family": "Turbo",
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air, turbo",
         "verified": true,
         "source": "turbo"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3299,
         "verified": true,
@@ -1282,12 +1936,17 @@
       "id": "carrera32",
       "name": "Carrera 3.2",
       "generation": "g",
+      "family": "Carrera",
+      "also": [
+        "Targa",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
         "source": "gen1"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3164,
         "verified": true,
@@ -1303,8 +1962,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wikiclassic"
       },
       "zeroToHundredS": {
         "value": null,
@@ -1330,15 +1990,79 @@
       }
     },
     {
+      "id": "964c4",
+      "name": "Carrera 4",
+      "generation": "964",
+      "family": "Carrera",
+      "also": [
+        "Targa",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 250,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1475,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "from": {
+        "value": 1988,
+        "verified": true,
+        "source": "gen3"
+      },
+      "to": {
+        "value": 1993,
+        "verified": true,
+        "source": "wiki964"
+      }
+    },
+    {
       "id": "964c2",
       "name": "Carrera 2",
       "generation": "964",
+      "family": "Carrera",
+      "also": [
+        "Targa",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
         "source": "gen3"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3600,
         "verified": true,
@@ -1364,12 +2088,14 @@
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 260,
+        "verified": true,
+        "source": "wiki964"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1375,
+        "verified": true,
+        "source": "wiki964"
       },
       "from": {
         "value": 1989,
@@ -1383,15 +2109,341 @@
       }
     },
     {
+      "id": "964t33",
+      "name": "Turbo 3.3",
+      "generation": "964",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3299,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 275,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1990,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "to": {
+        "value": 1993,
+        "verified": true,
+        "source": "wiki964"
+      }
+    },
+    {
+      "id": "964rs",
+      "name": "Carrera RS",
+      "generation": "964",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 260,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": 312,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1217,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "from": {
+        "value": 1992,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "to": {
+        "value": 1992,
+        "verified": true,
+        "source": "wiki964"
+      }
+    },
+    {
+      "id": "964ts",
+      "name": "Turbo S",
+      "generation": "964",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3299,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 381,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": 508,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1992,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "to": {
+        "value": 1993,
+        "verified": true,
+        "source": "wiki964"
+      }
+    },
+    {
+      "id": "964t36",
+      "name": "Turbo 3.6",
+      "generation": "964",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 360,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": 520,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 289,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1993,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "to": {
+        "value": 1994,
+        "verified": true,
+        "source": "wiki964"
+      }
+    },
+    {
+      "id": "964rsa",
+      "name": "RS America",
+      "generation": "964",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 250,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 255,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "weightKg": {
+        "value": 1340,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "from": {
+        "value": 1993,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "to": {
+        "value": 1994,
+        "verified": true,
+        "source": "wiki964"
+      }
+    },
+    {
+      "id": "964rs38",
+      "name": "Carrera RS 3.8",
+      "generation": "964",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki964"
+      },
+      "displacementCc": {
+        "value": 3746,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1993,
+        "verified": true,
+        "source": "wiki964"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
       "id": "993c",
       "name": "Carrera",
       "generation": "993",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air",
         "verified": true,
         "source": "gen4"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": null,
         "verified": false
@@ -1421,8 +2473,9 @@
         "source": "gen4"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1390,
+        "verified": true,
+        "source": "wiki993"
       },
       "from": {
         "value": 1993,
@@ -1430,20 +2483,299 @@
         "source": "gen4"
       },
       "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "wiki993"
+      }
+    },
+    {
+      "id": "993c2",
+      "name": "Carrera Varioram",
+      "generation": "993",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Carrera S",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "displacementCc": {
         "value": null,
         "verified": false
+      },
+      "powerCh": {
+        "value": 286,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "zeroToHundredS": {
+        "value": 5.2,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "topSpeedKmh": {
+        "value": 276,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "wiki993"
+      }
+    },
+    {
+      "id": "9934s",
+      "name": "Carrera 4S",
+      "generation": "993",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 286,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "zeroToHundredS": {
+        "value": 5.4,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "topSpeedKmh": {
+        "value": 272,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "weightKg": {
+        "value": 1427,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "wiki993"
+      }
+    },
+    {
+      "id": "993ta",
+      "name": "Targa",
+      "generation": "993",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 286,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 277,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "wiki993"
+      }
+    },
+    {
+      "id": "993rs",
+      "name": "Carrera RS",
+      "generation": "993",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "torqueNm": {
+        "value": 355,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "zeroToHundredS": {
+        "value": 5.1,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "topSpeedKmh": {
+        "value": 277,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "weightKg": {
+        "value": 1280,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "to": {
+        "value": 1996,
+        "verified": true,
+        "source": "wiki993"
+      }
+    },
+    {
+      "id": "993gt2",
+      "name": "GT2",
+      "generation": "993",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, biturbo",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 430,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "torqueNm": {
+        "value": 540,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "wiki993de"
+      },
+      "topSpeedKmh": {
+        "value": 296,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "to": {
+        "value": 1997,
+        "verified": true,
+        "source": "wiki993"
       }
     },
     {
       "id": "993t",
       "name": "Turbo",
       "generation": "993",
+      "family": "Turbo",
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, air, biturbo",
         "verified": true,
         "source": "turbo"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": null,
         "verified": false
@@ -1488,15 +2820,73 @@
       }
     },
     {
+      "id": "993ts",
+      "name": "Turbo S",
+      "generation": "993",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, biturbo",
+        "verified": true,
+        "source": "wiki993"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 303,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "weightKg": {
+        "value": 1500,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "from": {
+        "value": 1997,
+        "verified": true,
+        "source": "wiki993"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "wiki993"
+      }
+    },
+    {
       "id": "996c",
       "name": "Carrera 3.4",
       "generation": "996",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau",
         "verified": true,
         "source": "part5"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3387,
         "verified": true,
@@ -1518,12 +2908,14 @@
         "source": "ams996"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.2,
+        "verified": true,
+        "source": "wiki996"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 280,
+        "verified": true,
+        "source": "wiki996"
       },
       "weightKg": {
         "value": null,
@@ -1541,15 +2933,399 @@
       }
     },
     {
+      "id": "996c36",
+      "name": "Carrera 3.6",
+      "generation": "996",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "zeroToHundredS": {
+        "value": 4.9,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 286,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2001,
+        "verified": true,
+        "source": "wiki996de"
+      },
+      "to": {
+        "value": 2004,
+        "verified": true,
+        "source": "wiki996"
+      }
+    },
+    {
+      "id": "9964s",
+      "name": "Carrera 4S",
+      "generation": "996",
+      "family": "Carrera",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.0,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 280,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "996ta",
+      "name": "Targa",
+      "generation": "996",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.2,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 280,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "996gt3",
+      "name": "GT3 (1999)",
+      "generation": "996",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "powerCh": {
+        "value": 360,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1999,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "996gt32",
+      "name": "GT3 (2003)",
+      "generation": "996",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "powerCh": {
+        "value": 381,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "996gt3rs",
+      "name": "GT3 RS",
+      "generation": "996",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "powerCh": {
+        "value": 381,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "zeroToHundredS": {
+        "value": 4.4,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "996gt2",
+      "name": "GT2",
+      "generation": "996",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "powerCh": {
+        "value": 484,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": 640,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2001,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
       "id": "996t",
       "name": "Turbo",
       "generation": "996",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau, biturbo",
         "verified": true,
         "source": "part5"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3600,
         "verified": true,
@@ -1596,15 +3372,76 @@
       }
     },
     {
+      "id": "996ts",
+      "name": "Turbo S",
+      "generation": "996",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki996"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "topSpeedKmh": {
+        "value": 317,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2004,
+        "verified": true,
+        "source": "wiki996"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
       "id": "997c",
       "name": "Carrera 3.6",
       "generation": "997",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau",
         "verified": true,
         "source": "part6"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3596,
         "verified": true,
@@ -1652,18 +3489,693 @@
       }
     },
     {
+      "id": "997s",
+      "name": "Carrera S 3.8",
+      "generation": "997",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4S",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3824,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "powerCh": {
+        "value": 355,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "torqueNm": {
+        "value": 400,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1425,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2004,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997c2",
+      "name": "Carrera (2008)",
+      "generation": "997",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 345,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.9,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 289,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997s2",
+      "name": "Carrera S (2008)",
+      "generation": "997",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4S",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 385,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.7,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 299,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997gts",
+      "name": "Carrera GTS",
+      "generation": "997",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4 GTS",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 408,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 306,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997ta",
+      "name": "Targa 4",
+      "generation": "997",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3596,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "powerCh": {
+        "value": 325,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1530,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997tas",
+      "name": "Targa 4S",
+      "generation": "997",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3824,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "powerCh": {
+        "value": 355,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1540,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997gt3",
+      "name": "GT3 3.6",
+      "generation": "997",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "powerCh": {
+        "value": 415,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 405,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.3,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1395,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": 2009,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997gt32",
+      "name": "GT3 3.8",
+      "generation": "997",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 435,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 430,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.1,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 312,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1395,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997gt3rs",
+      "name": "GT3 RS 3.8",
+      "generation": "997",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 430,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.0,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1370,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997rs40",
+      "name": "GT3 RS 4.0",
+      "generation": "997",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 460,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": 2011,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997gt2",
+      "name": "GT2",
+      "generation": "997",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "powerCh": {
+        "value": 530,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 680,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 330,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1440,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997gt2rs",
+      "name": "GT2 RS",
+      "generation": "997",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": 3600,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "powerCh": {
+        "value": 620,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.5,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "topSpeedKmh": {
+        "value": 330,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1370,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
       "id": "997t",
       "name": "Turbo 3.6",
       "generation": "997",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau, biturbo",
         "verified": true,
         "source": "part6"
       },
-      "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "wiki997"
       },
       "powerCh": {
         "value": 480,
@@ -1686,17 +4198,241 @@
         "source": "turbo"
       },
       "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1570,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "turbo"
+      },
+      "to": {
+        "value": 2009,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997t2",
+      "name": "Turbo 3.8",
+      "generation": "997",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
         "value": null,
         "verified": false
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 312,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": 1570,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997ts",
+      "name": "Turbo S",
+      "generation": "997",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 530,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 3.3,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "wiki997"
       },
       "weightKg": {
         "value": null,
         "verified": false
       },
       "from": {
-        "value": 2006,
+        "value": 2010,
         "verified": true,
-        "source": "turbo"
+        "source": "wiki997"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "997sc",
+      "name": "Sport Classic",
+      "generation": "997",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 408,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 302,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "wiki997"
+      }
+    },
+    {
+      "id": "997sp",
+      "name": "Speedster",
+      "generation": "997",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 408,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "wiki997de"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki997"
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "topSpeedKmh": {
+        "value": 305,
+        "verified": true,
+        "source": "wiki997"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "wiki997"
       },
       "to": {
         "value": null,
@@ -1707,12 +4443,17 @@
       "id": "991c",
       "name": "Carrera 3.4",
       "generation": "991",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau",
         "verified": true,
         "source": "soixante"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 3436,
         "verified": true,
@@ -1734,16 +4475,19 @@
         "source": "ams991"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.8,
+        "verified": true,
+        "source": "wiki991"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 289,
+        "verified": true,
+        "source": "wiki991"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1380,
+        "verified": true,
+        "source": "wiki991"
       },
       "from": {
         "value": 2011,
@@ -1757,18 +4501,939 @@
       }
     },
     {
+      "id": "991s",
+      "name": "Carrera S 3.8",
+      "generation": "991",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4S",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 440,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 304,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1395,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": 2015,
+        "verified": true,
+        "source": "wiki991"
+      }
+    },
+    {
+      "id": "991gts",
+      "name": "Carrera GTS",
+      "generation": "991",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4 GTS",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 430,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 440,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.4,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 306,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1425,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991c2",
+      "name": "Carrera 3.0",
+      "generation": "991",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 370,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 295,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1430,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": 2019,
+        "verified": true,
+        "source": "wiki991"
+      }
+    },
+    {
+      "id": "991s2",
+      "name": "Carrera S 3.0",
+      "generation": "991",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4S",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 420,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.3,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 308,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1440,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": 2019,
+        "verified": true,
+        "source": "wiki991"
+      }
+    },
+    {
+      "id": "991gts2",
+      "name": "Carrera GTS 3.0",
+      "generation": "991",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4 GTS",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 550,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.1,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 312,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1450,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991ct",
+      "name": "Carrera T",
+      "generation": "991",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 370,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 293,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1425,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991ta",
+      "name": "Targa 4",
+      "generation": "991",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 5.2,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 282,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1540,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991tas",
+      "name": "Targa 4S",
+      "generation": "991",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.8,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 296,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1555,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991tag",
+      "name": "Targa 4 GTS",
+      "generation": "991",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 430,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.7,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 303,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1560,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991gt3",
+      "name": "GT3 3.8",
+      "generation": "991",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3799,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 475,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 440,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 3.5,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1430,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991gt3rs",
+      "name": "GT3 RS (2015)",
+      "generation": "991",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 460,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 3.3,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1420,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991gt32",
+      "name": "GT3 4.0",
+      "generation": "991",
+      "family": "GT et RS",
+      "also": [
+        "GT3 Touring"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 460,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1413,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991gt3rs2",
+      "name": "GT3 RS (2018)",
+      "generation": "991",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 520,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 470,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 3.2,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 312,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1430,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991gt2rs",
+      "name": "GT2 RS",
+      "generation": "991",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 700,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 2.8,
+        "verified": true,
+        "source": "wiki991de"
+      },
+      "topSpeedKmh": {
+        "value": 340,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1470,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991r",
+      "name": "911 R",
+      "generation": "991",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 460,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 3.8,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 323,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1370,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991sp",
+      "name": "Speedster",
+      "generation": "991",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 510,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 470,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": 4.0,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1465,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
       "id": "991t",
       "name": "Turbo",
       "generation": "991",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau, biturbo",
         "verified": true,
         "source": "turbo"
       },
-      "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
       },
       "powerCh": {
         "value": 520,
@@ -1776,8 +5441,9 @@
         "source": "turbo"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 660,
+        "verified": true,
+        "source": "wiki991"
       },
       "gearbox": {
         "value": "PDK, 7 rapports",
@@ -1795,8 +5461,9 @@
         "source": "turbo"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1595,
+        "verified": true,
+        "source": "wiki991"
       },
       "from": {
         "value": 2013,
@@ -1809,15 +5476,249 @@
       }
     },
     {
+      "id": "991ts",
+      "name": "Turbo S (2013)",
+      "generation": "991",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 560,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 318,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1600,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991t2",
+      "name": "Turbo (2016)",
+      "generation": "991",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 540,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 660,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1595,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991ts2",
+      "name": "Turbo S (2016)",
+      "generation": "991",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 580,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 330,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1600,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "991tse",
+      "name": "Turbo S Exclusive Series",
+      "generation": "991",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "powerCh": {
+        "value": 607,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki991"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 330,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "weightKg": {
+        "value": 1600,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "wiki991"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
       "id": "992c",
       "name": "Carrera",
       "generation": "992",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4",
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau, biturbo",
         "verified": true,
         "source": "fiche992"
       },
-      "energy": "essence",
       "displacementCc": {
         "value": 2981,
         "verified": true,
@@ -1859,23 +5760,206 @@
         "source": "soixante"
       },
       "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992s",
+      "name": "Carrera S",
+      "generation": "992",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4S",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 530,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports ou manuelle, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 3.7,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 308,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1515,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992gts",
+      "name": "Carrera GTS",
+      "generation": "992",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4 GTS",
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 480,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 570,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports ou manuelle, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
         "value": null,
         "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 312,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1545,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992ct",
+      "name": "Carrera T",
+      "generation": "992",
+      "family": "Carrera",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 385,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "Manuelle, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 291,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
       }
     },
     {
       "id": "9922c",
       "name": "Carrera (2024)",
       "generation": "992",
+      "family": "Carrera",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
       "layout": {
         "value": "6 à plat, eau, biturbo",
         "verified": true,
         "source": "t992"
       },
-      "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
       },
       "powerCh": {
         "value": 394,
@@ -1903,8 +5987,9 @@
         "source": "t992"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1516,
+        "verified": true,
+        "source": "wiki992"
       },
       "from": {
         "value": 2024,
@@ -1913,18 +5998,76 @@
       }
     },
     {
+      "id": "9922s",
+      "name": "Carrera S (2025)",
+      "generation": "992",
+      "family": "Carrera",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 480,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 530,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 308,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
       "id": "9922gts",
       "name": "Carrera GTS T-Hybrid",
       "generation": "992",
+      "family": "Carrera",
+      "also": [
+        "Carrera 4 GTS",
+        "Cabriolet"
+      ],
+      "energy": "hybride",
       "layout": {
         "value": "6 à plat, eau, turbo électrique",
         "verified": true,
         "source": "t992"
       },
-      "energy": "hybride",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3591,
+        "verified": true,
+        "source": "wiki992"
       },
       "powerCh": {
         "value": 541,
@@ -1952,13 +6095,689 @@
         "source": "t992"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1595,
+        "verified": true,
+        "source": "wiki992"
       },
       "from": {
         "value": 2024,
         "verified": true,
         "source": "t992"
+      }
+    },
+    {
+      "id": "992ta",
+      "name": "Targa 4",
+      "generation": "992",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 385,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 4.4,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1665,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "992tas",
+      "name": "Targa 4S",
+      "generation": "992",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 530,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports ou manuelle, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 3.8,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 304,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1675,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "992tag",
+      "name": "Targa 4 GTS",
+      "generation": "992",
+      "family": "Targa",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 480,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 570,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 308,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1685,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "992gt3",
+      "name": "GT3 (2021)",
+      "generation": "992",
+      "family": "GT et RS",
+      "also": [
+        "GT3 Touring"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 510,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 470,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 3.4,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 318,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1435,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992gt3rs",
+      "name": "GT3 RS",
+      "generation": "992",
+      "family": "GT et RS",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 525,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 465,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 296,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1450,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "9922gt3",
+      "name": "GT3 (2025)",
+      "generation": "992",
+      "family": "GT et RS",
+      "also": [
+        "GT3 Touring"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 510,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 3.4,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 311,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992t",
+      "name": "Turbo",
+      "generation": "992",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3745,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 580,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 2.8,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 320,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1630,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992ts",
+      "name": "Turbo S",
+      "generation": "992",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3745,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 650,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 800,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 2.7,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 330,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1640,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "9922ts",
+      "name": "Turbo S T-Hybrid",
+      "generation": "992",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "6 à plat, eau, biturbo électrique",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3591,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 711,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 800,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 2.5,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 322,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992sc",
+      "name": "Sport Classic",
+      "generation": "992",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3745,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 550,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 600,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "Manuelle, 7 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "992dk",
+      "name": "Dakar",
+      "generation": "992",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 2981,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 480,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 570,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 3.4,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 240,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1605,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "wiki992"
+      }
+    },
+    {
+      "id": "992st",
+      "name": "S/T",
+      "generation": "992",
+      "family": "Séries spéciales",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "powerCh": {
+        "value": 525,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "torqueNm": {
+        "value": 465,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "wiki992"
+      },
+      "zeroToHundredS": {
+        "value": 3.7,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "topSpeedKmh": {
+        "value": 300,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "weightKg": {
+        "value": 1380,
+        "verified": true,
+        "source": "wiki992"
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "wiki992de"
+      },
+      "to": {
+        "value": null,
+        "verified": false
       }
     }
   ],
@@ -2409,6 +7228,76 @@
       "title": "Michael Mauer",
       "publisher": "Wikipedia (en)",
       "url": "https://en.wikipedia.org/wiki/Michael_Mauer"
+    },
+    {
+      "id": "wiki964",
+      "title": "Porsche 964",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_964",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki991",
+      "title": "Porsche 991",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_991",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki991de",
+      "title": "Porsche 991",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_991",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki992",
+      "title": "Porsche 992",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_992",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki992de",
+      "title": "Porsche 992",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_992",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki993",
+      "title": "Porsche 993",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_993",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki993de",
+      "title": "Porsche 993",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_993",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki996",
+      "title": "Porsche 996",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_996",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki996de",
+      "title": "Porsche 996",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_996",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wiki997de",
+      "title": "Porsche 997",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_997",
+      "accessed": "2026-12-31"
     }
   ],
   "production": {

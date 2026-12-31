@@ -9,7 +9,7 @@ import { ChapitreDesigners, NomsDesigners } from "../../../../../components/mode
 import Editions from "../../../../../components/modele/Editions";
 import { ListeGenerations, SelecteurGenerations } from "../../../../../components/modele/Generations";
 import SpecsAffiche from "../../../../../components/modele/SpecsAffiche";
-import TableauMotorisations from "../../../../../components/modele/TableauMotorisations";
+import Versions from "../../../../../components/modele/Versions";
 import Observateur from "../../../../../components/vitrine/Observateur";
 import Passage from "../../../../../components/vitrine/Passage";
 import Vitrine from "../../../../../components/vitrine/Vitrine";
@@ -40,7 +40,7 @@ export default async function FicheModele({ params }: Props) {
   const sommaire: [string, string, boolean][] = [
     ["recit", "Récit", m.story.length > 0],
     ["generations", "Générations", m.generations.length > 0],
-    ["motorisations", "Motorisations", m.engines.length > 0],
+    ["motorisations", "Versions et moteurs", m.engines.length > 0],
     ["editions", "Éditions spéciales", m.specialEditions.length > 0],
     ["chiffres", "Chiffres clés", !enTravaux],
     ["designer", cites.length > 1 ? "Designers" : "Designer", cites.length > 0],
@@ -124,8 +124,8 @@ export default async function FicheModele({ params }: Props) {
         </>
       )}
       {m.engines.length > 0 && (
-        <Section id="motorisations" titre="Motorisations" aide="Une sélection de versions marquantes. Un tiret signale une valeur encore sans source fiable.">
-          <TableauMotorisations titre={`Motorisations de la ${b.name} ${m.name}`} moteurs={m.engines} generations={m.generations} />
+        <Section id="motorisations" titre="Versions et moteurs" aide="Touchez une version pour ouvrir sa fiche technique. La barre compare sa puissance à celle de la version la plus puissante. Un tiret signale une valeur encore sans source fiable.">
+          <Versions moteurs={m.engines} generations={m.generations.map(({ slug, name }) => ({ slug, name }))} />
         </Section>
       )}
       {m.specialEditions.length > 0 && (

@@ -33,6 +33,7 @@ export function SelecteurGenerations({ generations }: { generations: Generation[
 
 // Chaque génération : photo, ce qu'elle est, puis ses étapes datées.
 export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Model }) {
+  const versions = (g: Generation) => modele.engines.filter((e) => e.generation === g.slug).length;
   return (
     <div className="grid gap-24 md:gap-36">
       {modele.generations.map((g) => {
@@ -66,6 +67,13 @@ export function ListeGenerations({ marque, modele }: { marque: Brand; modele: Mo
                     {designers.length > 0 && (
                       <p className="mt-4">
                         <NomsDesigners modele={modele} designers={designers} intro={"Design\u00a0:"} />
+                      </p>
+                    )}
+                    {versions(g) > 1 && (
+                      <p className="mt-2">
+                        <a href={`#versions-${g.slug}`} className="inline-flex min-h-9 items-center font-medium underline decoration-contour underline-offset-4 hover:decoration-texte">
+                          Voir ses {versions(g)} versions
+                        </a>
                       </p>
                     )}
                   </div>

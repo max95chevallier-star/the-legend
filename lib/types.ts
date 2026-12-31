@@ -78,6 +78,8 @@ export type Generation = {
 export type Engine = {
   id: string; name: string; code?: Fact<string>;
   generation?: string;
+  family?: string; // famille de versions, ex. « Turbo » : regroupe et filtre la liste
+  also?: string[]; // déclinaisons au même moteur, ex. « Carrera 4 », « Cabriolet »
   layout: Fact<string>; energy: "essence" | "diesel" | "hybride" | "electrique";
   displacementCc?: Fact<number>;
   powerCh: Fact<number>; powerStandard?: "DIN" | "SAE brut" | "SAE net" | "CEE";

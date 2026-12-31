@@ -98,24 +98,94 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 ### 911
 
-- Moteur 911 2.0 : couple (Sources contradictoires), boîte, fin
-- Moteur 911 S 2.0 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
-- Moteur Carrera RS 2.7 Sport : boîte
-- Moteur 911 2.7 : couple, boîte, poids, fin
-- Moteur 911 Turbo 3.0 : cylindrée, couple, boîte, poids
+- Moteur 911 2.0 : couple (Sources contradictoires)
+- Moteur 911 T 2.0 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 S 2.0 : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 E 2.0 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 T 2.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 E 2.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 S 2.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 E 2.4 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 S 2.4 : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur 911 2.7 : couple, poids, fin
+- Moteur 911 S 2.7 : couple, 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur Carrera 2.7 : couple, 0 à 100 km/h, vitesse maximale, fin
+- Moteur Carrera RS 3.0 : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Carrera 3.0 : 0 à 100 km/h, vitesse maximale
+- Moteur 911 SC 3.0 : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 Turbo 3.0 : couple, poids
 - Moteur 911 Turbo 3.3 : boîte, 0 à 100 km/h, poids
-- Moteur Carrera 3.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Carrera 2 : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Carrera : cylindrée, couple, poids, fin
+- Moteur Carrera 3.2 : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Carrera 4 : 0 à 100 km/h, vitesse maximale
+- Moteur Carrera 2 : 0 à 100 km/h
+- Moteur Turbo 3.3 : boîte, 0 à 100 km/h, poids
+- Moteur Carrera RS : 0 à 100 km/h, vitesse maximale
+- Moteur Turbo S : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Turbo 3.6 : boîte, 0 à 100 km/h, poids
+- Moteur RS America : couple, boîte, 0 à 100 km/h
+- Moteur Carrera RS 3.8 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur Carrera : cylindrée, couple
+- Moteur Carrera Varioram : cylindrée, couple, poids
+- Moteur Carrera 4S : cylindrée, couple
+- Moteur Targa : cylindrée, couple, 0 à 100 km/h, poids
+- Moteur Carrera RS : cylindrée
+- Moteur GT2 : cylindrée, boîte, poids
 - Moteur Turbo : cylindrée, boîte, poids
-- Moteur Carrera 3.4 : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Turbo S : cylindrée, couple, boîte, 0 à 100 km/h
+- Moteur Carrera 3.4 : poids
+- Moteur Carrera 3.6 : cylindrée, couple, poids
+- Moteur Carrera 4S : cylindrée, couple, boîte, poids, fin
+- Moteur Targa : cylindrée, couple, boîte, poids, fin
+- Moteur GT3 (1999) : couple, poids, fin
+- Moteur GT3 (2003) : couple, 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur GT3 RS : couple, poids, fin
+- Moteur GT2 : poids, fin
 - Moteur Turbo : poids
-- Moteur Turbo 3.6 : cylindrée, vitesse maximale, poids, fin
-- Moteur Carrera 3.4 : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Turbo : cylindrée, couple, poids, fin
-- Moteur Carrera : fin
-- Moteur Carrera (2024) : cylindrée, poids
-- Moteur Carrera GTS T-Hybrid : cylindrée, poids
+- Moteur Turbo S : couple, boîte, poids, fin
+- Moteur Carrera S 3.8 : 0 à 100 km/h, vitesse maximale
+- Moteur Carrera (2008) : cylindrée, couple, poids, fin
+- Moteur Carrera S (2008) : cylindrée, couple, poids, fin
+- Moteur Carrera GTS : cylindrée, poids, fin
+- Moteur Targa 4 : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur Targa 4S : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur GT3 3.8 : cylindrée, fin
+- Moteur GT3 RS 3.8 : cylindrée, fin
+- Moteur GT3 RS 4.0 : poids
+- Moteur GT2 : 0 à 100 km/h, fin
+- Moteur GT2 RS : boîte, fin
+- Moteur Turbo 3.8 : cylindrée, couple, boîte, 0 à 100 km/h, fin
+- Moteur Turbo S : cylindrée, poids, fin
+- Moteur Sport Classic : cylindrée, poids
+- Moteur Speedster : cylindrée, poids, fin
+- Moteur Carrera GTS : fin
+- Moteur Carrera GTS 3.0 : fin
+- Moteur Carrera T : fin
+- Moteur Targa 4 : cylindrée, couple, fin
+- Moteur Targa 4S : cylindrée, couple, fin
+- Moteur Targa 4 GTS : cylindrée, couple, fin
+- Moteur GT3 3.8 : fin
+- Moteur GT3 RS (2015) : fin
+- Moteur GT3 4.0 : fin
+- Moteur GT3 RS (2018) : fin
+- Moteur GT2 RS : fin
+- Moteur 911 R : fin
+- Moteur Speedster : fin
+- Moteur Turbo : fin
+- Moteur Turbo S (2013) : 0 à 100 km/h, fin
+- Moteur Turbo (2016) : 0 à 100 km/h, fin
+- Moteur Turbo S (2016) : 0 à 100 km/h, fin
+- Moteur Turbo S Exclusive Series : 0 à 100 km/h, fin
+- Moteur Carrera GTS : 0 à 100 km/h
+- Moteur Carrera T : poids
+- Moteur Carrera S (2025) : boîte, 0 à 100 km/h, poids
+- Moteur Targa 4 : fin
+- Moteur Targa 4S : fin
+- Moteur Targa 4 GTS : boîte, 0 à 100 km/h, fin
+- Moteur GT3 RS : 0 à 100 km/h, fin
+- Moteur GT3 (2025) : poids
+- Moteur Turbo S T-Hybrid : poids
+- Moteur Sport Classic : 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur S/T : fin
 
 ### 917
 

@@ -78,3 +78,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Téléphone à l'horizontale = au moins 560 px de large et au plus 500 px de haut : il suit la mise en page d'ordinateur. `md:` et
   `max-md:` sont redéfinis pour cela en tête de globals.css ; y reprendre les mêmes conditions dans toute nouvelle règle @media.
 - FondCouleurs : sans carte graphique, le dégradé fixe de `.fond-couleurs` reste affiché (volontaire, vitesse). Lighthouse mesure donc ce cas-là.
+- Versions d'un modèle (components/modele/Versions.tsx, souhait de Max : lecture claire malgré les variantes) : une ligne par
+  version, fiche technique au clic, filtres par génération et par `family` (ordre dans ORDRE). Ne pas créer une ligne par
+  carrosserie ou transmission au même moteur : les citer dans `also`. Lien « Voir ses N versions » : `#versions-<génération>`.
