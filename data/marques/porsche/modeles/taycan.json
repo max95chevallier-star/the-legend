@@ -230,8 +230,10 @@
         "note": "476 ch avec la grande batterie."
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 345,
+        "verified": true,
+        "source": "ti2",
+        "note": "357 Nm avec la grande batterie."
       },
       "gearbox": {
         "value": "2 rapports à l’arrière",
@@ -249,8 +251,10 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2050,
+        "verified": true,
+        "source": "ams",
+        "note": "80 kg de plus avec la grande batterie."
       },
       "from": {
         "value": 2020,
@@ -306,8 +310,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2140,
+        "verified": true,
+        "source": "t4s"
       },
       "from": {
         "value": 2020,
@@ -360,8 +365,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2295,
+        "verified": true,
+        "source": "tgts"
       },
       "from": {
         "value": 2021,
@@ -517,16 +523,19 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.8,
+        "verified": true,
+        "source": "tb24"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "tb24"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2090,
+        "verified": true,
+        "source": "tb24"
       },
       "from": {
         "value": 2024,
@@ -566,16 +575,19 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.7,
+        "verified": true,
+        "source": "t4s24"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 250,
+        "verified": true,
+        "source": "t4s24"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2170,
+        "verified": true,
+        "source": "t4s24"
       },
       "from": {
         "value": 2024,
@@ -614,12 +626,14 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.3,
+        "verified": true,
+        "source": "tgts24"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 250,
+        "verified": true,
+        "source": "tgts24"
       },
       "weightKg": {
         "value": null,
@@ -653,9 +667,9 @@
         "note": "650 kW, puissance maximale au départ."
       },
       "torqueNm": {
-        "value": 940,
+        "value": 890,
         "verified": true,
-        "source": "w"
+        "source": "tt24"
       },
       "gearbox": {
         "value": "2 rapports à l’arrière",
@@ -663,16 +677,19 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 2.7,
+        "verified": true,
+        "source": "tt24"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 260,
+        "verified": true,
+        "source": "tt24"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2290,
+        "verified": true,
+        "source": "tt24"
       },
       "from": {
         "value": 2024,
@@ -712,16 +729,19 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 2.4,
+        "verified": true,
+        "source": "tts24"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 260,
+        "verified": true,
+        "source": "tts24"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2295,
+        "verified": true,
+        "source": "tts24"
       },
       "from": {
         "value": 2024,
@@ -744,15 +764,15 @@
         "source": "w"
       },
       "powerCh": {
-        "value": 1033,
+        "value": 1034,
         "verified": true,
-        "source": "w",
-        "note": "760 kW pendant un court instant ; 789 ch en continu."
+        "source": "tgt24",
+        "note": "760 kW au départ, davantage pendant 2 s ; 789 ch en continu."
       },
       "torqueNm": {
-        "value": 1340,
+        "value": 1240,
         "verified": true,
-        "source": "w"
+        "source": "tgt24"
       },
       "gearbox": {
         "value": "2 rapports à l’arrière",
@@ -771,8 +791,10 @@
         "note": "305 km/h avec le pack Weissach."
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2290,
+        "verified": true,
+        "source": "tgt24",
+        "note": "70 kg de moins avec le pack Weissach."
       },
       "from": {
         "value": 2024,
@@ -872,6 +894,174 @@
       "title": "L’origine du nom Taycan",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/en/products/porsche-taycan-name-meaning-soul-spirited-young-horse-electric-sports-car-electromobility-emobility-16292.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ti1",
+      "title": "Taycan à propulsion, entrée de gamme 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2021/products/porsche-taycan-new-entry-level-model-rear-wheel-drive-two-sizes-of-battery-23428.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ti2",
+      "title": "Taycan : les points forts du modèle de base",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AU/2022/products/product-highlights-porsche-taycan-27478.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ams",
+      "title": "Porsche Taycan, le modèle d’entrée",
+      "publisher": "auto motor und sport",
+      "url": "https://www.auto-motor-und-sport.de/elektroauto/porsche-taycan-einstiegsmodell-reichweite-heckantrieb/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us",
+      "title": "Porsche Taycan RWD",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/124060/Porsche-Taycan-RWD.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t4s",
+      "title": "Taycan 4S, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:84336058-7f26-45da-8162-7de8b60a24e2/PAG_TD_Taycan4S_withPerformancebattery_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "p4s",
+      "title": "Taycan 4S, dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:9b80e8a3-bf73-4ed0-aa69-3afddcb361e8/PAG-Taycan_4S_Digital_NR.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tgts",
+      "title": "Taycan GTS, fiche technique",
+      "publisher": "Porsche Media",
+      "url": "https://media.porsche.com/mediakit/taycan-sport-turismo-48756121332547/04-downloads/03-td/pag_technische-daten-taycan-gts_td_fr.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pgts",
+      "title": "Taycan GTS : les points forts",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AU/2022/products/product-highlights-porsche-taycan-GTS-28077.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tt",
+      "title": "Taycan Turbo, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:620c272a-70eb-4031-a63f-b771f1b58fb5/PAG_TaycanTurbo_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tts",
+      "title": "Taycan Turbo S, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:9ca8d085-14c8-4016-a865-ad0d8d29edc1/PAG_TaycanTurboS_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "my23",
+      "title": "Taycan, fiche technique du millésime 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:0bf91231-daa1-4cf0-b4bd-51c665034a1f/MY23%20Porsche%20Taycan%20Technical%20Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "Taycan, couleurs et intérieurs de 2019",
+      "publisher": "Autoblog",
+      "url": "https://www.autoblog.com/2019/09/04/2020-porsche-taycan-paint-interior-colors/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n24",
+      "title": "La nouvelle Taycan",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2024/products/porsche-the-new-taycan-35190.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ch24",
+      "title": "Taycan 2024, le châssis",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Das-Fahrwerk.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tu24",
+      "title": "Taycan 2024, ce qui distingue les Turbo",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/press-kits/taycan/Die-Turbo-Differenzierung.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tb24",
+      "title": "Taycan 2024, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:e4e9b06c-6732-4742-a84f-d4a64beff900/pag-taycan-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t4s24",
+      "title": "Taycan 4S 2024, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:6f919575-99ea-4d5d-8063-dc466e7dfd87/pag-taycan-4s-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tgts24",
+      "title": "Taycan GTS 2024",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2024/products/porsche-rounds-off-second-taycan-generation-37832.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tt24",
+      "title": "Taycan Turbo 2024, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:b3d2bc61-5e95-4455-b69d-d3193b26b1d3/pag-taycan-turbo-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tts24",
+      "title": "Taycan Turbo S 2024, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:36531be5-a8a3-46ec-b146-27272996361d/pag-taycan-turbo-s-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tgt24",
+      "title": "Taycan Turbo GT, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:db7be217-7b2a-44a6-b2b3-3493b5baf1c1/pag-taycan-turbo-gt-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pgt24",
+      "title": "La nouvelle Taycan Turbo GT",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AE/2024/products/porsche-the-new-taycan-turbo-gt-35479.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "irv",
+      "title": "Taycan 2025, équipement par version",
+      "publisher": "Porsche Irvine",
+      "url": "https://irvine.porsche.com/en/research/2025-porsche-taycan-trim-levels",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wl",
+      "title": "Taycan 2025, les couleurs",
+      "publisher": "Porsche Westlake",
+      "url": "https://westlake.porsche.com/en/blog/2025-porsche-taycan-exterior",
       "accessed": "2026-12-31"
     }
   ]

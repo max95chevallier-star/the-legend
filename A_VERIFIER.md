@@ -489,15 +489,14 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur Taycan : couple, poids
-- Moteur Taycan 4S : poids
 - Moteur Taycan GTS : poids
-- Moteur Taycan : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Taycan 4S : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Taycan GTS : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Taycan Turbo : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Taycan Turbo S : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Taycan Turbo GT : poids
+- Comparaison Taycan GTS (j1) : coffres, sieges
+- Comparaison Taycan Turbo (j1) : exterieur, sieges, interieur
+- Comparaison Taycan Turbo S (j1) : exterieur, sieges, interieur
+- Comparaison Taycan (j1b) : etriers, exterieur, interieur
+- Comparaison Taycan 4S (j1b) : jantes, sieges, interieur
+- Comparaison Taycan GTS (j1b) : recharge, voies, disques, pistons, etriers
+- Comparaison Taycan Turbo (j1b) : photo libre
 
 ## Designers
 

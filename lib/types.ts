@@ -111,3 +111,24 @@ export type Designer = {
 export type ModelRef = { brand: string; model: string };
 /** Grande frise de l'accueil (data/histoire.json). */
 export type History = { title: string; intro: string; chapters: Chapter[]; sources: Source[] };
+
+// ---------- Comparaison des versions ----------
+/** Organe dessiné dans la vue transparente (scripts/schemas/scene.js). */
+export type Organe = "moteurAvant" | "moteurArriere" | "batterie" | "suspension" | "directionArriere" | "freins" | "jantes" | "sieges";
+export type VersionComparee = {
+  sources: string[]; // ids des sources du modèle
+  valeurs: Record<string, string | null>; // clés de LIGNES (components/modele/Comparateur.tsx) ; null = pas de source fiable
+  reperes: Partial<Record<Organe, string>>; // ce qui change face à la version de base, une phrase par organe
+  image?: Image; noteImage?: string;
+  schema: { rouge: string[]; [reglage: string]: unknown }; // réglages du dessin
+  points: Record<string, Point>; // place des organes sur le dessin, écrite par dessiner.mjs
+};
+/** Les versions d'une génération face à sa version de base (data/comparaisons/<marque>-<modele>.json). */
+export type Comparaison = {
+  generations: {
+    slug: string; base: string;
+    couleurs?: { sources: string[]; note?: string; liste: { nom: string; teinte: string }[] };
+    interieurs?: { nom: string; teintes: string[] }[];
+    versions: Record<string, VersionComparee>;
+  }[];
+};

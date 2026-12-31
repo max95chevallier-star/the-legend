@@ -1,0 +1,1457 @@
+{
+ "generations": [
+  {
+   "slug": "j1",
+   "base": "j1-b",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Volcano Grey Metallic",
+      "teinte": "#4b4d50"
+     },
+     {
+      "nom": "Dolomite Silver Metallic",
+      "teinte": "#a7a9ab"
+     },
+     {
+      "nom": "Frozen Blue Metallic",
+      "teinte": "#a9c0cd"
+     },
+     {
+      "nom": "Gentian Blue Metallic",
+      "teinte": "#1f3a5f"
+     },
+     {
+      "nom": "Mamba Green Metallic",
+      "teinte": "#1f6b4a"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     }
+    ]
+   },
+   "interieurs": [
+    {
+     "nom": "Cuir",
+     "teintes": [
+      "Noir",
+      "Noir et beige calcaire",
+      "Noir et bordeaux"
+     ]
+    },
+    {
+     "nom": "Sans cuir, en Race-Tex",
+     "teintes": [
+      "Noir",
+      "Bleu graphite",
+      "Noir et gris ardoise"
+     ]
+    },
+    {
+     "nom": "Cuir Club, tanné à l’olivier",
+     "teintes": [
+      "Noir basalte",
+      "Brun truffe",
+      "Noir basalte et beige Atacama"
+     ]
+    }
+   ],
+   "versions": {
+    "j1-b": {
+     "sources": [
+      "ti1",
+      "ti2",
+      "ams",
+      "us",
+      "my23"
+     ],
+     "valeurs": {
+      "roues": "À l’arrière",
+      "batterie": "79,2 kWh",
+      "recharge": "225 kW",
+      "autonomie": "jusqu’à 431 km",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 395 mm",
+      "voies": "1 710 / 1 694 mm",
+      "coffres": "84 + 407 l",
+      "jantes": "19 pouces, Taycan Aero",
+      "pav": "225/55 R19",
+      "par": "275/45 R19",
+      "disques": "360 / 358 mm",
+      "pistons": "6 / 4",
+      "etriers": "Noirs",
+      "exterieur": "Bas de caisse et diffuseur noirs",
+      "sieges": "Confort, 8 réglages",
+      "interieur": "Cuir partiel"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.365,
+      "jante": 0.66,
+      "pneus": [
+       0.225,
+       0.275
+      ],
+      "disques": [
+       360,
+       358
+      ],
+      "moteurAvant": false,
+      "grande": false,
+      "pneumatique": false,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": []
+     },
+     "image": {
+      "src": "/voitures/taycan-propulsion",
+      "width": 1591,
+      "height": 908,
+      "alt": "Porsche Taycan bleue de 2021, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2021_Porsche_Taycan_4x2.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7f90a4",
+       "#495869"
+      ],
+      "wheels": [
+       [
+        22,
+        99
+       ],
+       [
+        5,
+        73
+       ],
+       [
+        93,
+        92
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.3
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.5
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1-4s": {
+     "sources": [
+      "t4s",
+      "p4s"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "79,2 kWh",
+      "recharge": "225 kW",
+      "autonomie": "335 à 408 km",
+      "suspension": "Pneumatique, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 379 mm",
+      "voies": "1 710 / 1 694 mm",
+      "coffres": "84 + 407 l",
+      "jantes": "19 pouces, Taycan S Aero",
+      "pav": "225/55 R19",
+      "par": "275/45 R19",
+      "disques": "360 / 358 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Bas de caisse et diffuseur noirs, vitres cerclées d’argent",
+      "sieges": "Confort, 8 réglages",
+      "interieur": "Cuir partiel"
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "suspension": "Suspension pneumatique à la place des ressorts en acier",
+      "freins": "Mêmes disques, étriers rouges au lieu de noirs"
+     },
+     "schema": {
+      "rayon": 0.365,
+      "jante": 0.66,
+      "pneus": [
+       0.225,
+       0.275
+      ],
+      "disques": [
+       360,
+       358
+      ],
+      "moteurAvant": true,
+      "grande": false,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": [
+       "moteurAvant",
+       "suspension",
+       "freins"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan",
+      "width": 1607,
+      "height": 970,
+      "alt": "Porsche Taycan 4S bleue de 2022, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_4S_%2876775%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6b8fba",
+       "#4575a8"
+      ],
+      "wheels": [
+       [
+        71,
+        96
+       ],
+       [
+        97,
+        52
+       ],
+       [
+        25,
+        98
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.3
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.5
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1-gts": {
+     "sources": [
+      "tgts",
+      "pgts"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "93,4 kWh",
+      "recharge": "270 kW",
+      "autonomie": "439 à 504 km",
+      "suspension": "Pneumatique, amortissement piloté réglé pour le sport",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 381 mm",
+      "voies": "1 702 / 1 667 mm",
+      "coffres": null,
+      "jantes": "20 pouces, Turbo S Aero Design, noir satiné",
+      "pav": "245/45 R20",
+      "par": "285/40 R20",
+      "disques": "390 / 358 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Bouclier Sport Design, détails noir brillant",
+      "sieges": null,
+      "interieur": "Race-Tex et cuir noir, aluminium brossé noir"
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 93,4 kWh au lieu de 79,2",
+      "suspension": "Suspension pneumatique à la place des ressorts en acier",
+      "freins": "Disques avant de 390 mm au lieu de 360, étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 19, pneus plus larges"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.7,
+      "pneus": [
+       0.245,
+       0.285
+      ],
+      "disques": [
+       390,
+       358
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-gts",
+      "width": 1569,
+      "height": 749,
+      "alt": "Porsche Taycan GTS gris foncé, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "HJUdall",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:24_Porsche_Taycan_GTS.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#8e8e94",
+       "#38333a"
+      ],
+      "wheels": [
+       [
+        50,
+        98
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        14,
+        92
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.4
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.6
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1-t": {
+     "sources": [
+      "tt",
+      "my23"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "93,4 kWh",
+      "recharge": "270 kW",
+      "autonomie": "383 à 452 km",
+      "suspension": "Pneumatique, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 381 mm",
+      "voies": "1 702 / 1 667 mm",
+      "coffres": "84 + 366 l",
+      "jantes": "20 pouces, Taycan Turbo Aero",
+      "pav": "245/45 R20",
+      "par": "285/40 R20",
+      "disques": "410 / 365 mm, surface en carbure",
+      "pistons": "6 / 4",
+      "etriers": "Blancs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 93,4 kWh au lieu de 79,2",
+      "suspension": "Suspension pneumatique à la place des ressorts en acier",
+      "freins": "Disques avant de 410 mm, surface en carbure de tungstène",
+      "jantes": "Jantes de 20 pouces au lieu de 19, pneus plus larges"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.7,
+      "pneus": [
+       0.245,
+       0.285
+      ],
+      "disques": [
+       410,
+       365
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-turbo",
+      "width": 1581,
+      "height": 969,
+      "alt": "Porsche Taycan Turbo argent de 2020, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_Turbo_%2851596%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c4cdd3",
+       "#838c8c"
+      ],
+      "wheels": [
+       [
+        27,
+        94
+       ],
+       [
+        4,
+        52
+       ],
+       [
+        92,
+        90
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.4
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.6
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1-ts": {
+     "sources": [
+      "tts",
+      "my23"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "93,4 kWh",
+      "recharge": "270 kW",
+      "autonomie": "390 à 416 km",
+      "suspension": "Pneumatique, amortissement piloté, barres antiroulis actives",
+      "direction": "De série",
+      "braquage": "11,2 m",
+      "hauteur": "1 378 mm",
+      "voies": "1 690 / 1 655 mm",
+      "coffres": "84 + 366 l",
+      "jantes": "21 pouces, Mission E Design",
+      "pav": "265/35 ZR21",
+      "par": "305/30 ZR21",
+      "disques": "420 / 410 mm, céramique",
+      "pistons": "10 / 4",
+      "etriers": "Jaunes",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 93,4 kWh au lieu de 79,2",
+      "suspension": "Suspension pneumatique à la place des ressorts en acier, barres antiroulis actives",
+      "freins": "Disques avant de 420 mm en céramique, étriers jaunes",
+      "jantes": "Jantes de 21 pouces au lieu de 19, pneus plus larges",
+      "directionArriere": "Roues arrière directrices, de série"
+     },
+     "schema": {
+      "rayon": 0.359,
+      "jante": 0.745,
+      "pneus": [
+       0.265,
+       0.305
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": true,
+      "directionArriere": true,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "suspension",
+       "freins",
+       "jantes",
+       "directionArriere"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-turbo-s",
+      "width": 1670,
+      "height": 835,
+      "alt": "Porsche Taycan Turbo S craie de 2020, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_Turbo_S_%2821742%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#cacbcc",
+       "#8c9092"
+      ],
+      "wheels": [
+       [
+        60,
+        99
+       ],
+       [
+        97,
+        63
+       ],
+       [
+        10,
+        90
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.4
+      ],
+      "moteurAvant": [
+       29.7,
+       36.6
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.8
+      ],
+      "jantes": [
+       17.9,
+       57.7
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "j1b",
+   "base": "j1b-b",
+   "couleurs": {
+    "sources": [
+     "wl"
+    ],
+    "note": "La Turbo GT n’en propose que six : White, Black, Volcano Grey, Purple Sky, Pale Blue et Shade Green.",
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Chalk",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Ice Grey Metallic",
+      "teinte": "#c3c8c9"
+     },
+     {
+      "nom": "Dolomite Silver Metallic",
+      "teinte": "#a7a9ab"
+     },
+     {
+      "nom": "Slate Grey Neo",
+      "teinte": "#6c7075"
+     },
+     {
+      "nom": "Volcano Grey Metallic",
+      "teinte": "#4b4d50"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Pale Blue Metallic",
+      "teinte": "#b4c5cf"
+     },
+     {
+      "nom": "Frozen Blue Metallic",
+      "teinte": "#a9c0cd"
+     },
+     {
+      "nom": "Neptune Blue",
+      "teinte": "#2f6f8f"
+     },
+     {
+      "nom": "Gentian Blue Metallic",
+      "teinte": "#1f3a5f"
+     },
+     {
+      "nom": "Purple Sky Metallic",
+      "teinte": "#4a4a86"
+     },
+     {
+      "nom": "Provence",
+      "teinte": "#a59cc0"
+     },
+     {
+      "nom": "Frozen Berry Metallic",
+      "teinte": "#b9a2a0"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Shade Green Metallic",
+      "teinte": "#5f6d5c"
+     },
+     {
+      "nom": "Oak Green Metallic Neo",
+      "teinte": "#3d4a3a"
+     }
+    ]
+   },
+   "versions": {
+    "j1b-b": {
+     "sources": [
+      "tb24",
+      "ch24",
+      "irv"
+     ],
+     "valeurs": {
+      "roues": "À l’arrière",
+      "batterie": "89 kWh",
+      "recharge": "270 kW",
+      "autonomie": "503 à 590 km",
+      "suspension": "Pneumatique, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 379 mm",
+      "voies": "1 710 / 1 693 mm",
+      "coffres": "84 + 407 l",
+      "jantes": "19 pouces, Taycan S Aero",
+      "pav": "225/55 R19",
+      "par": "275/45 R19",
+      "disques": "360 / 358 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": "Confort, 8 réglages, chauffants",
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.365,
+      "jante": 0.66,
+      "pneus": [
+       0.225,
+       0.275
+      ],
+      "disques": [
+       360,
+       358
+      ],
+      "moteurAvant": false,
+      "grande": false,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": []
+     },
+     "image": {
+      "src": "/voitures/taycan-2024",
+      "width": 1455,
+      "height": 749,
+      "alt": "Porsche Taycan grise de 2024, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_%2880831%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a5a6ad",
+       "#66686e"
+      ],
+      "wheels": [
+       [
+        68,
+        99.5
+       ],
+       [
+        95,
+        68
+       ],
+       [
+        18,
+        91
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.3
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.5
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1b-4s": {
+     "sources": [
+      "t4s24",
+      "ch24",
+      "irv"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "89 kWh",
+      "recharge": "270 kW",
+      "autonomie": "474 à 557 km",
+      "suspension": "Pneumatique, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 379 mm",
+      "voies": "1 710 / 1 693 mm",
+      "coffres": "84 + 407 l",
+      "jantes": null,
+      "pav": "225/55 R19",
+      "par": "275/45 R19",
+      "disques": "360 / 358 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Vitres cerclées d’argent",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices"
+     },
+     "schema": {
+      "rayon": 0.365,
+      "jante": 0.66,
+      "pneus": [
+       0.225,
+       0.275
+      ],
+      "disques": [
+       360,
+       358
+      ],
+      "moteurAvant": true,
+      "grande": false,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": [
+       "moteurAvant"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-4s-2024",
+      "width": 1352,
+      "height": 719,
+      "alt": "Porsche Taycan 4S Cross Turismo bleue de 2024, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "John Bauld",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:DSC_3765_%2853531821810%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#5a5ea8",
+       "#333664"
+      ],
+      "wheels": [
+       [
+        27,
+        99
+       ],
+       [
+        5,
+        68
+       ],
+       [
+        88,
+        92
+       ]
+      ]
+     },
+     "noteImage": "Photo : la carrosserie Cross Turismo, faute de photo libre de la berline.",
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.3
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.5
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1b-gts": {
+     "sources": [
+      "tgts24",
+      "ch24"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "105 kWh",
+      "recharge": null,
+      "autonomie": "628 à 630 km",
+      "suspension": "Pneumatique, amortissement piloté réglé pour le sport",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 381 mm",
+      "voies": null,
+      "coffres": "84 + 366 l",
+      "jantes": "20 pouces, Turbo S Aero Design, anthracite",
+      "pav": "245/45 R20",
+      "par": "285/40 R20",
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Boucliers Sport Design noir brillant",
+      "sieges": "Sport adaptatifs Plus, 18 réglages",
+      "interieur": "Race-Tex et cuir lisse noir"
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 105 kWh au lieu de 89",
+      "suspension": "Suspension pneumatique réglée pour le sport",
+      "jantes": "Jantes de 20 pouces au lieu de 19, pneus plus larges"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.7,
+      "pneus": [
+       0.245,
+       0.285
+      ],
+      "disques": [
+       390,
+       358
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "suspension",
+       "jantes"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-gts-2024",
+      "width": 1807,
+      "height": 818,
+      "alt": "Porsche Taycan GTS rouge de 2024, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1979.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#bc5f67",
+       "#992537"
+      ],
+      "wheels": [
+       [
+        59,
+        99
+       ],
+       [
+        95,
+        65
+       ],
+       [
+        12,
+        88
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.4
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.6
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1b-t": {
+     "sources": [
+      "tt24",
+      "tu24",
+      "ch24",
+      "irv"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "105 kWh",
+      "recharge": "320 kW",
+      "autonomie": "557 à 630 km",
+      "suspension": "Pneumatique, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,7 m",
+      "hauteur": "1 381 mm",
+      "voies": "1 702 / 1 667 mm",
+      "coffres": "84 + 366 l",
+      "jantes": "20 pouces, Sport Aero",
+      "pav": "245/45 R20",
+      "par": "285/40 R20",
+      "disques": "410 / 365 mm, surface en carbure",
+      "pistons": "6 / 4",
+      "etriers": "Blancs",
+      "exterieur": "Écusson et vitres couleur Turbonite",
+      "sieges": "Confort, 14 réglages",
+      "interieur": "Ciel de toit en Race-Tex, touches Turbonite"
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 105 kWh au lieu de 89",
+      "freins": "Disques avant de 410 mm, surface en carbure de tungstène",
+      "jantes": "Jantes de 20 pouces au lieu de 19, pneus plus larges"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.7,
+      "pneus": [
+       0.245,
+       0.285
+      ],
+      "disques": [
+       410,
+       365
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": false,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.2
+      ],
+      "moteurAvant": [
+       29.7,
+       36.4
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.6
+      ],
+      "jantes": [
+       17.9,
+       57.5
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1b-ts": {
+     "sources": [
+      "tts24",
+      "ch24",
+      "irv"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "105 kWh",
+      "recharge": "320 kW",
+      "autonomie": "558 à 630 km",
+      "suspension": "Pneumatique, amortissement piloté",
+      "direction": "De série",
+      "braquage": "11,2 m",
+      "hauteur": "1 378 mm",
+      "voies": "1 698 / 1 669 mm",
+      "coffres": "84 + 366 l",
+      "jantes": "21 pouces, Aero Design",
+      "pav": "245/40 R21",
+      "par": "285/35 R21",
+      "disques": "420 / 410 mm, céramique",
+      "pistons": "10 / 4",
+      "etriers": "Jaunes",
+      "exterieur": "Inserts en carbone",
+      "sieges": "Sport adaptatifs Plus, 18 réglages",
+      "interieur": "Garnitures en carbone mat"
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 105 kWh au lieu de 89",
+      "freins": "Disques avant de 420 mm en céramique, étriers jaunes",
+      "jantes": "Jantes de 21 pouces au lieu de 19, pneus plus larges",
+      "directionArriere": "Roues arrière directrices, de série"
+     },
+     "schema": {
+      "rayon": 0.363,
+      "jante": 0.735,
+      "pneus": [
+       0.245,
+       0.285
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": true,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "freins",
+       "jantes",
+       "directionArriere"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-turbo-s-2024",
+      "width": 1752,
+      "height": 740,
+      "alt": "Porsche Taycan Turbo S blanche de 2024, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mustang Joe",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Turbo_S_%2853538640412%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d2d2d3",
+       "#8f8e8f"
+      ],
+      "wheels": [
+       [
+        43,
+        99
+       ],
+       [
+        94,
+        66
+       ],
+       [
+        12,
+        87
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.3
+      ],
+      "moteurAvant": [
+       29.7,
+       36.4
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.6
+      ],
+      "jantes": [
+       17.9,
+       57.6
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    },
+    "j1b-tgt": {
+     "sources": [
+      "tgt24",
+      "pgt24",
+      "irv"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "batterie": "105 kWh",
+      "recharge": "320 kW",
+      "autonomie": "528 à 554 km",
+      "suspension": "Active Ride : amortisseurs actifs",
+      "direction": "De série",
+      "braquage": "11,2 m",
+      "hauteur": "1 378 mm",
+      "voies": "1 690 / 1 655 mm",
+      "coffres": "84 + 326 l",
+      "jantes": "21 pouces, forgées",
+      "pav": "265/35 ZR21",
+      "par": "305/30 ZR21",
+      "disques": "420 / 410 mm, céramique",
+      "pistons": "10 / 4",
+      "etriers": "Or « Victory Gold »",
+      "exterieur": "Rétroviseurs, montants et bas de caisse en carbone",
+      "sieges": "Baquets en carbone",
+      "interieur": "Race-Tex noir"
+     },
+     "reperes": {
+      "moteurAvant": "Un second moteur à l’avant : quatre roues motrices",
+      "batterie": "Batterie de 105 kWh au lieu de 89",
+      "suspension": "Suspension Active Ride, à amortisseurs actifs",
+      "freins": "Disques avant de 420 mm en céramique, étriers or",
+      "jantes": "Jantes forgées de 21 pouces, pneus plus larges",
+      "directionArriere": "Roues arrière directrices, de série",
+      "sieges": "Sièges baquets en carbone"
+     },
+     "schema": {
+      "rayon": 0.359,
+      "jante": 0.745,
+      "pneus": [
+       0.265,
+       0.305
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "moteurAvant": true,
+      "grande": true,
+      "pneumatique": true,
+      "barres": false,
+      "directionArriere": true,
+      "rouge": [
+       "moteurAvant",
+       "batterie",
+       "suspension",
+       "freins",
+       "jantes",
+       "directionArriere",
+       "sieges"
+      ]
+     },
+     "image": {
+      "src": "/voitures/taycan-turbo-gt",
+      "width": 1720,
+      "height": 1069,
+      "alt": "Porsche Taycan Turbo GT violette de 2024, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Turbo_GT_Weissach_%2820327%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#797f8d",
+       "#40459b"
+      ],
+      "wheels": [
+       [
+        32,
+        92
+       ],
+       [
+        5,
+        51
+       ],
+       [
+        82,
+        96
+       ]
+      ]
+     },
+     "points": {
+      "moteurArriere": [
+       70.2,
+       61.4
+      ],
+      "moteurAvant": [
+       29.7,
+       36.6
+      ],
+      "batterie": [
+       40.8,
+       62.9
+      ],
+      "freins": [
+       59.4,
+       77.8
+      ],
+      "jantes": [
+       17.9,
+       57.7
+      ],
+      "suspension": [
+       78.1,
+       52.3
+      ],
+      "directionArriere": [
+       72.2,
+       78.9
+      ],
+      "sieges": [
+       42.3,
+       37.2
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import Section from "../../../../../components/Section";
 import FriseHistoire from "../../../../../components/marque/FriseHistoire";
 import ThemeMarque from "../../../../../components/marque/ThemeMarque";
 import { ChapitreDesigners, NomsDesigners } from "../../../../../components/modele/Designers";
+import Comparateur from "../../../../../components/modele/Comparateur";
 import Editions from "../../../../../components/modele/Editions";
 import { ListeGenerations, SelecteurGenerations } from "../../../../../components/modele/Generations";
 import OngletsFiche from "../../../../../components/modele/OngletsFiche";
@@ -16,9 +17,12 @@ import Versions from "../../../../../components/modele/Versions";
 import Observateur from "../../../../../components/vitrine/Observateur";
 import Passage from "../../../../../components/vitrine/Passage";
 import Vitrine from "../../../../../components/vitrine/Vitrine";
-import { designersCites, designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS, videosDe } from "../../../../../lib/donnees";
+import { comparaisonDe, designersCites, designersDe, marque as lireMarque, modele as lireModele, modeles, PAYS, videosDe } from "../../../../../lib/donnees";
 import { periode, prix } from "../../../../../lib/format";
 import { liens } from "../../../../../lib/liens";
+
+const AIDE_VERSIONS =
+  "Touchez une version pour ouvrir sa fiche technique. La barre compare sa puissance à celle de la version la plus puissante. Un tiret signale une valeur encore sans source fiable.";
 
 type Props = { params: Promise<{ marque: string; modele: string }> };
 
@@ -37,6 +41,8 @@ export default async function FicheModele({ params }: Props) {
   const b = lireMarque(m.brand);
   const designers = designersDe(m);
   const videos = videosDe(m);
+  const comparaison = comparaisonDe(m);
+  const noms = m.generations.map(({ slug, name }) => ({ slug, name }));
   const cites = designersCites(m);
   const affiche = m.engines.find((e) => e.id === m.posterEngine);
   const enTravaux = m.story.length === 0;
@@ -79,8 +85,15 @@ export default async function FicheModele({ params }: Props) {
       label: "Versions",
       plein: m.engines.length > 0,
       contenu: (
-        <Section onglet id="motorisations" titre="Versions et moteurs" aide="Touchez une version pour ouvrir sa fiche technique. La barre compare sa puissance à celle de la version la plus puissante. Un tiret signale une valeur encore sans source fiable.">
-          <Versions moteurs={m.engines} generations={m.generations.map(({ slug, name }) => ({ slug, name }))} />
+        <Section onglet id="motorisations" titre="Versions et moteurs" aide={comparaison ? "Chaque version face à la version de base de sa génération. La liste complète est plus bas." : AIDE_VERSIONS}>
+          {comparaison && (
+            <>
+              <Comparateur comparaison={comparaison} moteurs={m.engines} generations={noms} schemas={`/schemas/${m.brand}-${m.slug}`} />
+              <h3 className="titre mt-20 text-2xl md:text-3xl">Toutes les versions</h3>
+              <p className="mt-3 mb-10 max-w-2xl text-discret">{AIDE_VERSIONS}</p>
+            </>
+          )}
+          <Versions moteurs={m.engines} generations={noms} />
         </Section>
       ),
     },

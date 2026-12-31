@@ -1,6 +1,6 @@
 // Écrit A_VERIFIER.md : toutes les données encore sans source fiable.
 // Usage : node scripts/a-verifier.mjs
-import { readdirSync, readFileSync, writeFileSync } from "fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "fs";
 import { join } from "path";
 
 const lire = (f) => JSON.parse(readFileSync(f, "utf8"));
@@ -35,6 +35,13 @@ for (const slug of readdirSync(base).sort()) {
       ...m.engines.flatMap((e) => ligne(`Moteur ${e.name}`, e)),
       ...m.specialEditions.flatMap((e) => ligne(`Édition ${e.name}`, e)),
     ];
+    const c = join("data/comparaisons", `${slug}-${m.slug}.json`);
+    if (existsSync(c))
+      for (const g of lire(c).generations)
+        for (const [id, v] of Object.entries(g.versions)) {
+          const vides = [...Object.entries(v.valeurs).filter(([, x]) => x === null).map(([k]) => k), ...(v.image ? [] : ["photo libre"])];
+          if (vides.length) l.push(`- Comparaison ${m.engines.find((e) => e.id === id).name} (${g.slug}) : ${vides.join(", ")}`);
+        }
     if (l.length) bloc.push("", `### ${m.name}`, "", ...l);
   }
   if (bloc.length) sortie.push(`## ${b.name}`, "", ...bloc, "");

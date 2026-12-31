@@ -91,3 +91,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   Un lien vers YouTube, pas de lecteur intégré. `about` = génération ou version, avec le nom employé sur le site.
 - Fiche modèle en onglets (demande de Max) : components/modele/OngletsFiche.tsx, liste `onglets` dans la page. Une seule section affichée à la fois, barre
   collée en haut, « Suite » en bas (fond noir, texte blanc : choix de Max). Tout lien `#…` ouvre l'onglet qui contient sa cible. Une section d'onglet = `<Section onglet …>` (titre lu, non affiché).
+- Comparaison des versions (demande de Max, essai sur la Taycan) : components/modele/Comparateur.tsx, données dans data/comparaisons/<marque>-<modele>.json
+  (absent = pas de comparaison). Toujours face à la version de base de la MÊME génération, jamais à une voiture d'une autre époque. Différences en rouge
+  (`--rouge`, qui ne suit pas la couleur de la marque). Valeur sans source = null. Puissance, couple, 0-100, vitesse et poids viennent de `engines`.
+  Vues transparentes : `node scripts/schemas/dessiner.mjs <marque>-<modele> <three.min.js>` (réglages `schema` par version, silhouettes dans formes.mjs) ;
+  à relancer après tout changement de `schema`, le script écrit aussi `points`.

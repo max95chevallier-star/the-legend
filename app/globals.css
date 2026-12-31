@@ -37,6 +37,7 @@
   --contour: #8a8a84; /* bordure des boutons et filtres : 3:1 sur le fond */
   --geant: #dcdcd6; /* lettrage géant, décoratif */
   --accent: #c8102e;
+  --rouge: #c4261d; /* ce qui change face à la version de base ; ne suit pas la marque */
   --mur: #dfe1e1; /* murs de la vitrine */
   --ombre: #b9bdbf; /* ombres de la vitrine */
 }
@@ -51,6 +52,7 @@
   --color-contour: var(--contour);
   --color-geant: var(--geant);
   --color-accent: var(--accent);
+  --color-rouge: var(--rouge);
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --ease-doux: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -1203,4 +1205,80 @@ body {
 }
 .fiche-panneau :is(section, article)[id] {
   scroll-margin-top: 88px;
+}
+
+/* comparaison d'une version avec celle de base (Comparateur.tsx) */
+.repere {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  translate: -50% -50%;
+  border: 2px solid var(--rouge);
+  border-radius: 50%;
+  background: var(--fond);
+  color: var(--rouge);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.repere-liste {
+  position: static;
+  flex: none;
+  translate: none;
+}
+.comparatif {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  overflow-wrap: break-word;
+}
+.comparatif th,
+.comparatif td {
+  padding: 0.7rem 1rem 0.7rem 0;
+  border-bottom: 1px solid var(--filet);
+  text-align: left;
+  vertical-align: top;
+}
+.comparatif tbody th {
+  font-weight: 400;
+  color: var(--discret);
+}
+.comparatif tbody th.comparatif-groupe {
+  padding-top: 2rem;
+  border-bottom-color: var(--texte);
+  color: var(--texte);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+/* téléphone : le nom de la ligne passe au-dessus des deux valeurs */
+@media (max-width: 767px) and (not ((min-width: 560px) and (max-height: 500px))) {
+  .comparatif,
+  .comparatif thead,
+  .comparatif tbody {
+    display: block;
+  }
+  .comparatif tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1rem;
+    padding-block: 0.6rem;
+    border-bottom: 1px solid var(--filet);
+  }
+  .comparatif thead td {
+    display: none;
+  }
+  .comparatif th,
+  .comparatif td {
+    padding: 0;
+    border: 0;
+  }
+  .comparatif tbody th {
+    grid-column: 1 / -1;
+    font-size: 0.8rem;
+  }
+  .comparatif tbody th.comparatif-groupe {
+    padding-top: 1.5rem;
+  }
 }
