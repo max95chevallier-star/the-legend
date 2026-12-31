@@ -45,6 +45,20 @@ const suv = ({ longueur: l, large: w, haut: h, empattement: e, avant = 0.91, mot
   },
 });
 
+// Grande berline à moteur avant (Panamera) : `fuite` = pavillon plus fuyant vers l'arrière.
+const berline = ({ longueur: l, large: w, haut: h, empattement: e, avant = 0.93, fuite = 0 }) => ({
+  moteur: "avant", empattement: e, decale: avant - l / 2 + e / 2, voie: 2 * w - 0.25, rayon: 0.35, assise: 0.03, camera: [6.4, 4.1, 7.5], vise: [0.06, 0.55, 0], angle: 14.4,
+  carrosserie: {
+    longueur: l, demiToit: 0.69, ceinture: 0.94, portes: [1.72, 2.86, 3.72],
+    haut: [[0, 0.5], [0.07, 0.63], [0.3, 0.74], [0.8, 0.84], [1.4, 0.91], [2.0, 0.95], [3.2, 1.0], [4.0, 1.03], [l - 0.4, 1.03], [l - 0.12, 0.97], [l - 0.03, 0.8], [l, 0.6]],
+    bas: [[0, 0.33], [0.1, 0.2], [0.5, 0.15], [4.1, 0.16], [l - 0.3, 0.26], [l, 0.42]],
+    largeur: [[0, 0.6], [0.07, 0.75], [0.3, 0.87], [0.93, w - 0.01], [1.7, w - 0.03], [2.7, w - 0.03], [3.6, w], [4.1, w], [l - 0.35, 0.92], [l - 0.08, 0.78], [l, 0.64]],
+    ailes: [[0.9, 0.76, 0.08, 0.6], [3.85, 0.83, 0.05, 0.6]],
+    toit: [[1.5, 0.9], [1.78, 1.08], [2.15, 1.29], [2.5, h - 0.025], [2.85, h], [3.3, h - 0.03 - fuite], [3.8, h - 0.13 - fuite], [4.3, h - 0.29 - fuite / 2], [l - 0.35, 1.01]],
+    phares: [0.34, 0.64, 0.62], feux: [l - 0.06, 0.86, 0.58],
+  },
+});
+
 // Silhouettes et cadrage : une par modèle (cotes en mètres, x = 0 à l'avant).
 export const formes = {
   "porsche-taycan": {
@@ -105,4 +119,6 @@ export const formes = {
   "porsche-cayenne-9ya": suv({ longueur: 4.918, large: 0.99, haut: 1.69, empattement: 2.895, coule: 0.04 }),
   "porsche-cayenne-9ya-coupe": suv({ longueur: 4.94, large: 0.995, haut: 1.64, empattement: 2.895, coule: 0.12 }),
   "porsche-cayenne-e4": suv({ longueur: 4.985, large: 0.99, haut: 1.67, empattement: 3.023, avant: 0.89, moteur: null, coule: 0.06 }),
+  "porsche-panamera-970": berline({ longueur: 4.97, large: 0.965, haut: 1.418, empattement: 2.92 }),
+  "porsche-panamera-971": berline({ longueur: 5.049, large: 0.968, haut: 1.423, empattement: 2.95, fuite: 0.03 }),
 };

@@ -278,8 +278,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3605,
+        "verified": true,
+        "source": "av6"
       },
       "powerCh": {
         "value": 300,
@@ -292,12 +293,15 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "av6"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.3,
+        "verified": true,
+        "source": "av6",
+        "note": "Avec la boîte PDK."
       },
       "topSpeedKmh": {
         "value": 261,
@@ -305,8 +309,10 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1760,
+        "verified": true,
+        "source": "av6",
+        "note": "Avec la boîte PDK."
       },
       "from": {
         "value": null,
@@ -333,8 +339,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "as"
       },
       "powerCh": {
         "value": 400,
@@ -347,12 +354,15 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "as"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.4,
+        "verified": true,
+        "source": "as",
+        "note": "Avec la boîte PDK."
       },
       "topSpeedKmh": {
         "value": 285,
@@ -360,8 +370,10 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1800,
+        "verified": true,
+        "source": "as",
+        "note": "Avec la boîte PDK."
       },
       "from": {
         "value": 2009,
@@ -386,8 +398,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "agts"
       },
       "powerCh": {
         "value": 430,
@@ -400,12 +413,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "agts"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.5,
+        "verified": true,
+        "source": "agts"
       },
       "topSpeedKmh": {
         "value": 288,
@@ -413,8 +428,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1920,
+        "verified": true,
+        "source": "bg"
       },
       "from": {
         "value": 2011,
@@ -439,8 +455,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "at"
       },
       "powerCh": {
         "value": 500,
@@ -453,12 +470,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "at"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.2,
+        "verified": true,
+        "source": "at"
       },
       "topSpeedKmh": {
         "value": 303,
@@ -466,8 +485,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1970,
+        "verified": true,
+        "source": "at"
       },
       "from": {
         "value": 2009,
@@ -492,8 +512,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "ats"
       },
       "powerCh": {
         "value": 550,
@@ -506,8 +527,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "ats"
       },
       "zeroToHundredS": {
         "value": 3.8,
@@ -520,8 +542,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1995,
+        "verified": true,
+        "source": "ats"
       },
       "from": {
         "value": null,
@@ -545,8 +568,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2967,
+        "verified": true,
+        "source": "ad"
       },
       "powerCh": {
         "value": 250,
@@ -559,8 +583,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "ad"
       },
       "zeroToHundredS": {
         "value": 6.8,
@@ -573,8 +598,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1880,
+        "verified": true,
+        "source": "ad"
       },
       "from": {
         "value": 2011,
@@ -598,8 +624,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2995,
+        "verified": true,
+        "source": "ash"
       },
       "powerCh": {
         "value": 380,
@@ -612,8 +639,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "ash"
       },
       "zeroToHundredS": {
         "value": 6.0,
@@ -626,8 +654,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1980,
+        "verified": true,
+        "source": "ash"
       },
       "from": {
         "value": 2011,
@@ -655,8 +684,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3605,
+        "verified": true,
+        "source": "bv6"
       },
       "powerCh": {
         "value": 310,
@@ -664,24 +694,29 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 400,
+        "verified": true,
+        "source": "bv6"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "bv6"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.3,
+        "verified": true,
+        "source": "bv6"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 259,
+        "verified": true,
+        "source": "bv6"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1770,
+        "verified": true,
+        "source": "bv6"
       },
       "from": {
         "value": 2013,
@@ -710,8 +745,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2997,
+        "verified": true,
+        "source": "bs"
       },
       "powerCh": {
         "value": 420,
@@ -724,12 +760,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "bs"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.1,
+        "verified": true,
+        "source": "bs"
       },
       "topSpeedKmh": {
         "value": 287,
@@ -737,8 +775,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1810,
+        "verified": true,
+        "source": "bs"
       },
       "from": {
         "value": 2013,
@@ -763,8 +802,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "bgts"
       },
       "powerCh": {
         "value": 440,
@@ -772,24 +812,29 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 520,
+        "verified": true,
+        "source": "bgts"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "bgts"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.4,
+        "verified": true,
+        "source": "bgts"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 288,
+        "verified": true,
+        "source": "bgts"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1925,
+        "verified": true,
+        "source": "bgts"
       },
       "from": {
         "value": 2013,
@@ -817,8 +862,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "bt"
       },
       "powerCh": {
         "value": 520,
@@ -826,16 +872,19 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 700,
+        "verified": true,
+        "source": "bt"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "bt"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.1,
+        "verified": true,
+        "source": "bt"
       },
       "topSpeedKmh": {
         "value": 305,
@@ -843,8 +892,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1970,
+        "verified": true,
+        "source": "bt"
       },
       "from": {
         "value": 2013,
@@ -872,8 +922,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "bts"
       },
       "powerCh": {
         "value": 570,
@@ -881,16 +932,19 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 750,
+        "verified": true,
+        "source": "us14"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "bts"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.8,
+        "verified": true,
+        "source": "bts"
       },
       "topSpeedKmh": {
         "value": 310,
@@ -899,8 +953,9 @@
         "note": "309 km/h selon la carrosserie."
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1995,
+        "verified": true,
+        "source": "bts"
       },
       "from": {
         "value": 2013,
@@ -925,8 +980,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2995,
+        "verified": true,
+        "source": "bseh"
       },
       "powerCh": {
         "value": 416,
@@ -939,13 +995,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "bseh"
       },
       "zeroToHundredS": {
-        "value": 5.8,
+        "value": 5.5,
         "verified": true,
-        "source": "w"
+        "source": "bseh"
       },
       "topSpeedKmh": {
         "value": 270,
@@ -953,8 +1010,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2095,
+        "verified": true,
+        "source": "bseh"
       },
       "from": {
         "value": 2013,
@@ -983,8 +1041,10 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2995,
+        "verified": true,
+        "source": "cv6",
+        "note": "Moteur de 2,9 litres après le restylage de 2020."
       },
       "powerCh": {
         "value": 330,
@@ -997,22 +1057,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "cv6"
       },
       "zeroToHundredS": {
-        "value": 5.6,
+        "value": 5.7,
         "verified": true,
-        "source": "w"
+        "source": "cv6"
       },
       "topSpeedKmh": {
-        "value": 262,
+        "value": 264,
         "verified": true,
-        "source": "w"
+        "source": "cv6"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1815,
+        "verified": true,
+        "source": "b16"
       },
       "from": {
         "value": 2016,
@@ -1040,8 +1102,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2894,
+        "verified": true,
+        "source": "c4s"
       },
       "powerCh": {
         "value": 440,
@@ -1049,18 +1112,19 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": 549,
+        "value": 550,
         "verified": true,
-        "source": "w"
+        "source": "c4s"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "c4s"
       },
       "zeroToHundredS": {
-        "value": 4.2,
+        "value": 4.4,
         "verified": true,
-        "source": "w"
+        "source": "c4s"
       },
       "topSpeedKmh": {
         "value": 289,
@@ -1068,8 +1132,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1870,
+        "verified": true,
+        "source": "b16"
       },
       "from": {
         "value": 2016,
@@ -1097,8 +1162,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "cgts"
       },
       "powerCh": {
         "value": 460,
@@ -1111,8 +1177,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "cgts"
       },
       "zeroToHundredS": {
         "value": 4.1,
@@ -1120,13 +1187,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 298,
+        "value": 292,
         "verified": true,
-        "source": "w"
+        "source": "cgts"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1995,
+        "verified": true,
+        "source": "cgts"
       },
       "from": {
         "value": 2018,
@@ -1154,8 +1222,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "ct"
       },
       "powerCh": {
         "value": 550,
@@ -1168,13 +1237,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "ct"
       },
       "zeroToHundredS": {
-        "value": 3.6,
+        "value": 3.8,
         "verified": true,
-        "source": "w"
+        "source": "b16"
       },
       "topSpeedKmh": {
         "value": 306,
@@ -1182,8 +1252,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1995,
+        "verified": true,
+        "source": "b16"
       },
       "from": {
         "value": 2016,
@@ -1208,8 +1279,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3956,
+        "verified": true,
+        "source": "c4sd"
       },
       "powerCh": {
         "value": 422,
@@ -1222,8 +1294,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "c4sd"
       },
       "zeroToHundredS": {
         "value": 4.5,
@@ -1236,8 +1309,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2050,
+        "verified": true,
+        "source": "c4sd"
       },
       "from": {
         "value": 2016,
@@ -1265,8 +1339,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2894,
+        "verified": true,
+        "source": "c4eh"
       },
       "powerCh": {
         "value": 462,
@@ -1279,8 +1354,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "c4eh"
       },
       "zeroToHundredS": {
         "value": 4.6,
@@ -1293,8 +1369,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2170,
+        "verified": true,
+        "source": "b16"
       },
       "from": {
         "value": 2016,
@@ -1322,8 +1399,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "ctseh"
       },
       "powerCh": {
         "value": 680,
@@ -1336,8 +1414,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "ctseh"
       },
       "zeroToHundredS": {
         "value": 3.4,
@@ -1350,8 +1429,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2310,
+        "verified": true,
+        "source": "ctseh"
       },
       "from": {
         "value": 2017,
@@ -1379,8 +1459,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "cgtsb"
       },
       "powerCh": {
         "value": 480,
@@ -1388,12 +1469,14 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 620,
+        "verified": true,
+        "source": "cgtsb"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "cgtsb"
       },
       "zeroToHundredS": {
         "value": 3.9,
@@ -1406,8 +1489,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2020,
+        "verified": true,
+        "source": "cgtsb"
       },
       "from": {
         "value": 2020,
@@ -1435,8 +1519,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "cts"
       },
       "powerCh": {
         "value": 630,
@@ -1449,13 +1534,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "cts"
       },
       "zeroToHundredS": {
-        "value": 3.2,
+        "value": 3.1,
         "verified": true,
-        "source": "w"
+        "source": "p20"
       },
       "topSpeedKmh": {
         "value": 315,
@@ -1463,8 +1549,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2080,
+        "verified": true,
+        "source": "cts"
       },
       "from": {
         "value": 2020,
@@ -1492,8 +1579,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2894,
+        "verified": true,
+        "source": "c4seh"
       },
       "powerCh": {
         "value": 560,
@@ -1506,13 +1594,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "c4seh"
       },
       "zeroToHundredS": {
-        "value": 3.5,
+        "value": 3.7,
         "verified": true,
-        "source": "w"
+        "source": "p20"
       },
       "topSpeedKmh": {
         "value": 298,
@@ -1520,8 +1609,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2225,
+        "verified": true,
+        "source": "c4seh"
       },
       "from": {
         "value": 2020,
@@ -1549,8 +1639,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "ctsehb"
       },
       "powerCh": {
         "value": 700,
@@ -1563,8 +1654,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "ctsehb"
       },
       "zeroToHundredS": {
         "value": 3.2,
@@ -1577,8 +1669,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2350,
+        "verified": true,
+        "source": "ctsehb"
       },
       "from": {
         "value": 2020,
@@ -1606,8 +1699,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2894,
+        "verified": true,
+        "source": "d6"
       },
       "powerCh": {
         "value": 353,
@@ -1620,12 +1714,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "d6"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.3,
+        "verified": true,
+        "source": "d6"
       },
       "topSpeedKmh": {
         "value": 272,
@@ -1633,8 +1729,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1885,
+        "verified": true,
+        "source": "d6"
       },
       "from": {
         "value": 2023,
@@ -1654,8 +1751,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "dgts"
       },
       "powerCh": {
         "value": 500,
@@ -1668,12 +1766,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "dgts"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.8,
+        "verified": true,
+        "source": "dgts"
       },
       "topSpeedKmh": {
         "value": 302,
@@ -1681,8 +1781,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2065,
+        "verified": true,
+        "source": "dgts"
       },
       "from": {
         "value": 2024,
@@ -1702,8 +1803,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2894,
+        "verified": true,
+        "source": "d4eh"
       },
       "powerCh": {
         "value": 470,
@@ -1716,12 +1818,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "d4eh"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.1,
+        "verified": true,
+        "source": "d4eh"
       },
       "topSpeedKmh": {
         "value": 280,
@@ -1729,8 +1833,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2230,
+        "verified": true,
+        "source": "d4eh"
       },
       "from": {
         "value": 2023,
@@ -1750,8 +1855,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2894,
+        "verified": true,
+        "source": "d4seh"
       },
       "powerCh": {
         "value": 544,
@@ -1764,12 +1870,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "d4seh"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.7,
+        "verified": true,
+        "source": "d4seh"
       },
       "topSpeedKmh": {
         "value": 290,
@@ -1777,8 +1885,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2255,
+        "verified": true,
+        "source": "d4seh"
       },
       "from": {
         "value": 2023,
@@ -1798,8 +1907,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "dteh"
       },
       "powerCh": {
         "value": 680,
@@ -1812,12 +1922,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "dteh"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.2,
+        "verified": true,
+        "source": "dteh"
       },
       "topSpeedKmh": {
         "value": 315,
@@ -1825,8 +1937,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2360,
+        "verified": true,
+        "source": "dteh"
       },
       "from": {
         "value": 2023,
@@ -1846,8 +1959,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "dtseh"
       },
       "powerCh": {
         "value": 782,
@@ -1860,12 +1974,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 8 rapports",
+        "verified": true,
+        "source": "dtseh"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 2.9,
+        "verified": true,
+        "source": "dtseh"
       },
       "topSpeedKmh": {
         "value": 325,
@@ -1873,8 +1989,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2365,
+        "verified": true,
+        "source": "dtseh"
       },
       "from": {
         "value": 2024,
@@ -1930,6 +2047,300 @@
       "title": "Dix ans de Panamera",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/en/2019/products/porsche-10-years-panamera-gran-turismo-anniversary-17517.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "Panamera, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/panamera",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "av6",
+      "title": "Panamera 3.6 V6 de 2010, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-3.6-v6-300hp-pdk-37939",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as",
+      "title": "Panamera S 4.8 de 2009, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-s-4.8-v8-400hp-pdk-6730",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "agts",
+      "title": "Panamera GTS de 2011, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-gts-4.8-v8-430hp-pdk-56302",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "at",
+      "title": "Panamera Turbo de 2010, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-turbo-4.8-v8-500hp-pdk-6731",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ats",
+      "title": "Panamera Turbo S de 2011, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-turbo-s-4.8-v8-550hp-pdk-56301",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad",
+      "title": "Panamera Diesel de 2011, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-3.0-diesel-v6-250hp-tiptronic-s-43734",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ash",
+      "title": "Panamera S Hybrid, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-s-3.0-v6-380hp-hybrid-tiptronic-s-41871",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bv6",
+      "title": "Panamera 3.6 V6 de 2013, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-ii-3.6-v6-310hp-pdk-21423",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bs",
+      "title": "Panamera S 3.0 de 2013, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-ii-s-3.0-v6-420hp-pdk-21426",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bgts",
+      "title": "Panamera GTS de 2013, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-ii-gts-4.8-v8-440hp-pdk-21430",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bt",
+      "title": "Panamera Turbo de 2013, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-ii-turbo-4.8-v8-520hp-pdk-21431",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bts",
+      "title": "Panamera Turbo S de 2013, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-ii-turbo-s-4.8-v8-570hp-pdk-21874",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bseh",
+      "title": "Panamera S E-Hybrid, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g1-ii-s-3.0-v6-416hp-e-hybrid-tiptronic-21427",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cv6",
+      "title": "Panamera 3.0 V6 de 2016, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-3.0-v6-330hp-pdk-26984",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c4s",
+      "title": "Panamera 4S de 2016, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-4s-2.9-v6-440hp-pdk-25997",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cgts",
+      "title": "Panamera GTS de 2018, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-gts-4.0-v8-460hp-4x4-pdk-34592",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ct",
+      "title": "Panamera Turbo de 2016, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-turbo-4.0-v8-550hp-pdk-37955",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c4sd",
+      "title": "Panamera 4S Diesel, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-4s-diesel-4.0-v8-422hp-pdk-25246",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c4eh",
+      "title": "Panamera 4 E-Hybrid de 2016, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-4-2.9-v6-462hp-e-hybrid-pdk-26987",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ctseh",
+      "title": "Panamera Turbo S E-Hybrid de 2017, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-turbo-s-4.0-v8-680hp-e-hybrid-pdk-31916",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cgtsb",
+      "title": "Panamera GTS de 2020, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-ii-gts-4.0-v8-480hp-pdk-41054",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cts",
+      "title": "Panamera Turbo S de 2020, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-ii-turbo-s-4.0-v8-630hp-pdk-41052",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c4seh",
+      "title": "Panamera 4S E-Hybrid de 2020, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-ii-4s-2.9-v6-560hp-e-hybrid-pdk-41055",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ctsehb",
+      "title": "Panamera Turbo S E-Hybrid de 2020, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-panamera-g2-ii-turbo-s-4.0-v8-700hp-e-hybrid-pdk-42320",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b13",
+      "title": "Panamera, brochure officielle de 2013 (avant restylage)",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Porsche_int-Panamera_2013.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b13b",
+      "title": "Panamera, brochure officielle de 2013 (restylée)",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Panamera-970.2-2013-04-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bg",
+      "title": "Panamera GTS, brochure officielle de 2011",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Panamera-970.1-GTS-2011-08-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us14",
+      "title": "Gamme Panamera, fiche technique de 2014",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:ad6534c5-76ae-4458-b2e0-5b8525d22e74/2014_Panamera_Spec_Sheet_All_Variants.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us18",
+      "title": "Gamme Panamera, fiche technique de 2018",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c629e2c4-a8db-46ad-9a14-3e9b59a3cc90/2018_Porsche_Panamera_Technical_Information.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b16",
+      "title": "Panamera, brochure officielle de 2016",
+      "publisher": "Porsche",
+      "url": "https://porsche.fi/wp-content/uploads/2019/12/Panamera-11-2016.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "p16",
+      "title": "Première mondiale de la Panamera",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-panamera-world-premiere-berlin-gran-turismo-12660.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "g18",
+      "title": "Présentation de la Panamera GTS de 2018",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-panamera-gts-sport-turismo-models-performance-chassis-systems-sport-design-package-16253.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "p20",
+      "title": "Panamera, dossier de presse de 2020",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:dc1374ec-662d-44f2-b8ac-6be666fce1c5/PAG-Panamera-Models-PM_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d6",
+      "title": "Panamera, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:f70ca2d1-f5a5-4d16-a497-82d83f717aae/pag-panamera-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d4eh",
+      "title": "Panamera 4 E-Hybrid, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:b4a2775a-13bc-44c5-a91e-2d3e938a837a/pag-panamera-4-e-hybrid-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d4seh",
+      "title": "Panamera 4S E-Hybrid, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:28d3b540-bc11-4e80-a70a-bfa9919d0bd6/pag-panamera-4s-e-hybrid-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "dteh",
+      "title": "Panamera Turbo E-Hybrid, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:72761f7e-c86a-46f8-aef7-1af57bc63580/pag-panamera-turbo-e-hybrid-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "dtseh",
+      "title": "Panamera Turbo S E-Hybrid, fiche technique de 2024",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:5aaa7065-9d46-4a87-bcbe-932acc671f60/pag-panamera-turbo-s-e-hybrid-td-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "dgts",
+      "title": "Panamera GTS, fiche technique de 2024",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:fab868d2-2ed2-4a5e-985e-8ff3ab0ebe3e/pag-panamera-gts-td-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us24",
+      "title": "Gamme Panamera, fiche technique de 2024",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:6e513c19-3b43-4ef5-baa4-71add9ba1d27/2024_Panamera_TechSpecs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ch24",
+      "title": "Panamera, châssis et freins",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/press-kits/panamera/chassis-and-brakes.html",
       "accessed": "2026-12-31"
     }
   ]

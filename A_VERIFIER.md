@@ -533,36 +533,39 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Général : designers
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur Panamera : cylindrée, boîte, 0 à 100 km/h, poids, début
-- Moteur Panamera S : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera GTS : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera Turbo : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera Turbo S : cylindrée, boîte, poids, début
-- Moteur Panamera Diesel : cylindrée, boîte, poids, fin
-- Moteur Panamera S Hybrid : cylindrée, boîte, poids
-- Moteur Panamera (310 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Panamera S (420 ch) : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera GTS (440 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Panamera Turbo (520 ch) : cylindrée, couple, boîte, 0 à 100 km/h, poids
-- Moteur Panamera Turbo S (570 ch) : cylindrée, couple, boîte, 0 à 100 km/h, poids
-- Moteur Panamera S E-Hybrid : cylindrée, boîte, poids
-- Moteur Panamera : cylindrée, boîte, poids
-- Moteur Panamera 4S : cylindrée, boîte, poids
-- Moteur Panamera GTS : cylindrée, boîte, poids
-- Moteur Panamera Turbo : cylindrée, boîte, poids
-- Moteur Panamera 4S Diesel : cylindrée, boîte, poids
-- Moteur Panamera 4 E-Hybrid : cylindrée, boîte, poids
-- Moteur Panamera Turbo S E-Hybrid : cylindrée, boîte, poids
-- Moteur Panamera GTS (480 ch) : cylindrée, couple, boîte, poids
-- Moteur Panamera Turbo S : cylindrée, boîte, poids
-- Moteur Panamera 4S E-Hybrid : cylindrée, boîte, poids
-- Moteur Panamera Turbo S E-Hybrid (700 ch) : cylindrée, boîte, poids
-- Moteur Panamera : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera GTS : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera 4 E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera 4S E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera Turbo E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
-- Moteur Panamera Turbo S E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera : début
+- Moteur Panamera Turbo S : début
+- Moteur Panamera Diesel : fin
+- Comparaison Panamera (970-1) : places, direction, voies, exterieur, sieges, interieur
+- Comparaison Panamera S (970-1) : places, direction, voies, exterieur, interieur
+- Comparaison Panamera GTS (970-1) : places, direction, voies
+- Comparaison Panamera Turbo (970-1) : places, direction, exterieur, interieur
+- Comparaison Panamera Turbo S (970-1) : places, direction, exterieur, interieur
+- Comparaison Panamera Diesel (970-1) : places, direction, braquage, exterieur, sieges, interieur
+- Comparaison Panamera S Hybrid (970-1) : places, direction, braquage, etriers, exterieur, interieur
+- Comparaison Panamera (310 ch) (970-2) : places, direction, exterieur, interieur
+- Comparaison Panamera S (420 ch) (970-2) : places, direction, exterieur, interieur
+- Comparaison Panamera GTS (440 ch) (970-2) : places, direction, exterieur, interieur
+- Comparaison Panamera Turbo (520 ch) (970-2) : places, direction, hauteur, voies, exterieur, interieur, photo libre
+- Comparaison Panamera Turbo S (570 ch) (970-2) : places, suspension, direction, voies, exterieur, sieges, interieur
+- Comparaison Panamera S E-Hybrid (970-2) : places, direction, exterieur, interieur
+- Comparaison Panamera (971) : places, exterieur, sieges, interieur
+- Comparaison Panamera 4S (971) : places, suspension, exterieur, sieges, interieur
+- Comparaison Panamera GTS (971) : places, direction, braquage, etriers, sieges
+- Comparaison Panamera Turbo (971) : places, suspension, exterieur, interieur
+- Comparaison Panamera 4S Diesel (971) : places, suspension, direction, braquage, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Panamera 4 E-Hybrid (971) : places, direction, braquage, exterieur, sieges, interieur
+- Comparaison Panamera Turbo S E-Hybrid (971) : places, direction, braquage, exterieur, sieges, interieur
+- Comparaison Panamera GTS (480 ch) (971) : places, suspension, direction, braquage, pistons, exterieur, sieges, interieur
+- Comparaison Panamera Turbo S (971) : places, direction, braquage, pistons, exterieur, sieges, interieur, photo libre
+- Comparaison Panamera 4S E-Hybrid (971) : places, suspension, direction, braquage, pistons, exterieur, sieges, interieur
+- Comparaison Panamera Turbo S E-Hybrid (700 ch) (971) : places, direction, braquage, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Panamera (976) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Panamera GTS (976) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Panamera 4 E-Hybrid (976) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Panamera 4S E-Hybrid (976) : places, direction, etriers, exterieur, sieges, interieur, photo libre
+- Comparaison Panamera Turbo E-Hybrid (976) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Panamera Turbo S E-Hybrid (976) : places, direction, pistons, etriers, exterieur, sieges, interieur, photo libre
 
 ### RS Spyder
 

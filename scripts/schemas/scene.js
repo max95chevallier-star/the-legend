@@ -134,7 +134,7 @@ window.dessiner = function (cv, W, H, f, o) {
 
   // ---- moteur en long à l'avant (SUV) : en V, boîte derrière, quatre roues motrices ----
   function moteurAvantEnV() {
-    const n = (o.cylindres ?? 6) / 2, pas = 0.13, L = n * pas + 0.06, my = 0.5, mo = m("moteur", metal), ms = m("moteur", sombre), mc = m("moteur", clair);
+    const n = (o.cylindres ?? 6) / 2, pas = 0.13, L = n * pas + 0.06, my = hs > 0.1 ? 0.5 : 0.41, mo = m("moteur", metal), ms = m("moteur", sombre), mc = m("moteur", clair);
     box(L, 0.26, 0.3, mo, mx, my, 0); box(L * 0.8, 0.1, 0.24, ms, mx, my - 0.17, 0);
     for (const c of [1, -1]) {
       const banc = box(L, 0.26, 0.17, mo, mx, my + 0.19, c * 0.18); banc.rotation.x = c * 0.7;
@@ -148,9 +148,10 @@ window.dessiner = function (cv, W, H, f, o) {
     // boîte, transmission aux quatre roues, réservoir
     const bx = mx + L / 2 + (o.hybride ? 0.2 : 0.05);
     cyl([bx, 0.46, 0], [bx + 0.14, 0.46, 0], 0.17, m("boite", metal)); box(0.62, 0.24, 0.26, m("boite", metal), bx + 0.42, 0.43, 0);
-    const mi = m("integrale", metal); box(0.2, 0.2, 0.34, mi, bx + 0.82, 0.4, 0);
-    cyl([bx + 0.9, 0.38, 0], [XR - 0.1, 0.38, 0], 0.036, mi); box(0.26, 0.2, 0.26, mi, XR, 0.38, 0); cyl([bx + 0.75, 0.33, 0.14], [XF, 0.35, 0.14], 0.024, mi);
-    for (const x of [XF, XR]) cyl([x, R, -V + 0.12], [x, R, V - 0.12], 0.024, sombre);
+    const mi = m("integrale", metal), quatre = o.integrale !== false;
+    cyl([bx + 0.7, 0.38, 0], [XR - 0.1, 0.38, 0], 0.036, metal); box(0.26, 0.2, 0.26, metal, XR, 0.38, 0);
+    if (quatre) { box(0.2, 0.2, 0.34, mi, bx + 0.82, 0.4, 0); cyl([bx + 0.75, 0.33, 0.14], [XF, 0.35, 0.14], 0.03, mi); box(0.16, 0.16, 0.2, mi, XF, 0.35, 0.14); }
+    for (const x of quatre ? [XF, XR] : [XR]) cyl([x, R, -V + 0.12], [x, R, V - 0.12], 0.024, sombre);
     box(0.42, 0.2, 0.95, clair, XR - 0.52, 0.5, 0);
     const mt = m("turbos", metal);
     for (const c of o.turbos === 2 ? [1, -1] : o.turbos === 1 ? [1] : []) {
@@ -170,5 +171,5 @@ window.dessiner = function (cv, W, H, f, o) {
   // où tombent les organes sur l'image, en pourcentage : départ des flèches
   const ou = (p) => { const v = new T.Vector3(...p).project(cam); return [+(((v.x + 1) / 2) * 100).toFixed(1), +(((1 - v.y) / 2) * 100).toFixed(1)]; };
   const ail = o.aileron ? C.aileron[o.aileron] : [0, 0];
-  return { moteur: ou([mx - 0.05, devant ? 0.9 : 0.6, 0]), turbos: ou([mx + 0.22, devant ? 0.44 : 0.32, 0.5]), hybride: ou(devant ? [XR + 0.34, 0.7, 0] : [XF + 0.3, 0.44, 0.1]), integrale: ou([-0.15 + f.decale, 0.33, 0]), boite: ou(devant ? [mx + 0.7, 0.56, 0] : [XR + (central ? 0.36 : -0.4), 0.42, 0]), aileron: ou([DX + ail[0], ail[1] + 0.02, 0.5]), moteurArriere: ou([XR + 0.02, R + 0.24, 0.05]), moteurAvant: ou([XF, R + 0.24, 0]), batterie: ou([f.decale - 0.1, 0.3, 0.5]), freins: ou([XR, R + 0.1, V + 0.06]), jantes: ou([XF, R - 0.12, V + 0.1]), suspension: ou([XR + 0.1, 0.68, -0.55]), directionArriere: ou([XR + 0.26, 0.27, 0.2]), sieges: ou([-0.1 + f.decale, 0.95 + hs, 0.37]) };
+  return { moteur: ou([mx - 0.05, devant ? 0.9 : 0.6, 0]), turbos: ou([mx + 0.22, devant ? 0.44 : 0.32, 0.5]), hybride: ou(devant ? [XR + 0.34, 0.7, 0] : [XF + 0.3, 0.44, 0.1]), integrale: ou(devant ? [mx + 1.13, 0.42, 0] : [-0.15 + f.decale, 0.33, 0]), boite: ou(devant ? [mx + 0.7, 0.56, 0] : [XR + (central ? 0.36 : -0.4), 0.42, 0]), aileron: ou([DX + ail[0], ail[1] + 0.02, 0.5]), moteurArriere: ou([XR + 0.02, R + 0.24, 0.05]), moteurAvant: ou([XF, R + 0.24, 0]), batterie: ou([f.decale - 0.1, 0.3, 0.5]), freins: ou([XR, R + 0.1, V + 0.06]), jantes: ou([XF, R - 0.12, V + 0.1]), suspension: ou([XR + 0.1, 0.68, -0.55]), directionArriere: ou([XR + 0.26, 0.27, 0.2]), sieges: ou([-0.1 + f.decale, 0.95 + hs, 0.37]) };
 };

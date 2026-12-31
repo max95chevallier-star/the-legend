@@ -1,0 +1,4449 @@
+{
+ "generations": [
+  {
+   "slug": "970-1",
+   "base": "970-v6",
+   "nom": "970, avant 2013",
+   "forme": "porsche-panamera-970",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "Platinum Silver Metallic",
+      "teinte": "#a9abab"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Rhodium Silver Metallic",
+      "teinte": "#8f9395"
+     },
+     {
+      "nom": "Agate Grey Metallic",
+      "teinte": "#5a5d5f"
+     },
+     {
+      "nom": "Basalt Black Metallic",
+      "teinte": "#1c1d21"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Aqua Blue Metallic",
+      "teinte": "#2b5f86"
+     },
+     {
+      "nom": "Dark Blue Metallic",
+      "teinte": "#1c2a48"
+     },
+     {
+      "nom": "Sapphire Blue Metallic",
+      "teinte": "#1f4fa0"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Ruby Red Metallic",
+      "teinte": "#7a1f2b"
+     },
+     {
+      "nom": "Amethyst Metallic",
+      "teinte": "#4a3550"
+     },
+     {
+      "nom": "Mahogany Metallic",
+      "teinte": "#4b2c25"
+     },
+     {
+      "nom": "Cognac Metallic",
+      "teinte": "#7c5a3f"
+     },
+     {
+      "nom": "Olive Green Metallic",
+      "teinte": "#5a5b3c"
+     },
+     {
+      "nom": "Jet Green Metallic",
+      "teinte": "#1f3a33"
+     }
+    ]
+   },
+   "versions": {
+    "970-v6": {
+     "sources": [
+      "av6",
+      "b13"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": null,
+      "jantes": "18 pouces, Panamera",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-v6",
+      "width": 1602,
+      "height": 981,
+      "alt": "Panamera V6 bleue de 2010, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2010_Porsche_Panamera_V6.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#5479af",
+       "#1b2845"
+      ],
+      "wheels": [
+       [
+        81,
+        99
+       ],
+       [
+        99,
+        60
+       ]
+      ]
+     }
+    },
+    "970-s": {
+     "sources": [
+      "as",
+      "b13"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": null,
+      "jantes": "18 pouces, Panamera S",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Argent",
+      "exterieur": null,
+      "sieges": "Chauffants à l’avant",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres atmosphérique, 400 ch, au lieu du V6 3,6 litres atmosphérique de 300 ch",
+      "suspension": "Amortisseurs pilotés (PASM) de série",
+      "freins": "Étriers argent"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-s",
+      "width": 1771,
+      "height": 807,
+      "alt": "Panamera S noire de première génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Chin Yu Chu",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_970_Panamera_S_-_53063400474.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7f8794",
+       "#452e29"
+      ],
+      "wheels": [
+       [
+        53,
+        99
+       ],
+       [
+        95,
+        58
+       ]
+      ]
+     }
+    },
+    "970-gts": {
+     "sources": [
+      "agts",
+      "bg"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM), caisse abaissée de 10 mm",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 408 mm",
+      "voies": null,
+      "jantes": "19 pouces, Panamera Turbo",
+      "pav": "255/45 ZR19",
+      "par": "285/40 ZR19",
+      "disques": "390 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Bouclier avant SportDesign, bas de caisse noir mat",
+      "sieges": "Sport, 18 réglages à mémoire, centre en Alcantara",
+      "interieur": "Cuir et Alcantara, volant SportDesign à palettes"
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres atmosphérique, 430 ch, au lieu du V6 3,6 litres atmosphérique de 300 ch",
+      "boite": "Boîte PDK à 7 rapports uniquement",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM), caisse abaissée de 10 mm",
+      "freins": "Disques de 390 / 350 mm au lieu de 360 / 330, étriers rouges",
+      "jantes": "Jantes de 19 pouces au lieu de 18 pouces, pneus de 255 et 285 mm de large",
+      "sieges": "Sièges sport à 18 réglages, centre en Alcantara"
+     },
+     "schema": {
+      "rayon": 0.356,
+      "jante": 0.678,
+      "pneus": [
+       0.255,
+       0.285
+      ],
+      "disques": [
+       390,
+       350
+      ],
+      "turbos": 0,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "boite",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.8
+      ],
+      "moteurAvant": [
+       29.8,
+       36.2
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.7
+      ],
+      "jantes": [
+       18.3,
+       56.7
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-gts",
+      "width": 1501,
+      "height": 914,
+      "alt": "Panamera GTS rouge de 2011, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "skinnylawyer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_GTS_%28US%29_-_Flickr_-_skinnylawyer.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#dd2e30",
+       "#bb2427"
+      ],
+      "wheels": [
+       [
+        17,
+        99
+       ],
+       [
+        4,
+        70
+       ]
+      ]
+     }
+    },
+    "970-t": {
+     "sources": [
+      "at",
+      "b13"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": "1 656 / 1 646 mm",
+      "jantes": "19 pouces, Panamera Turbo",
+      "pav": "255/45 ZR19",
+      "par": "285/40 ZR19",
+      "disques": "390 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "14 réglages à mémoire, chauffants à l’avant et à l’arrière",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres biturbo, 500 ch, au lieu du V6 3,6 litres atmosphérique de 300 ch",
+      "boite": "Boîte PDK à 7 rapports uniquement",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM) au lieu des ressorts en acier",
+      "freins": "Disques de 390 / 350 mm au lieu de 360 / 330, étriers rouges",
+      "jantes": "Jantes de 19 pouces au lieu de 18 pouces, pneus de 255 et 285 mm de large",
+      "sieges": "Sièges à 14 réglages et mémoire"
+     },
+     "schema": {
+      "rayon": 0.356,
+      "jante": 0.678,
+      "pneus": [
+       0.255,
+       0.285
+      ],
+      "disques": [
+       390,
+       350
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "boite",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.8
+      ],
+      "moteurAvant": [
+       29.8,
+       36.2
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.7
+      ],
+      "jantes": [
+       18.3,
+       56.7
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-t",
+      "width": 1814,
+      "height": 649,
+      "alt": "Panamera Turbo gris argent de première génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_970_Turbo_Platinum_Silver_Metallic_01.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a2a8a7",
+       "#6e7474"
+      ],
+      "wheels": [
+       [
+        62,
+        99
+       ],
+       [
+        10,
+        87
+       ]
+      ]
+     }
+    },
+    "970-ts": {
+     "sources": [
+      "ats",
+      "b13"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": "1 646 / 1 642 mm",
+      "jantes": "20 pouces, 911 Turbo II",
+      "pav": "255/40 ZR20",
+      "par": "295/35 ZR20",
+      "disques": "390 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "14 réglages à mémoire, chauffants à l’avant et à l’arrière",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres biturbo, 550 ch, au lieu du V6 3,6 litres atmosphérique de 300 ch",
+      "boite": "Boîte PDK à 7 rapports uniquement",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM) au lieu des ressorts en acier",
+      "freins": "Disques de 390 / 350 mm au lieu de 360 / 330, étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 255 et 295 mm de large",
+      "sieges": "Sièges à 14 réglages et mémoire"
+     },
+     "schema": {
+      "rayon": 0.357,
+      "jante": 0.712,
+      "pneus": [
+       0.255,
+       0.295
+      ],
+      "disques": [
+       390,
+       350
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "boite",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.7
+      ],
+      "moteurAvant": [
+       29.8,
+       36.2
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.6
+      ],
+      "jantes": [
+       18.3,
+       56.7
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-ts",
+      "width": 1562,
+      "height": 794,
+      "alt": "Panamera Turbo S gris argent de 2013, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Sarah Larson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2013_Porsche_Panamera_Turbo_S_%288402944375%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#b1aead",
+       "#7a7a78"
+      ],
+      "wheels": [
+       [
+        66,
+        99
+       ],
+       [
+        97,
+        64
+       ]
+      ]
+     }
+    },
+    "970-d": {
+     "sources": [
+      "ad",
+      "b13"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 418 mm",
+      "voies": "1 658 / 1 662 mm",
+      "jantes": "18 pouces, Panamera",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 3,0 litres turbo diesel, 250 ch, au lieu du V6 3,6 litres atmosphérique de 300 ch",
+      "boite": "Boîte Tiptronic S à 8 rapports uniquement"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "boite"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-d",
+      "width": 1718,
+      "height": 952,
+      "alt": "Panamera Diesel blanche de 2012, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "OSX",
+      "license": "Domaine public",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2012_Porsche_Panamera_%28970%29_Diesel_fastback_%282012-10-26%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c3c3c4",
+       "#868786"
+      ],
+      "wheels": [
+       [
+        72,
+        96
+       ],
+       [
+        97,
+        56
+       ]
+      ]
+     }
+    },
+    "970-sh": {
+     "sources": [
+      "ash",
+      "b13"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 418 mm",
+      "voies": "1 658 / 1 662 mm",
+      "jantes": "18 pouces, Panamera S",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": "Chauffants à l’avant",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 3,0 litres à compresseur et moteur électrique, 380 ch, au lieu du V6 3,6 litres atmosphérique de 300 ch",
+      "hybride": "Moteur électrique et batterie de 1,7 kWh",
+      "boite": "Boîte Tiptronic S à 8 rapports uniquement",
+      "suspension": "Suspension pneumatique pilotée (PASM) au lieu des ressorts en acier"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "boite",
+       "suspension"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-sh",
+      "width": 1542,
+      "height": 513,
+      "alt": "Panamera S Hybrid gris argent, vue de côté",
+      "kind": "detouree",
+      "author": "skinnylawyer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_S_Hybrid_%28US%29_-_Flickr_-_skinnylawyer.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c0bdc5",
+       "#7b797e"
+      ],
+      "wheels": [
+       [
+        25,
+        99
+       ],
+       [
+        85,
+        87
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "970-2",
+   "base": "970-v6b",
+   "nom": "970, depuis 2013",
+   "forme": "porsche-panamera-970",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "Platinum Silver Metallic",
+      "teinte": "#a9abab"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Rhodium Silver Metallic",
+      "teinte": "#8f9395"
+     },
+     {
+      "nom": "Agate Grey Metallic",
+      "teinte": "#5a5d5f"
+     },
+     {
+      "nom": "Basalt Black Metallic",
+      "teinte": "#1c1d21"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Aqua Blue Metallic",
+      "teinte": "#2b5f86"
+     },
+     {
+      "nom": "Dark Blue Metallic",
+      "teinte": "#1c2a48"
+     },
+     {
+      "nom": "Sapphire Blue Metallic",
+      "teinte": "#1f4fa0"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Ruby Red Metallic",
+      "teinte": "#7a1f2b"
+     },
+     {
+      "nom": "Amethyst Metallic",
+      "teinte": "#4a3550"
+     },
+     {
+      "nom": "Mahogany Metallic",
+      "teinte": "#4b2c25"
+     },
+     {
+      "nom": "Cognac Metallic",
+      "teinte": "#7c5a3f"
+     },
+     {
+      "nom": "Olive Green Metallic",
+      "teinte": "#5a5b3c"
+     },
+     {
+      "nom": "Jet Green Metallic",
+      "teinte": "#1f3a33"
+     }
+    ]
+   },
+   "versions": {
+    "970-v6b": {
+     "sources": [
+      "bv6",
+      "us14",
+      "b13b"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": "1 658 / 1 662 mm",
+      "jantes": "18 pouces, Panamera",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": "À réglage électrique",
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-v6b",
+      "width": 1623,
+      "height": 748,
+      "alt": "Panamera grise de 2014, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "HJUdall",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:14_Porsche_Panamera_Base.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#9fa0a0",
+       "#6d6d70"
+      ],
+      "wheels": [
+       [
+        50,
+        99
+       ],
+       [
+        95,
+        67
+       ]
+      ]
+     }
+    },
+    "970-sb": {
+     "sources": [
+      "bs",
+      "us14",
+      "b13b"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": "1 658 / 1 662 mm",
+      "jantes": "18 pouces, Panamera S",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Argent",
+      "exterieur": null,
+      "sieges": "À réglage électrique",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 3,0 litres biturbo, 420 ch, au lieu du V6 3,6 litres atmosphérique de 310 ch",
+      "suspension": "Amortisseurs pilotés (PASM) de série",
+      "freins": "Étriers argent"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-sb",
+      "width": 1551,
+      "height": 1067,
+      "alt": "Panamera S rouge foncé après le restylage de 2013, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "先従隗始",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_ABA-970CWDA_Panamera_S_%2823123119304%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#763231",
+       "#5e1f1f"
+      ],
+      "wheels": [
+       [
+        69,
+        93
+       ],
+       [
+        97,
+        47
+       ]
+      ]
+     }
+    },
+    "970-gtsb": {
+     "sources": [
+      "bgts",
+      "us14",
+      "b13b"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 408 mm",
+      "voies": "1 656 / 1 656 mm",
+      "jantes": "19 pouces, Panamera Turbo II",
+      "pav": "255/45 ZR19",
+      "par": "285/40 ZR19",
+      "disques": "390 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "Sport, réglables, à mémoire",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres atmosphérique, 440 ch, au lieu du V6 3,6 litres atmosphérique de 310 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM) au lieu des ressorts en acier",
+      "freins": "Disques de 390 / 350 mm au lieu de 360 / 330, étriers rouges",
+      "jantes": "Jantes de 19 pouces au lieu de 18 pouces, pneus de 255 et 285 mm de large",
+      "sieges": "Sièges sport à mémoire"
+     },
+     "schema": {
+      "rayon": 0.356,
+      "jante": 0.678,
+      "pneus": [
+       0.255,
+       0.285
+      ],
+      "disques": [
+       390,
+       350
+      ],
+      "turbos": 0,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.8
+      ],
+      "moteurAvant": [
+       29.8,
+       36.2
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.7
+      ],
+      "jantes": [
+       18.3,
+       56.7
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-gtsb",
+      "width": 1761,
+      "height": 673,
+      "alt": "Panamera GTS noire après le restylage de 2013, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexandre Prévot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_GTS_%2821802359218%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7a7a7b",
+       "#282421"
+      ],
+      "wheels": [
+       [
+        37,
+        99
+       ],
+       [
+        91,
+        74
+       ]
+      ]
+     }
+    },
+    "970-tb": {
+     "sources": [
+      "bt",
+      "us14",
+      "b13b"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": null,
+      "voies": null,
+      "jantes": "19 pouces, Panamera Turbo II",
+      "pav": "255/45 ZR19",
+      "par": "285/40 ZR19",
+      "disques": "390 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "8 réglages à mémoire",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres biturbo, 520 ch, au lieu du V6 3,6 litres atmosphérique de 310 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM) au lieu des ressorts en acier",
+      "freins": "Disques de 390 / 350 mm au lieu de 360 / 330, étriers rouges",
+      "jantes": "Jantes de 19 pouces au lieu de 18 pouces, pneus de 255 et 285 mm de large",
+      "sieges": "Sièges à 8 réglages et mémoire"
+     },
+     "schema": {
+      "rayon": 0.356,
+      "jante": 0.678,
+      "pneus": [
+       0.255,
+       0.285
+      ],
+      "disques": [
+       390,
+       350
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.8
+      ],
+      "moteurAvant": [
+       29.8,
+       36.2
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.7
+      ],
+      "jantes": [
+       18.3,
+       56.7
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     }
+    },
+    "970-tsb": {
+     "sources": [
+      "bts",
+      "us14"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": null,
+      "jantes": "20 pouces",
+      "pav": "255/40 ZR20",
+      "par": "295/35 ZR20",
+      "disques": "420 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Jaunes",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,8 litres biturbo, 570 ch, au lieu du V6 3,6 litres atmosphérique de 310 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 420 / 350 mm au lieu de 360 / 330, étriers jaunes",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 255 et 295 mm de large"
+     },
+     "schema": {
+      "rayon": 0.357,
+      "jante": 0.712,
+      "pneus": [
+       0.255,
+       0.295
+      ],
+      "disques": [
+       420,
+       350
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.7
+      ],
+      "moteurAvant": [
+       29.8,
+       36.2
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.6
+      ],
+      "jantes": [
+       18.3,
+       56.7
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-tsb",
+      "width": 1606,
+      "height": 631,
+      "alt": "Panamera Turbo S gris argent après le restylage de 2013, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_Turbo_S_%2851881400511%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a8afc0",
+       "#7a787f"
+      ],
+      "wheels": [
+       [
+        50,
+        99
+       ],
+       [
+        6,
+        84
+       ],
+       [
+        81,
+        92
+       ]
+      ]
+     }
+    },
+    "970-seh": {
+     "sources": [
+      "bseh",
+      "us14",
+      "b13b"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "12 m",
+      "hauteur": "1 418 mm",
+      "voies": "1 658 / 1 662 mm",
+      "jantes": "18 pouces, Panamera S",
+      "pav": "245/50 ZR18",
+      "par": "275/45 ZR18",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Vert acide",
+      "exterieur": null,
+      "sieges": "À réglage électrique",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 3,0 litres à compresseur et moteur électrique, 416 ch, au lieu du V6 3,6 litres atmosphérique de 310 ch",
+      "hybride": "Moteur électrique et batterie rechargeable",
+      "boite": "Boîte Tiptronic S à 8 rapports au lieu de la boîte PDK à 7 rapports",
+      "suspension": "Suspension pneumatique pilotée (PASM) au lieu des ressorts en acier",
+      "freins": "Étriers vert acide"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.65,
+      "pneus": [
+       0.245,
+       0.275
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "boite",
+       "suspension",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.8,
+       25.6
+      ],
+      "turbos": [
+       26.1,
+       47.2
+      ],
+      "hybride": [
+       75,
+       59.3
+      ],
+      "integrale": [
+       43.3,
+       50.4
+      ],
+      "boite": [
+       37.9,
+       42.3
+      ],
+      "aileron": [
+       14.1,
+       52.3
+      ],
+      "moteurArriere": [
+       69.1,
+       60.9
+      ],
+      "moteurAvant": [
+       29.8,
+       36.3
+      ],
+      "batterie": [
+       40.6,
+       61.8
+      ],
+      "freins": [
+       58.6,
+       76.8
+      ],
+      "jantes": [
+       18.3,
+       56.9
+      ],
+      "suspension": [
+       76.9,
+       51.7
+      ],
+      "directionArriere": [
+       71.1,
+       77.6
+      ],
+      "sieges": [
+       42,
+       35.8
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-970-seh",
+      "width": 1531,
+      "height": 976,
+      "alt": "Panamera S E-Hybrid blanche, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_970_Panamera_S_E-Hybrid.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d5d3d4",
+       "#9e9c9a"
+      ],
+      "wheels": [
+       [
+        27,
+        93
+       ],
+       [
+        3,
+        52
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "971",
+   "base": "971-v6",
+   "forme": "porsche-panamera-971",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Chalk",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Dolomite Silver Metallic",
+      "teinte": "#a7a9ab"
+     },
+     {
+      "nom": "Rhodium Silver Metallic",
+      "teinte": "#8f9395"
+     },
+     {
+      "nom": "Agate Grey Metallic",
+      "teinte": "#5a5d5f"
+     },
+     {
+      "nom": "Volcano Grey Metallic",
+      "teinte": "#54575a"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Night Blue Metallic",
+      "teinte": "#1b2740"
+     },
+     {
+      "nom": "Moonlight Blue Metallic",
+      "teinte": "#22344f"
+     },
+     {
+      "nom": "Sapphire Blue Metallic",
+      "teinte": "#1f4fa0"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Burgundy Red Metallic",
+      "teinte": "#5a1f2a"
+     },
+     {
+      "nom": "Cherry Metallic",
+      "teinte": "#5a1a24"
+     },
+     {
+      "nom": "Amethyst Metallic",
+      "teinte": "#4a3550"
+     },
+     {
+      "nom": "Mahogany Metallic",
+      "teinte": "#4b2c25"
+     },
+     {
+      "nom": "Papaya Metallic",
+      "teinte": "#d8622b"
+     },
+     {
+      "nom": "Mamba Green Metallic",
+      "teinte": "#5fae3c"
+     },
+     {
+      "nom": "Oak Green Metallic",
+      "teinte": "#3c4a35"
+     },
+     {
+      "nom": "Aventurine Green Metallic",
+      "teinte": "#4c5a52"
+     }
+    ]
+   },
+   "versions": {
+    "971-v6": {
+     "sources": [
+      "cv6",
+      "us18",
+      "p16",
+      "b16"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier",
+      "direction": "En option",
+      "braquage": "11,9 m",
+      "hauteur": "1 423 mm",
+      "voies": "1 671 / 1 651 mm",
+      "jantes": "19 pouces, Panamera",
+      "pav": "265/45 ZR19",
+      "par": "295/40 ZR19",
+      "disques": "350 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.36,
+      "jante": 0.67,
+      "pneus": [
+       0.265,
+       0.295
+      ],
+      "disques": [
+       350,
+       330
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       68.9,
+       60.5
+      ],
+      "moteurAvant": [
+       29.3,
+       35.8
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.4
+      ],
+      "jantes": [
+       17.8,
+       56.3
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-v6",
+      "width": 1806,
+      "height": 946,
+      "alt": "Panamera grise de 2017, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2017_Porsche_Panamera_S-A_3.0_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#646a7c",
+       "#3a475e"
+      ],
+      "wheels": [
+       [
+        55,
+        99
+       ],
+       [
+        95,
+        63
+       ]
+      ]
+     }
+    },
+    "971-4s": {
+     "sources": [
+      "c4s",
+      "us18",
+      "b16"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": null,
+      "direction": "En option",
+      "braquage": "11,9 m",
+      "hauteur": "1 423 mm",
+      "voies": "1 671 / 1 651 mm",
+      "jantes": "19 pouces, Panamera S",
+      "pav": "265/45 ZR19",
+      "par": "295/40 ZR19",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Gris titane",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 2,9 litres biturbo, 440 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 360 / 330 mm au lieu de 350 / 330, étriers gris titane"
+     },
+     "schema": {
+      "rayon": 0.36,
+      "jante": 0.67,
+      "pneus": [
+       0.265,
+       0.295
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       68.9,
+       60.5
+      ],
+      "moteurAvant": [
+       29.3,
+       35.8
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.4
+      ],
+      "jantes": [
+       17.8,
+       56.3
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-4s",
+      "width": 1826,
+      "height": 768,
+      "alt": "Panamera 4S bleu saphir, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_971_4S_Sapphire_Blue_Metallic.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#82a3cf",
+       "#083065"
+      ],
+      "wheels": [
+       [
+        51,
+        99
+       ],
+       [
+        7,
+        77
+       ]
+      ]
+     }
+    },
+    "971-gts": {
+     "sources": [
+      "cgts",
+      "g18"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM), caisse abaissée de 10 mm",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 417 mm",
+      "voies": "1 657 / 1 639 mm",
+      "jantes": "20 pouces, Panamera Design",
+      "pav": "275/40 ZR20",
+      "par": "315/35 ZR20",
+      "disques": "390 / 365 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": "Pack Sport Design, face avant et bas de poupe noirs",
+      "sieges": null,
+      "interieur": "Alcantara noir et aluminium anodisé, volant chauffant à palettes"
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo, 460 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM), caisse abaissée de 10 mm",
+      "freins": "Disques de 390 / 365 mm au lieu de 350 / 330",
+      "jantes": "Jantes de 20 pouces au lieu de 19 pouces, pneus de 275 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.698,
+      "pneus": [
+       0.275,
+       0.315
+      ],
+      "disques": [
+       390,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-gts",
+      "width": 1920,
+      "height": 837,
+      "alt": "Panamera GTS noire de deuxième génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_971_Panamera_GTS_Black_%288%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#8a8d92",
+       "#2b2c30"
+      ],
+      "wheels": [
+       [
+        61,
+        99
+       ],
+       [
+        95,
+        84
+       ],
+       [
+        14,
+        91
+       ]
+      ]
+     }
+    },
+    "971-t": {
+     "sources": [
+      "ct",
+      "us18",
+      "b16"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": null,
+      "direction": "En option",
+      "braquage": "11,9 m",
+      "hauteur": "1 427 mm",
+      "voies": "1 657 / 1 639 mm",
+      "jantes": "20 pouces, Panamera Turbo",
+      "pav": "275/40 ZR20",
+      "par": "315/35 ZR20",
+      "disques": "410 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "14 réglages à mémoire, chauffants à l’arrière",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo, 550 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 410 / 380 mm au lieu de 350 / 330, étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 19 pouces, pneus de 275 et 315 mm de large",
+      "sieges": "Sièges à 14 réglages et mémoire"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.698,
+      "pneus": [
+       0.275,
+       0.315
+      ],
+      "disques": [
+       410,
+       380
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-t",
+      "width": 1845,
+      "height": 707,
+      "alt": "Panamera Turbo grise de deuxième génération, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexandre Prévot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_Turbo_grey.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#696b6e",
+       "#383a39"
+      ],
+      "wheels": [
+       [
+        49,
+        99
+       ],
+       [
+        6,
+        88
+       ],
+       [
+        76,
+        94
+       ]
+      ]
+     }
+    },
+    "971-4sd": {
+     "sources": [
+      "c4sd"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 423 mm",
+      "voies": "1 671 / 1 651 mm",
+      "jantes": "19 pouces",
+      "pav": "265/45 ZR19",
+      "par": "295/40 ZR19",
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres diesel biturbo, 422 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "integrale": "Quatre roues motrices au lieu de deux"
+     },
+     "schema": {
+      "rayon": 0.36,
+      "jante": 0.67,
+      "pneus": [
+       0.265,
+       0.295
+      ],
+      "disques": [
+       350,
+       330
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "integrale"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       68.9,
+       60.5
+      ],
+      "moteurAvant": [
+       29.3,
+       35.8
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.4
+      ],
+      "jantes": [
+       17.8,
+       56.3
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-4sd",
+      "width": 1725,
+      "height": 840,
+      "alt": "Panamera 4S Diesel bleue de 2016, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Thesupermat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_4S_diesel_-_Mondial_de_l%27Automobile_de_Paris_2016_-_001.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#2548a7",
+       "#0d158d"
+      ],
+      "wheels": [
+       [
+        59,
+        99
+       ],
+       [
+        6,
+        60
+       ]
+      ]
+     }
+    },
+    "971-4eh": {
+     "sources": [
+      "c4eh",
+      "us18",
+      "b16"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 423 mm",
+      "voies": "1 671 / 1 651 mm",
+      "jantes": "19 pouces, Panamera",
+      "pav": "265/45 ZR19",
+      "par": "295/40 ZR19",
+      "disques": "390 / 365 mm",
+      "pistons": "6 / 4",
+      "etriers": "Vert acide",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 2,9 litres biturbo et moteur électrique, 462 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "hybride": "Moteur électrique et batterie de 14,1 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique au lieu des ressorts en acier",
+      "freins": "Disques de 390 / 365 mm au lieu de 350 / 330, étriers vert acide"
+     },
+     "schema": {
+      "rayon": 0.36,
+      "jante": 0.67,
+      "pneus": [
+       0.265,
+       0.295
+      ],
+      "disques": [
+       390,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "suspension",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       68.9,
+       60.5
+      ],
+      "moteurAvant": [
+       29.3,
+       35.8
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.4
+      ],
+      "jantes": [
+       17.8,
+       56.3
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-4eh",
+      "width": 1920,
+      "height": 887,
+      "alt": "Panamera 4 E-Hybrid blanche de 2018, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_4_E-Hybrid_front_4.2.18.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c8c8c9",
+       "#9c9e9c"
+      ],
+      "wheels": [
+       [
+        52,
+        99
+       ],
+       [
+        7,
+        62
+       ]
+      ]
+     }
+    },
+    "971-tseh": {
+     "sources": [
+      "ctseh",
+      "us18"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 427 mm",
+      "voies": "1 657 / 1 637 mm",
+      "jantes": "21 pouces, 911 Turbo Design",
+      "pav": "275/35 ZR21",
+      "par": "325/30 ZR21",
+      "disques": "420 / 410 mm",
+      "pistons": "10 / 4",
+      "etriers": "Vert acide",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo et moteur électrique, 680 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "hybride": "Moteur électrique et batterie de 14,1 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique au lieu des ressorts en acier",
+      "freins": "Disques de 420 / 410 mm au lieu de 350 / 330, dix pistons à l’avant, étriers vert acide",
+      "jantes": "Jantes de 21 pouces au lieu de 19 pouces, pneus de 275 et 325 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.734,
+      "pneus": [
+       0.275,
+       0.325
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-tseh",
+      "width": 1812,
+      "height": 915,
+      "alt": "Panamera Turbo S E-Hybrid gris clair, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_971_Panamera_Turbo_S_E-Hybrid_IMG_2962.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c4c6cb",
+       "#8e9194"
+      ],
+      "wheels": [
+       [
+        70,
+        99
+       ],
+       [
+        98,
+        72
+       ]
+      ]
+     }
+    },
+    "971-gtsb": {
+     "sources": [
+      "cgtsb",
+      "p20"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 417 mm",
+      "voies": "1 657 / 1 639 mm",
+      "jantes": "20 pouces",
+      "pav": "275/40 ZR20",
+      "par": "315/35 ZR20",
+      "disques": "390 / 365 mm",
+      "pistons": null,
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo, 480 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 390 / 365 mm au lieu de 350 / 330, étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 19 pouces, pneus de 275 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.698,
+      "pneus": [
+       0.275,
+       0.315
+      ],
+      "disques": [
+       390,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-gtsb",
+      "width": 1824,
+      "height": 915,
+      "alt": "Panamera GTS blanche après le restylage de 2020, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Retired electrician",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Porsche_Panamera_GTS_grey%2C_Sept_2025_02.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#dcdcdd",
+       "#a5a6ab"
+      ],
+      "wheels": [
+       [
+        54,
+        99
+       ],
+       [
+        92,
+        73
+       ]
+      ]
+     }
+    },
+    "971-ts": {
+     "sources": [
+      "cts",
+      "p20"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM) et barres antiroulis actives (PDCC)",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 427 mm",
+      "voies": "1 657 / 1 637 mm",
+      "jantes": "21 pouces",
+      "pav": "275/35 ZR21",
+      "par": "325/30 ZR21",
+      "disques": "420 / 410 mm, céramique",
+      "pistons": null,
+      "etriers": "Jaunes",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo, 630 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique pilotée (PASM) et barres antiroulis actives (PDCC)",
+      "freins": "Disques en céramique de 420 / 410 mm au lieu de 350 / 330, étriers jaunes",
+      "jantes": "Jantes de 21 pouces au lieu de 19 pouces, pneus de 275 et 325 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.734,
+      "pneus": [
+       0.275,
+       0.325
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes"
+      ],
+      "barres": true
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     }
+    },
+    "971-4seh": {
+     "sources": [
+      "c4seh",
+      "p20"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 423 mm",
+      "voies": "1 657 / 1 639 mm",
+      "jantes": "20 pouces",
+      "pav": "275/40 ZR20",
+      "par": "315/35 ZR20",
+      "disques": "410 / 365 mm",
+      "pistons": null,
+      "etriers": "Vert acide",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 2,9 litres biturbo et moteur électrique, 560 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "hybride": "Moteur électrique et batterie de 17,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 410 / 365 mm au lieu de 350 / 330, étriers vert acide",
+      "jantes": "Jantes de 20 pouces au lieu de 19 pouces, pneus de 275 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.698,
+      "pneus": [
+       0.275,
+       0.315
+      ],
+      "disques": [
+       410,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": true,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-4seh",
+      "width": 1325,
+      "height": 627,
+      "alt": "Panamera 4S E-Hybrid blanche de 2022, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "HJUdall",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:22_Porsche_Panamera_4S_e-Hybrid.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d3e5f6",
+       "#a4b9cf"
+      ],
+      "wheels": [
+       [
+        51,
+        99
+       ],
+       [
+        94,
+        64
+       ]
+      ]
+     }
+    },
+    "971-tsehb": {
+     "sources": [
+      "ctsehb"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 427 mm",
+      "voies": "1 657 / 1 637 mm",
+      "jantes": "21 pouces",
+      "pav": "275/35 ZR21",
+      "par": "325/30 ZR21",
+      "disques": "420 / 410 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo et moteur électrique, 700 ch, au lieu du V6 3,0 litres turbo de 330 ch",
+      "hybride": "Moteur électrique et batterie de 17,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Suspension pneumatique au lieu des ressorts en acier",
+      "freins": "Disques de 420 / 410 mm au lieu de 350 / 330",
+      "jantes": "Jantes de 21 pouces au lieu de 19 pouces, pneus de 275 et 325 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.734,
+      "pneus": [
+       0.275,
+       0.325
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-971-tsehb",
+      "width": 1920,
+      "height": 720,
+      "alt": "Panamera Turbo S E-Hybrid Sport Turismo noire, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_%2851842520231%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#45464c",
+       "#191b20"
+      ],
+      "wheels": [
+       [
+        50,
+        99
+       ],
+       [
+        91,
+        87
+       ],
+       [
+        16,
+        96
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "976",
+   "base": "976-v6",
+   "forme": "porsche-panamera-971",
+   "couleurs": {
+    "sources": [
+     "coul"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Crayon",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Dolomite Silver Metallic",
+      "teinte": "#a7a9ab"
+     },
+     {
+      "nom": "Vanadium Grey Metallic",
+      "teinte": "#55534f"
+     },
+     {
+      "nom": "Volcano Grey Metallic",
+      "teinte": "#54575a"
+     },
+     {
+      "nom": "Lugano Blue",
+      "teinte": "#2f8fd0"
+     },
+     {
+      "nom": "Montego Blue Metallic",
+      "teinte": "#3a6d99"
+     },
+     {
+      "nom": "Gentian Blue Metallic",
+      "teinte": "#1f3a5f"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Amethyst Metallic",
+      "teinte": "#4a3550"
+     },
+     {
+      "nom": "Copper Ruby Metallic",
+      "teinte": "#7a3b35"
+     },
+     {
+      "nom": "Madeira Gold Metallic",
+      "teinte": "#9a6b3f"
+     },
+     {
+      "nom": "Emerald Green Metallic",
+      "teinte": "#1f5a44"
+     },
+     {
+      "nom": "Malachite Green Metallic",
+      "teinte": "#1f4a3c"
+     },
+     {
+      "nom": "Jet Green Metallic",
+      "teinte": "#1f3a33"
+     },
+     {
+      "nom": "Oak Green Metallic",
+      "teinte": "#3c4a35"
+     },
+     {
+      "nom": "Aventurine Green Metallic",
+      "teinte": "#4c5a52"
+     }
+    ]
+   },
+   "versions": {
+    "976-v6": {
+     "sources": [
+      "d6",
+      "ch24"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "11,9 m",
+      "hauteur": "1 423 mm",
+      "voies": "1 680 / 1 651 mm",
+      "jantes": "19 pouces, Panamera",
+      "pav": "265/45 ZR19",
+      "par": "295/40 ZR19",
+      "disques": "360 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.36,
+      "jante": 0.67,
+      "pneus": [
+       0.265,
+       0.295
+      ],
+      "disques": [
+       360,
+       330
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       68.9,
+       60.5
+      ],
+      "moteurAvant": [
+       29.3,
+       35.8
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.4
+      ],
+      "jantes": [
+       17.8,
+       56.3
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-976",
+      "width": 1805,
+      "height": 851,
+      "alt": "Porsche Panamera noire de troisième génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_972_IMG_9526.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#9ea4ac",
+       "#4b494a"
+      ],
+      "wheels": [
+       [
+        54,
+        99.5
+       ],
+       [
+        94,
+        73
+       ],
+       [
+        12,
+        84
+       ]
+      ]
+     }
+    },
+    "976-gts": {
+     "sources": [
+      "dgts"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM), caisse abaissée de 10 mm",
+      "direction": null,
+      "braquage": "11,9 m",
+      "hauteur": "1 415 mm",
+      "voies": "1 666 / 1 639 mm",
+      "jantes": "21 pouces",
+      "pav": "275/35 ZR21",
+      "par": "325/30 ZR21",
+      "disques": "390 / 365 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo, 500 ch, au lieu du V6 2,9 litres biturbo de 353 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Caisse abaissée de 10 mm, amortissement réglé pour la GTS",
+      "freins": "Disques de 390 / 365 mm au lieu de 360 / 330",
+      "jantes": "Jantes de 21 pouces au lieu de 19 pouces, pneus de 275 et 325 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.734,
+      "pneus": [
+       0.275,
+       0.325
+      ],
+      "disques": [
+       390,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-976-gts",
+      "width": 1800,
+      "height": 1027,
+      "alt": "Panamera GTS bleue de 2025, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_972_Panamera_GTS_Auto_Zuerich_2025_DSC_3703.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#0f5fa3",
+       "#035293"
+      ],
+      "wheels": [
+       [
+        80,
+        98
+       ],
+       [
+        99,
+        60
+       ]
+      ]
+     }
+    },
+    "976-4eh": {
+     "sources": [
+      "d4eh"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "11,9 m",
+      "hauteur": "1 419 mm",
+      "voies": "1 680 / 1 651 mm",
+      "jantes": "19 pouces",
+      "pav": "265/45 ZR19",
+      "par": "295/40 ZR19",
+      "disques": "390 / 365 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 2,9 litres biturbo et moteur électrique, 470 ch, au lieu du V6 2,9 litres biturbo de 353 ch",
+      "hybride": "Moteur électrique de 190 ch et batterie de 25,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 390 / 365 mm au lieu de 360 / 330"
+     },
+     "schema": {
+      "rayon": 0.36,
+      "jante": 0.67,
+      "pneus": [
+       0.265,
+       0.295
+      ],
+      "disques": [
+       390,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "freins"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       68.9,
+       60.5
+      ],
+      "moteurAvant": [
+       29.3,
+       35.8
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.4
+      ],
+      "jantes": [
+       17.8,
+       56.3
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-976-4eh",
+      "width": 1524,
+      "height": 630,
+      "alt": "Panamera 4 E-Hybrid noire de troisième génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_972_Panamera_4_E-Hybrid_Black_%281%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#6a7d98",
+       "#31353b"
+      ],
+      "wheels": [
+       [
+        53,
+        99
+       ],
+       [
+        92,
+        89
+       ],
+       [
+        9,
+        95
+       ]
+      ]
+     }
+    },
+    "976-4seh": {
+     "sources": [
+      "d4seh"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "11,9 m",
+      "hauteur": "1 423 mm",
+      "voies": "1 666 / 1 639 mm",
+      "jantes": "20 pouces",
+      "pav": "275/40 ZR20",
+      "par": "315/35 ZR20",
+      "disques": "410 / 365 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V6 2,9 litres biturbo et moteur électrique, 544 ch, au lieu du V6 2,9 litres biturbo de 353 ch",
+      "hybride": "Moteur électrique de 190 ch et batterie de 25,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 410 / 365 mm au lieu de 360 / 330",
+      "jantes": "Jantes de 20 pouces au lieu de 19 pouces, pneus de 275 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.698,
+      "pneus": [
+       0.275,
+       0.315
+      ],
+      "disques": [
+       410,
+       365
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     }
+    },
+    "976-teh": {
+     "sources": [
+      "dteh",
+      "ch24",
+      "us24"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "11,9 m",
+      "hauteur": "1 421 mm",
+      "voies": "1 666 / 1 639 mm",
+      "jantes": "20 pouces, Panamera Turbo",
+      "pav": "275/40 ZR20",
+      "par": "315/35 ZR20",
+      "disques": "420 / 380 mm",
+      "pistons": "10 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo et moteur électrique, 680 ch, au lieu du V6 2,9 litres biturbo de 353 ch",
+      "hybride": "Moteur électrique de 190 ch et batterie de 25,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 420 / 380 mm au lieu de 360 / 330, dix pistons à l’avant",
+      "jantes": "Jantes de 20 pouces au lieu de 19 pouces, pneus de 275 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.698,
+      "pneus": [
+       0.275,
+       0.315
+      ],
+      "disques": [
+       420,
+       380
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/panamera-976-teh",
+      "width": 1798,
+      "height": 761,
+      "alt": "Panamera Turbo E-Hybrid bronze de troisième génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a18770",
+       "#7f5e45"
+      ],
+      "wheels": [
+       [
+        55,
+        99
+       ],
+       [
+        8,
+        80
+       ]
+      ]
+     }
+    },
+    "976-tseh": {
+     "sources": [
+      "dtseh",
+      "us24"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Pneumatique, amortissement piloté (PASM)",
+      "direction": null,
+      "braquage": "11,4 m",
+      "hauteur": "1 423 mm",
+      "voies": "1 666 / 1 637 mm",
+      "jantes": "21 pouces, Panamera Turbo S",
+      "pav": "275/35 ZR21",
+      "par": "325/30 ZR21",
+      "disques": "440 / 410 mm, céramique",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "V8 4,0 litres biturbo et moteur électrique, 782 ch, au lieu du V6 2,9 litres biturbo de 353 ch",
+      "hybride": "Moteur électrique de 190 ch et batterie de 25,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques en céramique de 440 / 410 mm au lieu de 360 / 330",
+      "jantes": "Jantes de 21 pouces au lieu de 19 pouces, pneus de 275 et 325 mm de large"
+     },
+     "schema": {
+      "rayon": 0.364,
+      "jante": 0.734,
+      "pneus": [
+       0.275,
+       0.325
+      ],
+      "disques": [
+       440,
+       410
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": true,
+      "pneumatique": true,
+      "rouge": [
+       "moteur",
+       "hybride",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       28.4,
+       25.4
+      ],
+      "turbos": [
+       25.7,
+       46.9
+      ],
+      "hybride": [
+       74.8,
+       59.2
+      ],
+      "integrale": [
+       42.8,
+       50.1
+      ],
+      "boite": [
+       37.4,
+       42
+      ],
+      "aileron": [
+       13.7,
+       52
+      ],
+      "moteurArriere": [
+       69,
+       60.4
+      ],
+      "moteurAvant": [
+       29.3,
+       35.7
+      ],
+      "batterie": [
+       40.3,
+       61.6
+      ],
+      "freins": [
+       58.4,
+       76.3
+      ],
+      "jantes": [
+       17.8,
+       56.2
+      ],
+      "suspension": [
+       76.7,
+       51.6
+      ],
+      "directionArriere": [
+       70.9,
+       77.5
+      ],
+      "sieges": [
+       41.7,
+       35.7
+      ]
+     }
+    }
+   }
+  }
+ ]
+}
