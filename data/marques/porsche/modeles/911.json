@@ -3563,8 +3563,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3614,
+        "verified": true,
+        "source": "c9972"
       },
       "powerCh": {
         "value": 345,
@@ -3572,8 +3573,9 @@
         "source": "wiki997"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 390,
+        "verified": true,
+        "source": "c9972"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
@@ -3620,8 +3622,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "s9972"
       },
       "powerCh": {
         "value": 385,
@@ -3629,8 +3632,9 @@
         "source": "wiki997"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 420,
+        "verified": true,
+        "source": "s9972"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
@@ -3677,8 +3681,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "gts997"
       },
       "powerCh": {
         "value": 408,
@@ -3706,8 +3711,9 @@
         "source": "wiki997"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1420,
+        "verified": true,
+        "source": "gts997"
       },
       "from": {
         "value": 2011,
@@ -3741,20 +3747,23 @@
         "source": "wiki997"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 370,
+        "verified": true,
+        "source": "ta997"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "ta997"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 280,
+        "verified": true,
+        "source": "ta997"
       },
       "weightKg": {
         "value": 1530,
@@ -3798,16 +3807,18 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "ta997"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 288,
+        "verified": true,
+        "source": "ta997"
       },
       "weightKg": {
         "value": 1540,
@@ -3894,8 +3905,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3797,
+        "verified": true,
+        "source": "gt39972"
       },
       "powerCh": {
         "value": 435,
@@ -3949,8 +3961,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3797,
+        "verified": true,
+        "source": "gt39972"
       },
       "powerCh": {
         "value": 450,
@@ -4034,8 +4047,9 @@
         "source": "wiki997"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1360,
+        "verified": true,
+        "source": "rs4de"
       },
       "from": {
         "value": 2011,
@@ -4080,8 +4094,9 @@
         "source": "wiki997"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.7,
+        "verified": true,
+        "source": "gt2997"
       },
       "topSpeedKmh": {
         "value": 330,
@@ -4233,8 +4248,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "t9972"
       },
       "powerCh": {
         "value": 500,
@@ -4242,16 +4258,19 @@
         "source": "wiki997"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 650,
+        "verified": true,
+        "source": "t9972"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou PDK, 7 rapports",
+        "verified": true,
+        "source": "t9972"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.7,
+        "verified": true,
+        "source": "t9972"
       },
       "topSpeedKmh": {
         "value": 312,
@@ -4288,8 +4307,9 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "t9972"
       },
       "powerCh": {
         "value": 530,
@@ -4317,8 +4337,9 @@
         "source": "wiki997"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1585,
+        "verified": true,
+        "source": "t9972"
       },
       "from": {
         "value": 2010,
@@ -4342,8 +4363,10 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "sc997",
+        "note": "Environ 3,8 litres"
       },
       "powerCh": {
         "value": 408,
@@ -4397,8 +4420,10 @@
         "source": "wiki997"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "sp997",
+        "note": "Environ 3,8 litres"
       },
       "powerCh": {
         "value": 408,
@@ -7730,6 +7755,146 @@
       "title": "911 Turbo S Exclusive Series (2017)",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/en/products/porsche-911-turbo-s-exclusive-series-porsche-exclusive-manufaktur-finished-by-hand-13806.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s997",
+      "title": "911 Carrera et Carrera S (2005-2008)",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-911-carrera-s-coupe-997-2005-2008/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ta997",
+      "title": "911 Targa 4 et 4S (2007-2008)",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-911-targa-4-997-2007-2008/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt3997",
+      "title": "911 GT3 et GT3 RS (2006), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-997-GT3-3.6-RS-3.6-2006-07-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt2997",
+      "title": "911 GT2 (2008), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-997-GT2-2008-03-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t997",
+      "title": "911 Turbo (2005), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-997-Turbo-3.6-2005-12-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c9972",
+      "title": "911 Carrera (2009-2012)",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-911-carrera-coupe-997-2-2009-2012/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s9972",
+      "title": "911 Carrera S (2009-2012)",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-911-carrera-s-coupe-997-2-2009-2012/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts997",
+      "title": "911 Carrera GTS (2010), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-997-GTS-2010-06-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt39972",
+      "title": "911 GT3 et GT3 RS (2010), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:f3e401b7-b334-4442-a9b6-f719c3675d85/2010_911_GT3-RS_Specs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs997n",
+      "title": "911 GT3 RS (2009), communiqué",
+      "publisher": "Auto123",
+      "url": "https://www.auto123.com/en/news/porsche-911-gt3-rs-the-most-sporting-road-going-911/23960/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs4ams",
+      "title": "911 GT3 RS 4.0, données techniques du super test",
+      "publisher": "auto motor und sport",
+      "url": "https://www.auto-motor-und-sport.de/test/porsche-911-gt3-rs-4-0-im-supertest-koenigs-elfer-mit-rennsport-genen/technische-daten/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs4pr",
+      "title": "911 GT3 RS 4.0 (2011), communiqué",
+      "publisher": "PR Newswire",
+      "url": "https://prnewswire.com/news-releases/porsche-911-gt3-rs-40-biggest-911-engine-ever-offered-120846624.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs4de",
+      "title": "911 GT3 RS 4.0 (2011)",
+      "publisher": "Auto-Medienportal",
+      "url": "https://www.auto-medienportal.net/artikel/detail/9574",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt2rs997",
+      "title": "911 GT2 RS (2010), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-997-GT2-RS-2010-01-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t9972",
+      "title": "911 Turbo et Turbo S (2009), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-997-Turbo-3.8-Turbo-S-2009-11-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t9972s",
+      "title": "911 Turbo (2010), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:e1caf673-3eb3-4641-a124-49757f7a57b7/2010_911_Turbo_Turbo_Cab_S_Specs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc997",
+      "title": "911 Sport Classic (2009), communiqué",
+      "publisher": "Auto123",
+      "url": "https://www.auto123.com/en/news/porsche-is-proud-to-present-the-911-sport-classic/23962",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc997e",
+      "title": "911 Sport Classic, essai",
+      "publisher": "evo",
+      "url": "https://www.evo.co.uk/porsche/911/7336/porsche-911-sport-classic-review",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sp997",
+      "title": "911 Speedster (2010), communiqué",
+      "publisher": "Auto123",
+      "url": "https://www.auto123.com/en/news/full-gallery-the-new-porsche-911-speedster/24032/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sp997c",
+      "title": "911 Speedster (2010)",
+      "publisher": "Cayman Compass",
+      "url": "https://www.caymancompass.com/2010/10/08/the-porsche-911-speedster/",
       "accessed": "2026-12-31"
     },
     {

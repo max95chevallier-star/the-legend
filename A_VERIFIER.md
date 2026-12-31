@@ -186,20 +186,19 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur Turbo : poids
 - Moteur Turbo S : couple, boîte, poids, fin
 - Moteur Carrera S 3.8 : 0 à 100 km/h, vitesse maximale
-- Moteur Carrera (2008) : cylindrée, couple, poids, fin
-- Moteur Carrera S (2008) : cylindrée, couple, poids, fin
-- Moteur Carrera GTS : cylindrée, poids, fin
-- Moteur Targa 4 : couple, boîte, 0 à 100 km/h, vitesse maximale
-- Moteur Targa 4S : couple, boîte, 0 à 100 km/h, vitesse maximale
-- Moteur GT3 3.8 : cylindrée, fin
-- Moteur GT3 RS 3.8 : cylindrée, fin
-- Moteur GT3 RS 4.0 : poids
-- Moteur GT2 : 0 à 100 km/h, fin
+- Moteur Carrera (2008) : poids, fin
+- Moteur Carrera S (2008) : poids, fin
+- Moteur Carrera GTS : fin
+- Moteur Targa 4 : 0 à 100 km/h
+- Moteur Targa 4S : couple, 0 à 100 km/h
+- Moteur GT3 3.8 : fin
+- Moteur GT3 RS 3.8 : fin
+- Moteur GT2 : fin
 - Moteur GT2 RS : boîte, fin
-- Moteur Turbo 3.8 : cylindrée, couple, boîte, 0 à 100 km/h, fin
-- Moteur Turbo S : cylindrée, poids, fin
-- Moteur Sport Classic : cylindrée, poids
-- Moteur Speedster : cylindrée, poids, fin
+- Moteur Turbo 3.8 : fin
+- Moteur Turbo S : fin
+- Moteur Sport Classic : poids
+- Moteur Speedster : poids, fin
 - Moteur Carrera GTS : fin
 - Moteur Carrera GTS 3.0 : fin
 - Moteur Carrera T : fin
@@ -225,24 +224,24 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur GT3 RS : fin
 - Moteur Sport Classic : 0 à 100 km/h, vitesse maximale, poids, fin
 - Moteur S/T : fin
-- Comparaison Carrera (992-2019) : exterieur, sieges
-- Comparaison Carrera S (992-2019) : exterieur, sieges, interieur
-- Comparaison Carrera T (992-2019) : braquage, hauteur, voies, interieur
-- Comparaison Targa 4 (992-2019) : sieges, interieur
-- Comparaison Targa 4S (992-2019) : sieges, interieur
-- Comparaison Targa 4 GTS (992-2019) : braquage, hauteur, voies
-- Comparaison GT3 (2021) (992-2019) : places, braquage, hauteur, voies
-- Comparaison GT3 RS (992-2019) : places, etriers
-- Comparaison Turbo (992-2019) : exterieur, interieur
-- Comparaison Turbo S (992-2019) : braquage, hauteur, etriers
-- Comparaison Sport Classic (992-2019) : places, sieges
-- Comparaison Dakar (992-2019) : braquage, hauteur, voies, disques, pistons, etriers
-- Comparaison S/T (992-2019) : etriers, interieur
-- Comparaison Carrera (2024) (992-2024) : exterieur, sieges, interieur
-- Comparaison Carrera S (2025) (992-2024) : places, exterieur, sieges
-- Comparaison Carrera GTS T-Hybrid (992-2024) : places, exterieur
-- Comparaison GT3 (2025) (992-2024) : places, etriers, exterieur
-- Comparaison Turbo S T-Hybrid (992-2024) : places
+- Comparaison Carrera 3.6 (997-1) : braquage, hauteur, exterieur, sieges, interieur
+- Comparaison Carrera S 3.8 (997-1) : braquage, hauteur, exterieur, sieges, interieur
+- Comparaison Targa 4 (997-1) : braquage, hauteur, voies, sieges, interieur
+- Comparaison Targa 4S (997-1) : braquage, hauteur, voies, sieges, interieur
+- Comparaison GT3 3.6 (997-1) : places, voies
+- Comparaison GT2 (997-1) : places, hauteur, voies, etriers
+- Comparaison Turbo 3.6 (997-1) : voies
+- Comparaison Carrera (2008) (997-2) : braquage, exterieur, sieges, interieur
+- Comparaison Carrera S (2008) (997-2) : braquage, exterieur, sieges, interieur
+- Comparaison Carrera GTS (997-2) : voies
+- Comparaison GT3 3.8 (997-2) : braquage, etriers, sieges, interieur
+- Comparaison GT3 RS 3.8 (997-2) : braquage, voies, etriers, interieur
+- Comparaison GT3 RS 4.0 (997-2) : suspension, braquage, etriers
+- Comparaison GT2 RS (997-2) : places, hauteur, voies, etriers
+- Comparaison Turbo 3.8 (997-2) : exterieur, interieur
+- Comparaison Turbo S (997-2) : voies, exterieur
+- Comparaison Sport Classic (997-2) : places, braquage, hauteur, voies, pav, par, disques, pistons, etriers
+- Comparaison Speedster (997-2) : braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers
 - Comparaison Carrera 3.4 (991-1) : exterieur, interieur
 - Comparaison Carrera S 3.8 (991-1) : exterieur, interieur
 - Comparaison Targa 4 (991-1) : suspension, sieges, interieur
@@ -263,6 +262,24 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Comparaison Turbo (2016) (991-2) : exterieur, sieges, interieur
 - Comparaison Turbo S (2016) (991-2) : exterieur, sieges, interieur
 - Comparaison Turbo S Exclusive Series (991-2) : braquage, hauteur, voies, pav, par, disques, pistons, photo libre
+- Comparaison Carrera (992-2019) : exterieur, sieges
+- Comparaison Carrera S (992-2019) : exterieur, sieges, interieur
+- Comparaison Carrera T (992-2019) : braquage, hauteur, voies, interieur
+- Comparaison Targa 4 (992-2019) : sieges, interieur
+- Comparaison Targa 4S (992-2019) : sieges, interieur
+- Comparaison Targa 4 GTS (992-2019) : braquage, hauteur, voies
+- Comparaison GT3 (2021) (992-2019) : places, braquage, hauteur, voies
+- Comparaison GT3 RS (992-2019) : places, etriers
+- Comparaison Turbo (992-2019) : exterieur, interieur
+- Comparaison Turbo S (992-2019) : braquage, hauteur, etriers
+- Comparaison Sport Classic (992-2019) : places, sieges
+- Comparaison Dakar (992-2019) : braquage, hauteur, voies, disques, pistons, etriers
+- Comparaison S/T (992-2019) : etriers, interieur
+- Comparaison Carrera (2024) (992-2024) : exterieur, sieges, interieur
+- Comparaison Carrera S (2025) (992-2024) : places, exterieur, sieges
+- Comparaison Carrera GTS T-Hybrid (992-2024) : places, exterieur
+- Comparaison GT3 (2025) (992-2024) : places, etriers, exterieur
+- Comparaison Turbo S T-Hybrid (992-2024) : places
 
 ### 912
 
