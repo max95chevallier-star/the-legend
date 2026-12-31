@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { nombre, valeur } from "../../lib/format";
+import { article, nombre, valeur } from "../../lib/format";
 import type { Comparaison, Engine, Organe, Point, VersionComparee } from "../../lib/types";
 import Filtres from "../Filtres";
 import Credit from "../vitrine/Credit";
@@ -129,7 +129,7 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
         </div>
         <div>
           <h3 className="titre text-lg">
-            Ce qui change sur la <span className="whitespace-nowrap">{mv.name}</span>
+            Ce qui change sur {article(mv.name)} <span className="whitespace-nowrap">{mv.name}</span>
           </h3>
           <ol className="mt-4 grid gap-3">
             {reperes.map(([o, texte], i) => (

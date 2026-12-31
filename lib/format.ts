@@ -19,3 +19,8 @@ export function periode(de: Fact<number>, a?: Fact<number>): string | null {
 /** « 21 900 DM », avec la monnaie de l'époque. */
 const MONNAIES: Record<string, string> = { DEM: "DM", EUR: "€", FRF: "F", GBP: "£", ITL: "lires", USD: "$" };
 export const prix = (p: Price) => `${nombre(p.amount)}\u00a0${MONNAIES[p.currency] ?? p.currency}`;
+
+/** « le Macan », mais « la 911 » : Porsche dit ses tout-terrains, le Boxster et le Cayman au masculin. */
+export function article(nom: string): "le" | "la" {
+  return /^(Macan|Cayenne|Boxster|Cayman)\b/.test(nom) ? "le" : "la";
+}
