@@ -1044,24 +1044,28 @@
         "source": "wikiclassic"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 177,
+        "verified": true,
+        "source": "ad20t"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "pcf"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 200,
+        "verified": true,
+        "source": "ad20t"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1020,
+        "verified": true,
+        "source": "ad20t"
       },
       "from": {
         "value": 1967,
@@ -1096,8 +1100,9 @@
         "source": "gen1"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 179,
+        "verified": true,
+        "source": "ad20s"
       },
       "gearbox": {
         "value": "Manuelle, 5 rapports",
@@ -1201,24 +1206,28 @@
         "source": "wikiclassic"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 177,
+        "verified": true,
+        "source": "ad22t"
       },
       "gearbox": {
         "value": null,
         "verified": false
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 10,
+        "verified": true,
+        "source": "scf"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 205,
+        "verified": true,
+        "source": "scf"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1020,
+        "verified": true,
+        "source": "ad22t"
       },
       "from": {
         "value": 1969,
@@ -1261,12 +1270,14 @@
         "verified": false
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 8,
+        "verified": true,
+        "source": "scf"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 220,
+        "verified": true,
+        "source": "scf"
       },
       "weightKg": {
         "value": null,
@@ -1305,24 +1316,29 @@
         "source": "wikiclassic"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 199,
+        "verified": true,
+        "source": "ad22s"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "scf"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.5,
+        "verified": true,
+        "source": "scf"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "scf"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1020,
+        "verified": true,
+        "source": "ad22s"
       },
       "from": {
         "value": 1969,
@@ -1365,16 +1381,19 @@
         "verified": false
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.9,
+        "verified": true,
+        "source": "scf"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 220,
+        "verified": true,
+        "source": "scf"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1075,
+        "verified": true,
+        "source": "ad24e"
       },
       "from": {
         "value": 1971,
@@ -1417,12 +1436,14 @@
         "verified": false
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7,
+        "verified": true,
+        "source": "scf"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "scf"
       },
       "weightKg": {
         "value": 1050,
@@ -1520,8 +1541,9 @@
         "source": "serieg"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 235,
+        "verified": true,
+        "source": "elfg"
       },
       "gearbox": {
         "value": "Manuelle, 5 rapports",
@@ -1574,8 +1596,9 @@
         "source": "wikiclassic"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 235,
+        "verified": true,
+        "source": "elfg"
       },
       "gearbox": {
         "value": "Manuelle, 5 rapports",
@@ -1583,12 +1606,14 @@
         "source": "wikiclassic"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.6,
+        "verified": true,
+        "source": "scg"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 225,
+        "verified": true,
+        "source": "scg"
       },
       "weightKg": {
         "value": null,
@@ -1635,12 +1660,14 @@
         "source": "wikiclassic"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.3,
+        "verified": true,
+        "source": "scg"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 240,
+        "verified": true,
+        "source": "scg"
       },
       "weightKg": {
         "value": 1075,
@@ -1679,8 +1706,9 @@
         "source": "wikiclassic"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 275,
+        "verified": true,
+        "source": "scrs30"
       },
       "gearbox": {
         "value": "Manuelle, 5 rapports",
@@ -1688,12 +1716,15 @@
         "source": "wikiclassic"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.3,
+        "verified": true,
+        "source": "snrs30"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 245,
+        "verified": true,
+        "source": "snrs30",
+        "note": "Environ 245 km/h, converti de 152 mph"
       },
       "weightKg": {
         "value": null,
@@ -1742,12 +1773,14 @@
         "source": "wikiclassic"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.3,
+        "verified": true,
+        "source": "scg"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "scg"
       },
       "weightKg": {
         "value": 1120,
@@ -1791,8 +1824,9 @@
         "source": "wikiclassic"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 265,
+        "verified": true,
+        "source": "adsc"
       },
       "gearbox": {
         "value": "Manuelle, 5 rapports",
@@ -1800,16 +1834,19 @@
         "source": "wikiclassic"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7,
+        "verified": true,
+        "source": "adsc"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 220,
+        "verified": true,
+        "source": "adsc"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1160,
+        "verified": true,
+        "source": "adsc"
       },
       "from": {
         "value": 1977,
@@ -1905,12 +1942,14 @@
         "source": "turbo"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "elf930"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.4,
+        "verified": true,
+        "source": "elf930"
       },
       "topSpeedKmh": {
         "value": 260,
@@ -1918,8 +1957,9 @@
         "source": "turbo"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1300,
+        "verified": true,
+        "source": "elf930"
       },
       "from": {
         "value": 1977,
@@ -1958,8 +1998,9 @@
         "source": "amsg"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 284,
+        "verified": true,
+        "source": "elf32"
       },
       "gearbox": {
         "value": "Manuelle, 5 rapports",
@@ -1967,16 +2008,19 @@
         "source": "wikiclassic"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.1,
+        "verified": true,
+        "source": "elf32"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 245,
+        "verified": true,
+        "source": "elf32"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1210,
+        "verified": true,
+        "source": "elf32"
       },
       "from": {
         "value": 1983,
@@ -2025,12 +2069,14 @@
         "source": "wiki964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.7,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 260,
+        "verified": true,
+        "source": "elf964"
       },
       "weightKg": {
         "value": 1475,
@@ -2084,8 +2130,9 @@
         "source": "ams964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.7,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
         "value": 260,
@@ -2135,12 +2182,14 @@
         "source": "wiki964"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "elf964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.0,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
         "value": 275,
@@ -2148,8 +2197,9 @@
         "source": "wiki964"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1470,
+        "verified": true,
+        "source": "elf964"
       },
       "from": {
         "value": 1990,
@@ -2194,12 +2244,14 @@
         "source": "wiki964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.3,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 260,
+        "verified": true,
+        "source": "elf964"
       },
       "weightKg": {
         "value": 1217,
@@ -2244,20 +2296,24 @@
         "source": "wiki964"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "elf964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.6,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 290,
+        "verified": true,
+        "source": "elf964"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1290,
+        "verified": true,
+        "source": "elf964"
       },
       "from": {
         "value": 1992,
@@ -2297,12 +2353,14 @@
         "source": "wiki964"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "elf964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.8,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
         "value": 289,
@@ -2310,8 +2368,9 @@
         "source": "wiki964"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1470,
+        "verified": true,
+        "source": "elf964"
       },
       "from": {
         "value": 1993,
@@ -2346,16 +2405,19 @@
         "source": "wiki964"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 310,
+        "verified": true,
+        "source": "elf964"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "elf964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.6,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
         "value": 255,
@@ -2400,24 +2462,29 @@
         "source": "wiki964"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 360,
+        "verified": true,
+        "source": "elf964"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "elf964"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.9,
+        "verified": true,
+        "source": "elf964"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 270,
+        "verified": true,
+        "source": "elf964"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1210,
+        "verified": true,
+        "source": "elf964"
       },
       "from": {
         "value": 1993,
@@ -2445,8 +2512,9 @@
         "source": "gen4"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 272,
@@ -2454,8 +2522,9 @@
         "source": "gen4"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 330,
+        "verified": true,
+        "source": "elf993"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -2505,8 +2574,9 @@
         "source": "wiki993"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 286,
@@ -2514,8 +2584,9 @@
         "source": "wiki993de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 340,
+        "verified": true,
+        "source": "elf993"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -2533,8 +2604,9 @@
         "source": "wiki993de"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1370,
+        "verified": true,
+        "source": "elf993"
       },
       "from": {
         "value": 1995,
@@ -2559,8 +2631,9 @@
         "source": "wiki993"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 286,
@@ -2568,8 +2641,9 @@
         "source": "wiki993de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 340,
+        "verified": true,
+        "source": "elf993"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -2614,8 +2688,9 @@
         "source": "wiki993"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 286,
@@ -2623,8 +2698,9 @@
         "source": "wiki993de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 340,
+        "verified": true,
+        "source": "elf993"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -2632,8 +2708,9 @@
         "source": "wiki993"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.4,
+        "verified": true,
+        "source": "elf993"
       },
       "topSpeedKmh": {
         "value": 277,
@@ -2641,8 +2718,9 @@
         "source": "wiki993"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1400,
+        "verified": true,
+        "source": "elf993"
       },
       "from": {
         "value": 1995,
@@ -2667,8 +2745,9 @@
         "source": "wiki993"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3746,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 300,
@@ -2723,8 +2802,9 @@
         "source": "wiki993"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 430,
@@ -2737,8 +2817,9 @@
         "source": "wiki993de"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "elf993"
       },
       "zeroToHundredS": {
         "value": 3.9,
@@ -2751,8 +2832,9 @@
         "source": "wiki993"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1295,
+        "verified": true,
+        "source": "elf993"
       },
       "from": {
         "value": 1995,
@@ -2777,8 +2859,9 @@
         "source": "turbo"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 408,
@@ -2791,8 +2874,9 @@
         "source": "turbo"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "elf993"
       },
       "zeroToHundredS": {
         "value": 4.5,
@@ -2805,8 +2889,9 @@
         "source": "turbo"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1500,
+        "verified": true,
+        "source": "elf993"
       },
       "from": {
         "value": 1995,
@@ -2831,8 +2916,9 @@
         "source": "wiki993"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3600,
+        "verified": true,
+        "source": "elf993"
       },
       "powerCh": {
         "value": 450,
@@ -2840,16 +2926,19 @@
         "source": "wiki993"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 585,
+        "verified": true,
+        "source": "elf993"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "elf993"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.1,
+        "verified": true,
+        "source": "elf993"
       },
       "topSpeedKmh": {
         "value": 303,
@@ -8011,10 +8100,220 @@
       "accessed": "2026-12-31"
     },
     {
+      "id": "elf993",
+      "title": "Porsche 993, portrait et données techniques",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/magazine/porsche-993-portrait/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr993",
+      "title": "911 Carrera (993)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/porsche-911s-1989-1997/porsche-911-carrera-993",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr993rs",
+      "title": "911 Carrera RS (993)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/porsche-911s-1989-1997/porsche-911-carrera-rs-993",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr993gt2",
+      "title": "911 GT2 (993)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/porsche-911s-1989-1997/porsche-911-gt2-993",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elf964",
+      "title": "Porsche 964, portrait et données techniques",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/magazine/porsche-964-portrait-facts-specifications/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr964rs",
+      "title": "911 Carrera RS (964)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/porsche-911s-1989-1997/porsche-911-carrera-2-rs-964",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr964rs38",
+      "title": "911 Carrera RS 3.8 (964)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/porsche-911s-1989-1997/porsche-911-carrera-rs-3-8-964",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pr964ts",
+      "title": "911 Turbo S (964)",
+      "publisher": "Philip Raby",
+      "url": "https://philipraby.co.uk/porsche-911s-1989-1997/porsche-911-turbo-s-964",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc964",
+      "title": "Porsche 964, comparaison technique des versions",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=434803",
+      "accessed": "2026-12-31"
+    },
+    {
       "id": "coul992",
       "title": "911, les couleurs par génération",
       "publisher": "CarWhere",
       "url": "https://www.carwhere.com/porsche/colors/911",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "scg",
+      "title": "911 séries G, H, I et J, comparaison technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=447952",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "scf",
+      "title": "911 classique, comparaison technique des versions",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=448723",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elfg",
+      "title": "911 2.7, première série G",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/?p=21928",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elf32",
+      "title": "911 Carrera 3.2, portrait",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/l/155907",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elf930",
+      "title": "911 Turbo 3.3 (930), portrait",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/l/1697528",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tbs930",
+      "title": "Porsche 930, données techniques",
+      "publisher": "Turbosition",
+      "url": "https://turbosition.com/en/porsche-930/technical-specifications",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adsc",
+      "title": "911 SC 3.0",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6645",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adsc188",
+      "title": "911 SC 3.0 (1980)",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-911-coupe-g-3.0-sc-188hp-6646",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad930",
+      "title": "911 Turbo 3.0 (930)",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6649",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "snrs30",
+      "title": "911 Carrera RS 3.0, étude historique et technique",
+      "publisher": "Supercar Nostalgia",
+      "url": "https://supercarnostalgia.com/blog/porsche-911-30-carrera-rs",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "scrs30",
+      "title": "911 Carrera RS 3.0, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=447598",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "snrs27",
+      "title": "911 Carrera RS 2.7, étude historique et technique",
+      "publisher": "Supercar Nostalgia",
+      "url": "https://supercarnostalgia.com/blog/porsche-911-27-carrera-rs",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adrs27",
+      "title": "911 Carrera RS 2.7",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6643",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad20",
+      "title": "911 2.0",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6632",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad20t",
+      "title": "911 T 2.0",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6634",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad20s",
+      "title": "911 S 2.0",
+      "publisher": "Auto-Data",
+      "url": "https://auto-data.net/en/porsche-911-coupe-f-2.0-s-160hp-6664",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad22t",
+      "title": "911 T 2.2",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6635",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad22s",
+      "title": "911 S 2.2",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-911-coupe-f-2.2-s-180hp-6668",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad24e",
+      "title": "911 E 2.4",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6636",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad24s",
+      "title": "911 S 2.4",
+      "publisher": "Auto-Data",
+      "url": "https://auto-data.net/en/porsche-911-coupe-f-2.3-s-190hp-6637",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pcf",
+      "title": "911 classique",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/911-f/911-f-911",
       "accessed": "2026-12-31"
     }
   ],

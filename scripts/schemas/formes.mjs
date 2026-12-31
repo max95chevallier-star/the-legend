@@ -1,3 +1,18 @@
+// Les 911 d'avant 1994 ont la même coque : seules la longueur et la largeur changent.
+const classique = ({ longueur: l, large: w, empattement = 2.272 }) => ({
+  moteur: "boxer", empattement, decale: 0.92 - l / 2 + empattement / 2, voie: 2 * w - 0.27, rayon: 0.315, siegeArriere: 0.46, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.48, 0], angle: 14.2,
+  carrosserie: {
+    longueur: l, demiToit: 0.58, ceinture: 0.85, portes: [1.5, 2.6],
+    haut: [[0, 0.4], [0.04, 0.5], [0.14, 0.55], [0.55, 0.65], [1.1, 0.79], [1.55, 0.87], [2.6, 0.89], [3.2, 0.86], [3.65, 0.79], [l - 0.2, 0.69], [l - 0.05, 0.58], [l, 0.46]],
+    bas: [[0, 0.3], [0.08, 0.21], [0.4, 0.17], [3.65, 0.18], [l - 0.2, 0.27], [l, 0.38]],
+    largeur: [[0, 0.58], [0.05, 0.68], [0.22, 0.75], [0.85, w - 0.02], [1.5, w - 0.03], [2.3, w - 0.03], [3.1, w], [3.55, w - 0.02], [l - 0.3, 0.72], [l - 0.06, 0.62], [l, 0.54]],
+    ailes: [[0.62, 0.61, 0.2, 0.52], [3.0, 0.67, 0.07, 0.5]],
+    toit: [[1.12, 0.79], [1.28, 0.97], [1.55, 1.19], [1.85, 1.3], [2.2, 1.31], [2.6, 1.25], [3.0, 1.12], [3.4, 0.96], [3.8, 0.78]],
+    phareRond: true, phares: [0.24, 0.61, 0.61], feux: [l - 0.05, 0.53, 0.5],
+    aileron: { becquet: [3.72, 0.97], fixe: [3.84, 1.0], haut: [3.88, 1.16] },
+  },
+});
+
 // Silhouettes et cadrage : une par modèle (cotes en mètres, x = 0 à l'avant).
 export const formes = {
   "porsche-taycan": {
@@ -26,4 +41,24 @@ export const formes = {
       aileron: { becquet: [4.02, 0.93], fixe: [4.12, 1.1], haut: [4.16, 1.34] },
     },
   },
+  // 911 type 993 : dernière refroidie par air, phares inclinés
+  "porsche-911-993": {
+    moteur: "boxer", empattement: 2.272, decale: -0.087, voie: 1.43, rayon: 0.317, siegeArriere: 0.46, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.48, 0], angle: 14.2,
+    carrosserie: {
+      longueur: 4.245, demiToit: 0.6, ceinture: 0.84, portes: [1.5, 2.62],
+      haut: [[0, 0.42], [0.06, 0.52], [0.25, 0.6], [0.6, 0.7], [1.15, 0.82], [1.6, 0.88], [2.6, 0.9], [3.25, 0.87], [3.7, 0.8], [4.05, 0.7], [4.2, 0.58], [4.245, 0.48]],
+      bas: [[0, 0.3], [0.1, 0.2], [0.4, 0.16], [3.7, 0.17], [4.05, 0.26], [4.245, 0.38]],
+      largeur: [[0, 0.45], [0.06, 0.62], [0.25, 0.74], [0.85, 0.83], [1.5, 0.815], [2.3, 0.82], [3.1, 0.865], [3.55, 0.85], [3.95, 0.75], [4.17, 0.6], [4.245, 0.47]],
+      ailes: [[0.68, 0.64, 0.13, 0.5], [3.0, 0.7, 0.07, 0.5]],
+      toit: [[1.12, 0.8], [1.3, 0.98], [1.58, 1.18], [1.88, 1.28], [2.2, 1.29], [2.6, 1.23], [3.0, 1.1], [3.4, 0.95], [3.8, 0.79]],
+      phares: [0.3, 0.63, 0.6], feux: [4.16, 0.56, 0.48],
+      aileron: { becquet: [3.78, 0.9], fixe: [3.86, 1.0], haut: [3.9, 1.18] },
+    },
+  },
+  // 911 type 964 : ailes hautes, phares ronds et droits
+  "porsche-911-964": classique({ longueur: 4.25, large: 0.826 }),
+  // 911 série G : pare-chocs à soufflets
+  "porsche-911-g": classique({ longueur: 4.291, large: 0.815 }),
+  // 911 d'origine : plus courte et plus étroite
+  "porsche-911-f": classique({ longueur: 4.163, large: 0.805, empattement: 2.24 }),
 };

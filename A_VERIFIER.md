@@ -142,39 +142,19 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 ### 911
 
 - Moteur 911 2.0 : couple (Sources contradictoires)
-- Moteur 911 T 2.0 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 S 2.0 : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 T 2.0 : 0 à 100 km/h
+- Moteur 911 S 2.0 : 0 à 100 km/h, vitesse maximale, poids
 - Moteur 911 E 2.0 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 T 2.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 E 2.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 S 2.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 E 2.4 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 S 2.4 : couple, boîte, 0 à 100 km/h, vitesse maximale
-- Moteur 911 2.7 : couple, poids, fin
-- Moteur 911 S 2.7 : couple, 0 à 100 km/h, vitesse maximale, poids, fin
-- Moteur Carrera 2.7 : couple, 0 à 100 km/h, vitesse maximale, fin
-- Moteur Carrera RS 3.0 : couple, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Carrera 3.0 : 0 à 100 km/h, vitesse maximale
-- Moteur 911 SC 3.0 : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 T 2.2 : boîte
+- Moteur 911 E 2.2 : couple, boîte, poids
+- Moteur 911 E 2.4 : couple, boîte
+- Moteur 911 S 2.4 : couple, boîte
+- Moteur 911 2.7 : poids, fin
+- Moteur 911 S 2.7 : poids, fin
+- Moteur Carrera 2.7 : couple, fin
+- Moteur Carrera RS 3.0 : poids
 - Moteur 911 Turbo 3.0 : couple, poids
-- Moteur 911 Turbo 3.3 : boîte, 0 à 100 km/h, poids
-- Moteur Carrera 3.2 : couple, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Carrera 4 : 0 à 100 km/h, vitesse maximale
-- Moteur Carrera 2 : 0 à 100 km/h
-- Moteur Turbo 3.3 : boîte, 0 à 100 km/h, poids
-- Moteur Carrera RS : 0 à 100 km/h, vitesse maximale
-- Moteur Turbo S : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Turbo 3.6 : boîte, 0 à 100 km/h, poids
-- Moteur RS America : couple, boîte, 0 à 100 km/h
-- Moteur Carrera RS 3.8 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
-- Moteur Carrera : cylindrée, couple
-- Moteur Carrera Varioram : cylindrée, couple, poids
-- Moteur Carrera 4S : cylindrée, couple
-- Moteur Targa : cylindrée, couple, 0 à 100 km/h, poids
-- Moteur Carrera RS : cylindrée
-- Moteur GT2 : cylindrée, boîte, poids
-- Moteur Turbo : cylindrée, boîte, poids
-- Moteur Turbo S : cylindrée, couple, boîte, 0 à 100 km/h
+- Moteur Carrera RS 3.8 : fin
 - Moteur Carrera 4S : boîte, fin
 - Moteur Targa : fin
 - Moteur GT3 (1999) : fin
@@ -221,6 +201,41 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur GT3 RS : fin
 - Moteur Sport Classic : 0 à 100 km/h, vitesse maximale, poids, fin
 - Moteur S/T : fin
+- Comparaison 911 2.0 (origine) : places, braquage, pav, par, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 T 2.0 (origine) : places, braquage, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 S 2.0 (origine) : places, braquage, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 E 2.0 (origine) : places, suspension, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 T 2.2 (origine) : places, braquage, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 E 2.2 (origine) : places, braquage, hauteur, voies, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 S 2.2 (origine) : places, braquage, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 E 2.4 (origine) : places, braquage, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 S 2.4 (origine) : places, braquage, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Carrera RS 2.7 Sport (origine) : braquage, pistons, etriers
+- Comparaison 911 2.7 (g) : places, braquage, hauteur, voies, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 S 2.7 (g) : places, braquage, hauteur, voies, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Carrera 2.7 (g) : places, braquage, hauteur, voies, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Carrera RS 3.0 (g) : braquage, etriers
+- Comparaison Carrera 3.0 (g) : places, braquage, hauteur, voies, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 SC 3.0 (g) : places, braquage, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 911 Turbo 3.0 (g) : places, braquage, hauteur, voies, pistons, etriers, sieges, interieur
+- Comparaison 911 Turbo 3.3 (g) : places, braquage, etriers, sieges, interieur
+- Comparaison Carrera 3.2 (g) : places, braquage, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Carrera 2 (964) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Carrera 4 (964) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Turbo 3.3 (964) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Carrera RS (964) : braquage, hauteur, voies, etriers
+- Comparaison RS America (964) : places, braquage, hauteur, voies, pistons, etriers
+- Comparaison Turbo S (964) : braquage, hauteur, voies
+- Comparaison Turbo 3.6 (964) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Carrera RS 3.8 (964) : places, braquage, hauteur, voies, etriers, sieges
+- Comparaison Carrera (993) : places, hauteur, voies, etriers, sieges, interieur
+- Comparaison Carrera Varioram (993) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Carrera 4S (993) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Targa (993) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison Carrera RS (993) : places, braquage, hauteur, voies, etriers
+- Comparaison Turbo (993) : places, braquage, hauteur, voies, sieges, interieur
+- Comparaison Turbo S (993) : places, braquage, hauteur, voies, etriers, sieges, interieur
+- Comparaison GT2 (993) : places, braquage, hauteur, voies
 - Comparaison Carrera 3.4 (996-1) : exterieur, sieges, interieur
 - Comparaison GT3 (1999) (996-1) : places, suspension, braquage, disques, pistons, etriers, sieges, interieur
 - Comparaison Turbo (996-1) : braquage, voies, sieges, interieur

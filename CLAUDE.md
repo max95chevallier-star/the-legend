@@ -98,3 +98,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   à relancer après tout changement de `schema`, le script écrit aussi `points`.
 - Comparaison de la 911 : une génération à la fois, `nom` et `slug` propres quand un restylage change la version de base (« 992, avant 2024 » / « 992, depuis 2024 »),
   `forme` = silhouette du dessin. Couple, cylindrée, boîte : à remplir dans `engines`. Les numéros du dessin s'écartent tout seuls (`ecarter`).
+  Les huit générations y sont. Avant 1998 : silhouettes `porsche-911-993`, `-964`, `-g`, `-f`, options `refroidiAir` et `torsion`. `dessiner.mjs` accepte en 3e
+  argument des débuts d'identifiants (« 993,964 ») pour ne redessiner que ceux-là.

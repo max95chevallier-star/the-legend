@@ -1,6 +1,6 @@
 // Dessine les vues transparentes de data/comparaisons/<marque>-<modele>.json dans
 // public/schemas/ et y note l'emplacement des flèches.
-// Usage : node scripts/schemas/dessiner.mjs porsche-taycan <chemin de three.min.js> [début d'identifiant]
+// Usage : node scripts/schemas/dessiner.mjs porsche-taycan <chemin de three.min.js> [débuts d’identifiants, séparés par des virgules]
 // (three et playwright ne servent qu'ici : ils ne sont pas dans le site)
 import { mkdirSync, readFileSync, writeFileSync } from "fs";
 import { createRequire } from "module";
@@ -21,7 +21,7 @@ await page.addScriptTag({ path: three });
 await page.addScriptTag({ path: "scripts/schemas/scene.js" });
 for (const g of donnees.generations)
   for (const [id, v] of Object.entries(g.versions)) {
-    if (!id.startsWith(debut)) continue;
+    if (!debut.split(",").some((d) => id.startsWith(d))) continue;
     const { image, points } = await page.evaluate(([W, H, f, o]) => {
       const c = document.createElement("canvas");
       const points = window.dessiner(c, W, H, f, o);

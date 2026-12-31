@@ -53,6 +53,8 @@ window.dessiner = function (cv, W, H, f, o) {
     const zb = c * 0.55, x0 = x + (av ? 0.02 : 0.1), am = m("suspension", metal);
     cyl([x0, 0.26, zb], [x0, 0.76, zb], 0.024, am);
     if (o.pneumatique) { add(new T.CylinderGeometry(0.075, 0.066, 0.2, 28), m("suspension", sombre), x0, 0.62, zb); for (const y of [0.55, 0.62, 0.69]) add(new T.TorusGeometry(0.074, 0.011, 8, 32), m("suspension", metal), x0, y, zb, Math.PI / 2); }
+    // barres de torsion des 911 anciennes : en long à l'avant, en travers à l'arrière
+    else if (o.torsion) { if (av) cyl([x + 0.05, 0.23, c * 0.4], [x + 0.72, 0.23, c * 0.4], 0.02, m("suspension", metal)); else cyl([x - 0.42, 0.3, c * 0.06], [x - 0.42, 0.3, c * 0.62], 0.032, m("suspension", metal)); }
     else { const P = []; for (let i = 0; i <= 90; i++) { const a = (i / 90) * Math.PI * 12; P.push([x0 + Math.cos(a) * 0.066, 0.42 + (i / 90) * 0.32, zb + Math.sin(a) * 0.066]); } g.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(P.map((p) => new T.Vector3(...p))), 260, 0.011, 8), m("suspension", metal))); }
   }
   if (o.barres) for (const x of [XF - 0.2, XR + 0.24]) { cyl([x, 0.36, -0.46], [x, 0.36, 0.46], 0.022, m("suspension", metal)); cyl([x, 0.36, -0.11], [x, 0.36, 0.11], 0.05, m("suspension", metal)); }
@@ -62,7 +64,7 @@ window.dessiner = function (cv, W, H, f, o) {
   // sièges et volant, discrets
   const siege = o.rouge.includes("sieges") ? new T.MeshStandardMaterial({ color: ROUGE, transparent: true, opacity: 0.5, depthWrite: false }) : new T.MeshStandardMaterial({ color: 0x85878b, transparent: true, opacity: 0.36, roughness: 0.8, depthWrite: false });
   const rang = (x, n) => { for (const c of n) { box(0.48, 0.12, 0.46, siege, x, 0.46, c * 0.37, 0.05); const k = box(0.13, 0.66, 0.44, siege, x + 0.32, 0.77, c * 0.37, 0.06); k.rotation.z = -0.3; } };
-  rang(-0.2 + f.decale, [1, -1]); if (!o.deuxPlaces) rang(0.72 + f.decale, [1, -1]);
+  rang(-0.2 + f.decale, [1, -1]); if (!o.deuxPlaces) rang((f.siegeArriere ?? 0.72) + f.decale, [1, -1]);
   add(new T.TorusGeometry(0.18, 0.014, 10, 44), sombre, -0.68 + f.decale, 0.86, 0.37, 0, Math.PI / 2 - 0.35, 0);
 
   // carrosserie : coque vue aux rayons X, ailes découpées autour des roues
@@ -76,7 +78,7 @@ window.dessiner = function (cv, W, H, f, o) {
     if (q > 0) for (const [xa, za, ha, la] of C.ailes) y += ha * Math.exp(-Math.pow((x - xa) / la, 2)) * Math.exp(-Math.pow((Math.abs(z) - za) / 0.13, 2)); return [x + DX, y, z]; }, 180, 120, xray(0.03, 0.5, 2.7, C.portes.map((x) => `if(abs(w.z)>.6&&w.y>.3&&w.y<${C.ceinture.toFixed(2)})a+=.3*t(w.x-(${(x + DX).toFixed(2)}),.008);`).join("")));
   const t0 = C.toit[0][0], t1 = C.toit.at(-1)[0];
   loft((u, v) => { const x = t0 + u * (t1 - t0), a = v * Math.PI, h = interp(C.toit, x), bb = interp(C.haut, x) - 0.03, k = Math.pow(Math.sin(Math.PI * Math.min(1, Math.max(0, (x - t0 + 0.25) / (t1 - t0 + 0.4)))), 0.55), l = 0.36 + (C.demiToit - 0.36) * k, c = Math.cos(a), q = Math.sin(a), y = bb + Math.max(0, h - bb) * Math.pow(q, 0.62), t = (y - bb) / Math.max(0.001, h - bb); return [x + DX, y, l * Math.sign(c) * Math.pow(Math.abs(c), 0.5) * (1 - 0.2 * t)]; }, 120, 80, xray(0.05, 0.6, 2.1));
-  for (const c of [1, -1]) { const k = add(new T.SphereGeometry(0.12, 32, 20), xray(0.12, 0.7, 1.6), DX + C.phares[0], C.phares[1], c * C.phares[2]); k.scale.set(1.3, 0.5, 1); }
+  for (const c of [1, -1]) { const k = add(new T.SphereGeometry(0.12, 32, 20), xray(0.12, 0.7, 1.6), DX + C.phares[0], C.phares[1], c * C.phares[2]); if (C.phareRond) k.scale.set(0.45, 0.85, 0.85); else k.scale.set(1.3, 0.5, 1); }
   { const l = add(new T.BoxGeometry(0.02, 0.025, C.feux[2] * 2), new T.MeshBasicMaterial({ color: 0x55585e }), DX + C.feux[0], C.feux[1], 0); l.renderOrder = 6; }
   if (o.aileron) {
     const [ax, ay] = C.aileron[o.aileron], l = o.aileron === "haut" ? 0.17 : 0.13, ma = m("aileron", mat(0x55585e, 0.2, 0.6)).clone(); ma.transparent = true; ma.opacity = 0.8; ma.side = 2;
