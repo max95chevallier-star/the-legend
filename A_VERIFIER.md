@@ -448,46 +448,50 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur Cayenne V6 3.2 : cylindrée, boîte, poids
-- Moteur Cayenne S 4.5 : cylindrée, boîte, poids
-- Moteur Cayenne Turbo (450 ch) : cylindrée, boîte, poids
-- Moteur Cayenne Turbo S (521 ch) : cylindrée, boîte, poids
-- Moteur Cayenne V6 3.6 : cylindrée, boîte, poids
-- Moteur Cayenne S 4.8 : cylindrée, boîte, poids
-- Moteur Cayenne GTS : cylindrée, couple, boîte, poids
-- Moteur Cayenne Turbo (500 ch) : cylindrée, boîte, poids
-- Moteur Cayenne Turbo S (550 ch) : cylindrée, boîte, poids
-- Moteur Cayenne Diesel : cylindrée, boîte, poids
-- Moteur Cayenne V6 : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne S V8 : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne S V6 : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne GTS V8 : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne GTS V6 : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne Turbo (500 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne Turbo (520 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne Turbo S (550 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne Turbo S (570 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne S Hybrid : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne S E-Hybrid : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne Diesel : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne S Diesel : boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne (340 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne S (440 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne GTS (460 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne Turbo : boîte, poids
-- Moteur Cayenne Turbo GT (640 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne E-Hybrid (462 ch) : boîte, poids
-- Moteur Cayenne Turbo S E-Hybrid : boîte, poids
-- Moteur Cayenne (353 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne S (475 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne GTS (500 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne Turbo GT (659 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne E-Hybrid (470 ch) : boîte, vitesse maximale, poids
-- Moteur Cayenne S E-Hybrid : boîte, vitesse maximale, poids
-- Moteur Cayenne Turbo E-Hybrid : boîte, vitesse maximale, poids
-- Moteur Cayenne Electric : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur Cayenne S Electric : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, début
-- Moteur Cayenne Turbo Electric : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne Turbo (500 ch) : poids
+- Moteur Cayenne GTS (500 ch) : poids
+- Moteur Cayenne Turbo GT (659 ch) : vitesse maximale, poids
+- Moteur Cayenne S Electric : poids, début
+- Comparaison Cayenne V6 3.2 (9pa-1) : places, direction, braquage, disques, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne S 4.5 (9pa-1) : places, direction, braquage, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo (450 ch) (9pa-1) : places, direction, braquage, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo S (521 ch) (9pa-1) : places, direction, braquage, hauteur, voies, etriers, sieges
+- Comparaison Cayenne V6 3.6 (9pa-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne S 4.8 (9pa-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne GTS (9pa-2) : places, direction, braquage, exterieur
+- Comparaison Cayenne Turbo (500 ch) (9pa-2) : places, direction, braquage, hauteur, voies, pav, par, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo S (550 ch) (9pa-2) : places, direction, braquage, hauteur, voies, etriers, exterieur
+- Comparaison Cayenne Diesel (9pa-2) : places, direction, braquage, disques, etriers, exterieur, sieges, interieur, photo libre
+- Comparaison Cayenne V6 (92a) : places, direction, exterieur, sieges, interieur
+- Comparaison Cayenne S V8 (92a) : places, direction, exterieur, sieges, interieur
+- Comparaison Cayenne S V6 (92a) : places, direction, voies, exterieur, sieges, interieur
+- Comparaison Cayenne GTS V8 (92a) : places, direction, hauteur, voies, jantes, pav, par, disques
+- Comparaison Cayenne GTS V6 (92a) : places, direction
+- Comparaison Cayenne Turbo (500 ch) (92a) : places, direction, voies, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo (520 ch) (92a) : places, direction, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo S (550 ch) (92a) : places, direction, voies, disques, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo S (570 ch) (92a) : places, direction, exterieur, sieges, interieur, photo libre
+- Comparaison Cayenne S Hybrid (92a) : places, direction, exterieur, sieges, interieur
+- Comparaison Cayenne S E-Hybrid (92a) : places, direction, voies, exterieur, sieges, interieur
+- Comparaison Cayenne Diesel (92a) : places, direction, exterieur, sieges, interieur
+- Comparaison Cayenne S Diesel (92a) : places, direction, braquage, voies, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne (340 ch) (9ya-1) : places, exterieur, sieges, interieur
+- Comparaison Cayenne S (440 ch) (9ya-1) : places, exterieur, sieges, interieur
+- Comparaison Cayenne GTS (460 ch) (9ya-1) : places, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo (9ya-1) : places, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo GT (640 ch) (9ya-1) : places, direction, etriers, sieges, interieur
+- Comparaison Cayenne E-Hybrid (462 ch) (9ya-1) : places, pistons, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo S E-Hybrid (9ya-1) : places, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne (353 ch) (9ya-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne S (474 ch) (9ya-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne GTS (500 ch) (9ya-2) : places, direction, braquage, hauteur, voies, pav, par, disques, pistons
+- Comparaison Cayenne Turbo GT (659 ch) (9ya-2) : places, suspension, direction, braquage, hauteur, voies, sieges, interieur
+- Comparaison Cayenne E-Hybrid (470 ch) (9ya-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne S E-Hybrid (9ya-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne Turbo E-Hybrid (9ya-2) : places, direction, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne Electric (e4) : places, pistons, etriers, exterieur, sieges, interieur
+- Comparaison Cayenne S Electric (e4) : autonomie, places, hauteur, pistons, etriers, exterieur, sieges, interieur, photo libre
+- Comparaison Cayenne Turbo Electric (e4) : places, etriers, exterieur, sieges, interieur
 
 ### Cayman
 

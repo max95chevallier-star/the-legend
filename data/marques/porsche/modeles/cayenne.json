@@ -385,8 +385,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3189,
+        "verified": true,
+        "source": "ad32"
       },
       "powerCh": {
         "value": 250,
@@ -399,8 +400,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "ad32"
       },
       "zeroToHundredS": {
         "value": 9.1,
@@ -413,8 +415,10 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2170,
+        "verified": true,
+        "source": "ad32",
+        "note": "Avec la boîte Tiptronic S."
       },
       "from": {
         "value": 2002,
@@ -439,8 +443,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4511,
+        "verified": true,
+        "source": "ad45"
       },
       "powerCh": {
         "value": 340,
@@ -453,8 +458,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "ad45"
       },
       "zeroToHundredS": {
         "value": 6.8,
@@ -467,8 +473,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2225,
+        "verified": true,
+        "source": "ad45"
       },
       "from": {
         "value": 2002,
@@ -493,8 +500,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4511,
+        "verified": true,
+        "source": "ad450"
       },
       "powerCh": {
         "value": 450,
@@ -507,8 +515,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "ad450"
       },
       "zeroToHundredS": {
         "value": 5.6,
@@ -521,8 +530,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2430,
+        "verified": true,
+        "source": "ad450"
       },
       "from": {
         "value": 2002,
@@ -547,8 +557,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4511,
+        "verified": true,
+        "source": "dts"
       },
       "powerCh": {
         "value": 521,
@@ -561,8 +572,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "bts"
       },
       "zeroToHundredS": {
         "value": 5.2,
@@ -575,8 +587,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2355,
+        "verified": true,
+        "source": "dts"
       },
       "from": {
         "value": 2006,
@@ -601,8 +614,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3598,
+        "verified": true,
+        "source": "ad36"
       },
       "powerCh": {
         "value": 290,
@@ -615,8 +629,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "us10"
       },
       "zeroToHundredS": {
         "value": 8.1,
@@ -629,8 +644,10 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2170,
+        "verified": true,
+        "source": "ad36",
+        "note": "Avec la boîte Tiptronic S."
       },
       "from": {
         "value": 2007,
@@ -655,8 +672,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "ad48"
       },
       "powerCh": {
         "value": 385,
@@ -669,8 +687,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "us10"
       },
       "zeroToHundredS": {
         "value": 6.6,
@@ -683,8 +702,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2225,
+        "verified": true,
+        "source": "ad48"
       },
       "from": {
         "value": 2007,
@@ -709,8 +729,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "atgts"
       },
       "powerCh": {
         "value": 405,
@@ -718,12 +739,14 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 500,
+        "verified": true,
+        "source": "atgts"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "atgts"
       },
       "zeroToHundredS": {
         "value": 6.1,
@@ -736,8 +759,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2225,
+        "verified": true,
+        "source": "atgts"
       },
       "from": {
         "value": 2008,
@@ -762,8 +786,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "ad48"
       },
       "powerCh": {
         "value": 500,
@@ -776,8 +801,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "st500"
       },
       "zeroToHundredS": {
         "value": 5.1,
@@ -816,8 +842,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 4806,
+        "verified": true,
+        "source": "ad48"
       },
       "powerCh": {
         "value": 550,
@@ -830,8 +857,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "st550"
       },
       "zeroToHundredS": {
         "value": 4.8,
@@ -844,8 +872,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2355,
+        "verified": true,
+        "source": "st550"
       },
       "from": {
         "value": 2008,
@@ -870,8 +899,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2967,
+        "verified": true,
+        "source": "add"
       },
       "powerCh": {
         "value": 240,
@@ -884,8 +914,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 6 rapports",
+        "verified": true,
+        "source": "add"
       },
       "zeroToHundredS": {
         "value": 8.3,
@@ -898,8 +929,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2240,
+        "verified": true,
+        "source": "add"
       },
       "from": {
         "value": 2009,
@@ -939,20 +971,26 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports ou Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us13"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.7,
+        "verified": true,
+        "source": "b15",
+        "note": "Avec la boîte Tiptronic S."
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2040,
+        "verified": true,
+        "source": "b15",
+        "note": "Avec la boîte Tiptronic S."
       },
       "from": {
         "value": 2010,
@@ -992,20 +1030,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us13s"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.9,
+        "verified": true,
+        "source": "a2s"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 258,
+        "verified": true,
+        "source": "a2s"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2065,
+        "verified": true,
+        "source": "a2s"
       },
       "from": {
         "value": 2010,
@@ -1040,25 +1082,29 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": 500,
+        "value": 550,
         "verified": true,
-        "source": "w"
+        "source": "b15"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us15"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.5,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 259,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2085,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2015,
@@ -1098,20 +1144,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us13s"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.7,
+        "verified": true,
+        "source": "a2gts"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 261,
+        "verified": true,
+        "source": "a2gts"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2080,
+        "verified": true,
+        "source": "a2gts"
       },
       "from": {
         "value": 2010,
@@ -1151,20 +1201,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us16"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.2,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 262,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2110,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2015,
@@ -1204,20 +1258,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us12t"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.7,
+        "verified": true,
+        "source": "a2t"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 278,
+        "verified": true,
+        "source": "a2t"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2170,
+        "verified": true,
+        "source": "a2t"
       },
       "from": {
         "value": 2010,
@@ -1257,20 +1315,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us15"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.5,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 279,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2185,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2014,
@@ -1310,20 +1372,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us14t"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.5,
+        "verified": true,
+        "source": "a2ts"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 283,
+        "verified": true,
+        "source": "a2ts"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2215,
+        "verified": true,
+        "source": "a2ts"
       },
       "from": {
         "value": 2010,
@@ -1363,20 +1429,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us16"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.1,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 284,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2235,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2015,
@@ -1416,20 +1486,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us13s"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.5,
+        "verified": true,
+        "source": "a2sh"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 242,
+        "verified": true,
+        "source": "a2sh"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2240,
+        "verified": true,
+        "source": "a2sh"
       },
       "from": {
         "value": 2010,
@@ -1469,20 +1543,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us15"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.9,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 243,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2350,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2014,
@@ -1524,20 +1602,24 @@
         "note": "De 550 à 580 Nm selon l’année."
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us13"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 7.3,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 221,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2110,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2010,
@@ -1578,20 +1660,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "b15"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.4,
+        "verified": true,
+        "source": "b15"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 252,
+        "verified": true,
+        "source": "b15"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2215,
+        "verified": true,
+        "source": "b15"
       },
       "from": {
         "value": 2012,
@@ -1634,8 +1720,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td340"
       },
       "zeroToHundredS": {
         "value": 6.2,
@@ -1643,12 +1730,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 245,
+        "verified": true,
+        "source": "td340"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1985,
+        "verified": true,
+        "source": "td340"
       },
       "from": {
         "value": 2018,
@@ -1686,26 +1775,29 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": 549,
+        "value": 550,
         "verified": true,
-        "source": "w"
+        "source": "td440"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td440"
       },
       "zeroToHundredS": {
-        "value": 4.9,
+        "value": 5.2,
         "verified": true,
-        "source": "w"
+        "source": "td440"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 265,
+        "verified": true,
+        "source": "td440"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2020,
+        "verified": true,
+        "source": "td440"
       },
       "from": {
         "value": 2018,
@@ -1748,8 +1840,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td460"
       },
       "zeroToHundredS": {
         "value": 4.8,
@@ -1757,12 +1850,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 270,
+        "verified": true,
+        "source": "td460"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2145,
+        "verified": true,
+        "source": "td460"
       },
       "from": {
         "value": 2020,
@@ -1795,9 +1890,9 @@
         "source": "w"
       },
       "powerCh": {
-        "value": 549,
+        "value": 550,
         "verified": true,
-        "source": "w"
+        "source": "td550"
       },
       "torqueNm": {
         "value": 770,
@@ -1805,8 +1900,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td550"
       },
       "zeroToHundredS": {
         "value": 4.1,
@@ -1814,13 +1910,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 285,
+        "value": 286,
         "verified": true,
-        "source": "w"
+        "source": "td550"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2175,
+        "verified": true,
+        "source": "td550"
       },
       "from": {
         "value": 2018,
@@ -1860,8 +1957,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td640"
       },
       "zeroToHundredS": {
         "value": 3.3,
@@ -1869,12 +1967,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 300,
+        "verified": true,
+        "source": "td640"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2220,
+        "verified": true,
+        "source": "td640"
       },
       "from": {
         "value": 2021,
@@ -1917,8 +2017,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td462"
       },
       "zeroToHundredS": {
         "value": 5.0,
@@ -1926,13 +2027,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 252,
+        "value": 253,
         "verified": true,
-        "source": "w"
+        "source": "td462"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2295,
+        "verified": true,
+        "source": "td462"
       },
       "from": {
         "value": 2018,
@@ -1975,13 +2077,14 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td680"
       },
       "zeroToHundredS": {
-        "value": 3.6,
+        "value": 3.8,
         "verified": true,
-        "source": "w"
+        "source": "td680"
       },
       "topSpeedKmh": {
         "value": 295,
@@ -1989,8 +2092,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2490,
+        "verified": true,
+        "source": "td680"
       },
       "from": {
         "value": 2019,
@@ -2033,8 +2137,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td353"
       },
       "zeroToHundredS": {
         "value": 6.0,
@@ -2042,12 +2147,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 248,
+        "verified": true,
+        "source": "td353"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2055,
+        "verified": true,
+        "source": "td353"
       },
       "from": {
         "value": 2023,
@@ -2057,7 +2164,7 @@
     },
     {
       "id": "3-s475",
-      "name": "Cayenne S (475 ch)",
+      "name": "Cayenne S (474 ch)",
       "generation": "9ya",
       "family": "Essence",
       "also": [
@@ -2075,9 +2182,9 @@
         "source": "w"
       },
       "powerCh": {
-        "value": 475,
+        "value": 474,
         "verified": true,
-        "source": "w"
+        "source": "td474"
       },
       "torqueNm": {
         "value": 600,
@@ -2085,8 +2192,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td474"
       },
       "zeroToHundredS": {
         "value": 5.0,
@@ -2094,12 +2202,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 273,
+        "verified": true,
+        "source": "td474"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2160,
+        "verified": true,
+        "source": "td474"
       },
       "from": {
         "value": 2023,
@@ -2137,8 +2247,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "gts24"
       },
       "zeroToHundredS": {
         "value": 4.7,
@@ -2146,8 +2257,9 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 275,
+        "verified": true,
+        "source": "gts24"
       },
       "weightKg": {
         "value": null,
@@ -2186,8 +2298,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "us23"
       },
       "zeroToHundredS": {
         "value": 3.1,
@@ -2238,8 +2351,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td470"
       },
       "zeroToHundredS": {
         "value": 4.9,
@@ -2247,12 +2361,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 254,
+        "verified": true,
+        "source": "td470"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2425,
+        "verified": true,
+        "source": "td470"
       },
       "from": {
         "value": 2023,
@@ -2290,8 +2406,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td519"
       },
       "zeroToHundredS": {
         "value": 4.7,
@@ -2299,12 +2416,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 263,
+        "verified": true,
+        "source": "td519"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2410,
+        "verified": true,
+        "source": "td519"
       },
       "from": {
         "value": 2024,
@@ -2342,21 +2461,24 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Tiptronic S, 8 rapports",
+        "verified": true,
+        "source": "td739"
       },
       "zeroToHundredS": {
-        "value": 3.5,
+        "value": 3.7,
         "verified": true,
-        "source": "w"
+        "source": "td739"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 295,
+        "verified": true,
+        "source": "td739"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2570,
+        "verified": true,
+        "source": "td739"
       },
       "from": {
         "value": 2023,
@@ -2381,24 +2503,31 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 835,
+        "verified": true,
+        "source": "tde",
+        "note": "Avec le départ automatisé (Launch Control)."
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "1 rapport par essieu",
+        "verified": true,
+        "source": "tde"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.8,
+        "verified": true,
+        "source": "tde",
+        "note": "Avec le départ automatisé (Launch Control)."
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 230,
+        "verified": true,
+        "source": "tde"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2525,
+        "verified": true,
+        "source": "tde"
       },
       "from": {
         "value": 2025,
@@ -2423,20 +2552,26 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 1080,
+        "verified": true,
+        "source": "prs",
+        "note": "Avec le départ automatisé (Launch Control)."
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "1 rapport par essieu",
+        "verified": true,
+        "source": "tdes"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.8,
+        "verified": true,
+        "source": "prs",
+        "note": "Avec le départ automatisé (Launch Control)."
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 250,
+        "verified": true,
+        "source": "prs"
       },
       "weightKg": {
         "value": null,
@@ -2464,24 +2599,31 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 1500,
+        "verified": true,
+        "source": "tdet",
+        "note": "Avec le départ automatisé (Launch Control)."
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "1 rapport par essieu",
+        "verified": true,
+        "source": "tdet"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 2.5,
+        "verified": true,
+        "source": "tdet",
+        "note": "Avec le départ automatisé (Launch Control)."
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 260,
+        "verified": true,
+        "source": "tdet"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2645,
+        "verified": true,
+        "source": "tdet"
       },
       "from": {
         "value": 2025,
@@ -2562,6 +2704,356 @@
       "title": "Projet « Colorado » : à la recherche de la bonne forme",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/en/2022/products/porsche-cayenne-anniversary-20-years-project-colorado-design-28810.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "Cayenne, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/cayenne",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad32",
+      "title": "Cayenne 3.2 V6, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6720",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad45",
+      "title": "Cayenne S 4.5, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6724",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad450",
+      "title": "Cayenne Turbo 4.5, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6726",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "dts",
+      "title": "Cayenne Turbo S de 2006, fiche",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:3d5a4d78-1d80-4840-8c8d-fe094be8c4f9/Datenblatt%20Porsche%20Cayenne%20Turbo%20S.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bts",
+      "title": "Cayenne Turbo et Turbo S, brochure de 2006",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Porsche_US-Cayenne_Turbo_2006-1.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fcp",
+      "title": "Les freins de la première Cayenne",
+      "publisher": "FCP Euro",
+      "url": "https://www.fcpeuro.com/blog/the-definitive-guide-to-first-generation-porsche-cayenne-brakes-955-957",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fcs",
+      "title": "Les suspensions de la première Cayenne",
+      "publisher": "FCP Euro",
+      "url": "https://www.fcpeuro.com/blog/the-definitive-guide-to-first-generation-porsche-cayenne-suspension-955-957",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b11",
+      "title": "Cayenne, brochure officielle de 2011",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Porsche_US-Cayenne-v1_2011.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us10",
+      "title": "Cayenne et Cayenne S, fiche technique de 2010",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:b835aa29-e50e-419f-a5e6-14d47ed10550/2010-Cayenne-Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad36",
+      "title": "Cayenne 3.6 V6, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6715",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad48",
+      "title": "Cayenne S 4.8, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6718",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "add",
+      "title": "Cayenne Diesel de 2009, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6713",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "atgts",
+      "title": "Cayenne GTS, dossier de presse de 2009",
+      "publisher": "Porsche Austria",
+      "url": "https://www.vol.at/2009/01/cayenne_gts.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "st500",
+      "title": "Cayenne Turbo (2007-2009)",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-cayenne-turbo-2007-2009/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "st550",
+      "title": "Cayenne Turbo S (2008-2009)",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/porsche-cayenne-turbo-s-2008-2009/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b15",
+      "title": "Cayenne, brochure officielle de 2015",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Cayenne-958.2-2015-03-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us13",
+      "title": "Cayenne V6 et Diesel, fiche technique de 2013",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:bcf241cc-0675-4de7-95c0-633f957935ed/2013_Cayenne_V6_and_Cayenne_Diesel_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us13s",
+      "title": "Cayenne S, GTS et S Hybrid, fiche technique de 2013",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:40bcf98d-8d5f-473c-82ef-4ede9f94db3c/2013_Cayenne_S_Cayenne_GTS_and_Cayenne_S_Hybrid_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us12t",
+      "title": "Cayenne Turbo, fiche technique de 2012-2013",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:dbfe2a12-a60a-4535-80d3-2c8647fad34f/2012_2013_Cayenne_Turbo_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us14t",
+      "title": "Cayenne Turbo et Turbo S, fiche technique de 2014",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:3f0dba7e-7d26-4232-8e66-84efee747714/2014_Cayenne_Turbo_and_Turbo_S_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us15",
+      "title": "Gamme Cayenne, fiche technique de 2015",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:59d79f82-2153-47ab-8c13-d59afbd53778/2015_Cayenne_Models_Technical_Specs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us16",
+      "title": "Cayenne GTS et Turbo S, fiche technique de 2016",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:17dc72bf-b37b-4f58-afc6-4182c65560d2/2016_Cayenne_GTS_and_Turbo_S_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a2s",
+      "title": "Cayenne S 4.8 de 2010, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayenne-ii-s-4.8-v8-400hp-tiptronic-31400",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a2t",
+      "title": "Cayenne Turbo de 2010, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayenne-ii-turbo-4.8-v8-500hp-tiptronic-31402",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a2ts",
+      "title": "Cayenne Turbo S de 2013, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayenne-ii-turbo-s-4.8-v8-550hp-tiptronic-31403",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a2gts",
+      "title": "Cayenne GTS de 2012, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayenne-ii-gts-4.8-v8-420hp-tiptronic-31401",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a2sh",
+      "title": "Cayenne S Hybrid, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayenne-ii-s-3.0-v6-380hp-hybrid-tiptronic-s-37977",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts12",
+      "title": "Présentation de la Cayenne GTS de 2012",
+      "publisher": "The Auto Channel",
+      "url": "https://www.theautochannel.com/news/2012/04/10/031908-new-gts-underlines-sporting-credentials-porsche-cayenne.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts14",
+      "title": "Présentation de la Cayenne GTS de 2014",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-cayenne-gts-10754.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td340",
+      "title": "Cayenne, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:a7b7aa00-be73-4e93-b87c-6bf6cedf0313/PAG_Cayenne_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td440",
+      "title": "Cayenne S, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:14c05d30-fabc-4502-a360-9bdef29309d2/PAG_Cayenne_S_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td550",
+      "title": "Cayenne Turbo, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:5e228249-b704-47ab-943f-3fa34d19b003/PAG_Cayenne_Turbo_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td460",
+      "title": "Cayenne GTS, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:9e12f289-e7fd-44b4-85c8-b5493a2c32e5/PAG_Cayenne_GTS_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td462",
+      "title": "Cayenne E-Hybrid, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://pnr-prd2-pub2.newsroom.porsche.com/dam/jcr:1d929181-7e4f-465c-be60-431471cee495/PAG_Cayenne_E-Hybrid_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td680",
+      "title": "Cayenne Turbo S E-Hybrid, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:1a25285e-17ea-4127-8ad8-d9302fa04fa2/PAG_Cayenne_Turbo_S_E-Hybrid_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td640",
+      "title": "Cayenne Turbo GT, fiche technique de 2021",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/cayenne-turbo-gt/03-specifications/PAG_Cayenne_Turbo_GT_Coupe_TD_FR.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us19",
+      "title": "Cayenne, fiche technique de 2019",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:a75cb52c-b40a-479a-9e25-f6bd3f3bfe9e/2019_Cayenne_Technical_Data.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us21g",
+      "title": "Cayenne GTS, fiche technique américaine de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:af8510fe-1557-4148-9543-4d5251156ace/2021_Cayenne_GTS_Technical_Information_6-21-20.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td353",
+      "title": "Cayenne, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:bb376133-788c-4e9c-8e92-9630383cc062/pag-cayenne-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td474",
+      "title": "Cayenne S, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:bcc72a4d-1f4f-4b55-9035-e0d95401df47/pag-cayenne-s-td-de.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td470",
+      "title": "Cayenne E-Hybrid, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:f9c03829-14df-4485-8e61-45595792e55b/pag-cayenne-e-hybrid-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td519",
+      "title": "Cayenne S E-Hybrid, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:91843f31-e7e9-41e1-a6ed-ecf59a332b84/pag-cayenne-s-e-hybrid-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td739",
+      "title": "Cayenne Turbo E-Hybrid, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:820a30b6-9c19-4789-b833-13de9933fbed/pag-cayenne-turbo-e-hybrid-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us23",
+      "title": "Gamme Cayenne, fiche technique de 2023",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:54c29b0e-60ba-46ab-9999-71bb2cdbdd71/2023%20Cayenne%20Technical%20Information.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts24",
+      "title": "Présentation de la Cayenne GTS de 2024",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2024/products/porsche-the-new-cayenne-gts-models-35917.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tde",
+      "title": "Cayenne Electric, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:074bd34d-1087-4360-9031-89e9e054858b/cayenne-electric-td-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tdet",
+      "title": "Cayenne Turbo Electric, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:31c63413-bec4-46dd-b69c-1f78199b6b81/cayenne-turbo-electric-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tdes",
+      "title": "Cayenne S Coupé Electric, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:948909d5-d12c-41c9-9ed1-cf06ff32bec5/cayenne-s-electric-coupe-td-de.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "prs",
+      "title": "Présentation de la Cayenne S Electric",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2026/products/porsche-the-new-cayenne-s-electric-41864.html",
       "accessed": "2026-12-31"
     }
   ]

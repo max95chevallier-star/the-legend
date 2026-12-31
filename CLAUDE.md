@@ -102,3 +102,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   argument des débuts d'identifiants (« 993,964 ») pour ne redessiner que ceux-là.
 - Comparaison Boxster et Cayman : groupes 986-1, 986-2, 987-1, 987-2, 981, 718. Silhouettes à moteur central par `centrale()` dans formes.mjs (la 718 reprend
   celles de la 981), option `cylindres` (4 pour les 718 turbo, 6 sinon). La 718 GTS 2.5 fait 269 kW : 365 ch partout (la brochure), pas 366.
+- Comparaison du Cayenne : groupes 9pa-1, 9pa-2, 92a, 9ya-1, 9ya-2, e4. Silhouettes de SUV par `suv()` dans formes.mjs (`moteur: "avant"`, `cylindres` 6 ou 8, `hybride` = batterie
+  sous le coffre). `schema.forme` change la silhouette d'une seule version (Turbo GT : `porsche-cayenne-9ya-coupe`). La S de 2023 fait 349 kW : 474 ch (fiche officielle), pas 475.

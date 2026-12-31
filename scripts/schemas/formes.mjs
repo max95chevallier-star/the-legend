@@ -30,6 +30,21 @@ const centrale = ({ longueur: l, large: w, empattement: e, coupe }) => ({
   },
 });
 
+// SUV : moteur en long à l'avant, quatre roues motrices, assise haute. `moteur: null` = électrique.
+const suv = ({ longueur: l, large: w, haut: h, empattement: e, avant = 0.91, moteur = "avant", coule = 0 }) => ({
+  moteur, empattement: e, decale: avant - l / 2 + e / 2, voie: 2 * w - 0.27, rayon: 0.38, assise: 0.24, camera: [6.6, 4.5, 7.6], vise: [0.06, 0.68, 0], angle: 14.4,
+  carrosserie: {
+    longueur: l, demiToit: 0.74, ceinture: 1.12, carre: 0.42, hayon: 0.62, portes: [1.55, 2.6, 3.55],
+    haut: [[0, 0.68], [0.04, 0.84], [0.18, 0.95], [0.6, 1.03], [1.1, 1.08], [1.6, 1.12], [2.6, 1.14], [3.8, 1.15], [l - 0.4, 1.15], [l - 0.1, 1.12], [l - 0.02, 0.96], [l, 0.72]],
+    bas: [[0, 0.42], [0.1, 0.27], [0.5, 0.22], [3.9, 0.24], [l - 0.3, 0.32], [l, 0.48]],
+    largeur: [[0, 0.6], [0.06, 0.76], [0.28, 0.88], [0.9, w - 0.01], [1.7, w - 0.025], [2.8, w - 0.025], [3.7, w], [4.2, w - 0.02], [l - 0.25, 0.92], [l - 0.04, 0.84], [l, 0.72]],
+    ailes: [[0.8, 0.76, 0.05, 0.6], [3.8, 0.8, 0.03, 0.6]],
+    toit: [[1.3, 1.05], [1.55, 1.24], [1.9, 1.5], [2.25, h - 0.06], [2.7, h], [3.3, h - 0.015], [3.9, h - 0.05 - coule], [l - 0.5, h - 0.11 - 1.4 * coule], [l - 0.22, 1.37 - coule], [l - 0.03, 1.04]],
+    phares: [0.34, 0.82, 0.68], feux: [l - 0.04, 0.96, 0.64],
+    aileron: { fixe: [l - 0.38, h - 0.13 - coule], haut: [l - 0.34, h - 0.1 - coule] },
+  },
+});
+
 // Silhouettes et cadrage : une par modèle (cotes en mètres, x = 0 à l'avant).
 export const formes = {
   "porsche-taycan": {
@@ -84,4 +99,10 @@ export const formes = {
   "porsche-boxster-981": centrale({ longueur: 4.374, large: 0.9, empattement: 2.475 }),
   "porsche-cayman-987": centrale({ longueur: 4.341, large: 0.9, empattement: 2.415, coupe: true }),
   "porsche-cayman-981": centrale({ longueur: 4.38, large: 0.9, empattement: 2.475, coupe: true }),
+  // Cayenne
+  "porsche-cayenne-9pa": suv({ longueur: 4.79, large: 0.965, haut: 1.7, empattement: 2.855 }),
+  "porsche-cayenne-92a": suv({ longueur: 4.846, large: 0.97, haut: 1.7, empattement: 2.895, coule: 0.03 }),
+  "porsche-cayenne-9ya": suv({ longueur: 4.918, large: 0.99, haut: 1.69, empattement: 2.895, coule: 0.04 }),
+  "porsche-cayenne-9ya-coupe": suv({ longueur: 4.94, large: 0.995, haut: 1.64, empattement: 2.895, coule: 0.12 }),
+  "porsche-cayenne-e4": suv({ longueur: 4.985, large: 0.99, haut: 1.67, empattement: 3.023, avant: 0.89, moteur: null, coule: 0.06 }),
 };
