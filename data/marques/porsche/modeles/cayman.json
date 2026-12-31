@@ -357,8 +357,9 @@
         "source": "w7"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3387,
+        "verified": true,
+        "source": "bro06"
       },
       "powerCh": {
         "value": 295,
@@ -386,9 +387,9 @@
         "source": "w7"
       },
       "weightKg": {
-        "value": 1340,
+        "value": 1350,
         "verified": true,
-        "source": "w7"
+        "source": "bro06"
       },
       "from": {
         "value": 2005,
@@ -413,8 +414,9 @@
         "source": "w7"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2687,
+        "verified": true,
+        "source": "bro06"
       },
       "powerCh": {
         "value": 245,
@@ -437,13 +439,14 @@
         "source": "w7"
       },
       "topSpeedKmh": {
-        "value": 260,
+        "value": 258,
         "verified": true,
-        "source": "w7"
+        "source": "bro06"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1300,
+        "verified": true,
+        "source": "bro06"
       },
       "from": {
         "value": 2006,
@@ -468,8 +471,9 @@
         "source": "w7"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2893,
+        "verified": true,
+        "source": "bro11"
       },
       "powerCh": {
         "value": 265,
@@ -497,8 +501,9 @@
         "source": "w7"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1330,
+        "verified": true,
+        "source": "bro11"
       },
       "from": {
         "value": 2009,
@@ -523,8 +528,9 @@
         "source": "w7"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3436,
+        "verified": true,
+        "source": "bro11"
       },
       "powerCh": {
         "value": 320,
@@ -552,8 +558,9 @@
         "source": "w7"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1350,
+        "verified": true,
+        "source": "bro11"
       },
       "from": {
         "value": 2009,
@@ -578,8 +585,9 @@
         "source": "w7"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3436,
+        "verified": true,
+        "source": "adcr"
       },
       "powerCh": {
         "value": 330,
@@ -607,8 +615,9 @@
         "source": "w7"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1295,
+        "verified": true,
+        "source": "adcr"
       },
       "from": {
         "value": 2011,
@@ -643,8 +652,9 @@
         "source": "la"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 290,
+        "verified": true,
+        "source": "us14"
       },
       "gearbox": {
         "value": "Manuelle 6 rapports ou PDK 7 rapports",
@@ -652,8 +662,9 @@
         "source": "w1"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.7,
+        "verified": true,
+        "source": "ad981"
       },
       "topSpeedKmh": {
         "value": 266,
@@ -688,8 +699,9 @@
         "source": "w1"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3436,
+        "verified": true,
+        "source": "ad981s"
       },
       "powerCh": {
         "value": 325,
@@ -697,8 +709,9 @@
         "source": "la"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 370,
+        "verified": true,
+        "source": "ad981s"
       },
       "gearbox": {
         "value": "Manuelle 6 rapports ou PDK 7 rapports",
@@ -706,8 +719,9 @@
         "source": "w1"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.0,
+        "verified": true,
+        "source": "ad981s"
       },
       "topSpeedKmh": {
         "value": 283,
@@ -742,16 +756,19 @@
         "source": "w1"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3436,
+        "verified": true,
+        "source": "ad981g"
       },
       "powerCh": {
-        "value": null,
-        "verified": false
+        "value": 340,
+        "verified": true,
+        "source": "ad981g"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 380,
+        "verified": true,
+        "source": "ad981g"
       },
       "gearbox": {
         "value": "Manuelle 6 rapports ou PDK 7 rapports",
@@ -796,8 +813,9 @@
         "source": "w1"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "gt4st"
       },
       "powerCh": {
         "value": 385,
@@ -805,8 +823,9 @@
         "source": "gt4"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 420,
+        "verified": true,
+        "source": "gt4st"
       },
       "gearbox": {
         "value": "Manuelle, 6 rapports",
@@ -854,8 +873,9 @@
         "source": "w2"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1988,
+        "verified": true,
+        "source": "cat718"
       },
       "powerCh": {
         "value": 300,
@@ -863,8 +883,9 @@
         "source": "w2"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 380,
+        "verified": true,
+        "source": "cat718"
       },
       "gearbox": {
         "value": "Manuelle 6 rapports ou PDK 7 rapports",
@@ -872,16 +893,19 @@
         "source": "w2"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.1,
+        "verified": true,
+        "source": "cat718"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 275,
+        "verified": true,
+        "source": "cat718"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1335,
+        "verified": true,
+        "source": "cat718"
       },
       "from": {
         "value": 2016,
@@ -983,8 +1007,9 @@
         "source": "w2"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.6,
+        "verified": true,
+        "source": "cat718"
       },
       "topSpeedKmh": {
         "value": 290,
@@ -992,8 +1017,9 @@
         "source": "w2"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1375,
+        "verified": true,
+        "source": "cat718"
       },
       "from": {
         "value": 2017,
@@ -1018,8 +1044,9 @@
         "source": "w2"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3995,
+        "verified": true,
+        "source": "gts40td"
       },
       "powerCh": {
         "value": 400,
@@ -1037,8 +1064,9 @@
         "source": "w2"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.5,
+        "verified": true,
+        "source": "gts40"
       },
       "topSpeedKmh": {
         "value": 293,
@@ -1072,8 +1100,9 @@
         "source": "w2"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3995,
+        "verified": true,
+        "source": "pag718g"
       },
       "powerCh": {
         "value": 420,
@@ -1081,8 +1110,9 @@
         "source": "w2"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 420,
+        "verified": true,
+        "source": "pag718g"
       },
       "gearbox": {
         "value": "Manuelle 6 rapports ou PDK 7 rapports",
@@ -1090,8 +1120,9 @@
         "source": "w2"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.4,
+        "verified": true,
+        "source": "pag718g"
       },
       "topSpeedKmh": {
         "value": 304,
@@ -1099,9 +1130,9 @@
         "source": "w2"
       },
       "weightKg": {
-        "value": 1451,
+        "value": 1420,
         "verified": true,
-        "source": "w2"
+        "source": "pag718g"
       },
       "from": {
         "value": 2019,
@@ -1126,8 +1157,9 @@
         "source": "w2"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "rsus"
       },
       "powerCh": {
         "value": 500,
@@ -1155,8 +1187,9 @@
         "source": "w2"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1415,
+        "verified": true,
+        "source": "rsdp"
       },
       "from": {
         "value": 2021,
@@ -1356,6 +1389,209 @@
       "title": "Première mondiale du nouveau Cayman",
       "publisher": "Porsche",
       "url": "https://www.newswire.ca/news-releases/lighter-lower-more-agile-world-premiere-of-the-new-porsche-cayman-511272221.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coulbox",
+      "title": "Boxster et Cayman, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/718",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cat718",
+      "title": "718, brochure officielle de 2018",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/718-2018-04-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fi718",
+      "title": "718, catalogue officiel et données techniques",
+      "publisher": "Porsche",
+      "url": "https://porsche.fi/wp-content/uploads/2019/12/718-Catalogue.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us718c",
+      "title": "718 Cayman, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:2e05fcd8-e8ce-4b60-8611-9ce844a8242e/PCNA18_1003_us.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts25c",
+      "title": "718 Cayman GTS, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:fbd80b62-5236-4ff6-9f1b-e54ee42f6f7c/PCNA18_0996_us.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts40",
+      "title": "718 GTS 4.0, dossier de presse",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/718-gts-40/Downloads/finale-Pressemappen/EN/PAG-718-GTS-40_PM_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts40td",
+      "title": "718 GTS 4.0, fiche technique",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/718-gts-40/technische-daten-new/718-cayman-gts-4.0-pdk/PAG_718_CaymanGTS40_PDK_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts40us",
+      "title": "718 GTS 4.0, fiche technique américaine",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:5d1b4e09-a439-4c4f-880c-a0faae55c450/718%20Boxster%20GTS%204.0%20and%20718%20Cayman%20GTS%204.0%20US%20technical%20specifications_.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts15",
+      "title": "Boxster GTS et Cayman GTS, fiche technique de 2015",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:edba1e37-315e-4dc2-bf1c-84fac14ab621/2015_Boxster_GTS_and_Cayman_GTS_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gtseq",
+      "title": "Présentation des Boxster GTS et Cayman GTS",
+      "publisher": "Conceptcarz",
+      "url": "https://www.conceptcarz.com/a6617/porsche-introduces-boxster-gts-and-cayman-gts-models.aspx",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elf987",
+      "title": "Porsche Cayman 987, guide",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/magazin/porsche-cayman-987-buyers-guide",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bro06",
+      "title": "Cayman, brochure officielle de 2006",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Cayman-987.1-2006-05-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bro11",
+      "title": "Cayman, brochure officielle de 2011",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Cayman-987.2-2011-01-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adc27",
+      "title": "Cayman 2.7, données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare&carId1=40902&carId2=&carId3=",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adcs",
+      "title": "Cayman S 3.4, données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6693",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adcr",
+      "title": "Cayman R, données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare&carId1=40907&carId2=&carId3=",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us11",
+      "title": "Cayman, fiche technique de 2011",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:ea46da02-7daa-4da9-9612-bed398da833e/2011_Cayman_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "crpr",
+      "title": "Cayman R, communiqué de Porsche",
+      "publisher": "Newswire",
+      "url": "https://www.newswire.ca/news-releases/lightweight-porsche-cayman-r-debuts-in-los-angeles-546278462.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us14",
+      "title": "Cayman, fiche technique de 2014",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:0036dadf-873b-46b8-86b2-841009f188af/2014_Cayman_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad981s",
+      "title": "Cayman S (981), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayman-981c-s-3.4-325hp-21384",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad981g",
+      "title": "Cayman GTS (981), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayman-981c-gts-3.4-340hp-21386",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad981",
+      "title": "Cayman (981), toutes les versions",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-cayman-981c-generation-4426",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us16g",
+      "title": "Cayman GT4, fiche technique de 2016",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c54f2c8c-6c4b-4b4b-b209-28c6b6fceeed/2016_Cayman_GT4_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt4pr",
+      "title": "Présentation de la Cayman GT4",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-cayman-gt4-2015.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt4st",
+      "title": "Cayman GT4 (2015-2016)",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/porsche-cayman-gt4-2015-2016/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pag718g",
+      "title": "718 Cayman GT4, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:9d46f6de-fbb6-42d8-b474-7295ec4e7e96/PAG_718_Cayman_GT4_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pi19",
+      "title": "718 Spyder et 718 Cayman GT4, communiqué",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:d6a96dde-523e-40a5-8811-7404fd0e0c03/PI20190618e_New%20top%20sports%20cars%20with%20naturally%20aspirated%20engines%20The%20Porsche%20718%20Spyder%20and%20718%20Cayman%20GT4.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rsus",
+      "title": "718 Cayman GT4 RS, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c84793f0-4df0-4f82-830b-24f76f543988/718%20Cayman%20GT4%20RS%20Technical%20Data.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rsdp",
+      "title": "718 Cayman GT4 RS, dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:025790c8-dd18-4c32-a87f-eeaaa9c09113/PAG-718-cayman-gt4-rs-EN.pdf",
       "accessed": "2026-12-31"
     }
   ]

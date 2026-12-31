@@ -445,8 +445,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1250,
+        "verified": true,
+        "source": "ad25"
       },
       "from": {
         "value": 1996,
@@ -501,8 +502,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1260,
+        "verified": true,
+        "source": "bro01"
       },
       "from": {
         "value": 2000,
@@ -557,8 +559,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1295,
+        "verified": true,
+        "source": "bro01"
       },
       "from": {
         "value": 2000,
@@ -603,16 +606,19 @@
         "source": "tab"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.4,
+        "verified": true,
+        "source": "ad27b"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 253,
+        "verified": true,
+        "source": "ad27b"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1275,
+        "verified": true,
+        "source": "ad27b"
       },
       "from": {
         "value": 2003,
@@ -667,8 +673,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1320,
+        "verified": true,
+        "source": "adsb"
       },
       "from": {
         "value": 2003,
@@ -836,8 +843,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1345,
+        "verified": true,
+        "source": "ad987s"
       },
       "from": {
         "value": 2004,
@@ -948,8 +956,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1355,
+        "verified": true,
+        "source": "ad987s34"
       },
       "from": {
         "value": 2007,
@@ -1060,8 +1069,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1335,
+        "verified": true,
+        "source": "bro10"
       },
       "from": {
         "value": 2009,
@@ -1116,8 +1126,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1355,
+        "verified": true,
+        "source": "bro10"
       },
       "from": {
         "value": 2009,
@@ -1450,8 +1461,9 @@
         "source": "tab"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.1,
+        "verified": true,
+        "source": "fi718"
       },
       "topSpeedKmh": {
         "value": 275,
@@ -1459,8 +1471,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1335,
+        "verified": true,
+        "source": "fi718"
       },
       "from": {
         "value": 2016,
@@ -1547,9 +1560,9 @@
         "source": "tab"
       },
       "powerCh": {
-        "value": 366,
+        "value": 365,
         "verified": true,
-        "source": "tab"
+        "source": "cat718"
       },
       "torqueNm": {
         "value": 430,
@@ -1562,8 +1575,9 @@
         "source": "tab"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.6,
+        "verified": true,
+        "source": "cat718"
       },
       "topSpeedKmh": {
         "value": 290,
@@ -1571,8 +1585,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1375,
+        "verified": true,
+        "source": "cat718"
       },
       "from": {
         "value": 2017,
@@ -1683,9 +1698,9 @@
         "source": "tab"
       },
       "weightKg": {
-        "value": 1454,
+        "value": 1420,
         "verified": true,
-        "source": "w2"
+        "source": "pag718sp"
       },
       "from": {
         "value": 2019,
@@ -1710,8 +1725,9 @@
         "source": "tab"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3996,
+        "verified": true,
+        "source": "rstd"
       },
       "powerCh": {
         "value": 500,
@@ -1719,24 +1735,29 @@
         "source": "noel"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 450,
+        "verified": true,
+        "source": "rstd"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "rstd"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.4,
+        "verified": true,
+        "source": "rstd"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 308,
+        "verified": true,
+        "source": "rstd"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1410,
+        "verified": true,
+        "source": "rstd"
       },
       "from": {
         "value": 2023,
@@ -2041,6 +2062,272 @@
       "title": "Mitja Borkert",
       "publisher": "Wikipedia (en)",
       "url": "https://en.wikipedia.org/wiki/Mitja_Borkert",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coulbox",
+      "title": "Boxster et Cayman, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/718",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cat718",
+      "title": "718, brochure officielle de 2018",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/718-2018-04-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "fi718",
+      "title": "718, catalogue officiel et données techniques",
+      "publisher": "Porsche",
+      "url": "https://porsche.fi/wp-content/uploads/2019/12/718-Catalogue.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us718",
+      "title": "718 Boxster, fiche technique de 2017",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:a9b01897-8ef8-4a1d-8fc7-f799e68b9701/2017_718_Boxster_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts25",
+      "title": "718 Boxster GTS, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:59fc370f-12ba-438a-a85c-2ce0bf4442a9/PCNA18_1002_718BoxsterGTS-technical-specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts40",
+      "title": "718 GTS 4.0, dossier de presse",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/718-gts-40/Downloads/finale-Pressemappen/EN/PAG-718-GTS-40_PM_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts40td",
+      "title": "718 GTS 4.0, fiche technique",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/718-gts-40/technische-daten-new/718-cayman-gts-4.0-pdk/PAG_718_CaymanGTS40_PDK_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts40us",
+      "title": "718 GTS 4.0, fiche technique américaine",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:5d1b4e09-a439-4c4f-880c-a0faae55c450/718%20Boxster%20GTS%204.0%20and%20718%20Cayman%20GTS%204.0%20US%20technical%20specifications_.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts15",
+      "title": "Boxster GTS et Cayman GTS, fiche technique de 2015",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:edba1e37-315e-4dc2-bf1c-84fac14ab621/2015_Boxster_GTS_and_Cayman_GTS_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gtseq",
+      "title": "Présentation des Boxster GTS et Cayman GTS",
+      "publisher": "Conceptcarz",
+      "url": "https://www.conceptcarz.com/a6617/porsche-introduces-boxster-gts-and-cayman-gts-models.aspx",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bro01",
+      "title": "Boxster, brochure officielle de 2001",
+      "publisher": "Porsche",
+      "url": "https://cache1.pakwheels.com/system/brochures/488/original/Porsche-Boxster-2001-FR_compressed.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad25",
+      "title": "Boxster 2.5 (986), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6708",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad27",
+      "title": "Boxster 2.7 (986), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6709",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ads",
+      "title": "Boxster S (986), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6711",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad27b",
+      "title": "Boxster 2.7 de 228 ch, données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6710",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adsb",
+      "title": "Boxster S de 260 ch, données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6712",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ex03",
+      "title": "Boxster 2003, données techniques",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/190",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ex03s",
+      "title": "Boxster S 2003, données techniques",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/195",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cl986",
+      "title": "Boxster S (type 986)",
+      "publisher": "Porsche Classic",
+      "url": "https://www.porsche.com/australia/accessoriesandservice/classic/models/986/986-s",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "st550",
+      "title": "Boxster S 50 ans de la 550 Spyder",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/porsche-boxster-s-special-edition-2004/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad987",
+      "title": "Boxster 2.7 (987), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6703",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad987s",
+      "title": "Boxster S 3.2 (987), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6705",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ad987s34",
+      "title": "Boxster S 3.4 (987), données techniques",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=6707",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ex05",
+      "title": "Boxster 2005, données techniques",
+      "publisher": "Excellence",
+      "url": "https://excellence-mag.com/resources/specs/197",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ex06s",
+      "title": "Boxster S 2006, données techniques",
+      "publisher": "Excellence",
+      "url": "https://www.excellence-mag.com/resources/specs/205",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ex10s",
+      "title": "Boxster S 2010, données techniques",
+      "publisher": "Excellence",
+      "url": "https://excellence-mag.com/resources/specs/209",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "cd60",
+      "title": "Boxster RS 60 Spyder, présentation",
+      "publisher": "Classic Driver",
+      "url": "https://www.classicdriver.com/en/article/limited-edition-boxster-rs-60-spyder",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bro10",
+      "title": "Boxster, brochure officielle de 2010",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Boxster-987.2-2010-01-EN-1.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us12",
+      "title": "Boxster, fiche technique de 2012",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:f533d37f-82ef-4c9c-90cc-56b43185a8de/2012_Boxster_Specs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "brosp",
+      "title": "Boxster Spyder, brochure officielle de 2010",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Boxster-987-Spyder-2010-01-EN-1.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us13",
+      "title": "Boxster, fiche technique de 2013",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:4d1913a9-97f9-4ade-8bc4-fc2cc32caeb9/2013_Boxster_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us16sp",
+      "title": "Boxster Spyder, fiche technique de 2016",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:4ff9d202-b4b3-4b36-ac7b-a17bd555f92a/2016_Porsche_Boxster_Spyder_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ny15",
+      "title": "Première mondiale du Boxster Spyder",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-boxster-spyder-roadster-world-premiere-new-york-international-auto-show-2015-10147.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pag718sp",
+      "title": "718 Spyder, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:8cd0b4f4-fe57-4a2f-aa76-ff0185a0164c/PAG_718_Spyder_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us20",
+      "title": "718 Spyder et Cayman GT4, fiche technique de 2020",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:a6e80e45-d9d7-4cb8-a43d-16a6da449e0b/2020_718_Cayman_GT4_and_718_Spyder_tech_specs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rstd",
+      "title": "718 Spyder RS, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:49391ed0-ac62-4528-b916-5b348dabf88b/pag-718-spyder-rs-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rsdp",
+      "title": "718 Spyder RS, dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:556e154c-fff4-455f-ad65-115874e8d860/Presskit_718_Spyder_RS_EN.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "elf987",
+      "title": "Porsche Cayman 987, guide",
+      "publisher": "Elferspot",
+      "url": "https://www.elferspot.com/en/magazin/porsche-cayman-987-buyers-guide",
       "accessed": "2026-12-31"
     }
   ]

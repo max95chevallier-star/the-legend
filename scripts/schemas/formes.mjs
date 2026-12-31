@@ -13,6 +13,23 @@ const classique = ({ longueur: l, large: w, empattement = 2.272 }) => ({
   },
 });
 
+// Boxster et Cayman : moteur au centre, deux places. `coupe` = toit du Cayman, sinon capote fermée.
+const centrale = ({ longueur: l, large: w, empattement: e, coupe }) => ({
+  moteur: "central", empattement: e, decale: 0.9 - l / 2 + e / 2, voie: 2 * w - 0.27, rayon: 0.32, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.48, 0], angle: 14.2,
+  carrosserie: {
+    longueur: l, demiToit: 0.61, ceinture: 0.86, portes: [1.55, 2.6],
+    haut: [[0, 0.42], [0.06, 0.52], [0.25, 0.6], [0.65, 0.71], [1.25, 0.83], [1.65, 0.89], [2.6, 0.92], [3.3, 0.92], [3.8, 0.88], [l - 0.18, 0.79], [l - 0.04, 0.62], [l, 0.5]],
+    bas: [[0, 0.3], [0.1, 0.19], [0.4, 0.15], [3.7, 0.16], [l - 0.25, 0.24], [l, 0.38]],
+    largeur: [[0, 0.48], [0.06, 0.64], [0.26, 0.77], [0.85, w - 0.02], [1.55, w - 0.03], [2.4, w - 0.025], [3.2, w], [3.7, w - 0.02], [l - 0.25, 0.78], [l - 0.05, 0.62], [l, 0.5]],
+    ailes: [[0.68, 0.67, 0.12, 0.52], [3.25, 0.74, 0.05, 0.5]],
+    toit: coupe
+      ? [[1.2, 0.82], [1.4, 0.98], [1.7, 1.18], [2.0, 1.27], [2.35, 1.29], [2.75, 1.24], [3.2, 1.12], [3.65, 0.98], [4.05, 0.84]]
+      : [[1.2, 0.82], [1.4, 0.98], [1.68, 1.17], [1.95, 1.25], [2.3, 1.27], [2.65, 1.21], [2.95, 1.09], [3.2, 0.96], [3.4, 0.88]],
+    phares: [0.3, 0.62, 0.6], feux: [l - 0.08, 0.7, 0.56],
+    aileron: { becquet: [l - 0.3, 0.94], fixe: [l - 0.32, 1.02], haut: [l - 0.32, 1.24] },
+  },
+});
+
 // Silhouettes et cadrage : une par modèle (cotes en mètres, x = 0 à l'avant).
 export const formes = {
   "porsche-taycan": {
@@ -61,4 +78,10 @@ export const formes = {
   "porsche-911-g": classique({ longueur: 4.291, large: 0.815 }),
   // 911 d'origine : plus courte et plus étroite
   "porsche-911-f": classique({ longueur: 4.163, large: 0.805, empattement: 2.24 }),
+  // Boxster et Cayman, une silhouette par génération
+  "porsche-boxster-986": centrale({ longueur: 4.315, large: 0.89, empattement: 2.415 }),
+  "porsche-boxster-987": centrale({ longueur: 4.329, large: 0.9, empattement: 2.415 }),
+  "porsche-boxster-981": centrale({ longueur: 4.374, large: 0.9, empattement: 2.475 }),
+  "porsche-cayman-987": centrale({ longueur: 4.341, large: 0.9, empattement: 2.415, coupe: true }),
+  "porsche-cayman-981": centrale({ longueur: 4.38, large: 0.9, empattement: 2.475, coupe: true }),
 };

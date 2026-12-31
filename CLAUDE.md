@@ -100,3 +100,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   `forme` = silhouette du dessin. Couple, cylindrée, boîte : à remplir dans `engines`. Les numéros du dessin s'écartent tout seuls (`ecarter`).
   Les huit générations y sont. Avant 1998 : silhouettes `porsche-911-993`, `-964`, `-g`, `-f`, options `refroidiAir` et `torsion`. `dessiner.mjs` accepte en 3e
   argument des débuts d'identifiants (« 993,964 ») pour ne redessiner que ceux-là.
+- Comparaison Boxster et Cayman : groupes 986-1, 986-2, 987-1, 987-2, 981, 718. Silhouettes à moteur central par `centrale()` dans formes.mjs (la 718 reprend
+  celles de la 981), option `cylindres` (4 pour les 718 turbo, 6 sinon). La 718 GTS 2.5 fait 269 kW : 365 ch partout (la brochure), pas 366.

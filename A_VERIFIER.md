@@ -417,22 +417,32 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 ### Boxster
 
 - Général : exemplaires produits
-- Moteur Boxster 2.5 : poids
-- Moteur Boxster 2.7 : poids
-- Moteur Boxster S : poids
-- Moteur Boxster 2.7 (228 ch) : 0 à 100 km/h, vitesse maximale, poids
-- Moteur Boxster S (260 ch) : poids
 - Moteur Boxster S 550 Spyder : poids
-- Moteur Boxster S 3.2 : poids
 - Moteur Boxster 2.7 (245 ch) : poids
-- Moteur Boxster S 3.4 : poids
 - Moteur Boxster RS 60 Spyder : poids
-- Moteur Boxster 2.9 : poids
-- Moteur Boxster S 3.4 (310 ch) : poids
-- Moteur 718 Boxster : 0 à 100 km/h, poids
-- Moteur 718 Boxster GTS : 0 à 100 km/h, poids
 - Moteur 718 Boxster GTS 4.0 : poids
-- Moteur 718 Spyder RS : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Comparaison Boxster 2.5 (986-1) : braquage, disques, etriers, exterieur, sieges, interieur
+- Comparaison Boxster 2.7 (986-1) : braquage, disques, etriers, exterieur, sieges, interieur
+- Comparaison Boxster S (986-1) : braquage, disques, exterieur, sieges, interieur
+- Comparaison Boxster 2.7 (228 ch) (986-2) : braquage, etriers, exterieur, sieges, interieur
+- Comparaison Boxster S (260 ch) (986-2) : braquage, exterieur, sieges, interieur
+- Comparaison Boxster S 550 Spyder (986-2) : braquage, hauteur, voies, pav, par
+- Comparaison Boxster 2.7 (987-1) : exterieur, sieges, interieur
+- Comparaison Boxster S 3.2 (987-1) : exterieur, sieges, interieur
+- Comparaison Boxster 2.7 (245 ch) (987-1) : hauteur, voies, exterieur, sieges, interieur
+- Comparaison Boxster S 3.4 (987-1) : hauteur, exterieur, sieges, interieur
+- Comparaison Boxster RS 60 Spyder (987-1) : hauteur, voies, pav, par, disques, etriers
+- Comparaison Boxster 2.9 (987-2) : exterieur, sieges, interieur
+- Comparaison Boxster S 3.4 (310 ch) (987-2) : exterieur, sieges, interieur
+- Comparaison Boxster Spyder (987-2) : voies
+- Comparaison Boxster (981) : hauteur, etriers, exterieur, sieges, interieur
+- Comparaison Boxster S (981) : hauteur, etriers, exterieur, sieges, interieur
+- Comparaison Boxster Spyder (981) : hauteur
+- Comparaison 718 Boxster (718) : exterieur, sieges, interieur
+- Comparaison 718 Boxster S (718) : exterieur, sieges, interieur
+- Comparaison 718 Boxster GTS (718) : exterieur, sieges, interieur
+- Comparaison 718 Spyder (718) : etriers, sieges, interieur
+- Comparaison 718 Spyder RS (718) : pistons, etriers
 
 ### Cayenne
 
@@ -483,20 +493,20 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur Cayman S : cylindrée
-- Moteur Cayman : cylindrée, poids
-- Moteur Cayman 2.9 : cylindrée, poids
-- Moteur Cayman S (320 ch) : cylindrée, poids
-- Moteur Cayman R : cylindrée, poids
-- Moteur Cayman : couple, 0 à 100 km/h
-- Moteur Cayman S : cylindrée, couple, 0 à 100 km/h
-- Moteur Cayman GTS : cylindrée, puissance, couple
-- Moteur Cayman GT4 : cylindrée, couple
-- Moteur 718 Cayman : cylindrée, couple, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 718 Cayman GTS : 0 à 100 km/h, poids
-- Moteur 718 Cayman GTS 4.0 : cylindrée, 0 à 100 km/h, poids
-- Moteur 718 Cayman GT4 : cylindrée, couple, 0 à 100 km/h
-- Moteur 718 Cayman GT4 RS : cylindrée, poids
+- Moteur 718 Cayman GTS 4.0 : poids
+- Comparaison Cayman (987-1) : exterieur, sieges, interieur
+- Comparaison Cayman S (987-1) : exterieur, sieges, interieur
+- Comparaison Cayman 2.9 (987-2) : exterieur, sieges, interieur
+- Comparaison Cayman S (320 ch) (987-2) : exterieur, sieges, interieur
+- Comparaison Cayman R (987-2) : etriers
+- Comparaison Cayman (981) : hauteur, etriers, exterieur, sieges, interieur
+- Comparaison Cayman S (981) : etriers, exterieur, sieges, interieur
+- Comparaison Cayman GT4 (981) : hauteur, interieur
+- Comparaison 718 Cayman (718) : exterieur, sieges, interieur
+- Comparaison 718 Cayman S (718) : exterieur, sieges, interieur
+- Comparaison 718 Cayman GTS (718) : exterieur, sieges, interieur
+- Comparaison 718 Cayman GT4 (718) : etriers, sieges, interieur
+- Comparaison 718 Cayman GT4 RS (718) : interieur
 
 ### Macan
 

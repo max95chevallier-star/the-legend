@@ -105,7 +105,7 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
         )}
         <div>
           <p className="mb-3 text-sm text-discret">Comparer la {mb.name} de base avec</p>
-          <Filtres label="Version à comparer" tous={null} options={autres.map((x) => ({ cle: x, label: moteur(x).name.replace(`${mb.name} `, "") }))} choix={id} onChoix={setChoix} />
+          <Filtres label="Version à comparer" tous={null} options={autres.map((x) => ({ cle: x, label: moteur(x).name.replace(new RegExp(`^${mb.name} (?!\\()`), "") }))} choix={id} onChoix={setChoix} />
         </div>
       </div>
 

@@ -1,0 +1,2394 @@
+{
+ "generations": [
+  {
+   "slug": "987-1",
+   "base": "987-27",
+   "nom": "987, avant 2009",
+   "forme": "porsche-cayman-987",
+   "couleurs": {
+    "sources": [
+     "coulbox"
+    ],
+    "liste": [
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Carrara White",
+      "teinte": "#eeeeea"
+     },
+     {
+      "nom": "Speed Yellow",
+      "teinte": "#f2c200"
+     },
+     {
+      "nom": "Atlas Grey Metallic",
+      "teinte": "#5d6468"
+     },
+     {
+      "nom": "Meteor Grey Metallic",
+      "teinte": "#5b5d5e"
+     },
+     {
+      "nom": "Basalt Black Metallic",
+      "teinte": "#1c1d21"
+     },
+     {
+      "nom": "Arctic Silver Metallic",
+      "teinte": "#b7bbbe"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Midnight Blue Metallic",
+      "teinte": "#1a2236"
+     },
+     {
+      "nom": "Lapis Blue Metallic",
+      "teinte": "#2f4f8f"
+     },
+     {
+      "nom": "Carmon Red Metallic",
+      "teinte": "#6e1f28"
+     },
+     {
+      "nom": "Forest Green Metallic",
+      "teinte": "#1f3b2f"
+     },
+     {
+      "nom": "Malachite Green Metallic",
+      "teinte": "#1f4a40"
+     },
+     {
+      "nom": "Dark Olive Metallic",
+      "teinte": "#4a4a38"
+     }
+    ]
+   },
+   "versions": {
+    "987-27": {
+     "sources": [
+      "bro06",
+      "adc27"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "11,1 m",
+      "hauteur": "1 305 mm",
+      "voies": "1 490 / 1 534 mm",
+      "jantes": "17 pouces",
+      "pav": "205/55 ZR17",
+      "par": "235/50 ZR17",
+      "disques": "298 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.331,
+      "jante": 0.652,
+      "pneus": [
+       0.205,
+       0.235
+      ],
+      "disques": [
+       298,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       58.8,
+       51.2
+      ],
+      "turbos": [
+       56.3,
+       72.7
+      ],
+      "hybride": [
+       34.7,
+       42.8
+      ],
+      "integrale": [
+       46.5,
+       53.3
+      ],
+      "boite": [
+       74.2,
+       69.5
+      ],
+      "aileron": [
+       15,
+       50.9
+      ],
+      "moteurArriere": [
+       67.7,
+       59.6
+      ],
+      "moteurAvant": [
+       32.1,
+       34.2
+      ],
+      "batterie": [
+       40.3,
+       61.1
+      ],
+      "freins": [
+       56.5,
+       76.6
+      ],
+      "jantes": [
+       20.1,
+       56.9
+      ],
+      "suspension": [
+       76.6,
+       48.3
+      ],
+      "directionArriere": [
+       69.7,
+       77.5
+      ],
+      "sieges": [
+       42,
+       33.3
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-987-27",
+      "width": 1920,
+      "height": 813,
+      "alt": "Porsche Cayman gris argent de 2007, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2007_Porsche_Cayman_in_GT_Silver_Metallic%2C_front_left_%28Queen_Street_2023%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#abaeb1",
+       "#72808b"
+      ],
+      "wheels": [
+       [
+        50,
+        98
+       ],
+       [
+        94,
+        64
+       ],
+       [
+        6,
+        82
+       ]
+      ]
+     }
+    },
+    "987-s34": {
+     "sources": [
+      "bro06",
+      "adcs"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "11,1 m",
+      "hauteur": "1 305 mm",
+      "voies": "1 486 / 1 528 mm",
+      "jantes": "18 pouces",
+      "pav": "235/40 ZR18",
+      "par": "265/40 ZR18",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,4 litres atmosphérique, 295 ch, au lieu du 2,7 litres atmosphérique de 245 ch",
+      "freins": "Disques de 318 / 299 mm au lieu de 298 / 299, étriers rouges",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 235 et 265 mm de large"
+     },
+     "schema": {
+      "rayon": 0.329,
+      "jante": 0.696,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       58.8,
+       51.2
+      ],
+      "turbos": [
+       56.3,
+       72.7
+      ],
+      "hybride": [
+       34.7,
+       42.8
+      ],
+      "integrale": [
+       46.5,
+       53.3
+      ],
+      "boite": [
+       74.2,
+       69.5
+      ],
+      "aileron": [
+       15,
+       50.9
+      ],
+      "moteurArriere": [
+       67.7,
+       59.7
+      ],
+      "moteurAvant": [
+       32.1,
+       34.3
+      ],
+      "batterie": [
+       40.3,
+       61.1
+      ],
+      "freins": [
+       56.5,
+       76.7
+      ],
+      "jantes": [
+       20.1,
+       57
+      ],
+      "suspension": [
+       76.6,
+       48.3
+      ],
+      "directionArriere": [
+       69.7,
+       77.5
+      ],
+      "sieges": [
+       42,
+       33.3
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-987",
+      "width": 1799,
+      "height": 865,
+      "alt": "Porsche Cayman S jaune, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "M 93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayman_S_front_20100724.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#f0d686",
+       "#d3a631"
+      ],
+      "wheels": [
+       [
+        62,
+        99.5
+       ],
+       [
+        95,
+        74
+       ],
+       [
+        15,
+        90
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "987-2",
+   "base": "987-29",
+   "nom": "987, depuis 2009",
+   "forme": "porsche-cayman-987",
+   "couleurs": {
+    "sources": [
+     "coulbox"
+    ],
+    "liste": [
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Carrara White",
+      "teinte": "#eeeeea"
+     },
+     {
+      "nom": "Cream White",
+      "teinte": "#ece6d3"
+     },
+     {
+      "nom": "Speed Yellow",
+      "teinte": "#f2c200"
+     },
+     {
+      "nom": "Platinum Silver Metallic",
+      "teinte": "#a9abab"
+     },
+     {
+      "nom": "Meteor Grey Metallic",
+      "teinte": "#5b5d5e"
+     },
+     {
+      "nom": "Basalt Black Metallic",
+      "teinte": "#1c1d21"
+     },
+     {
+      "nom": "Aqua Blue Metallic",
+      "teinte": "#2b5f86"
+     },
+     {
+      "nom": "Ruby Red Metallic",
+      "teinte": "#7a1f2b"
+     },
+     {
+      "nom": "Amethyst Metallic",
+      "teinte": "#4d2f4f"
+     },
+     {
+      "nom": "Macadamia Metallic",
+      "teinte": "#5a4636"
+     },
+     {
+      "nom": "Racing Green Metallic",
+      "teinte": "#1f3d2e"
+     },
+     {
+      "nom": "Peridot Metallic",
+      "teinte": "#b7bf3c"
+     }
+    ]
+   },
+   "versions": {
+    "987-29": {
+     "sources": [
+      "bro11",
+      "us11"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "11,1 m",
+      "hauteur": "1 304 mm",
+      "voies": "1 491 / 1 534 mm",
+      "jantes": "17 pouces",
+      "pav": "205/55 ZR17",
+      "par": "235/50 ZR17",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.331,
+      "jante": 0.652,
+      "pneus": [
+       0.205,
+       0.235
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       58.8,
+       51.2
+      ],
+      "turbos": [
+       56.3,
+       72.7
+      ],
+      "hybride": [
+       34.7,
+       42.8
+      ],
+      "integrale": [
+       46.5,
+       53.3
+      ],
+      "boite": [
+       74.2,
+       69.5
+      ],
+      "aileron": [
+       15,
+       50.9
+      ],
+      "moteurArriere": [
+       67.7,
+       59.6
+      ],
+      "moteurAvant": [
+       32.1,
+       34.2
+      ],
+      "batterie": [
+       40.3,
+       61.1
+      ],
+      "freins": [
+       56.5,
+       76.6
+      ],
+      "jantes": [
+       20.1,
+       56.9
+      ],
+      "suspension": [
+       76.6,
+       48.3
+      ],
+      "directionArriere": [
+       69.7,
+       77.5
+      ],
+      "sieges": [
+       42,
+       33.3
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-987-29",
+      "width": 1920,
+      "height": 1219,
+      "alt": "Porsche Cayman noir après le restylage de 2009, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Thomas doerfer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayman_Facelift.JPG",
+      "edits": "détourée",
+      "neons": [
+       "#676365",
+       "#2c282a"
+      ],
+      "wheels": [
+       [
+        41,
+        93
+       ],
+       [
+        5,
+        58
+       ],
+       [
+        88,
+        93
+       ]
+      ]
+     }
+    },
+    "987-s": {
+     "sources": [
+      "bro11",
+      "us11"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "11,1 m",
+      "hauteur": "1 306 mm",
+      "voies": "1 486 / 1 529 mm",
+      "jantes": "18 pouces",
+      "pav": "235/40 ZR18",
+      "par": "265/40 ZR18",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,4 litres atmosphérique, 320 ch, au lieu du 2,9 litres atmosphérique de 265 ch",
+      "freins": "Étriers rouges",
+      "jantes": "Jantes de 18 pouces au lieu de 17 pouces, pneus de 235 et 265 mm de large"
+     },
+     "schema": {
+      "rayon": 0.329,
+      "jante": 0.696,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       58.8,
+       51.2
+      ],
+      "turbos": [
+       56.3,
+       72.7
+      ],
+      "hybride": [
+       34.7,
+       42.8
+      ],
+      "integrale": [
+       46.5,
+       53.3
+      ],
+      "boite": [
+       74.2,
+       69.5
+      ],
+      "aileron": [
+       15,
+       50.9
+      ],
+      "moteurArriere": [
+       67.7,
+       59.7
+      ],
+      "moteurAvant": [
+       32.1,
+       34.3
+      ],
+      "batterie": [
+       40.3,
+       61.1
+      ],
+      "freins": [
+       56.5,
+       76.7
+      ],
+      "jantes": [
+       20.1,
+       57
+      ],
+      "suspension": [
+       76.6,
+       48.3
+      ],
+      "directionArriere": [
+       69.7,
+       77.5
+      ],
+      "sieges": [
+       42,
+       33.3
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-987-s",
+      "width": 1920,
+      "height": 642,
+      "alt": "Porsche Cayman S gris de 2009, vue de profil",
+      "kind": "detouree",
+      "author": "The Car Spy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2009_Porsche_Cayman_S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a8aaad",
+       "#8c9096"
+      ],
+      "wheels": [
+       [
+        20,
+        97
+       ],
+       [
+        84,
+        95
+       ],
+       [
+        20,
+        97
+       ]
+      ]
+     }
+    },
+    "987-r": {
+     "sources": [
+      "adcr",
+      "crpr"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Châssis sport, caisse abaissée de 20 mm",
+      "direction": "Non",
+      "braquage": "11,1 m",
+      "hauteur": "1 285 mm",
+      "voies": "1 490 / 1 530 mm",
+      "jantes": "19 pouces, allégées",
+      "pav": "235/35 ZR19",
+      "par": "265/35 ZR19",
+      "disques": "318 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": "Aileron arrière fixe, portes en aluminium",
+      "sieges": "Baquets en fibre de carbone",
+      "interieur": "Sangles à la place des poignées de porte, sans système audio"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,4 litres atmosphérique, 330 ch, au lieu du 2,9 litres atmosphérique de 265 ch",
+      "aileron": "Aileron arrière fixe",
+      "suspension": "Châssis sport, caisse abaissée de 20 mm",
+      "jantes": "Jantes de 19 pouces au lieu de 17 pouces, pneus de 235 et 265 mm de large",
+      "sieges": "Sièges baquets en fibre de carbone"
+     },
+     "schema": {
+      "rayon": 0.329,
+      "jante": 0.734,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       318,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       58.8,
+       51.2
+      ],
+      "turbos": [
+       56.3,
+       72.7
+      ],
+      "hybride": [
+       34.7,
+       42.8
+      ],
+      "integrale": [
+       46.5,
+       53.3
+      ],
+      "boite": [
+       74.2,
+       69.5
+      ],
+      "aileron": [
+       74.9,
+       53.4
+      ],
+      "moteurArriere": [
+       67.7,
+       59.7
+      ],
+      "moteurAvant": [
+       32.1,
+       34.3
+      ],
+      "batterie": [
+       40.3,
+       61.1
+      ],
+      "freins": [
+       56.5,
+       76.7
+      ],
+      "jantes": [
+       20.1,
+       57
+      ],
+      "suspension": [
+       76.6,
+       48.3
+      ],
+      "directionArriere": [
+       69.7,
+       77.5
+      ],
+      "sieges": [
+       42,
+       33.3
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-987-r",
+      "width": 1920,
+      "height": 1148,
+      "alt": "Porsche Cayman R vert de 2011, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2011_Porsche_Cayman_R_%2864294%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#bdcb6d",
+       "#9dae3e"
+      ],
+      "wheels": [
+       [
+        67,
+        93
+       ],
+       [
+        96,
+        56
+       ],
+       [
+        6,
+        82
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "981",
+   "base": "981-27",
+   "forme": "porsche-cayman-981",
+   "couleurs": {
+    "sources": [
+     "coulbox"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Racing Yellow",
+      "teinte": "#f4c400"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Platinum Silver Metallic",
+      "teinte": "#a9abab"
+     },
+     {
+      "nom": "Rhodium Silver Metallic",
+      "teinte": "#8f9294"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Agate Grey Metallic",
+      "teinte": "#5a5d5f"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Basalt Black Metallic",
+      "teinte": "#1c1d21"
+     },
+     {
+      "nom": "Dark Blue Metallic",
+      "teinte": "#1c2a48"
+     },
+     {
+      "nom": "Sapphire Blue Metallic",
+      "teinte": "#1f4fa0"
+     },
+     {
+      "nom": "Mahogany Metallic",
+      "teinte": "#4a2a24"
+     },
+     {
+      "nom": "Cognac Metallic",
+      "teinte": "#7c5a3f"
+     }
+    ]
+   },
+   "versions": {
+    "981-27": {
+     "sources": [
+      "us14"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "11 m",
+      "hauteur": null,
+      "voies": "1 527 / 1 537 mm",
+      "jantes": "18 pouces",
+      "pav": "235/45 ZR18",
+      "par": "265/45 ZR18",
+      "disques": "315 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.67,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       315,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-981",
+      "width": 1694,
+      "height": 749,
+      "alt": "Porsche Cayman noire de 2013, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "M 93",
+      "license": "CC BY-SA 3.0 (Allemagne)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayman_%28II%29_%E2%80%93_Frontansicht%2C_1._Juni_2013%2C_D%C3%BCsseldorf.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#768497",
+       "#313b4a"
+      ],
+      "wheels": [
+       [
+        44,
+        99.5
+       ],
+       [
+        6,
+        78
+       ],
+       [
+        82,
+        92
+       ]
+      ]
+     }
+    },
+    "981-s": {
+     "sources": [
+      "us14",
+      "ad981s"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "11 m",
+      "hauteur": "1 295 mm",
+      "voies": "1 527 / 1 539 mm",
+      "jantes": "19 pouces",
+      "pav": "235/40 ZR19",
+      "par": "265/40 ZR19",
+      "disques": "330 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,4 litres atmosphérique, 325 ch, au lieu du 2,7 litres atmosphérique de 275 ch",
+      "freins": "Disques de 330 / 299 mm au lieu de 315 / 299",
+      "jantes": "Jantes de 19 pouces au lieu de 18 pouces, pneus de 235 et 265 mm de large"
+     },
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.707,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       330,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-981-s",
+      "width": 1887,
+      "height": 1028,
+      "alt": "Porsche Cayman S jaune de la génération 981, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_981c_Cayman_S_Racing_Yellow_%281%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e5d673",
+       "#d6c145"
+      ],
+      "wheels": [
+       [
+        27,
+        99
+       ],
+       [
+        4,
+        72
+       ],
+       [
+        92,
+        90
+       ]
+      ]
+     }
+    },
+    "981-gts": {
+     "sources": [
+      "gts15",
+      "ad981g",
+      "gtseq"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Amortisseurs pilotés (PASM) de série",
+      "direction": "Non",
+      "braquage": "11 m",
+      "hauteur": "1 284 mm",
+      "voies": "1 527 / 1 539 mm",
+      "jantes": "20 pouces, Carrera S",
+      "pav": "235/35 ZR20",
+      "par": "265/35 ZR20",
+      "disques": "330 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Boucliers propres à la GTS, phares noircis, sorties d’échappement noires",
+      "sieges": "Sport Plus, centre en Alcantara",
+      "interieur": "Volant, console et ciel de toit en Alcantara"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,4 litres atmosphérique, 340 ch, au lieu du 2,7 litres atmosphérique de 275 ch",
+      "suspension": "Amortisseurs pilotés (PASM) de série",
+      "freins": "Disques de 330 / 299 mm au lieu de 315 / 299",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 235 et 265 mm de large",
+      "sieges": "Sièges Sport Plus, centre en Alcantara"
+     },
+     "schema": {
+      "rayon": 0.342,
+      "jante": 0.744,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       330,
+       299
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.6
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-981-gts",
+      "width": 1920,
+      "height": 769,
+      "alt": "Porsche Cayman GTS vert de 2015, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2015_Porsche_Cayman_GTS_S-A_3.4_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#65cfa1",
+       "#3cc275"
+      ],
+      "wheels": [
+       [
+        50,
+        98
+       ],
+       [
+        7,
+        80
+       ],
+       [
+        92,
+        84
+       ]
+      ]
+     }
+    },
+    "981-gt4": {
+     "sources": [
+      "us16g",
+      "gt4pr"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Éléments repris de la 911 GT3, caisse abaissée de 30 mm",
+      "direction": "Non",
+      "braquage": "11,4 m",
+      "hauteur": null,
+      "voies": "1 539 / 1 533 mm",
+      "jantes": "20 pouces",
+      "pav": "245/35 ZR20",
+      "par": "295/30 ZR20",
+      "disques": "380 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Grand aileron arrière fixe",
+      "sieges": "Sport, cuir et Alcantara",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,8 litres atmosphérique, 385 ch, au lieu du 2,7 litres atmosphérique de 275 ch",
+      "boite": "Boîte manuelle à 6 rapports uniquement",
+      "aileron": "Grand aileron fixe",
+      "suspension": "Éléments repris de la 911 GT3, caisse abaissée de 30 mm",
+      "freins": "Disques de 380 / 380 mm au lieu de 315 / 299, six pistons à l’avant",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 245 et 295 mm de large",
+      "sieges": "Sièges sport en cuir et Alcantara"
+     },
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.745,
+      "pneus": [
+       0.245,
+       0.295
+      ],
+      "disques": [
+       380,
+       380
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "boite",
+       "aileron",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       75.5,
+       43.1
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-981-gt4",
+      "width": 1538,
+      "height": 663,
+      "alt": "Porsche Cayman GT4 verte de 2016, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2016_Porsche_Cayman_GT4_%2827086%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#80b7b5",
+       "#138566"
+      ],
+      "wheels": [
+       [
+        37,
+        99
+       ],
+       [
+        7,
+        87
+       ],
+       [
+        88,
+        95
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "718",
+   "base": "718-20",
+   "forme": "porsche-cayman-981",
+   "couleurs": {
+    "sources": [
+     "coulbox"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Racing Yellow",
+      "teinte": "#f4c400"
+     },
+     {
+      "nom": "Crayon",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Chalk",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Lava Orange",
+      "teinte": "#e8501f"
+     },
+     {
+      "nom": "Miami Blue",
+      "teinte": "#1fa6cf"
+     },
+     {
+      "nom": "Shark Blue",
+      "teinte": "#1d6fc4"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Agate Grey Metallic",
+      "teinte": "#5a5d5f"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Gentian Blue Metallic",
+      "teinte": "#1f3a5f"
+     },
+     {
+      "nom": "Night Blue Metallic",
+      "teinte": "#1b2740"
+     },
+     {
+      "nom": "Frozen Berry Metallic",
+      "teinte": "#b79aa6"
+     }
+    ]
+   },
+   "versions": {
+    "718-20": {
+     "sources": [
+      "cat718",
+      "us718c"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "10,98 m",
+      "hauteur": "1 295 mm",
+      "voies": "1 515 / 1 532 mm",
+      "jantes": "18 pouces",
+      "pav": "235/45 ZR18",
+      "par": "265/45 ZR18",
+      "disques": "330 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.67,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       330,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 4,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-718-20",
+      "width": 1920,
+      "height": 1043,
+      "alt": "Porsche 718 Cayman blanc de 2018, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_2.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c1cacc",
+       "#abbfce"
+      ],
+      "wheels": [
+       [
+        62,
+        99
+       ],
+       [
+        96,
+        62
+       ],
+       [
+        10,
+        82
+       ]
+      ]
+     }
+    },
+    "718-s": {
+     "sources": [
+      "cat718",
+      "us718c"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "MacPherson à l’avant et à l’arrière",
+      "direction": "Non",
+      "braquage": "10,98 m",
+      "hauteur": "1 295 mm",
+      "voies": "1 515 / 1 540 mm",
+      "jantes": "19 pouces",
+      "pav": "235/40 ZR19",
+      "par": "265/40 ZR19",
+      "disques": "330 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 2,5 litres turbo, 350 ch, au lieu du 2,0 litres turbo de 300 ch",
+      "freins": "Étriers rouges",
+      "jantes": "Jantes de 19 pouces au lieu de 18 pouces, pneus de 235 et 265 mm de large"
+     },
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.707,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       330,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 4,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-718",
+      "width": 1524,
+      "height": 725,
+      "alt": "Porsche 718 Cayman S rouge de 2022, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e3606b",
+       "#a82e33"
+      ],
+      "wheels": [
+       [
+        54,
+        99.5
+       ],
+       [
+        8,
+        67
+       ],
+       [
+        85,
+        96
+       ]
+      ]
+     }
+    },
+    "718-gts": {
+     "sources": [
+      "cat718",
+      "gts25c"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Amortisseurs pilotés (PASM), caisse abaissée de 10 mm",
+      "direction": "Non",
+      "braquage": "10,98 m",
+      "hauteur": "1 286 mm",
+      "voies": "1 527 / 1 534 mm",
+      "jantes": "20 pouces, Carrera S noir satiné",
+      "pav": "235/35 ZR20",
+      "par": "265/35 ZR20",
+      "disques": "330 / 299 mm",
+      "pistons": "4 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 2,5 litres turbo, 365 ch, au lieu du 2,0 litres turbo de 300 ch",
+      "suspension": "Amortisseurs pilotés (PASM), caisse abaissée de 10 mm",
+      "freins": "Étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 235 et 265 mm de large"
+     },
+     "schema": {
+      "rayon": 0.342,
+      "jante": 0.744,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       330,
+       299
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 4,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.6
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-718-gts",
+      "width": 1920,
+      "height": 907,
+      "alt": "Porsche 718 Cayman GTS gris craie de 2018, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_GTS_2.5.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#dcdbde",
+       "#9fa4ab"
+      ],
+      "wheels": [
+       [
+        45,
+        98
+       ],
+       [
+        7,
+        68
+       ],
+       [
+        91,
+        94
+       ]
+      ]
+     }
+    },
+    "718-gts4": {
+     "sources": [
+      "gts40",
+      "gts40td",
+      "gts40us"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Amortisseurs pilotés (PASM), caisse abaissée de 20 mm",
+      "direction": "Non",
+      "braquage": "10,98 m",
+      "hauteur": "1 276 mm",
+      "voies": "1 527 / 1 535 mm",
+      "jantes": "20 pouces, dix branches noir satiné",
+      "pav": "235/35 ZR20",
+      "par": "265/35 ZR20",
+      "disques": "350 / 330 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Bouclier avant en partie noir, phares et feux assombris",
+      "sieges": "Sport Plus, centre en Alcantara noir",
+      "interieur": "Volant, console, levier et ciel de toit en Alcantara"
+     },
+     "reperes": {
+      "moteur": "Six-cylindres 4,0 litres atmosphérique, 400 ch, au lieu du quatre-cylindres 2,0 litres turbo de 300 ch",
+      "suspension": "Amortisseurs pilotés (PASM), caisse abaissée de 20 mm",
+      "freins": "Disques de 350 / 330 mm au lieu de 330 / 299, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 235 et 265 mm de large",
+      "sieges": "Sièges Sport Plus, centre en Alcantara"
+     },
+     "schema": {
+      "rayon": 0.342,
+      "jante": 0.744,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       350,
+       330
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       14.7,
+       50.7
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.6
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-718-gts4",
+      "width": 1920,
+      "height": 977,
+      "alt": "Porsche 718 Cayman GTS 4.0 rose givré de 2022, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_GTS_4.0.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#b2a8ba",
+       "#aa9bac"
+      ],
+      "wheels": [
+       [
+        39,
+        97
+       ],
+       [
+        5,
+        62
+       ],
+       [
+        91,
+        93
+       ]
+      ]
+     }
+    },
+    "718-gt4": {
+     "sources": [
+      "pag718g",
+      "pi19"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Châssis sport réglable et piloté (PASM), caisse abaissée de 30 mm",
+      "direction": "Non",
+      "braquage": "11,4 m",
+      "hauteur": "1 269 mm",
+      "voies": "1 538 / 1 534 mm",
+      "jantes": "20 pouces",
+      "pav": "245/35 ZR20",
+      "par": "295/30 ZR20",
+      "disques": "380 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": "Grand aileron arrière fixe",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Six-cylindres 4,0 litres atmosphérique, 420 ch, au lieu du quatre-cylindres 2,0 litres turbo de 300 ch",
+      "aileron": "Grand aileron fixe",
+      "suspension": "Châssis sport réglable et piloté (PASM), caisse abaissée de 30 mm",
+      "freins": "Disques de 380 / 380 mm au lieu de 330 / 299, six pistons à l’avant",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 245 et 295 mm de large"
+     },
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.745,
+      "pneus": [
+       0.245,
+       0.295
+      ],
+      "disques": [
+       380,
+       380
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "freins",
+       "jantes"
+      ],
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       75.5,
+       43.1
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-718-gt4",
+      "width": 1920,
+      "height": 996,
+      "alt": "Porsche 718 Cayman GT4 noir de 2021, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2021_Porsche_718_Cayman_GT4_%2890368%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#9ca8b6",
+       "#6f737d"
+      ],
+      "wheels": [
+       [
+        61,
+        92
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        6,
+        88
+       ]
+      ]
+     }
+    },
+    "718-rs": {
+     "sources": [
+      "rsus",
+      "rsdp"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2",
+      "suspension": "Châssis réglable et piloté (PASM), caisse abaissée de 30 mm",
+      "direction": "Non",
+      "braquage": "11,4 m",
+      "hauteur": "1 267 mm",
+      "voies": "1 544 / 1 542 mm",
+      "jantes": "20 pouces, en aluminium forgé",
+      "pav": "245/35 ZR20",
+      "par": "295/30 ZR20",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Capot en fibre de carbone à deux prises d’air, aileron en fibre de carbone tenu par le dessus",
+      "sieges": "Baquets en fibre de carbone",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Six-cylindres 4,0 litres atmosphérique, 500 ch, au lieu du quatre-cylindres 2,0 litres turbo de 300 ch",
+      "boite": "Boîte PDK à 7 rapports uniquement",
+      "aileron": "Aileron fixe en fibre de carbone, réglable",
+      "suspension": "Châssis réglable et piloté (PASM), caisse abaissée de 30 mm",
+      "freins": "Disques de 408 / 380 mm au lieu de 330 / 299, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 pouces au lieu de 18 pouces, pneus de 245 et 295 mm de large",
+      "sieges": "Sièges baquets en fibre de carbone"
+     },
+     "schema": {
+      "rayon": 0.341,
+      "jante": 0.745,
+      "pneus": [
+       0.245,
+       0.295
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "cylindres": 6,
+      "rouge": [
+       "moteur",
+       "boite",
+       "aileron",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       59.4,
+       51.7
+      ],
+      "turbos": [
+       57,
+       73.2
+      ],
+      "hybride": [
+       34.4,
+       42.6
+      ],
+      "integrale": [
+       46.6,
+       53.4
+      ],
+      "boite": [
+       75,
+       70
+      ],
+      "aileron": [
+       75.5,
+       43.1
+      ],
+      "moteurArriere": [
+       68.4,
+       59.6
+      ],
+      "moteurAvant": [
+       31.8,
+       33.7
+      ],
+      "batterie": [
+       40.5,
+       61.2
+      ],
+      "freins": [
+       57.2,
+       76.7
+      ],
+      "jantes": [
+       19.9,
+       56.3
+      ],
+      "suspension": [
+       77.3,
+       48.7
+      ],
+      "directionArriere": [
+       70.4,
+       78
+      ],
+      "sieges": [
+       42.1,
+       33.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/cayman-718-gt4rs",
+      "width": 1335,
+      "height": 724,
+      "alt": "Porsche 718 Cayman GT4 RS prune et noire, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_RS_%2854911965788%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c3bab3",
+       "#96687b"
+      ],
+      "wheels": [
+       [
+        25,
+        99.5
+       ],
+       [
+        7,
+        85
+       ],
+       [
+        90,
+        99
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}
