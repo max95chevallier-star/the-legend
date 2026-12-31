@@ -4470,9 +4470,9 @@
         "source": "ams991"
       },
       "gearbox": {
-        "value": "Manuelle, 7 rapports",
+        "value": "Manuelle ou PDK, 7 rapports",
         "verified": true,
-        "source": "ams991"
+        "source": "c991"
       },
       "zeroToHundredS": {
         "value": 4.8,
@@ -4871,8 +4871,9 @@
         "source": "wiki991"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3436,
+        "verified": true,
+        "source": "ta991"
       },
       "powerCh": {
         "value": 350,
@@ -4880,8 +4881,9 @@
         "source": "wiki991"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 390,
+        "verified": true,
+        "source": "ta991"
       },
       "gearbox": {
         "value": "Manuelle ou PDK, 7 rapports",
@@ -4925,8 +4927,9 @@
         "source": "wiki991"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "ta991"
       },
       "powerCh": {
         "value": 400,
@@ -4934,8 +4937,9 @@
         "source": "wiki991"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 440,
+        "verified": true,
+        "source": "ta991"
       },
       "gearbox": {
         "value": "Manuelle ou PDK, 7 rapports",
@@ -4979,8 +4983,9 @@
         "source": "wiki991"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3800,
+        "verified": true,
+        "source": "tag991"
       },
       "powerCh": {
         "value": 430,
@@ -4988,8 +4993,9 @@
         "source": "wiki991"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 440,
+        "verified": true,
+        "source": "tag991"
       },
       "gearbox": {
         "value": "Manuelle ou PDK, 7 rapports",
@@ -7510,17 +7516,227 @@
       "accessed": "2026-12-31"
     },
     {
-      "id": "coul992",
-      "title": "911, les couleurs par génération",
-      "publisher": "CarWhere",
-      "url": "https://www.carwhere.com/porsche/colors/911",
-      "accessed": "2026-12-31"
-    },
-    {
       "id": "coul9922",
       "title": "911 (2024), carrosserie et couleurs",
       "publisher": "Porsche Newsroom",
       "url": "https://newsroom.porsche.com/en/press-kits/911/Exterior--design-and-body.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b991",
+      "title": "911 (2011), brochure officielle",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/911-991.1-Carrera-2011-09-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c991",
+      "title": "911 Carrera (2011), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:269452dc-fbc5-4684-8ae2-1bae59290fd7/Specifications_911_Carrera_Coupe.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s991",
+      "title": "911 Carrera et Carrera S (2013), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:e1638451-d7dc-4f0e-a00d-b169cf342b86/2013_911_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts991",
+      "title": "911 Carrera GTS (2015), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c944dc62-e433-4c19-b452-436054dcf22a/2015_911_Carrera_GTS_Technical_Specs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts991n",
+      "title": "911 Carrera GTS (2014)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-911-carrera-gts-models-10756.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ta991",
+      "title": "911 Targa 4 et 4S (2014), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:77b0aa7b-528a-44a0-9ee9-ea21d8fdf206/2014_Tech_Specs_Porsche_911_Targa_Models.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tag991",
+      "title": "911 Targa 4 GTS (2016), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:3ba1db4b-1b18-4733-8f0f-b6973f2ffc0a/2016_911_Targa_4_GTS_Technical_Data.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt3991",
+      "title": "911 GT3 (2013), dossier de presse",
+      "publisher": "PistonHeads",
+      "url": "https://www.pistonheads.com/news/general-pistonheads/991-gt3-full-press-pack/27250",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs991",
+      "title": "911 GT3 RS (2016), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:74e87472-d397-41a8-bb7b-b8c66b082103/2016_Porsche_911_GT3_RS_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs991n",
+      "title": "911 GT3 RS (2015)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-gt3-rs-race-car-circuit-racetrack-everyday-driving-2015-10051.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "r991",
+      "title": "911 R (2016), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:2b3da612-12ca-4458-b37f-22da99433cd7/2016_911_R_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "r991n",
+      "title": "911 R (2016)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-r-geneva-international-motor-show-12266.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t991",
+      "title": "911 Turbo et Turbo S (2014), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c8180368-6470-4846-8350-38aee7990971/2014_911_Turbo_and_Turbo_S_Technical_Specifications_Final_Aug_2013.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t991n",
+      "title": "911 Turbo (2013), communiqué",
+      "publisher": "Automotive World",
+      "url": "https://www.automotiveworld.com/news-releases/new-porsche-911-turbo-raises-the-bar/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c9912",
+      "title": "911 Carrera et Carrera S (2017), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:8a8a3990-34a8-4ae0-a11e-f4bb53abd5e0/2017_911_Carrera_and_Carrera_S_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c9912n",
+      "title": "911 Carrera (2015)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-carrera-new-2015-11366.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts9912",
+      "title": "911 GTS (2017), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:48c46ea8-77ba-42f0-9891-ddff55e82cb4/PCNA18_1000_us.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts9912n",
+      "title": "911 GTS (2017)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-gts-new-models-2017-carrera-targa-13296.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ct991",
+      "title": "911 Carrera T (2018), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:5f199493-a856-4873-86c9-25fe706fdc6d/PCNA18_0997_us.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ct991n",
+      "title": "911 Carrera T (2017)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-carrera-t-puristic-performance-driving-pleasure-touring-14410.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt39912",
+      "title": "911 GT3 (2018), fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://www.stuttcars.com/?p=441294",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt39912n",
+      "title": "911 GT3 (2017)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-gt3-world-premiere-geneva-motor-show-gims-2017-13466.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs9912",
+      "title": "911 GT3 RS (2019), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:e00c2789-42c7-4dab-a818-a732003194b0/2019_911_GT3_RS_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs9912n",
+      "title": "911 GT3 RS (2018)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:89a80d43-57bf-4359-9a47-c1af9e7efd07/PM20180221e%20-%20A%20clear%20focus%20on%20motorsport_the%20new%20Porsche%20911%20GT3%20RS.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt2991",
+      "title": "911 GT2 RS (2018), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:7b4d72bf-075f-4af0-bdbc-88491ef75b14/PCNA18_0106_us.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sp991",
+      "title": "911 Speedster (2019), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:9fbf0567-424a-40bf-9cbf-fd6d17e0e313/PCNA19_0541_us.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sp991n",
+      "title": "911 Speedster (2019), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:295bb3cb-e53d-4d9f-a609-1d8b65875765/PAG_911Speedster_PM_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t9912",
+      "title": "911 Turbo et Turbo S (2017), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:71ee7b5f-5fe9-4f45-bc6a-3cfdf18b51d5/2017_911_Turbo_Technical_Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t9912n",
+      "title": "911 Turbo (2016)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-turbo-911-turbo-s-sportscar-12061.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tse991",
+      "title": "911 Turbo S Exclusive Series (2017)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-turbo-s-exclusive-series-porsche-exclusive-manufaktur-finished-by-hand-13806.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul992",
+      "title": "911, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/911",
       "accessed": "2026-12-31"
     }
   ],

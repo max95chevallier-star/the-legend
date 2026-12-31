@@ -237,7 +237,7 @@ function ecarter(points: Point[], min = 8): Point[] {
 function Fiche({ nom, role, version }: { nom: string; role: string; version: VersionComparee }) {
   return (
     <figure>
-      <div className="flex aspect-[8/5] items-end">
+      <div className="flex aspect-[13/9] items-end">
         {version.image ? (
           <div className="w-full">
             <Voiture image={version.image} sizes="(min-width: 768px) 40vw, 46vw" />
