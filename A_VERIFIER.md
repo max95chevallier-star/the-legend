@@ -517,16 +517,30 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Général : designers
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur Macan (252 ch) : 0 à 100 km/h, poids
-- Moteur Macan S (340 ch) : 0 à 100 km/h, poids
-- Moteur Macan GTS (360 ch) : 0 à 100 km/h, poids
-- Moteur Macan Turbo (400 ch) : 0 à 100 km/h, poids
-- Moteur Macan Turbo Performance : 0 à 100 km/h, poids, début
-- Moteur Macan S Diesel : 0 à 100 km/h, poids, fin
-- Moteur Macan : boîte, vitesse maximale, poids
-- Moteur Macan 4 : boîte, poids
-- Moteur Macan 4S : boîte, vitesse maximale, poids
+- Moteur Macan S Diesel : fin
+- Moteur Macan : boîte
+- Moteur Macan 4 : boîte
+- Moteur Macan 4S : boîte
+- Moteur Macan GTS : boîte, poids
 - Moteur Macan Turbo : boîte
+- Comparaison Macan (252 ch) (95b-1) : places, suspension, direction, interieur
+- Comparaison Macan S (340 ch) (95b-1) : places, direction
+- Comparaison Macan GTS (360 ch) (95b-1) : places, direction
+- Comparaison Macan Turbo (400 ch) (95b-1) : places, direction
+- Comparaison Macan Turbo Performance (95b-1) : places, direction, voies, exterieur, sieges, interieur, photo libre
+- Comparaison Macan S Diesel (95b-1) : places, direction, braquage, disques, pistons
+- Comparaison Macan (245 ch) (95b-2) : places, direction, voies, interieur
+- Comparaison Macan S (354 ch) (95b-2) : places, direction, etriers, interieur
+- Comparaison Macan GTS (380 ch) (95b-2) : places, direction, hauteur, voies
+- Comparaison Macan Turbo (440 ch) (95b-2) : places, direction, interieur
+- Comparaison Macan (265 ch) (95b-3) : places, direction, exterieur, sieges, interieur
+- Comparaison Macan S (380 ch) (95b-3) : places, direction, sieges, interieur
+- Comparaison Macan GTS (440 ch) (95b-3) : places, direction
+- Comparaison Macan (xab) : places, direction, pistons, etriers, exterieur, interieur
+- Comparaison Macan 4 (xab) : places, pistons, etriers, exterieur, interieur
+- Comparaison Macan 4S (xab) : places, direction, pistons, etriers, exterieur, interieur
+- Comparaison Macan GTS (xab) : places, braquage, hauteur, voies, pav, par, disques, pistons, etriers
+- Comparaison Macan Turbo (xab) : places, pistons, etriers, sieges
 
 ### Panamera
 

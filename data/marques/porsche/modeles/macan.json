@@ -216,8 +216,9 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.7,
+        "verified": true,
+        "source": "a20"
       },
       "topSpeedKmh": {
         "value": 229,
@@ -225,8 +226,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1770,
+        "verified": true,
+        "source": "a20"
       },
       "from": {
         "value": 2016,
@@ -271,8 +273,9 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.4,
+        "verified": true,
+        "source": "as"
       },
       "topSpeedKmh": {
         "value": 254,
@@ -280,8 +283,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1865,
+        "verified": true,
+        "source": "as"
       },
       "from": {
         "value": 2014,
@@ -326,8 +330,9 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 5.2,
+        "verified": true,
+        "source": "agts"
       },
       "topSpeedKmh": {
         "value": 256,
@@ -335,8 +340,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1895,
+        "verified": true,
+        "source": "agts"
       },
       "from": {
         "value": 2015,
@@ -381,8 +387,9 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.8,
+        "verified": true,
+        "source": "at"
       },
       "topSpeedKmh": {
         "value": 266,
@@ -390,8 +397,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1925,
+        "verified": true,
+        "source": "at"
       },
       "from": {
         "value": 2014,
@@ -436,21 +444,24 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 4.4,
+        "verified": true,
+        "source": "tp16"
       },
       "topSpeedKmh": {
-        "value": 270,
+        "value": 272,
         "verified": true,
-        "source": "w"
+        "source": "tp16"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1925,
+        "verified": true,
+        "source": "atp"
       },
       "from": {
-        "value": null,
-        "verified": false
+        "value": 2016,
+        "verified": true,
+        "source": "tp16"
       },
       "to": {
         "value": 2018,
@@ -490,8 +501,9 @@
         "source": "w"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 6.3,
+        "verified": true,
+        "source": "asd"
       },
       "topSpeedKmh": {
         "value": 230,
@@ -499,8 +511,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1880,
+        "verified": true,
+        "source": "asd"
       },
       "from": {
         "value": 2014,
@@ -514,7 +527,7 @@
     },
     {
       "id": "1-20b",
-      "name": "Macan (253 ch)",
+      "name": "Macan (245 ch)",
       "generation": "95b",
       "family": "Essence",
       "energy": "essence",
@@ -529,9 +542,9 @@
         "source": "w"
       },
       "powerCh": {
-        "value": 253,
+        "value": 245,
         "verified": true,
-        "source": "w"
+        "source": "p18"
       },
       "torqueNm": {
         "value": 370,
@@ -606,9 +619,9 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 256,
+        "value": 254,
         "verified": true,
-        "source": "w"
+        "source": "ps18"
       },
       "weightKg": {
         "value": 1865,
@@ -663,9 +676,9 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 264,
+        "value": 261,
         "verified": true,
-        "source": "w"
+        "source": "g19"
       },
       "weightKg": {
         "value": 1910,
@@ -720,9 +733,9 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 272,
+        "value": 270,
         "verified": true,
-        "source": "w"
+        "source": "tdtb"
       },
       "weightKg": {
         "value": 1945,
@@ -780,9 +793,9 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 235,
+        "value": 232,
         "verified": true,
-        "source": "w"
+        "source": "td20"
       },
       "weightKg": {
         "value": 1845,
@@ -837,14 +850,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 256,
+        "value": 259,
         "verified": true,
-        "source": "w"
+        "source": "tds"
       },
       "weightKg": {
-        "value": 1865,
+        "value": 1930,
         "verified": true,
-        "source": "w"
+        "source": "tds"
       },
       "from": {
         "value": 2021,
@@ -894,9 +907,9 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": 270,
+        "value": 272,
         "verified": true,
-        "source": "w"
+        "source": "tdgts"
       },
       "weightKg": {
         "value": 1960,
@@ -946,12 +959,14 @@
         "source": "w"
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 220,
+        "verified": true,
+        "source": "teb"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2220,
+        "verified": true,
+        "source": "teb"
       },
       "from": {
         "value": 2024,
@@ -996,8 +1011,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 2330,
+        "verified": true,
+        "source": "te4"
       },
       "from": {
         "value": 2024,
@@ -1017,10 +1033,9 @@
         "source": "w"
       },
       "powerCh": {
-        "value": 449,
+        "value": 448,
         "verified": true,
-        "source": "w",
-        "note": "515 ch au démarrage."
+        "source": "te4s"
       },
       "torqueNm": {
         "value": 820,
@@ -1037,17 +1052,65 @@
         "source": "w"
       },
       "topSpeedKmh": {
+        "value": 240,
+        "verified": true,
+        "source": "te4s"
+      },
+      "weightKg": {
+        "value": 2345,
+        "verified": true,
+        "source": "te4s"
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-gts",
+      "name": "Macan GTS",
+      "generation": "xab",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "eg"
+      },
+      "powerCh": {
+        "value": 516,
+        "verified": true,
+        "source": "eg",
+        "note": "571 ch au démarrage."
+      },
+      "torqueNm": {
+        "value": 955,
+        "verified": true,
+        "source": "eg"
+      },
+      "gearbox": {
         "value": null,
         "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.8,
+        "verified": true,
+        "source": "eg"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "eg"
       },
       "weightKg": {
         "value": null,
         "verified": false
       },
       "from": {
-        "value": 2024,
+        "value": 2025,
         "verified": true,
-        "source": "w"
+        "source": "eg"
       }
     },
     {
@@ -1062,9 +1125,9 @@
         "source": "w"
       },
       "powerCh": {
-        "value": 585,
+        "value": 584,
         "verified": true,
-        "source": "w",
+        "source": "tet",
         "note": "639 ch au démarrage."
       },
       "torqueNm": {
@@ -1145,6 +1208,223 @@
       "title": "Porsche Macan",
       "publisher": "Wikipedia (de)",
       "url": "https://de.wikipedia.org/wiki/Porsche_Macan",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul",
+      "title": "Macan, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/macan",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "a20",
+      "title": "Macan 2.0 de 2016, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-macan-i-95b-2.0-252hp-pdk-25487",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "as",
+      "title": "Macan S de 2014, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-macan-i-95b-s-3.0-v6-340hp-pdk-21420",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "agts",
+      "title": "Macan GTS de 2015, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-macan-i-95b-gts-3.0-v6-360hp-dct-23182",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "at",
+      "title": "Macan Turbo de 2014, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-macan-i-95b-turbo-3.6-v6-400hp-pdk-21422",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "atp",
+      "title": "Macan Turbo Performance, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-macan-i-95b-turbo-3.6-v6-performance-440hp-pdk-26890",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "bs",
+      "title": "Macan S de 2018, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/porsche-macan-facelift-2018-s-3.0-v6-354hp-pdk-35049",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "asd",
+      "title": "Macan S Diesel, fiche technique",
+      "publisher": "Auto-Data",
+      "url": "https://www.auto-data.net/en/compare?carId1=21421",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b14",
+      "title": "Macan, brochure officielle de 2014",
+      "publisher": "Porsche",
+      "url": "https://australiancar.reviews/_pdfs/Porsche_Macan_2014_Brochure_201401.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us15",
+      "title": "Gamme Macan, fiche technique de 2015",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:d2d3f34c-33d8-49e2-85f4-c7b8ccb1b017/2015_Porsche_Macan_Models_Tech_Specs.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us17",
+      "title": "Gamme Macan, fiche technique de 2017",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:5c3a8aab-ba1b-4372-8052-bf157517f993/2017_Macan_Models_Technical_Data.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "dk16",
+      "title": "Le Macan à quatre cylindres de 2016, communiqué (en danois)",
+      "publisher": "Porsche",
+      "url": "https://www.mynewsdesk.com/dk/porsche/pressreleases/indstigningsmodel-med-4-cylindret-turbomotor-porsche-macan-1339060",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "g15",
+      "title": "Présentation du Macan GTS de 2015",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-macan-gts-sportscar-suv-11543.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tp16",
+      "title": "Macan Turbo avec pack Performance",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-macan-turbo-performance-package-12842.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "p18",
+      "title": "Lancement européen du Macan de 2018",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-macan-2018-launch-europe-premiere-paris-motor-show-compact-suv-turbochanged-petrol-engine-design-comfort-connectivity-driving-dynamics-16177.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ps18",
+      "title": "Présentation du Macan S de 2018",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-macan-s-v6-turbo-engine-compact-suv-power-16576.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "g19",
+      "title": "Présentation du Macan GTS de 2019",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2019/products/porsche-macan-gts-suv-sporty-19580.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us20",
+      "title": "Gamme Macan, fiche technique de 2020",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:345230e8-84c0-47c8-9c9f-864353db1751/2020_Macan_Technical_Data.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "b21",
+      "title": "Macan, brochure officielle de 2021 (États-Unis)",
+      "publisher": "Porsche",
+      "url": "https://www.stuttcars.com/wp-content/uploads/2022/02/Macan-Brochure-2021.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tdtb",
+      "title": "Macan Turbo, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:699435b8-f6b7-4ae6-a9eb-a2984f9e4650/PAG_MacanTurbo_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "td20",
+      "title": "Macan, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:b47ff7c0-5982-4f32-8831-b3eda1ad486e/PAG_Macan_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tds",
+      "title": "Macan S, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:220f634c-6b01-40bc-9cb4-4a5efa50ed44/PAG_MacanS_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tdgts",
+      "title": "Macan GTS, fiche technique de 2021",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:2d37daf0-4a15-4a3b-810b-f3c4b4a72c76/PAG_MacanGTS_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "p21",
+      "title": "Macan de 2021, les points forts",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AU/2021/products/porsche-macan-product-highlights-26306.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "us26",
+      "title": "Gamme Macan, fiche technique de 2026",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr%3A1d75f76f-bf06-4840-931b-06cfc25c1be7/20260106_Macan_TechSpecs.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "teb",
+      "title": "Macan électrique, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:6dd207f7-d364-42bd-9888-9d9c2664a6b8/pag-macan-electric-td-en.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "te4",
+      "title": "Macan 4 électrique, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:2464d712-2088-47e6-a54d-99d91a30caad/pag-macan-4-electric-td-en.pdf.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "te4s",
+      "title": "Macan 4S électrique, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:7f62fdfc-b10e-4508-8c20-4f96e8a0849e/pag-macan-4s-electric-td-de.pdf.PDF",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tet",
+      "title": "Macan Turbo électrique, fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://download.newsroom.porsche.com/dam/jcr:b1b5758e-afc4-49d4-b6ce-8a71a0577234/pag-macan-turbo-electric-td-en.pdf.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "eg",
+      "title": "Présentation du Macan GTS électrique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2025/products/porsche-macan-gts-electric-40880.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Macan électrique, dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:e8b68c29-8aa8-4eaa-9ce2-5cf6c846b927/EN_Pressemappe_Macan.pdf.PDF",
       "accessed": "2026-12-31"
     }
   ]

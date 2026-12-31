@@ -119,6 +119,8 @@ export const formes = {
   "porsche-cayenne-9ya": suv({ longueur: 4.918, large: 0.99, haut: 1.69, empattement: 2.895, coule: 0.04 }),
   "porsche-cayenne-9ya-coupe": suv({ longueur: 4.94, large: 0.995, haut: 1.64, empattement: 2.895, coule: 0.12 }),
   "porsche-cayenne-e4": suv({ longueur: 4.985, large: 0.99, haut: 1.67, empattement: 3.023, avant: 0.89, moteur: null, coule: 0.06 }),
+  "porsche-macan-95b": suv({ longueur: 4.69, large: 0.96, haut: 1.624, empattement: 2.807, avant: 0.9, coule: 0.06 }),
+  "porsche-macan-xab": suv({ longueur: 4.784, large: 0.969, haut: 1.622, empattement: 2.893, avant: 0.89, moteur: null, coule: 0.13 }),
   "porsche-panamera-970": berline({ longueur: 4.97, large: 0.965, haut: 1.418, empattement: 2.92 }),
   "porsche-panamera-971": berline({ longueur: 5.049, large: 0.968, haut: 1.423, empattement: 2.95, fuite: 0.03 }),
 };

@@ -132,19 +132,27 @@ window.dessiner = function (cv, W, H, f, o) {
     if (o.hybride) { const mh = m("hybride", metal); cyl([XR - 0.3, 0.34, 0], [XR - 0.2, 0.34, 0], 0.14, mh); box(0.28, 0.16, 0.42, mh, XF + 0.3, 0.36, 0); tube([[XF + 0.44, 0.36, -0.12], [0, 0.27, -0.16], [XR - 0.3, 0.36, -0.14]], 0.014, orange); }
   }
 
-  // ---- moteur en long à l'avant (SUV) : en V, boîte derrière, quatre roues motrices ----
+  // ---- moteur en long à l'avant (SUV) : en V ou quatre cylindres en ligne, boîte derrière, quatre roues motrices ----
   function moteurAvantEnV() {
-    const n = (o.cylindres ?? 6) / 2, pas = 0.13, L = n * pas + 0.06, my = hs > 0.1 ? 0.5 : 0.41, mo = m("moteur", metal), ms = m("moteur", sombre), mc = m("moteur", clair);
+    const ligne = o.cylindres === 4, n = ligne ? 4 : (o.cylindres ?? 6) / 2, pas = 0.13, L = n * pas + 0.06, my = hs > 0.1 ? 0.5 : 0.41, mo = m("moteur", metal), ms = m("moteur", sombre), mc = m("moteur", clair);
     box(L, 0.26, 0.3, mo, mx, my, 0); box(L * 0.8, 0.1, 0.24, ms, mx, my - 0.17, 0);
-    for (const c of [1, -1]) {
-      const banc = box(L, 0.26, 0.17, mo, mx, my + 0.19, c * 0.18); banc.rotation.x = c * 0.7;
-      const cache = box(L * 0.94, 0.07, 0.19, ms, mx, my + 0.31, c * 0.28); cache.rotation.x = c * 0.7;
-      for (let i = 0; i < n; i++) cyl([mx + (i - (n - 1) / 2) * pas, my + 0.12, c * 0.3], [mx + (i - (n - 1) / 2) * pas, my - 0.06, c * 0.34], 0.026, ms);
+    // quatre cylindres en ligne : une seule rangée, debout
+    if (ligne) {
+      box(L, 0.3, 0.2, mo, mx, my + 0.2, 0); box(L * 0.96, 0.08, 0.22, ms, mx, my + 0.38, 0);
+      for (let i = 0; i < 4; i++) { const x = mx + (i - 1.5) * pas; cyl([x, my + 0.2, 0.1], [x, my + 0.02, 0.22], 0.026, ms); cyl([x, my + 0.38, 0], [x, my + 0.45, 0], 0.03, mc); }
+      box(L * 0.8, 0.12, 0.12, mc, mx, my + 0.22, -0.18);
+    }
+    for (const c of ligne ? [1] : [1, -1]) {
+      if (!ligne) {
+        const banc = box(L, 0.26, 0.17, mo, mx, my + 0.19, c * 0.18); banc.rotation.x = c * 0.7;
+        const cache = box(L * 0.94, 0.07, 0.19, ms, mx, my + 0.31, c * 0.28); cache.rotation.x = c * 0.7;
+        for (let i = 0; i < n; i++) cyl([mx + (i - (n - 1) / 2) * pas, my + 0.12, c * 0.3], [mx + (i - (n - 1) / 2) * pas, my - 0.06, c * 0.34], 0.026, ms);
+      }
       // échappement jusqu'à l'arrière
       tube([[mx + 0.1, my - 0.12, c * 0.34], [mx + 0.6, 0.27, c * 0.26], [0.2 + f.decale, 0.25, c * 0.2], [XR - 0.35, 0.27, c * 0.22], [XR + 0.1, 0.3, c * 0.5], [XR + 0.62, 0.3, c * 0.5]], 0.028, metal);
       cyl([XR + 0.42, 0.31, c * 0.38], [XR + 0.42, 0.31, c * 0.62], 0.085, metal);
     }
-    box(L * 0.75, 0.09, 0.26, mc, mx, my + 0.36, 0);
+    if (!ligne) box(L * 0.75, 0.09, 0.26, mc, mx, my + 0.36, 0);
     // boîte, transmission aux quatre roues, réservoir
     const bx = mx + L / 2 + (o.hybride ? 0.2 : 0.05);
     cyl([bx, 0.46, 0], [bx + 0.14, 0.46, 0], 0.17, m("boite", metal)); box(0.62, 0.24, 0.26, m("boite", metal), bx + 0.42, 0.43, 0);

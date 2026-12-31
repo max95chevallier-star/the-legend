@@ -105,3 +105,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Comparaison du Cayenne : groupes 9pa-1, 9pa-2, 92a, 9ya-1, 9ya-2, e4. Silhouettes de SUV par `suv()` dans formes.mjs (`moteur: "avant"`, `cylindres` 6 ou 8, `hybride` = batterie
   sous le coffre). `schema.forme` change la silhouette d'une seule version (Turbo GT : `porsche-cayenne-9ya-coupe`). La S de 2023 fait 349 kW : 474 ch (fiche officielle), pas 475.
 - Comparaison de la Panamera : groupes 970-1, 970-2, 971, 976. Silhouettes par `berline()` dans formes.mjs ; `integrale: false` dans `schema` dessine une voiture à roues arrière motrices.
+- Comparaison du Macan : groupes 95b-1, 95b-2, 95b-3 (essence), xab (électrique, avec `reperes` propres : moteurs, batterie). `cylindres: 4` avec un moteur avant dessine un quatre-cylindres en ligne.
+  La base de 2018 fait 180 kW en Europe : 245 ch (lancement européen de Porsche), pas 253.
