@@ -1,0 +1,197 @@
+{
+  "slug": "804",
+  "brand": "porsche",
+  "name": "804",
+  "tagline": "La seule victoire",
+  "summary": "Une seule saison, une seule victoire en Grand Prix. En 1962, la 804 offre à Porsche son unique succès de constructeur en Formule 1.",
+  "types": [
+    "sportive"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1962,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1962,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "ferdinand-alexander-porsche"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "huit",
+      "title": "Huit cylindres à plat",
+      "from": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Après deux saisons avec des voitures dérivées de la 718, Porsche construit une vraie Formule 1. La 804 est fine et basse ; son huit-cylindres à plat de 1,5 litre est refroidi par une grande turbine. Hans Mezger participe à son dessin, F. A. Porsche dessine la carrosserie."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "rouen",
+      "title": "Rouen, 8 juillet 1962",
+      "from": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Au Grand Prix de France, disputé à Rouen-Les Essarts, Dan Gurney part sixième. Les favoris abandonnent l’un après l’autre, lui tient bon et gagne.",
+        "Une semaine plus tard, devant son public, près de Stuttgart, la 804 finit première et deuxième au circuit de la Solitude, une course hors championnat."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "depart",
+      "title": "La porte refermée",
+      "from": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Fin 1962, Porsche quitte la Formule 1. Elle coûte cher et n’apprend pas grand-chose pour les voitures de série, estime Ferry Porsche. La marque se consacre à l’endurance ; le reste de l’histoire lui donnera raison."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "804",
+      "name": "804",
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1494,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 180,
+        "verified": true,
+        "source": "w",
+        "note": "Environ 180 ch lors de sa première course."
+      },
+      "torqueNm": {
+        "value": 153,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 452,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [],
+  "production": {
+    "value": 4,
+    "verified": true,
+    "source": "w",
+    "note": "La quatrième n’a jamais couru."
+  },
+  "posterEngine": "804",
+  "images": [
+    {
+      "src": "/voitures/804",
+      "width": 1443,
+      "height": 671,
+      "alt": "Porsche 804 grise de Formule 1 sur la route, avec son pilote, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_804_Solitude_Revival_2022_1X7A0078.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#c6cfcb",
+        "#767167"
+      ],
+      "wheels": [
+        [
+          61,
+          99
+        ],
+        [
+          92,
+          79
+        ],
+        [
+          8,
+          99
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 804",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_804",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

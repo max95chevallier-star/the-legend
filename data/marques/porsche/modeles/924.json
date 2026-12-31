@@ -58,6 +58,11 @@
         "verified": true,
         "source": "tx"
       },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "tx"
+      },
       "paragraphs": [
         "Le moteur est à l’avant, la boîte de vitesses contre le pont arrière, et un tube rigide relie les deux. Les ingénieurs appellent cela « transaxle ». Le poids se partage presque également entre les roues, ce qui rend la voiture facile à placer.",
         "Harm Lagaay, à peine plus de vingt-cinq ans, dessine cette ligne basse aux phares escamotables, sous la direction d’Anatole Lapine. Le grand hayon vitré en fait aussi une Porsche pratique."

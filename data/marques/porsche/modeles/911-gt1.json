@@ -1,0 +1,253 @@
+{
+  "slug": "911-gt1",
+  "brand": "porsche",
+  "name": "911 GT1",
+  "tagline": "Une 911 seulement de nom",
+  "summary": "Porsche construit d’abord la voiture de course, puis les quelques exemplaires de route exigés par le règlement. En 1998, pour les 50 ans de la marque, la GT1 gagne Le Mans.",
+  "types": [
+    "supercar",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1996,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1998,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "tony-hatter"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "envers",
+      "title": "La méthode à l’envers",
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1997,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Pour courir en GT1, il faut une version de route. Porsche dessine donc un prototype à moteur central, lui donne les phares et l’avant de la 911, puis en vend une vingtaine d’exemplaires immatriculés. Norbert Singer dirige la technique, Tony Hatter signe la ligne.",
+        "Au Mans 1996, les deux GT1 finissent deuxième et troisième, premières de leur catégorie."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "cinquante",
+      "title": "Le cadeau des cinquante ans",
+      "from": {
+        "value": 1998,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1997, les deux voitures de l’usine mènent, puis abandonnent. Pour 1998, Porsche repart d’une feuille blanche, avec une coque en carbone.",
+        "Le 7 juin 1998, Allan McNish, Stéphane Ortelli et Laurent Aïello gagnent Le Mans, l’autre GT1 est deuxième. Porsche fête cette année-là ses cinquante ans. C’est sa seizième victoire dans l’épreuve."
+      ],
+      "sources": [
+        "w",
+        "lm98"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "course",
+      "name": "911 GT1",
+      "also": [
+        "GT1 Evo",
+        "GT1-98"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3164,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 600,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "route",
+      "name": "911 GT1 de route",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3164,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 544,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 600,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 308,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "route",
+      "name": "911 GT1 « Strassenversion »",
+      "kind": "serie-limitee",
+      "engine": "route",
+      "year": {
+        "value": 1997,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 20,
+        "verified": true,
+        "source": "w",
+        "note": "Environ vingt voitures, sans les deux prototypes."
+      },
+      "summary": "La voiture de course homologuée pour la route, avec un moteur ramené à 544 ch. Un seul exemplaire de route reprend la forme de 1998."
+    }
+  ],
+  "posterEngine": "course",
+  "images": [
+    {
+      "src": "/voitures/911-gt1",
+      "width": 1646,
+      "height": 708,
+      "alt": "Porsche 911 GT1 blanche numéro 26 de 1998, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Wei-Te Wong",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2016_%E4%B8%96%E7%95%8C%E6%96%B0%E8%BB%8A%E5%A4%A7%E5%B1%95_%2824164835882%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#abb2bd",
+        "#6a7d9a"
+      ],
+      "wheels": [
+        [
+          42,
+          84
+        ],
+        [
+          7,
+          60
+        ],
+        [
+          84,
+          97
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 911 GT1",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_GT1",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm98",
+      "title": "24 Heures du Mans 1998",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/1998_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

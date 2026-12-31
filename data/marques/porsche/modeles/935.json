@@ -1,0 +1,401 @@
+{
+  "slug": "935",
+  "brand": "porsche",
+  "name": "935",
+  "tagline": "La 911 au nez plat",
+  "summary": "Une silhouette de 911, tout le reste à refaire. La 935 gagne quatre titres mondiaux d’affilée et Le Mans au général, une chose qu’aucune voiture dérivée de la 911 n’avait faite.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1976,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1981,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "nez",
+      "title": "Lire entre les lignes",
+      "from": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le règlement impose la silhouette d’une voiture de série, mais laisse les ailes libres. Norbert Singer remarque que rien n’oblige à garder les phares en haut. Ils descendent dans le pare-chocs, le nez s’aplatit, et la voiture gagne des secondes.",
+        "La 935 emporte le championnat du monde des marques chaque année de 1976 à 1979."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "baleine",
+      "title": "La baleine blanche",
+      "from": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1978, Singer va au bout de l’idée. La caisse descend, l’arrière s’allonge, la voiture devient blanche et énorme : on la surnomme Moby Dick, comme la baleine du roman. Avec 750 à 845 ch, elle atteint 366 km/h."
+      ],
+      "sources": [
+        "w",
+        "pk2"
+      ]
+    },
+    {
+      "id": "kremer",
+      "title": "Le Mans par une équipe privée",
+      "from": {
+        "value": 1979,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "À Cologne, les frères Kremer améliorent la 935 à leur façon. Leur K3 gagne les 24 Heures du Mans 1979 sous une pluie battante, surtout grâce à Klaus Ludwig. L’année suivante, des clients du monde entier leur commandent la même.",
+        "En 370 participations, la 935 compte 123 victoires."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "76",
+      "name": "935",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2857,
+        "verified": true,
+        "source": "pk"
+      },
+      "powerCh": {
+        "value": 590,
+        "verified": true,
+        "source": "pk"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 340,
+        "verified": true,
+        "source": "pk"
+      },
+      "weightKg": {
+        "value": 970,
+        "verified": true,
+        "source": "pk"
+      },
+      "from": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "baby",
+      "name": "935/77 2.0 « Baby »",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1425,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 355,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1977,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "78",
+      "name": "935/78 « Moby Dick »",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, culasses à eau, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3211,
+        "verified": true,
+        "source": "pk2"
+      },
+      "powerCh": {
+        "value": 845,
+        "verified": true,
+        "source": "pk2",
+        "note": "750 ch en réglage d’endurance."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 366,
+        "verified": true,
+        "source": "pk2"
+      },
+      "weightKg": {
+        "value": 1025,
+        "verified": true,
+        "source": "pk2"
+      },
+      "from": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "k3",
+      "name": "935 K3",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": null,
+        "verified": false
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1979,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "k3",
+      "name": "935 K3",
+      "kind": "course",
+      "engine": "k3",
+      "year": {
+        "value": 1979,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 13,
+        "verified": true,
+        "source": "w",
+        "note": "Voitures complètes, sans les kits."
+      },
+      "summary": "Construite par l’équipe Kremer, victorieuse au Mans en 1979. Des kits permettent aussi de transformer une 935 plus ancienne."
+    },
+    {
+      "slug": "moby",
+      "name": "935/78 « Moby Dick »",
+      "kind": "course",
+      "engine": "78",
+      "year": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La plus rapide des voitures dérivées de la 911, avec son arrière interminable."
+    },
+    {
+      "slug": "2018",
+      "name": "935 (2018)",
+      "kind": "serie-limitee",
+      "year": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 77,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Un hommage réservé à la piste, dessiné sur la base d’une 911 moderne, pour les 70 ans de la marque."
+    }
+  ],
+  "posterEngine": "76",
+  "images": [
+    {
+      "src": "/voitures/935-k3",
+      "width": 1673,
+      "height": 1208,
+      "alt": "Porsche 935 K3 orange de 1980, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1980_Porsche_935_Kremer_K3.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#cf8c73",
+        "#fd621a"
+      ],
+      "wheels": [
+        [
+          80,
+          77
+        ],
+        [
+          97,
+          42
+        ],
+        [
+          25,
+          97
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 935",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_935",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Porsche 935",
+      "publisher": "Porsche",
+      "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-935-608.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk2",
+      "title": "Porsche 935/78 « Moby Dick »",
+      "publisher": "Porsche",
+      "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-935-78-moby-dick-612.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

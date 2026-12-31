@@ -1,0 +1,267 @@
+{
+  "slug": "919-hybrid",
+  "brand": "porsche",
+  "name": "919 Hybrid",
+  "tagline": "Le retour, en trois actes",
+  "summary": "Seize ans après la GT1, Porsche revient au Mans avec un quatre-cylindres et deux systèmes électriques. La 919 gagne trois fois de suite, puis part battre des records.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2014,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 2018,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "retour",
+      "title": "Tout réapprendre",
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2015,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le règlement de 2014 encourage les hybrides. Porsche choisit la solution la plus osée : un petit V4 turbo de 2 litres, un moteur électrique sur les roues avant, et une turbine qui récupère l’énergie de l’échappement.",
+        "La première saison sert à apprendre. En 2015, une troisième voiture confiée à Earl Bamber, Nico Hülkenberg et Nick Tandy gagne Le Mans. C’est la dix-septième victoire de Porsche, la première depuis 1998."
+      ],
+      "sources": [
+        "w",
+        "lm15"
+      ]
+    },
+    {
+      "id": "trois",
+      "title": "Trois sur trois",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2017,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 2016, la Toyota de tête s’arrête dans les toutes dernières minutes ; la 919 de Romain Dumas, Neel Jani et Marc Lieb gagne. En 2017, Bamber, Timo Bernhard et Brendon Hartley perdent plus d’une heure à changer un moteur électrique, remontent et finissent premiers.",
+        "La 919 ajoute trois titres mondiaux, pour les pilotes et pour la marque, de 2015 à 2017."
+      ],
+      "sources": [
+        "w",
+        "lm16"
+      ]
+    },
+    {
+      "id": "evo",
+      "title": "Sans règlement",
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Une fois retirée, une 919 est libérée de toutes ses limites. Le 29 juin 2018, Timo Bernhard boucle la Nordschleife en 5 min 19 s 546. Le vieux record de Stefan Bellof, sur 956, est battu de près de 52 secondes."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "lmp1",
+      "name": "919 Hybrid",
+      "energy": "hybride",
+      "layout": {
+        "value": "V4 turbo, deux systèmes électriques",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2000,
+        "verified": true,
+        "source": "w",
+        "note": "Environ 2 litres."
+      },
+      "powerCh": {
+        "value": 900,
+        "verified": true,
+        "source": "w",
+        "note": "Environ 900 ch, moteur électrique compris."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 875,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2017,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "evo",
+      "name": "919 Hybrid Evo",
+      "energy": "hybride",
+      "layout": {
+        "value": "V4 turbo, deux systèmes électriques",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2000,
+        "verified": true,
+        "source": "w",
+        "note": "Environ 2 litres."
+      },
+      "powerCh": {
+        "value": 1160,
+        "verified": true,
+        "source": "w",
+        "note": "854 kW, moteur électrique compris."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 849,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "evo",
+      "name": "919 Hybrid Evo",
+      "kind": "one-off",
+      "engine": "evo",
+      "year": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Libérée du règlement : plus d’appui, moins de poids, 1 160 ch, et le tour le plus rapide jamais fait sur la Nordschleife."
+    }
+  ],
+  "posterEngine": "lmp1",
+  "images": [
+    {
+      "src": "/voitures/919-hybrid",
+      "width": 1498,
+      "height": 523,
+      "alt": "Porsche 919 Hybrid blanche et noire numéro 2 de 2016, vue de profil",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_919_Hybrid_%282016%29_%2855082977438%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#e1dddd",
+        "#a79b9b"
+      ],
+      "wheels": [
+        [
+          12,
+          72
+        ],
+        [
+          77,
+          99
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 919 Hybrid",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_919_Hybrid",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm15",
+      "title": "24 Heures du Mans 2015",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/2015_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm16",
+      "title": "24 Heures du Mans 2016",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/2016_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

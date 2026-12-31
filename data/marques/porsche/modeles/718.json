@@ -1,0 +1,312 @@
+{
+  "slug": "718",
+  "brand": "porsche",
+  "name": "718",
+  "tagline": "Petite et redoutable",
+  "summary": "Moins de 600 kg, un quatre-cylindres d’à peine 1,5 litre et un palmarès de géante : Targa Florio, 12 Heures de Sebring, titres de la montagne. La 718 a même couru en Formule 1.",
+  "types": [
+    "sportive",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1957,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1964,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "rsk",
+      "title": "Un K dans le nom",
+      "from": {
+        "value": 1957,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La 718 reprend l’idée de la 550 : un moteur central, une carrosserie ouverte et très peu de poids. On l’appelle RSK. RS veut dire « RennSport », et le K rappelle la forme de sa nouvelle suspension.",
+        "En 1959, Edgar Barth et Wolfgang Seidel gagnent la Targa Florio, sur les petites routes de Sicile. La 718 emporte aussi le championnat d’Europe de la montagne en 1958 et 1959."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "sebring",
+      "title": "Le coup de Sebring",
+      "from": {
+        "value": 1960,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1961,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Avec 1,6 litre et 160 ch, la RS 60 affronte des voitures bien plus puissantes. Elle finit pourtant première et deuxième des 12 Heures de Sebring 1960, avec Hans Herrmann et Olivier Gendebien au volant de la gagnante. Quelques semaines plus tard, elle gagne aussi la Targa Florio."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "f1",
+      "title": "Des ailes en moins",
+      "from": {
+        "value": 1958,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1964,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le règlement de la Formule 2 permet d’engager une 718 au volant placé au milieu. Jean Behra gagne ainsi à Reims en 1958. Porsche en tire ensuite une vraie monoplace, la 718/2, qui passe en Formule 1 en 1961 : Dan Gurney y décroche trois deuxièmes places."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "rsk",
+      "name": "718 RSK",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1498,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 142,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 570,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1957,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1959,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "rs60",
+      "name": "718 RS 60",
+      "also": [
+        "RS 61"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 160,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1960,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1960,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "wrs",
+      "name": "718 W-RS",
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 240,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1961,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1964,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "rs60",
+      "name": "718 RS 60",
+      "kind": "course",
+      "engine": "rs60",
+      "year": {
+        "value": 1960,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Gagnante des 12 Heures de Sebring et de la Targa Florio la même année. Un Boxster lui rendra hommage en 2008."
+    },
+    {
+      "slug": "w-rs",
+      "name": "718 W-RS",
+      "kind": "one-off",
+      "engine": "wrs",
+      "year": {
+        "value": 1961,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "D’abord à quatre cylindres, puis avec le huit-cylindres de 2 litres. Edgar Barth en fait un champion de la montagne en 1963."
+    }
+  ],
+  "posterEngine": "rsk",
+  "images": [
+    {
+      "src": "/voitures/718-rsk",
+      "width": 1698,
+      "height": 866,
+      "alt": "Porsche 718 RSK grise numéro 60, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Lothar Spurzem",
+      "license": "CC BY-SA 3.0 (Allemagne)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_718_RSK_%282011-08-13_Sp%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#caced1",
+        "#a0a3a5"
+      ],
+      "wheels": [
+        [
+          51,
+          91
+        ],
+        [
+          7,
+          54
+        ],
+        [
+          88,
+          97
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 718",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_718",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "963",
+  "brand": "porsche",
+  "name": "963",
+  "tagline": "L’héritière",
+  "summary": "Un V8 issu de la 918, un châssis partagé avec d’autres et deux championnats à la fois. Depuis 2023, la 963 court en Amérique et dans le monde entier.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "production",
+  "yearStart": {
+    "value": 2023,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "deux",
+      "title": "Une voiture, deux championnats",
+      "from": {
+        "value": 2022,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Pour la première fois, un même règlement permet de courir au Mans et à Daytona. Porsche s’allie de nouveau à Penske. La coque est fournie par le Canadien Multimatic, le V8 descend de celui de la 918 Spyder, lui-même né dans la RS Spyder.",
+        "La 963 débute aux 24 Heures de Daytona 2023. Des équipes privées peuvent l’acheter, pour 2,9 millions de dollars."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "daytona",
+      "title": "Reine de Daytona",
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En janvier 2024, la 963 numéro 7 gagne les 24 Heures de Daytona, puis recommence en 2025 et en 2026. Il lui manque Le Mans : en 2025, elle termine deuxième, à 14 secondes de la Ferrari gagnante, après être partie du fond de sa catégorie."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "rsp",
+      "title": "Une plaque pour Roger",
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En juin 2025, Porsche montre une 963 capable de rouler sur route, à titre exceptionnel. Elle est faite pour Roger Penske, dont elle porte les initiales : gris argent dehors, cuir brun clair dedans, et la mécanique de la voiture de course."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "963",
+      "name": "963",
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo, hybride",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4593,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 680,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1030,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "rsp",
+      "name": "963 RSP",
+      "kind": "one-off",
+      "year": {
+        "value": 2025,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 1,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Un exemplaire unique construit pour Roger Penske, autorisé sur route dans certaines conditions."
+    }
+  ],
+  "posterEngine": "963",
+  "images": [
+    {
+      "src": "/voitures/963",
+      "width": 1717,
+      "height": 714,
+      "alt": "Porsche 963 blanche, rouge et noire de 2022, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_963.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#b77973",
+        "#963734"
+      ],
+      "wheels": [
+        [
+          73,
+          93
+        ],
+        [
+          96,
+          59
+        ],
+        [
+          14,
+          93
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 963",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_963",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

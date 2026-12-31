@@ -96,6 +96,49 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Général : prix de lancement
 - Moteur 550 / 1500 RS : 0 à 100 km/h
 
+### 718
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 718 RSK : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur 718 RS 60 : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 718 W-RS : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+
+### 804
+
+- Général : prix de lancement
+- Moteur 804 : boîte, 0 à 100 km/h
+
+### 904 Carrera GTS
+
+- Moteur 904 Carrera GTS : couple, boîte, 0 à 100 km/h
+- Moteur 904/8 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, début, fin
+- Édition 904 Bergspyder : année
+
+### 906 Carrera 6
+
+- Général : prix de lancement
+- Moteur 906 : couple, boîte, 0 à 100 km/h
+- Moteur 906/8 : puissance, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+
+### 908
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 908 à queue longue : couple, boîte, 0 à 100 km/h, poids
+- Moteur 908/02 Spyder : couple, boîte, 0 à 100 km/h, poids, fin
+- Moteur 908/03 Spyder : couple, boîte, 0 à 100 km/h
+- Moteur 908 Turbo : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+
+### 911 GT1
+
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 911 GT1 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 911 GT1 de route : boîte, poids
+
 ### 911
 
 - Moteur 911 2.0 : couple (Sources contradictoires)
@@ -206,6 +249,14 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur 917 K 4.9 : couple, boîte, 0 à 100 km/h, fin
 - Moteur 917/30 : couple, boîte, 0 à 100 km/h, fin
 
+### 919 Hybrid
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 919 Hybrid : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur 919 Hybrid Evo : couple, boîte, 0 à 100 km/h, vitesse maximale
+
 ### 924
 
 - Général : exemplaires produits
@@ -228,6 +279,24 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur 928 GTS : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
 - Édition 928 SE : année
 
+### 935
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 935 : couple, boîte, 0 à 100 km/h
+- Moteur 935/77 2.0 « Baby » : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 935/78 « Moby Dick » : couple, boîte, 0 à 100 km/h
+- Moteur 935 K3 : cylindrée, puissance, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+
+### 936
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 936 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 936/81 : couple, boîte, 0 à 100 km/h
+
 ### 944
 
 - Moteur 944 2.5 : vitesse maximale, poids, fin
@@ -238,11 +307,32 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur 944 Turbo S : cylindrée, boîte, 0 à 100 km/h, poids
 - Moteur 944 Turbo (250 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
 
+### 956
+
+- Général : designers
+- Général : prix de lancement
+- Moteur 956 : couple, 0 à 100 km/h
+
 ### 959
 
 - Général : designers (Wikipedia cite l’ingénieur Helmuth Bott ; auteur du dessin à confirmer)
 - Moteur 959 S : cylindrée, couple, boîte, 0 à 100 km/h, poids, début, fin
 - Édition 959 S : année
+
+### 962
+
+- Général : designers
+- Général : prix de lancement
+- Moteur 962 (IMSA) : couple, boîte, 0 à 100 km/h, fin
+- Moteur 962 (IMSA) 3.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 962 C : couple, boîte, 0 à 100 km/h
+
+### 963
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur 963 : couple, boîte, 0 à 100 km/h, vitesse maximale
 
 ### 968
 
@@ -386,6 +476,14 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur Panamera 4S E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
 - Moteur Panamera Turbo E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
 - Moteur Panamera Turbo S E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
+
+### RS Spyder
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur RS Spyder : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur RS Spyder Evo : couple, boîte, 0 à 100 km/h
 
 ### Taycan
 

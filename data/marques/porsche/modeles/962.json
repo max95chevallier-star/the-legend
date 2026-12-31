@@ -1,0 +1,331 @@
+{
+  "slug": "962",
+  "brand": "porsche",
+  "name": "962",
+  "tagline": "La voiture que tout le monde voulait",
+  "summary": "Une 956 au train avant avancé pour protéger les pieds du pilote. Construite à 91 exemplaires, la 962 gagne Le Mans et quatre championnats d’Amérique.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1984,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1991,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "pieds",
+      "title": "Une histoire de pieds",
+      "from": {
+        "value": 1984,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1985,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Aux États-Unis, la 956 est refusée : les pieds du pilote dépassent l’axe des roues avant. Porsche allonge donc l’empattement et renforce l’avant. La 962 naît de cette règle de sécurité, et l’Europe l’adopte à son tour en 1985 sous le nom de 962 C."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "deux",
+      "title": "Bell, Stuck et Holbert",
+      "from": {
+        "value": 1986,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1987,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1986 puis en 1987, Derek Bell, Hans-Joachim Stuck et Al Holbert gagnent Le Mans ensemble. En Amérique, la 962 emporte le championnat IMSA quatre fois de suite, de 1985 à 1988."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "dauer",
+      "title": "Un permis de conduire pour Le Mans",
+      "from": {
+        "value": 1994,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1994,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1994, une seule voiture homologuée pour la route suffit pour courir en catégorie GT1. Jochen Dauer, un client, veut justement transformer la 962 en voiture de route. Norbert Singer y voit une ouverture, et Porsche s’associe au projet.",
+        "Yannick Dalmas, Hurley Haywood et Mauro Baldi gagnent Le Mans avec elle, dix ans après la naissance du modèle."
+      ],
+      "sources": [
+        "w",
+        "lm94"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "imsa",
+      "name": "962 (IMSA)",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2869,
+        "verified": true,
+        "source": "im"
+      },
+      "powerCh": {
+        "value": 680,
+        "verified": true,
+        "source": "im"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 360,
+        "verified": true,
+        "source": "im"
+      },
+      "weightKg": {
+        "value": 850,
+        "verified": true,
+        "source": "im"
+      },
+      "from": {
+        "value": 1984,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "imsa32",
+      "name": "962 (IMSA) 3.2",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3200,
+        "verified": true,
+        "source": "w",
+        "note": "Environ 3,2 litres."
+      },
+      "powerCh": {
+        "value": 720,
+        "verified": true,
+        "source": "im",
+        "note": "Environ 720 ch."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1985,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1987,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "c",
+      "name": "962 C",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2994,
+        "verified": true,
+        "source": "pk",
+        "note": "Modèle 1987. 2,65 litres au début, jusqu’à 3,2 litres ensuite."
+      },
+      "powerCh": {
+        "value": 700,
+        "verified": true,
+        "source": "pk",
+        "note": "Modèle 1987."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 360,
+        "verified": true,
+        "source": "pk"
+      },
+      "weightKg": {
+        "value": 850,
+        "verified": true,
+        "source": "pk"
+      },
+      "from": {
+        "value": 1985,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "dauer",
+      "name": "Dauer 962 Le Mans",
+      "kind": "serie-limitee",
+      "year": {
+        "value": 1994,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Une 962 de course recarrossée pour la route. Engagée en catégorie GT1, elle gagne les 24 Heures du Mans 1994."
+    }
+  ],
+  "production": {
+    "value": 91,
+    "verified": true,
+    "source": "w"
+  },
+  "posterEngine": "c",
+  "images": [
+    {
+      "src": "/voitures/962",
+      "width": 1714,
+      "height": 965,
+      "alt": "Porsche 962 C blanche et bleue numéro 2, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_962C.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#93969c",
+        "#525970"
+      ],
+      "wheels": [
+        [
+          70,
+          85
+        ],
+        [
+          96,
+          40
+        ],
+        [
+          14,
+          92
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 962",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_962",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm94",
+      "title": "24 Heures du Mans 1994",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/1994_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Porsche 962 C (1987), fiche technique",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-962-C_1987.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "im",
+      "title": "Porsche 962 IMSA (1984), fiche technique",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-962-IMSA_1984.pdf",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

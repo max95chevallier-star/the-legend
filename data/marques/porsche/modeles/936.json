@@ -1,0 +1,260 @@
+{
+  "slug": "936",
+  "brand": "porsche",
+  "name": "936",
+  "tagline": "Trois victoires au Mans",
+  "summary": "Construite en neuf mois, sortie du musée cinq ans plus tard pour gagner encore. La 936 offre à Porsche trois 24 Heures du Mans : 1976, 1977 et 1981.",
+  "types": [
+    "sportive"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1976,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1981,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "mois",
+      "title": "Vite faite, bien faite",
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Porsche engage déjà la 935, mais veut aussi gagner au général avec un prototype. Norbert Singer et son équipe assemblent la 936 en neuf mois, avec un châssis inspiré de celui de la 917 et le six-cylindres turbo de la 911 de course.",
+        "Jacky Ickx et Gijs van Lennep gagnent Le Mans dès 1976 : aucune voiture à moteur suralimenté n’y avait gagné depuis Bugatti, en 1939."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "nuit",
+      "title": "La remontée de 1977",
+      "from": {
+        "value": 1977,
+        "verified": true,
+        "source": "lm77"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "lm77"
+      },
+      "paragraphs": [
+        "En 1977, la voiture d’Ickx abandonne. L’équipe l’installe dans l’autre 936, alors quarante et unième. Il conduit une grande partie de la nuit et remonte tout le classement.",
+        "À moins d’une heure de l’arrivée, un piston cède. Les mécaniciens isolent le cylindre, et Jürgen Barth finit la course au ralenti. Avec Ickx et Hurley Haywood, il gagne quand même, onze tours devant."
+      ],
+      "sources": [
+        "lm77"
+      ]
+    },
+    {
+      "id": "musee",
+      "title": "Sortie du musée",
+      "from": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1981, Porsche ressort la 936 du musée. Elle reçoit un 2,65 litres turbo préparé pour Indianapolis, une course à laquelle la marque a finalement renoncé, et repart au Mans. Ickx et Derek Bell gagnent avec quatorze tours d’avance.",
+        "Ce moteur servira l’année suivante à la 956."
+      ],
+      "sources": [
+        "w",
+        "lm81"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "21",
+      "name": "936",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2140,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 540,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1979,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "26",
+      "name": "936/81",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2650,
+        "verified": true,
+        "source": "pk"
+      },
+      "powerCh": {
+        "value": 620,
+        "verified": true,
+        "source": "pk"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 360,
+        "verified": true,
+        "source": "pk"
+      },
+      "weightKg": {
+        "value": 850,
+        "verified": true,
+        "source": "pk"
+      },
+      "from": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [],
+  "posterEngine": "21",
+  "images": [
+    {
+      "src": "/voitures/936",
+      "width": 1811,
+      "height": 1034,
+      "alt": "Porsche 936 blanche à bandes rouges et bleues de 1976, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1976_Porsche_936_HCC21.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#c6d0da",
+        "#6b849f"
+      ],
+      "wheels": [
+        [
+          71,
+          94
+        ],
+        [
+          93,
+          56
+        ],
+        [
+          16,
+          95
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 936",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_936",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm77",
+      "title": "24 Heures du Mans 1977",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/1977_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm81",
+      "title": "24 Heures du Mans 1981",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/1981_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Porsche 936/81 Spyder",
+      "publisher": "Porsche",
+      "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-936-81-spyder-613.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

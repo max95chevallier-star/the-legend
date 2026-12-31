@@ -8,6 +8,11 @@ import Filtres from "../Filtres";
 
 // ordre des familles ; une famille absente de cette liste passe devant
 const ORDRE = ["Carrera", "Targa", "Turbo", "GT et RS", "Séries spéciales"];
+const PERFS = [
+  { nom: "0-100 km/h", champ: "zeroToHundredS", unite: "s" },
+  { nom: "Vitesse max", champ: "topSpeedKmh", unite: "km/h" },
+  { nom: "Poids", champ: "weightKg", unite: "kg" },
+] as const;
 const an = (m: Engine) => valeur(m.from) ?? 9999;
 
 // fin de production inconnue : « dès 2009 »
@@ -43,6 +48,9 @@ export default function Versions({ moteurs, generations }: { moteurs: Engine[]; 
     };
   }, [generations]);
 
+  // les deux premières données que les sources connaissent ; pour une voiture de course, souvent la vitesse et le poids
+  const connues = PERFS.filter(({ champ }) => moteurs.some((m) => valeur(m[champ]) !== null));
+  const colonnes = (connues.length >= 2 ? connues : PERFS).slice(0, 2);
   const max = Math.max(...moteurs.map((m) => valeur(m.powerCh) ?? 0));
   const visible = (m: Engine) => (gen === null || m.generation === gen) && (famille === null || m.family === famille);
   const total = moteurs.filter(visible).length;
@@ -96,18 +104,18 @@ export default function Versions({ moteurs, generations }: { moteurs: Engine[]; 
                       <span className="titre chiffres text-lg whitespace-nowrap">
                         <Donnee court fait={m.powerCh} unite="ch" />
                       </span>
-                      <span aria-hidden="true" className="version-barre">
-                        <span style={{ width: `${((valeur(m.powerCh) ?? 0) / max) * 100}%` }} />
+                      {valeur(m.powerCh) !== null && (
+                        <span aria-hidden="true" className="version-barre">
+                          <span style={{ width: `${((valeur(m.powerCh) ?? 0) / max) * 100}%` }} />
+                        </span>
+                      )}
+                    </span>
+                    {colonnes.map(({ nom, champ, unite }) => (
+                      <span key={nom} className="version-perf">
+                        <span className="block text-xs text-discret">{nom}</span>
+                        <Donnee court fait={m[champ]} unite={unite} />
                       </span>
-                    </span>
-                    <span className="version-perf">
-                      <span className="block text-xs text-discret">0-100 km/h</span>
-                      <Donnee court fait={m.zeroToHundredS} unite="s" />
-                    </span>
-                    <span className="version-perf">
-                      <span className="block text-xs text-discret">Vitesse max</span>
-                      <Donnee court fait={m.topSpeedKmh} unite="km/h" />
-                    </span>
+                    ))}
                     <span aria-hidden="true" className="version-signe" />
                   </summary>
                   <dl className="version-fiche">

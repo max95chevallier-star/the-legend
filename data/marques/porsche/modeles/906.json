@@ -1,0 +1,224 @@
+{
+  "slug": "906",
+  "brand": "porsche",
+  "name": "906 Carrera 6",
+  "tagline": "La première signée Piëch",
+  "summary": "Ferdinand Piëch a 28 ans et dirige le développement. Sa première voiture de course pèse 580 kg, s’ouvre par des portes papillon et gagne la Targa Florio à peine née.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1966,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1966,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "erwin-komenda"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "soufflerie",
+      "title": "Dessinée par le vent",
+      "from": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La 906 abandonne le châssis en tôle de la 904 pour une cage de tubes d’acier. La carrosserie en plastique est mise au point en soufflerie. Erwin Komenda, l’homme de la 356, travaille à ses lignes.",
+        "Cinquante voitures sont nécessaires pour courir. Porsche en construit 65."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "targa",
+      "title": "Les autres peuvent abandonner",
+      "from": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le 8 mai 1966, à la Targa Florio, les voitures de l’usine sortent de la route ou cassent. C’est une 906 privée, engagée par la Scuderia Filipinetti pour Willy Mairesse et Herbert Müller, qui gagne.",
+        "Au Mans, un mois plus tard, trois 906 de 2 litres finissent quatrième, cinquième et sixième, juste derrière les trois Ford GT40 de 7 litres."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "906",
+      "name": "906",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 210,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 280,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 580,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "9068",
+      "name": "906/8",
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2200,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": null,
+        "verified": false
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [],
+  "production": {
+    "value": 65,
+    "verified": true,
+    "source": "w"
+  },
+  "posterEngine": "906",
+  "images": [
+    {
+      "src": "/voitures/906",
+      "width": 1745,
+      "height": 1055,
+      "alt": "Porsche 906 blanche à bande bleue de 1966, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1966_Porsche_906.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#a8d1e0",
+        "#5aa7c9"
+      ],
+      "wheels": [
+        [
+          69,
+          89
+        ],
+        [
+          94,
+          43
+        ],
+        [
+          16,
+          96
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 906 Carrera 6",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_906",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

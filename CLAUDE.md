@@ -82,4 +82,10 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - FondCouleurs : sans carte graphique, le dégradé fixe de `.fond-couleurs` reste affiché (volontaire, vitesse). Lighthouse mesure donc ce cas-là.
 - Versions d'un modèle (components/modele/Versions.tsx, souhait de Max : lecture claire malgré les variantes) : une ligne par
   version, fiche technique au clic, filtres par génération et par `family` (ordre dans ORDRE). Ne pas créer une ligne par
-  carrosserie ou transmission au même moteur : les citer dans `also`. Lien « Voir ses N versions » : `#versions-<génération>`.
+  carrosserie ou transmission au même moteur : les citer dans `also`. Les deux colonnes de chiffres s'adaptent : 0-100 et vitesse, ou vitesse et poids pour la course. Lien « Voir ses N versions » : `#versions-<génération>`.
+- Porsche (décision de Max : la finir en entier avant une autre marque) : 32 modèles. La page Modèles est découpée en familles par `lines` dans
+  marque.json (ordre d'affichage, une phrase chacune) ; tout nouveau modèle doit y être ajouté, sinon la construction s'arrête. Les autres
+  filtres sont repliés. Une marque sans `lines` garde la grille simple.
+- Générations : nom court (« 9PA », « 971 »), la bande de choix doit tenir sur téléphone. Chapitre d'une seule année : `to` = `from`,
+  sinon la frise affiche « depuis ».
+- Voitures de course : chiffres des fiches officielles Porsche (presskit.porsche.de, mediakit « 40 years Group C ») d'abord ; leurs « hp » sont des ch.

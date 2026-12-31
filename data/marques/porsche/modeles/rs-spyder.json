@@ -1,0 +1,251 @@
+{
+  "slug": "rs-spyder",
+  "brand": "porsche",
+  "name": "RS Spyder",
+  "tagline": "Petite catégorie, grandes victoires",
+  "summary": "Conçue pour la seconde catégorie des prototypes, la RS Spyder bat plusieurs fois les voitures plus puissantes. Son V8 donnera naissance à celui de la 918.",
+  "types": [
+    "sportive"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2005,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 2010,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "penske",
+      "title": "Le jaune de Penske",
+      "from": {
+        "value": 2005,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Porsche n’avait plus construit de prototype depuis la GT1. La RS Spyder est confiée à une équipe américaine, Penske, qui l’engage dans le championnat ALMS. Elle y gagne trois fois de suite tous les titres LMP2 : 2006, 2007 et 2008."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "sebring",
+      "title": "Première au général",
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2009,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le 15 mars 2008, une RS Spyder gagne les 12 Heures de Sebring au général, devant les grosses LMP1. Timo Bernhard, Romain Dumas et Emmanuel Collard sont au volant. La même année, puis en 2009, des équipes privées gagnent leur catégorie au Mans."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Un V8 plein d’avenir",
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Son V8 de 3,4 litres sert de base à celui de la 918 Spyder. De ce dernier viendra le moteur de la 963, qui court encore aujourd’hui."
+      ],
+      "sources": [
+        "w",
+        "963"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "05",
+      "name": "RS Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3397,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 478,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2005,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "07",
+      "name": "RS Spyder Evo",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3397,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 503,
+        "verified": true,
+        "source": "pk"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 350,
+        "verified": true,
+        "source": "pk"
+      },
+      "weightKg": {
+        "value": 800,
+        "verified": true,
+        "source": "pk"
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [],
+  "posterEngine": "07",
+  "images": [
+    {
+      "src": "/voitures/rs-spyder",
+      "width": 1321,
+      "height": 650,
+      "alt": "Porsche RS Spyder jaune et rouge numéro 7, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "OctaviaCombi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Penske_Racing_Porsche_RS_Spyder_Evo_2008_12_Hours_of_Sebring_Winner.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#f0c142",
+        "#d19328"
+      ],
+      "wheels": [
+        [
+          69,
+          78
+        ],
+        [
+          97,
+          52
+        ],
+        [
+          17,
+          84
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche RS Spyder",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_RS_Spyder",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "963",
+      "title": "Porsche 963",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_963",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Porsche RS Spyder",
+      "publisher": "Porsche",
+      "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-rs-spyder-620.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

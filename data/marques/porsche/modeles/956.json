@@ -1,0 +1,232 @@
+{
+  "slug": "956",
+  "brand": "porsche",
+  "name": "956",
+  "tagline": "Première, deuxième, troisième",
+  "summary": "Sa première participation au Mans se termine par un triplé. Collée au sol par l’air qui passe dessous, la 956 domine l’endurance dès 1982.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1982,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1986,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "neuf",
+      "title": "Neuf mois pour tout inventer",
+      "from": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1982,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1982, un nouveau règlement, le Groupe C, limite la consommation. Porsche se lance en juin 1981 : première coque en aluminium de la marque, premier dessous de caisse à effet de sol. Norbert Singer dirige le projet. Le premier châssis est prêt le 27 mars 1982.",
+        "Au Mans, trois 956 bleu et blanc portent les numéros 1, 2 et 3. Elles arrivent dans cet ordre, avec Jacky Ickx et Derek Bell pour vainqueurs."
+      ],
+      "sources": [
+        "w",
+        "lm82"
+      ]
+    },
+    {
+      "id": "bellof",
+      "title": "6 minutes 11",
+      "from": {
+        "value": 1983,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1983,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Aux essais des 1000 km du Nürburgring 1983, Stefan Bellof boucle la Nordschleife en 6 min 11 s 13. Le record tiendra trente-cinq ans, jusqu’à ce qu’une autre Porsche, la 919 Hybrid Evo, le batte en 2018."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "clients",
+      "title": "Porsche contre Porsche",
+      "from": {
+        "value": 1983,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Porsche vend sa voiture à des équipes privées. En 1984 et 1985, c’est l’une d’elles, celle de Reinhold Joest, qui gagne Le Mans, deux fois avec le même châssis. L’usine s’en sert aussi pour essayer une boîte à double embrayage, la PDK, que l’on retrouvera bien plus tard sur la 911."
+      ],
+      "sources": [
+        "w",
+        "lm85"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "956",
+      "name": "956",
+      "also": [
+        "956 B"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, culasses à eau, biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2649,
+        "verified": true,
+        "source": "pk"
+      },
+      "powerCh": {
+        "value": 620,
+        "verified": true,
+        "source": "pk"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 352,
+        "verified": true,
+        "source": "pk"
+      },
+      "weightKg": {
+        "value": 840,
+        "verified": true,
+        "source": "pk"
+      },
+      "from": {
+        "value": 1982,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "b",
+      "name": "956 B",
+      "kind": "course",
+      "engine": "956",
+      "year": {
+        "value": 1984,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Une évolution à la gestion électronique du moteur, pour mieux économiser le carburant."
+    }
+  ],
+  "production": {
+    "value": 28,
+    "verified": true,
+    "source": "w"
+  },
+  "posterEngine": "956",
+  "images": [
+    {
+      "src": "/voitures/956",
+      "width": 1672,
+      "height": 837,
+      "alt": "Porsche 956 blanche et bleue numéro 1, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_956_%2826917%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#8f9aa7",
+        "#192b5e"
+      ],
+      "wheels": [
+        [
+          33,
+          81
+        ],
+        [
+          5,
+          43
+        ],
+        [
+          78,
+          93
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 956",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_956",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm82",
+      "title": "24 Heures du Mans 1982",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/1982_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "lm85",
+      "title": "24 Heures du Mans 1985",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/1985_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Porsche 956 (1982), fiche technique",
+      "publisher": "Porsche",
+      "url": "https://newsroom.porsche.com/dam/jcr:beb3df6a-d441-459b-8f00-23ce4496b6a8/Datenblatt-Porsche-956-1982.pdf",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

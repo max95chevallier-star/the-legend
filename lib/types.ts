@@ -45,6 +45,7 @@ export type Brand = {
   accentColor: string; livery: string[]; // bandes du mode affiche
   glow: [main: string, light: string, deep: string]; // couleurs du fond animé de la fiche marque
   logo?: Logo; // ajouté avec la carte (étape 5)
+  lines?: { id: string; name: string; text: string; models: string[] }[]; // familles de la page Modèles, dans l'ordre d'affichage
   history: Chapter[]; sportStory: Chapter[];
   factories: Factory[];
   sources: Source[];

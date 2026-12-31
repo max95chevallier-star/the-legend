@@ -48,6 +48,82 @@
     ],
     "ratio": 1
   },
+  "lines": [
+    {
+      "id": "arriere",
+      "name": "Moteur arrière",
+      "text": "La lignée d’origine : la 356, la 911 et leur cousine à quatre cylindres.",
+      "models": [
+        "356",
+        "911",
+        "912"
+      ]
+    },
+    {
+      "id": "central",
+      "name": "Moteur central",
+      "text": "Le moteur derrière les sièges, pour des sportives plus légères et plus accessibles.",
+      "models": [
+        "914",
+        "boxster",
+        "cayman"
+      ]
+    },
+    {
+      "id": "avant",
+      "name": "Moteur avant",
+      "text": "Les Porsche refroidies par eau des années 1970 à 1990, de la 924 à la 968.",
+      "models": [
+        "924",
+        "928",
+        "944",
+        "968"
+      ]
+    },
+    {
+      "id": "famille",
+      "name": "Berlines et SUV",
+      "text": "Quatre portes, un coffre et de la place pour tout le monde.",
+      "models": [
+        "cayenne",
+        "panamera",
+        "macan",
+        "taycan"
+      ]
+    },
+    {
+      "id": "supercars",
+      "name": "Supercars",
+      "text": "En petite série, ce que la marque savait faire de mieux à son époque.",
+      "models": [
+        "959",
+        "carrera-gt",
+        "918"
+      ]
+    },
+    {
+      "id": "course",
+      "name": "Course",
+      "text": "De la première 550 à la 963 : les voitures construites pour gagner.",
+      "models": [
+        "550",
+        "718",
+        "804",
+        "904",
+        "906",
+        "908",
+        "917",
+        "935",
+        "936",
+        "956",
+        "962",
+        "911-gt1",
+        "rs-spyder",
+        "919-hybrid",
+        "963"
+      ]
+    }
+  ],
   "history": [
     {
       "id": "bureau",

@@ -1,0 +1,404 @@
+{
+  "slug": "908",
+  "brand": "porsche",
+  "name": "908",
+  "tagline": "Trois litres pour devenir champion",
+  "summary": "Un huit-cylindres de 3 litres, plusieurs carrosseries et dix saisons de course. La 908 donne à Porsche son premier titre mondial des marques, en 1969.",
+  "types": [
+    "sportive"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1968,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1971,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "reglement",
+      "title": "Saisir la nouvelle règle",
+      "from": {
+        "value": 1968,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1968, les prototypes sont limités à 3 litres. Pour la première fois, Porsche se bat pour la victoire au général avec un moteur aussi gros que celui des autres. Hans Mezger dessine le huit-cylindres, Helmuth Bott le châssis.",
+        "La 908 gagne au Nürburgring dès 1968. L’année suivante, elle emporte le championnat du monde. Il ne lui manque que Le Mans : en 1969, Hans Herrmann s’incline derrière la Ford de Jacky Ickx, au terme d’un sprint resté célèbre."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "trois",
+      "title": "Cinq cents kilos",
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La 917 règne sur les circuits rapides, mais elle est trop lourde pour la Sicile et l’Eifel. Porsche construit pour ces courses la 908/03 : ouverte, minuscule, 500 kg. Jo Siffert et Brian Redman gagnent la Targa Florio 1970. En 1971, trois 908/03 prennent les trois premières places au Nürburgring."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "turbo",
+      "title": "Une retraite active",
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1980,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Des 908 courent encore bien après l’arrêt du programme. À partir de 1975, certaines reçoivent un six-cylindres turbo de plus de 500 ch. L’une d’elles gagne même les 1000 km du Nürburgring en 1980, douze ans après la naissance du modèle."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "lh",
+      "name": "908 à queue longue",
+      "also": [
+        "Queue courte"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2990,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 320,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1968,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "02",
+      "name": "908/02 Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2990,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "03",
+      "name": "908/03 Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2997,
+        "verified": true,
+        "source": "pk"
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "pk",
+        "note": "Jusqu’à 370 ch selon les sources."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 275,
+        "verified": true,
+        "source": "pk"
+      },
+      "weightKg": {
+        "value": 545,
+        "verified": true,
+        "source": "pk",
+        "note": "500 kg selon d’autres sources."
+      },
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1971,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "turbo",
+      "name": "908 Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air, turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2140,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w",
+        "note": "Plus de 500 ch."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "coupe",
+      "name": "908 Coupé",
+      "kind": "course",
+      "engine": "lh",
+      "year": {
+        "value": 1968,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La forme d’origine : une bulle fermée, un long capot plat et de grands phares sous verre.",
+      "image": {
+        "src": "/voitures/908-lh",
+        "width": 1737,
+        "height": 1230,
+        "alt": "Porsche 908 blanche et bleue numéro 52, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1969_Porsche_908_Longtail.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#8ba7c9",
+          "#4787e3"
+        ],
+        "wheels": [
+          [
+            14,
+            82
+          ],
+          [
+            6,
+            45
+          ],
+          [
+            70,
+            97
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "02",
+      "name": "908/02 Spyder",
+      "kind": "course",
+      "engine": "02",
+      "year": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Le toit disparaît, et 100 kg avec lui. Trois 908/02 prennent les trois premières places à Brands Hatch en 1969."
+    }
+  ],
+  "posterEngine": "03",
+  "images": [
+    {
+      "src": "/voitures/908-03",
+      "width": 1807,
+      "height": 1096,
+      "alt": "Porsche 908/03 bleue et orange numéro 2, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1971_Porsche_908.3_HCC21.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#8ab3da",
+        "#1a9adf"
+      ],
+      "wheels": [
+        [
+          77,
+          91
+        ],
+        [
+          97,
+          53
+        ],
+        [
+          18,
+          96
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 908",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_908",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "pk",
+      "title": "Porsche 908/03 Spyder",
+      "publisher": "Porsche",
+      "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-908-03-spyder-603.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

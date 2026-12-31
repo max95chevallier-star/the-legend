@@ -1,0 +1,243 @@
+{
+  "slug": "904",
+  "brand": "porsche",
+  "name": "904 Carrera GTS",
+  "tagline": "La beauté en polyester",
+  "summary": "Pour courir, il fallait en vendre cent. La 904 est donc une vraie voiture de course que l’on pouvait conduire sur route, avec une carrosserie en fibre de verre signée F. A. Porsche.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1963,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1965,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "ferdinand-alexander-porsche"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "cent",
+      "title": "Cent voitures à vendre",
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1964,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Porsche veut courir en catégorie GT, ce qui oblige à construire au moins cent voitures. Pour aller vite, la carrosserie est en fibre de verre, collée sur un châssis en acier. C’est une première pour la marque. La voiture est homologuée le 31 mars 1964, et 106 exemplaires sont produits."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "neige",
+      "title": "La Sicile, puis Monte-Carlo",
+      "from": {
+        "value": 1964,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Deux 904 finissent première et deuxième de la Targa Florio 1964. En 1965, une autre prend le départ du rallye de Monte-Carlo, un terrain où on ne l’attend pas. Elle termine deuxième au général."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "4",
+      "name": "904 Carrera GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1966,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 180,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 655,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1963,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1965,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "8",
+      "name": "904/8",
+      "energy": "essence",
+      "layout": {
+        "value": "8 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1962,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 225,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "bergspyder",
+      "name": "904 Bergspyder",
+      "kind": "course",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "summary": "Une version ouverte pour les courses de côte : 570 kg et jusqu’à 260 ch."
+    }
+  ],
+  "production": {
+    "value": 106,
+    "verified": true,
+    "source": "w",
+    "note": "Voitures construites pour l’homologation."
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 7245,
+      "currency": "USD",
+      "year": 1964
+    },
+    "verified": true,
+    "source": "w"
+  },
+  "posterEngine": "4",
+  "images": [
+    {
+      "src": "/voitures/904",
+      "width": 1763,
+      "height": 713,
+      "alt": "Porsche 904 Carrera GTS rouge, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Prova MO",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1964_Porsche_904_Carrera_GTS_at_PB_2022.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#cc6a78",
+        "#a82c34"
+      ],
+      "wheels": [
+        [
+          47,
+          99.5
+        ],
+        [
+          6,
+          64
+        ],
+        [
+          86,
+          90
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 904 Carrera GTS",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_904",
+      "accessed": "2026-12-31"
+    }
+  ]
+}
