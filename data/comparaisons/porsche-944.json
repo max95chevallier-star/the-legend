@@ -882,31 +882,31 @@
      },
      "image": {
       "src": "/voitures/944-turbo-s",
-      "width": 1315,
-      "height": 807,
-      "alt": "Porsche 944 Turbo S rouge de 1989, vue de trois quarts arrière",
+      "width": 1869,
+      "height": 798,
+      "alt": "Porsche 944 Turbo S noire de 1988, vue de trois quarts arrière",
       "kind": "detouree",
-      "author": "Charles",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_944_Turbo_S_%281989%29_%2852228778137%29.jpg",
+      "author": "KSE6J8ZpynMR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%2788_Porsche_944_TurboS_%28side%29.png",
       "edits": "détourée",
       "neons": [
-       "#d34232",
-       "#f5736c"
+       "#919ca1",
+       "#545c5e"
       ],
       "wheels": [
        [
-        5,
-        80
+        95,
+        75
        ],
        [
-        27,
+        56,
         99
        ],
        [
-        91,
-        88
+        24,
+        93
        ]
       ]
      }
