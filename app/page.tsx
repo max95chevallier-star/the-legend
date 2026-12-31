@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Bouton from "../components/Bouton";
+import LienSources from "../components/LienSources";
 import FriseHistoire from "../components/marque/FriseHistoire";
 import FilmAccueil from "../components/vitrine/FilmAccueil";
 import Observateur from "../components/vitrine/Observateur";
@@ -63,19 +64,7 @@ export default function Accueil() {
         </h2>
         <p className="mt-6 mb-14 max-w-[60ch] text-lg leading-relaxed md:mb-20 md:text-xl">{histoire.intro}</p>
         <FriseHistoire chapitres={histoire.chapters} />
-        <details className="mt-12 text-sm">
-          <summary className="inline-flex min-h-11 cursor-pointer items-center text-discret">Sources de cette histoire</summary>
-          <ul className="mt-2 grid gap-2">
-            {histoire.sources.map((s) => (
-              <li key={s.id}>
-                <a href={s.url} className="underline decoration-contour underline-offset-4 hover:decoration-texte">
-                  {s.title}
-                </a>{" "}
-                <span className="text-discret">{s.publisher}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
+        <LienSources groupe="histoire" className="mt-10" />
       </section>
 
       <section aria-labelledby="designers" className="conteneur pt-24 md:pt-40">

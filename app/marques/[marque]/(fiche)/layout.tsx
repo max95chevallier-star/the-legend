@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import LienSources from "../../../../components/LienSources";
 import OngletsMarque from "../../../../components/marque/OngletsMarque";
 import ThemeMarque from "../../../../components/marque/ThemeMarque";
 import VitrineMarque from "../../../../components/marque/VitrineMarque";
@@ -7,7 +8,7 @@ import Passage from "../../../../components/vitrine/Passage";
 import { marque as lireMarque, ongletsDe } from "../../../../lib/donnees";
 import { liens } from "../../../../lib/liens";
 
-// Cadre d'une fiche marque, commun à ses onglets : vitrine, identité, sources.
+// Cadre d'une fiche marque, commun à ses onglets : vitrine, onglets, renvoi aux sources.
 export default async function CadreFiche({ children, params }: { children: ReactNode; params: Promise<{ marque: string }> }) {
   const b = lireMarque((await params).marque);
   return (
@@ -18,23 +19,7 @@ export default async function CadreFiche({ children, params }: { children: React
         <OngletsMarque nom={b.name} onglets={ongletsDe(b).map((o) => ({ href: liens.marque(b.slug, o.cle), label: o.label }))} />
       </div>
       <div className="conteneur py-12 md:py-20">{children}</div>
-      <section aria-labelledby="sources" className="conteneur pb-8">
-        <details className="border-t border-texte pt-4">
-          <summary id="sources" className="min-h-11 cursor-pointer text-lg font-semibold">
-            Sources ({b.sources.length})
-          </summary>
-          <ul className="grid gap-2 pt-2 md:grid-cols-2">
-            {b.sources.map((s) => (
-              <li key={s.id}>
-                <a href={s.url} className="underline decoration-contour underline-offset-4 hover:decoration-texte">
-                  {s.title}
-                </a>{" "}
-                <span className="text-discret">{s.publisher}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
-      </section>
+      <LienSources groupe={b.slug} className="conteneur pb-4" />
       </Passage>
     </ThemeMarque>
   );

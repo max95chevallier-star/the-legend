@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { liens } from "../lib/liens";
 
 const menu = [
-  { href: liens.marques, label: "Marques" },
+  { href: liens.recherche, label: "Recherche" },
   { href: liens.aPropos, label: "À propos" },
 ];
 

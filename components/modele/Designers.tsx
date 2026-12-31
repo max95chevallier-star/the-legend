@@ -30,18 +30,6 @@ export function ChapitreDesigners({ designers }: { designers: Designer[] }) {
           <h3 className="titre-gamme text-4xl md:text-5xl">{d.name}</h3>
           <div>
             <p className="max-w-[60ch] text-lg leading-relaxed">{d.bio}</p>
-            <p className="mt-4 text-sm text-discret">
-              Source{d.sources.length > 1 && "s"}
-              {"\u00a0"}:{" "}
-              {d.sources.map((s, i) => (
-                <Fragment key={s.id}>
-                  {i > 0 && " ; "}
-                  <a href={s.url} className="underline underline-offset-2 hover:text-texte">
-                    {s.title}, {s.publisher}
-                  </a>
-                </Fragment>
-              ))}
-            </p>
           </div>
         </article>
       ))}

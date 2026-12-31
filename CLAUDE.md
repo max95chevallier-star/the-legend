@@ -82,3 +82,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Générations : nom court (« 9PA », « 971 »), la bande de choix doit tenir sur téléphone. Chapitre d'une seule année : `to` = `from`,
   sinon la frise affiche « depuis ».
 - Voitures de course : chiffres des fiches officielles Porsche (presskit.porsche.de, mediakit « 40 years Group C ») d'abord ; leurs « hp » sont des ch.
+- Sources (demande de Max) : toutes dans « À propos » (repliées par marque), aucune liste sur les autres pages, seulement `<LienSources groupe="porsche-911" />`
+  en bas. Elles restent saisies dans chaque fichier de data/. Le crédit des photos (auteur, licence) reste sous chaque photo : les licences l'exigent.
+- Menu (demande de Max) : « Recherche » et « À propos ». « Marques » n'y est plus (bouton de l'accueil et pied de page).
+- Recherche : /recherche, tout se passe dans le navigateur (lib/recherche.ts, index dressé à la construction, corrige les fautes de frappe).

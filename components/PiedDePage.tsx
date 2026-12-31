@@ -3,8 +3,8 @@ import { liens } from "../lib/liens";
 
 // Même organisation que la référence : présentation, plan du site, mention légale.
 const colonnes = [
-  { titre: "Explorer", liens: [{ href: liens.accueil, label: "Accueil" }, { href: liens.marques, label: "Marques" }] },
-  { titre: "Le site", liens: [{ href: liens.aPropos, label: "À propos" }] },
+  { titre: "Explorer", liens: [{ href: liens.accueil, label: "Accueil" }, { href: liens.marques, label: "Marques" }, { href: liens.recherche, label: "Recherche" }] },
+  { titre: "Le site", liens: [{ href: liens.aPropos, label: "À propos et sources" }] },
 ];
 
 export default function PiedDePage() {

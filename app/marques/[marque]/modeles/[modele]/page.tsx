@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CarteChiffre from "../../../../../components/CarteChiffre";
 import Donnee from "../../../../../components/Donnee";
+import LienSources from "../../../../../components/LienSources";
 import Section from "../../../../../components/Section";
 import FriseHistoire from "../../../../../components/marque/FriseHistoire";
 import ThemeMarque from "../../../../../components/marque/ThemeMarque";
@@ -152,18 +153,7 @@ export default async function FicheModele({ params }: Props) {
           <ChapitreDesigners designers={cites} />
         </Section>
       )}
-      <Section id="sources" titre="Sources">
-        <ul className="grid gap-2 md:grid-cols-2 md:gap-x-10">
-          {m.sources.map((s) => (
-            <li key={s.id}>
-              <a href={s.url} className="underline decoration-contour underline-offset-4 hover:decoration-texte">
-                {s.title}
-              </a>{" "}
-              <span className="text-discret">{s.publisher}</span>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      <LienSources groupe={`${b.slug}-${m.slug}`} className="conteneur pt-4" />
       </Passage>
     </ThemeMarque>
   );
