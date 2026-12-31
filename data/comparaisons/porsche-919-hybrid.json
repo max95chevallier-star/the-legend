@@ -1,0 +1,284 @@
+{
+ "generations": [
+  {
+   "slug": "919-hybrid",
+   "base": "lmp1",
+   "nom": "919 Hybrid",
+   "forme": "porsche-919",
+   "versions": {
+    "lmp1": {
+     "sources": [
+      "mg"
+     ],
+     "valeurs": {
+      "roues": "Arrière, et avant par le moteur électrique",
+      "places": null,
+      "suspension": "Réglable, à poussoirs",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 050 mm",
+      "voies": null,
+      "jantes": "18 pouces, en magnésium",
+      "pav": "310/710 R18",
+      "par": null,
+      "disques": "Carbone, ventilés",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": "Coque fermée en carbone et nid d’abeille d’aluminium"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.355,
+      "jante": 0.644,
+      "pneus": [
+       0.31,
+       0.31
+      ],
+      "disques": [
+       380,
+       380
+      ],
+      "turbos": 1,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": true,
+      "pneumatique": false,
+      "rouge": [],
+      "enV": true,
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       63.5,
+       51.7
+      ],
+      "turbos": [
+       61.6,
+       72.3
+      ],
+      "hybride": [
+       34.6,
+       38.5
+      ],
+      "integrale": [
+       48.4,
+       50.6
+      ],
+      "boite": [
+       78.3,
+       69.3
+      ],
+      "aileron": [
+       79.4,
+       58.1
+      ],
+      "moteurArriere": [
+       72.1,
+       59
+      ],
+      "moteurAvant": [
+       32.2,
+       29.8
+      ],
+      "batterie": [
+       42.9,
+       58.1
+      ],
+      "freins": [
+       62.4,
+       75.2
+      ],
+      "jantes": [
+       21.7,
+       50.6
+      ],
+      "suspension": [
+       80.3,
+       48.9
+      ],
+      "directionArriere": [
+       74.1,
+       76.8
+      ],
+      "sieges": [
+       44.5,
+       41.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/919-hybrid",
+      "width": 1498,
+      "height": 523,
+      "alt": "Porsche 919 Hybrid blanche et noire numéro 2 de 2016, vue de profil",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_919_Hybrid_%282016%29_%2855082977438%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e1dddd",
+       "#a79b9b"
+      ],
+      "wheels": [
+       [
+        12,
+        72
+       ],
+       [
+        77,
+        99
+       ]
+      ]
+     }
+    },
+    "evo": {
+     "sources": [
+      "ev"
+     ],
+     "valeurs": {
+      "roues": "Arrière, et avant par le moteur électrique",
+      "places": null,
+      "suspension": "Avant et arrière reliés, pilotage actif",
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": "310/710 R18",
+      "par": null,
+      "disques": "Carbone, ventilés",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Aérodynamique active, plus de 50 % d’appui en plus",
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {
+      "moteur": "V4 et moteurs électriques : 1 160 ch au lieu de 900",
+      "aileron": "Aérodynamique active : plus de 50 % d’appui supplémentaire",
+      "suspension": "Suspensions avant et arrière reliées et pilotées",
+      "freins": "Freins à commande électronique sur les quatre roues"
+     },
+     "schema": {
+      "rayon": 0.355,
+      "jante": 0.644,
+      "pneus": [
+       0.31,
+       0.31
+      ],
+      "disques": [
+       380,
+       380
+      ],
+      "turbos": 1,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": true,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "freins"
+      ],
+      "enV": true,
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       63.5,
+       51.7
+      ],
+      "turbos": [
+       61.6,
+       72.3
+      ],
+      "hybride": [
+       34.6,
+       38.5
+      ],
+      "integrale": [
+       48.4,
+       50.6
+      ],
+      "boite": [
+       78.3,
+       69.3
+      ],
+      "aileron": [
+       79.4,
+       58.1
+      ],
+      "moteurArriere": [
+       72.1,
+       59
+      ],
+      "moteurAvant": [
+       32.2,
+       29.8
+      ],
+      "batterie": [
+       42.9,
+       58.1
+      ],
+      "freins": [
+       62.4,
+       75.2
+      ],
+      "jantes": [
+       21.7,
+       50.6
+      ],
+      "suspension": [
+       80.3,
+       48.9
+      ],
+      "directionArriere": [
+       74.1,
+       76.8
+      ],
+      "sieges": [
+       44.5,
+       41.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/919-evo",
+      "width": 1746,
+      "height": 827,
+      "alt": "Porsche 919 Hybrid Evo blanche, rouge et noire numéro 1 de 2018, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_919_Hybrid_Evo_in_the_Porsche-Museum_%282009%29_IMG_2784.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#cdc6cd",
+       "#bf8889"
+      ],
+      "wheels": [
+       [
+        69,
+        88
+       ],
+       [
+        96,
+        57
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

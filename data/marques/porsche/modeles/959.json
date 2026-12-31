@@ -161,8 +161,9 @@
       },
       "energy": "essence",
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 2849,
+        "verified": true,
+        "source": "adac"
       },
       "powerCh": {
         "value": 515,
@@ -170,16 +171,19 @@
         "source": "wikipedia"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 561,
+        "verified": true,
+        "source": "adac"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "adac"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.7,
+        "verified": true,
+        "source": "adac"
       },
       "topSpeedKmh": {
         "value": 339,
@@ -188,8 +192,9 @@
         "note": "Mesuré par auto motor und sport à Nardò en 1988"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1425,
+        "verified": true,
+        "source": "adac"
       },
       "from": {
         "value": null,
@@ -363,6 +368,27 @@
       "publisher": "Wikipedia (en)",
       "url": "https://en.wikipedia.org/wiki/Porsche_959",
       "accessed": "2026-12-30"
+    },
+    {
+      "id": "us",
+      "title": "959, fiche technique",
+      "publisher": "Ultimate Specs",
+      "url": "https://www.ultimatespecs.com/car-specs/Porsche/14830/Porsche-959-.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "adac",
+      "title": "959 S, fiche technique",
+      "publisher": "ADAC",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/porsche/959/1generation/350563/",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs",
+      "title": "959 Sport et Komfort, les différences",
+      "publisher": "Road Scholars",
+      "url": "https://www.roadscholars.com/articles/the-959--sport-vs-komfort",
+      "accessed": "2026-12-31"
     }
   ]
 }

@@ -1,0 +1,530 @@
+{
+ "generations": [
+  {
+   "slug": "908",
+   "base": "lh",
+   "nom": "908",
+   "forme": "porsche-908-lh",
+   "versions": {
+    "lh": {
+     "sources": [
+      "w",
+      "ul"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "930 mm",
+      "voies": "1 486 / 1 453 mm",
+      "jantes": "15 pouces, 9J et 12J",
+      "pav": null,
+      "par": null,
+      "disques": "Ventilés",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": "Châssis tubulaire en aluminium, carrosserie en fibre de verre"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.23,
+       0.3
+      ],
+      "disques": [
+       290,
+       290
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": "dessus",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       51.7,
+       43.3
+      ],
+      "turbos": [
+       49.3,
+       62.5
+      ],
+      "hybride": [
+       32.9,
+       37.3
+      ],
+      "integrale": [
+       42.7,
+       46.3
+      ],
+      "boite": [
+       66.3,
+       60.5
+      ],
+      "aileron": [
+       15.1,
+       44.4
+      ],
+      "moteurArriere": [
+       60.5,
+       52.9
+      ],
+      "moteurAvant": [
+       30.5,
+       30.4
+      ],
+      "batterie": [
+       37.2,
+       53.5
+      ],
+      "freins": [
+       51.1,
+       67.5
+      ],
+      "jantes": [
+       20.5,
+       50.7
+      ],
+      "suspension": [
+       68.7,
+       41.4
+      ],
+      "directionArriere": [
+       62.3,
+       67.7
+      ],
+      "sieges": [
+       38.6,
+       37.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/908-lh",
+      "width": 1737,
+      "height": 1230,
+      "alt": "Porsche 908 blanche et bleue numéro 52, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1969_Porsche_908_Longtail.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#8ba7c9",
+       "#4787e3"
+      ],
+      "wheels": [
+       [
+        14,
+        82
+       ],
+       [
+        6,
+        45
+       ],
+       [
+        70,
+        97
+       ]
+      ]
+     }
+    },
+    "02": {
+     "sources": [
+      "w",
+      "s2"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": "1 486 / 1 453 mm",
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Carrosserie ouverte",
+      "sieges": null,
+      "interieur": null,
+      "structure": "Châssis tubulaire en aluminium, carrosserie en fibre de verre"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.23,
+       0.3
+      ],
+      "disques": [
+       290,
+       290
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": "dessus",
+      "deuxPlaces": true,
+      "forme": "porsche-908-02"
+     },
+     "points": {
+      "moteur": [
+       56.5,
+       46.2
+      ],
+      "turbos": [
+       54.1,
+       67.3
+      ],
+      "hybride": [
+       35.6,
+       39.3
+      ],
+      "integrale": [
+       46.5,
+       49.3
+      ],
+      "boite": [
+       72.8,
+       65.2
+      ],
+      "aileron": [
+       17.1,
+       47.9
+      ],
+      "moteurArriere": [
+       66.4,
+       56.8
+      ],
+      "moteurAvant": [
+       33,
+       31.8
+      ],
+      "batterie": [
+       40.6,
+       57.3
+      ],
+      "freins": [
+       56.4,
+       73
+      ],
+      "jantes": [
+       22.2,
+       54
+      ],
+      "suspension": [
+       75.2,
+       44.1
+      ],
+      "directionArriere": [
+       68.4,
+       73
+      ],
+      "sieges": [
+       42.2,
+       39.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/908-02",
+      "width": 1524,
+      "height": 1076,
+      "alt": "Porsche 908/02 Spyder blanche numéro 4 de 1969, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alan Raine",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1969_Porsche_908_02_%27Flunder%27_%2848853387508%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e3d5c9",
+       "#a6928a"
+      ],
+      "wheels": [
+       [
+        24,
+        80
+       ],
+       [
+        40,
+        99
+       ],
+       [
+        7,
+        40
+       ]
+      ]
+     }
+    },
+    "03": {
+     "sources": [
+      "pk",
+      "s3"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "675 mm",
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Carrosserie ouverte, encore plus courte",
+      "sieges": null,
+      "interieur": null,
+      "structure": "Châssis tubulaire en aluminium, carrosserie en fibre de verre"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.23,
+       0.3
+      ],
+      "disques": [
+       290,
+       290
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 8,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": "dessus",
+      "deuxPlaces": true,
+      "forme": "porsche-908-03"
+     },
+     "points": {
+      "moteur": [
+       56.4,
+       46.1
+      ],
+      "turbos": [
+       54,
+       67.2
+      ],
+      "hybride": [
+       35.5,
+       39.2
+      ],
+      "integrale": [
+       46.4,
+       49.2
+      ],
+      "boite": [
+       72.7,
+       65.1
+      ],
+      "aileron": [
+       19.9,
+       50.3
+      ],
+      "moteurArriere": [
+       66.3,
+       56.6
+      ],
+      "moteurAvant": [
+       32.9,
+       31.7
+      ],
+      "batterie": [
+       40.5,
+       57.2
+      ],
+      "freins": [
+       55.4,
+       73.7
+      ],
+      "jantes": [
+       21.3,
+       54.6
+      ],
+      "suspension": [
+       75,
+       44
+      ],
+      "directionArriere": [
+       68.3,
+       72.9
+      ],
+      "sieges": [
+       42.1,
+       39.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/908-03",
+      "width": 1807,
+      "height": 1096,
+      "alt": "Porsche 908/03 bleue et orange numéro 2, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1971_Porsche_908.3_HCC21.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#8ab3da",
+       "#1a9adf"
+      ],
+      "wheels": [
+       [
+        77,
+        91
+       ],
+       [
+        97,
+        53
+       ],
+       [
+        18,
+        96
+       ]
+      ]
+     }
+    },
+    "turbo": {
+     "sources": [
+      "w"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {
+      "moteur": "6-cylindres 2,1 litres turbo, 500 ch, au lieu du 8-cylindres 3,0 litres atmosphérique de 350 ch",
+      "turbos": "Un turbocompresseur"
+     },
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.23,
+       0.3
+      ],
+      "disques": [
+       290,
+       290
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos"
+      ],
+      "refroidiAir": true,
+      "deuxPlaces": true,
+      "forme": "porsche-908-03"
+     },
+     "points": {
+      "moteur": [
+       57.6,
+       47
+      ],
+      "turbos": [
+       55.3,
+       68.2
+      ],
+      "hybride": [
+       35.5,
+       39.2
+      ],
+      "integrale": [
+       46.4,
+       49.2
+      ],
+      "boite": [
+       72.7,
+       65.1
+      ],
+      "aileron": [
+       19.9,
+       50.3
+      ],
+      "moteurArriere": [
+       66.3,
+       56.6
+      ],
+      "moteurAvant": [
+       32.9,
+       31.7
+      ],
+      "batterie": [
+       40.5,
+       57.2
+      ],
+      "freins": [
+       55.4,
+       73.7
+      ],
+      "jantes": [
+       21.3,
+       54.6
+      ],
+      "suspension": [
+       75,
+       44
+      ],
+      "directionArriere": [
+       68.3,
+       72.9
+      ],
+      "sieges": [
+       42.1,
+       39.6
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

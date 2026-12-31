@@ -1,0 +1,396 @@
+{
+ "generations": [
+  {
+   "slug": "962",
+   "base": "imsa",
+   "nom": "962",
+   "forme": "porsche-962",
+   "versions": {
+    "imsa": {
+     "sources": [
+      "im",
+      "s"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": "Arceau en acier",
+      "structure": "Coque en aluminium"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.325,
+      "jante": 0.65,
+      "pneus": [
+       0.3,
+       0.36
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       59.1,
+       48.6
+      ],
+      "turbos": [
+       57,
+       68.7
+      ],
+      "hybride": [
+       33.9,
+       38
+      ],
+      "integrale": [
+       46.1,
+       48.9
+      ],
+      "boite": [
+       73.4,
+       65.7
+      ],
+      "aileron": [
+       80.6,
+       57.1
+      ],
+      "moteurArriere": [
+       67.3,
+       56.8
+      ],
+      "moteurAvant": [
+       31.5,
+       30.3
+      ],
+      "batterie": [
+       40.6,
+       56.3
+      ],
+      "freins": [
+       56.9,
+       73.3
+      ],
+      "jantes": [
+       20.3,
+       51.6
+      ],
+      "suspension": [
+       75.5,
+       45.8
+      ],
+      "directionArriere": [
+       69.2,
+       73
+      ],
+      "sieges": [
+       42.1,
+       39.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/962-imsa",
+      "width": 1890,
+      "height": 488,
+      "alt": "Porsche 962 IMSA rouge, jaune et blanche numéro 16 de 1984, vue de profil",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_962_IMSA_GTP_%281984%29_%2855672429484%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#cc9932",
+       "#b82f0d"
+      ],
+      "wheels": [
+       [
+        14,
+        99
+       ],
+       [
+        73,
+        99
+       ]
+      ]
+     }
+    },
+    "imsa32": {
+     "sources": [
+      "im",
+      "s"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": "Coque en aluminium"
+     },
+     "reperes": {
+      "moteur": "6-cylindres 3,2 litres turbo, 720 ch, au lieu du 6-cylindres 2,9 litres turbo de 680 ch"
+     },
+     "schema": {
+      "rayon": 0.325,
+      "jante": 0.65,
+      "pneus": [
+       0.3,
+       0.36
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": true,
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       59.1,
+       48.6
+      ],
+      "turbos": [
+       57,
+       68.7
+      ],
+      "hybride": [
+       33.9,
+       38
+      ],
+      "integrale": [
+       46.1,
+       48.9
+      ],
+      "boite": [
+       73.4,
+       65.7
+      ],
+      "aileron": [
+       80.6,
+       57.1
+      ],
+      "moteurArriere": [
+       67.3,
+       56.8
+      ],
+      "moteurAvant": [
+       31.5,
+       30.3
+      ],
+      "batterie": [
+       40.6,
+       56.3
+      ],
+      "freins": [
+       56.9,
+       73.3
+      ],
+      "jantes": [
+       20.3,
+       51.6
+      ],
+      "suspension": [
+       75.5,
+       45.8
+      ],
+      "directionArriere": [
+       69.2,
+       73
+      ],
+      "sieges": [
+       42.1,
+       39.9
+      ]
+     }
+    },
+    "c": {
+     "sources": [
+      "pk",
+      "uc"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 080 mm",
+      "voies": "1 634 / 1 548 mm",
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": "Ventilés et percés",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Soubassement à effet de sol",
+      "sieges": null,
+      "interieur": null,
+      "structure": "Coque en aluminium"
+     },
+     "reperes": {
+      "moteur": "6-cylindres 3,0 litres biturbo, 700 ch, au lieu du 6-cylindres 2,9 litres turbo de 680 ch",
+      "turbos": "Deux turbocompresseurs au lieu d’un"
+     },
+     "schema": {
+      "rayon": 0.325,
+      "jante": 0.65,
+      "pneus": [
+       0.3,
+       0.36
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos"
+      ],
+      "refroidiAir": true,
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       59.1,
+       48.6
+      ],
+      "turbos": [
+       57,
+       68.7
+      ],
+      "hybride": [
+       33.9,
+       38
+      ],
+      "integrale": [
+       46.1,
+       48.9
+      ],
+      "boite": [
+       73.4,
+       65.7
+      ],
+      "aileron": [
+       80.6,
+       57.1
+      ],
+      "moteurArriere": [
+       67.3,
+       56.8
+      ],
+      "moteurAvant": [
+       31.5,
+       30.3
+      ],
+      "batterie": [
+       40.6,
+       56.3
+      ],
+      "freins": [
+       56.9,
+       73.3
+      ],
+      "jantes": [
+       20.3,
+       51.6
+      ],
+      "suspension": [
+       75.5,
+       45.8
+      ],
+      "directionArriere": [
+       69.2,
+       73
+      ],
+      "sieges": [
+       42.1,
+       39.9
+      ]
+     },
+     "image": {
+      "src": "/voitures/962",
+      "width": 1714,
+      "height": 965,
+      "alt": "Porsche 962 C blanche et bleue numéro 2, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_962C.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#93969c",
+       "#525970"
+      ],
+      "wheels": [
+       [
+        70,
+        85
+       ],
+       [
+        96,
+        40
+       ],
+       [
+        14,
+        92
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

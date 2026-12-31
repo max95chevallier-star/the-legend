@@ -139,12 +139,14 @@
         "note": "Environ, mesuré en avril 1969 ; Porsche annonçait 520 ch"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 510,
+        "verified": true,
+        "source": "sk"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "sk"
       },
       "zeroToHundredS": {
         "value": null,
@@ -155,8 +157,9 @@
         "verified": false
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 800,
+        "verified": true,
+        "source": "sk"
       },
       "from": {
         "value": 1969,
@@ -240,12 +243,14 @@
         "source": "g30"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 1098,
+        "verified": true,
+        "source": "s30"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "s30"
       },
       "zeroToHundredS": {
         "value": null,
@@ -445,6 +450,20 @@
       "publisher": "Musée Porsche",
       "url": "https://presskit.porsche.de/museum/en/2019/topic/anniversaries/porsche-celebrates-50-years-of-the-917/porsche-917-10-types-and-their-successes/1972-porsche-917-30.html",
       "accessed": "2026-12-30"
+    },
+    {
+      "id": "sk",
+      "title": "917 de 4,5 litres, fiche technique",
+      "publisher": "Supercars.net",
+      "url": "https://www.supercars.net/cars/1876.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s30",
+      "title": "917/30, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=415646",
+      "accessed": "2026-12-31"
     }
   ]
 }

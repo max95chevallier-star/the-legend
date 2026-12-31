@@ -1,0 +1,427 @@
+{
+ "generations": [
+  {
+   "slug": "917",
+   "base": "917-45",
+   "nom": "917",
+   "forme": "porsche-917-k",
+   "versions": {
+    "917-45": {
+     "sources": [
+      "dev",
+      "sk"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "920 mm",
+      "voies": "1 564 / 1 584 mm",
+      "jantes": "15 pouces, en magnésium",
+      "pav": null,
+      "par": null,
+      "disques": "Ventilés",
+      "pistons": "4 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.24,
+       0.34
+      ],
+      "disques": [
+       300,
+       300
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 12,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": "dessus",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       53.5,
+       44.1
+      ],
+      "turbos": [
+       51,
+       64.9
+      ],
+      "hybride": [
+       35.2,
+       39
+      ],
+      "integrale": [
+       46,
+       48.9
+      ],
+      "boite": [
+       72.2,
+       64.8
+      ],
+      "aileron": [
+       15.6,
+       46.6
+      ],
+      "moteurArriere": [
+       65.8,
+       56.3
+      ],
+      "moteurAvant": [
+       32.6,
+       31.5
+      ],
+      "batterie": [
+       40.1,
+       56.9
+      ],
+      "freins": [
+       54.8,
+       73.6
+      ],
+      "jantes": [
+       20.7,
+       54.5
+      ],
+      "suspension": [
+       74.6,
+       43.8
+      ],
+      "directionArriere": [
+       67.8,
+       72.5
+      ],
+      "sieges": [
+       41.7,
+       39.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/917-45",
+      "width": 1625,
+      "height": 814,
+      "alt": "Porsche 917 K bleue et orange numéro 20 de 1969, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_917K_%281969%29_%2855671258392%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c3ced4",
+       "#e07a2f"
+      ],
+      "wheels": [
+       [
+        67,
+        99
+       ],
+       [
+        95,
+        40
+       ]
+      ]
+     }
+    },
+    "917k-49": {
+     "sources": [
+      "kh",
+      "lemans"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": "Châssis tubulaire en magnésium sur la voiture victorieuse au Mans en 1971"
+     },
+     "reperes": {
+      "moteur": "12-cylindres 4,9 litres atmosphérique, 600 ch, au lieu du 12-cylindres 4,5 litres atmosphérique de 580 ch"
+     },
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.24,
+       0.34
+      ],
+      "disques": [
+       300,
+       300
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 12,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur"
+      ],
+      "refroidiAir": "dessus",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       53.5,
+       44.1
+      ],
+      "turbos": [
+       51,
+       64.9
+      ],
+      "hybride": [
+       35.2,
+       39
+      ],
+      "integrale": [
+       46,
+       48.9
+      ],
+      "boite": [
+       72.2,
+       64.8
+      ],
+      "aileron": [
+       15.6,
+       46.6
+      ],
+      "moteurArriere": [
+       65.8,
+       56.3
+      ],
+      "moteurAvant": [
+       32.6,
+       31.5
+      ],
+      "batterie": [
+       40.1,
+       56.9
+      ],
+      "freins": [
+       54.8,
+       73.6
+      ],
+      "jantes": [
+       20.7,
+       54.5
+      ],
+      "suspension": [
+       74.6,
+       43.8
+      ],
+      "directionArriere": [
+       67.8,
+       72.5
+      ],
+      "sieges": [
+       41.7,
+       39.4
+      ]
+     },
+     "image": {
+      "src": "/voitures/917",
+      "width": 1727,
+      "height": 695,
+      "alt": "Porsche 917 K argentée, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1971_Porsche_917K_FOS25.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#b3c5d8",
+       "#5c7fa3"
+      ],
+      "wheels": [
+       [
+        49.5,
+        90
+       ],
+       [
+        10,
+        54
+       ],
+       [
+        84,
+        104
+       ]
+      ]
+     }
+    },
+    "917-30": {
+     "sources": [
+      "g30",
+      "s30"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 080 mm",
+      "voies": "1 670 / 1 654 mm",
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": "Ventilés",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Carrosserie ouverte, empattement de 2,50 m",
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {
+      "moteur": "12-cylindres 5,4 litres biturbo, 1 100 ch, au lieu du 12-cylindres 4,5 litres atmosphérique de 580 ch",
+      "turbos": "Deux turbocompresseurs",
+      "boite": "Boîte manuelle à 4 rapports au lieu de la manuelle à 5 rapports"
+     },
+     "schema": {
+      "rayon": 0.3,
+      "jante": 0.635,
+      "pneus": [
+       0.24,
+       0.34
+      ],
+      "disques": [
+       300,
+       300
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 12,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "boite"
+      ],
+      "refroidiAir": "dessus",
+      "deuxPlaces": true,
+      "aileron": "haut",
+      "forme": "porsche-917-30"
+     },
+     "points": {
+      "moteur": [
+       54.2,
+       45.1
+      ],
+      "turbos": [
+       51.9,
+       64.6
+      ],
+      "hybride": [
+       34.5,
+       38.5
+      ],
+      "integrale": [
+       45.9,
+       48.7
+      ],
+      "boite": [
+       71.8,
+       64.6
+      ],
+      "aileron": [
+       78.5,
+       57.5
+      ],
+      "moteurArriere": [
+       65.8,
+       56.7
+      ],
+      "moteurAvant": [
+       32.2,
+       31.6
+      ],
+      "batterie": [
+       40.3,
+       56
+      ],
+      "freins": [
+       54.8,
+       73.6
+      ],
+      "jantes": [
+       20.4,
+       53.4
+      ],
+      "suspension": [
+       74,
+       44.8
+      ],
+      "directionArriere": [
+       67.7,
+       71.8
+      ],
+      "sieges": [
+       41.8,
+       39.7
+      ]
+     },
+     "image": {
+      "src": "/voitures/917-30",
+      "width": 1424,
+      "height": 512,
+      "alt": "Porsche 917/30 Spyder rouge et blanche en course, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_917-30_Spyder_%281973%29_Solitude_Revival_2022_1X7A0123.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#f06a7c",
+       "#cc1f35"
+      ],
+      "wheels": [
+       [
+        62,
+        97
+       ],
+       [
+        90,
+        83
+       ],
+       [
+        4,
+        98
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

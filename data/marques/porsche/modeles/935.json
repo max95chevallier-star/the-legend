@@ -110,12 +110,14 @@
         "source": "pk"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 587,
+        "verified": true,
+        "source": "s76"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "s76"
       },
       "zeroToHundredS": {
         "value": null,
@@ -213,12 +215,14 @@
         "note": "750 ch en réglage d’endurance."
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 784,
+        "verified": true,
+        "source": "s78"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "s78"
       },
       "zeroToHundredS": {
         "value": null,
@@ -255,20 +259,25 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 3164,
+        "verified": true,
+        "source": "k3"
       },
       "powerCh": {
-        "value": null,
-        "verified": false
+        "value": 750,
+        "verified": true,
+        "source": "k3",
+        "note": "Environ, 750 à 760 ch selon la conversion."
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 750,
+        "verified": true,
+        "source": "k3"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 4 rapports",
+        "verified": true,
+        "source": "k3"
       },
       "zeroToHundredS": {
         "value": null,
@@ -279,8 +288,9 @@
         "verified": false
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1025,
+        "verified": true,
+        "source": "k3"
       },
       "from": {
         "value": 1979,
@@ -395,6 +405,27 @@
       "title": "Porsche 935/78 « Moby Dick »",
       "publisher": "Porsche",
       "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-935-78-moby-dick-612.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s76",
+      "title": "935/76, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=414814",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s78",
+      "title": "935/78 « Moby Dick », fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/porsche-935-78-specifications-performance",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "k3",
+      "title": "935 K3, fiche technique",
+      "publisher": "Ultimatecarpage",
+      "url": "https://www.ultimatecarpage.com/spec/834/Porsche-935-K3.html",
       "accessed": "2026-12-31"
     }
   ]

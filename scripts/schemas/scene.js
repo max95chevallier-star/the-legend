@@ -41,7 +41,7 @@ window.dessiner = function (cv, W, H, f, o) {
   for (const z of [V, -V]) { roue(XF, z, o.pneus[0], o.disques[0], true); roue(XR, z, o.pneus[1], o.disques[1], false); }
 
   // moteur à plat : derrière l'essieu arrière (911) ou devant (Boxster, Cayman)
-  const central = f.moteur === "central", devant = f.moteur === "avant", mx = devant ? XF - 0.02 : central ? XR - 0.5 : XR + 0.44, hs = f.assise ?? 0;
+  const central = f.moteur === "central", devant = f.moteur === "avant", mx = devant ? XF - 0.02 : central ? XR - Math.max(0.5, (o.cylindres ?? 6) * 0.04 + 0.26) : XR + 0.44, hs = f.assise ?? 0;
   const orange = mat(0xd8792a, 0.1, 0.5);
 
   // structure
@@ -68,8 +68,8 @@ window.dessiner = function (cv, W, H, f, o) {
   // sièges et volant, discrets
   const siege = o.rouge.includes("sieges") ? new T.MeshStandardMaterial({ color: ROUGE, transparent: true, opacity: 0.5, depthWrite: false }) : new T.MeshStandardMaterial({ color: 0x85878b, transparent: true, opacity: 0.36, roughness: 0.8, depthWrite: false });
   const rang = (x, n) => { for (const c of n) { box(0.48, 0.12, 0.46, siege, x, 0.46 + hs, c * 0.37, 0.05); const k = box(0.13, 0.66, 0.44, siege, x + 0.32, 0.77 + hs, c * 0.37, 0.06); k.rotation.z = -0.3; } };
-  rang(-0.2 + f.decale, [1, -1]); if (!o.deuxPlaces) rang((f.siegeArriere ?? 0.72) + f.decale, [1, -1]);
-  add(new T.TorusGeometry(0.18, 0.014, 10, 44), sombre, -0.68 + f.decale, 0.86 + hs, 0.37, 0, Math.PI / 2 - 0.35, 0);
+  const av0 = f.avance ?? 0; rang(-0.2 + av0 + f.decale, [1, -1]); if (!o.deuxPlaces) rang((f.siegeArriere ?? 0.72) + f.decale, [1, -1]);
+  add(new T.TorusGeometry(0.18, 0.014, 10, 44), sombre, -0.68 + av0 + f.decale, 0.86 + hs, 0.37, 0, Math.PI / 2 - 0.35, 0);
 
   // carrosserie : coque vue aux rayons X, ailes découpées autour des roues
   const interp = (t, x) => { let i = 0; while (i < t.length - 2 && x > t[i + 1][0]) i++; const a = t[Math.max(0, i - 1)], p = t[i], q = t[i + 1], e = t[Math.min(t.length - 1, i + 2)], h = q[0] - p[0], u = Math.min(1, Math.max(0, (x - p[0]) / h)), m1 = ((q[1] - a[1]) / (q[0] - a[0])) * h, m2 = ((e[1] - p[1]) / (e[0] - p[0])) * h, u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * p[1] + (u3 - 2 * u2 + u) * m1 + (-2 * u3 + 3 * u2) * q[1] + (u3 - u2) * m2; };
@@ -112,18 +112,19 @@ window.dessiner = function (cv, W, H, f, o) {
     const my = 0.38, n = (o.cylindres ?? 6) / 2, L = n * 0.16 + 0.02, mo = m("moteur", metal), ms = m("moteur", sombre), mc = m("moteur", clair);
     box(L, 0.24, 0.26, mo, mx, my, 0);
     for (const c of [1, -1]) {
-      for (let i = 0; i < n; i++) { const x = mx + (i - (n - 1) / 2) * 0.16; for (let k = 0; k < 6; k++) cyl([x, my, c * (0.146 + k * 0.021)], [x, my, c * (0.155 + k * 0.021)], 0.066, mo); cyl([x, my, c * 0.13], [x, my, c * 0.27], 0.05, ms); }
-      box(L, 0.15, 0.09, ms, mx, my, c * 0.32);
+      for (let i = 0; i < n; i++) { const x = mx + (i - (n - 1) / 2) * 0.16; const y = (z) => my + (o.enV ? z * 0.9 : 0); for (let k = 0; k < 6; k++) cyl([x, y(0.146 + k * 0.021), c * (0.146 + k * 0.021)], [x, y(0.155 + k * 0.021), c * (0.155 + k * 0.021)], 0.066, mo); cyl([x, y(0.13), c * 0.13], [x, y(0.27), c * 0.27], 0.05, ms); }
+      const culasse = box(L, 0.15, 0.09, ms, mx, my + (o.enV ? 0.28 : 0), c * 0.32); if (o.enV) culasse.rotation.x = -c * 0.74;
       tube(central ? [[mx - 0.15, 0.24, c * 0.36], [mx + 0.2, 0.2, c * 0.36], [XR + 0.3, 0.22, c * 0.32], [XR + 0.62, 0.27, c * 0.24]] : [[mx - 0.15, 0.24, c * 0.36], [mx + 0.1, 0.2, c * 0.34], [mx + 0.36, 0.24, c * 0.2]], 0.026, metal);
     }
-    if (o.refroidiAir) { const mv = mx + (central ? -0.27 : 0.24); add(new T.TorusGeometry(0.15, 0.022, 12, 40), ms, mv, 0.64, 0, 0, Math.PI / 2); for (let i = 0; i < 9; i++) { const a = (i * Math.PI * 2) / 9, k = add(new T.BoxGeometry(0.03, 0.12, 0.04), mc, mv, 0.64 + Math.cos(a) * 0.08, Math.sin(a) * 0.08); k.rotation.x = a; } }
+    if (o.refroidiAir === "dessus") { add(new T.TorusGeometry(0.17, 0.022, 12, 40), ms, mx, my + 0.32, 0, Math.PI / 2); for (let i = 0; i < 9; i++) { const k = add(new T.BoxGeometry(0.13, 0.03, 0.04), mc, mx + Math.cos((i * Math.PI * 2) / 9) * 0.09, my + 0.32, Math.sin((i * Math.PI * 2) / 9) * 0.09); k.rotation.y = -(i * Math.PI * 2) / 9; } }
+    else if (o.refroidiAir) { const mv = mx + (central ? -0.27 : 0.24); add(new T.TorusGeometry(0.15, 0.022, 12, 40), ms, mv, 0.64, 0, 0, Math.PI / 2); for (let i = 0; i < 9; i++) { const a = (i * Math.PI * 2) / 9, k = add(new T.BoxGeometry(0.03, 0.12, 0.04), mc, mv, 0.64 + Math.cos(a) * 0.08, Math.sin(a) * 0.08); k.rotation.x = a; } }
     box(0.36, 0.1, 0.36, mc, mx - 0.05, my + 0.2, 0);
     const sx = central ? XR + 0.64 : mx + 0.42; cyl([sx, 0.27, -0.31], [sx, 0.27, 0.31], 0.075, metal);
     // boîte et demi-arbres
     box(central ? 0.42 : 0.5, 0.2, 0.2, m("boite", metal), XR + (central ? 0.02 : -0.06), 0.34, 0); box(0.32, 0.15, 0.15, m("boite", metal), XR + (central ? 0.38 : -0.44), 0.33, 0);
     cyl([XR, R, -V + 0.12], [XR, R, V - 0.12], 0.024, sombre);
     // réservoir à l'avant
-    box(0.36, 0.22, 0.62, clair, XF - 0.08, 0.56, 0);
+    box(0.36, 0.22, 0.62, clair, XF - 0.08, 0.56 + Math.min(0, hs) * 0.8, 0);
     if (o.integrale) { const mi = m("integrale", metal); cyl([XR - 0.6, 0.32, 0], [XF + 0.12, 0.31, 0], 0.034, mi); box(0.24, 0.18, 0.2, mi, XF + 0.02, 0.31, 0); cyl([XF, R, -V + 0.12], [XF, R, V - 0.12], 0.022, mi); }
     const mt = m("turbos", metal);
     for (const c of o.turbos === 2 ? [1, -1] : o.turbos === 1 ? [1] : []) {

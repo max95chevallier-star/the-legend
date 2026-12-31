@@ -108,8 +108,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1582,
+        "verified": true,
+        "source": "s"
       },
       "powerCh": {
         "value": 90,
@@ -117,8 +118,9 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 133,
+        "verified": true,
+        "source": "s"
       },
       "gearbox": {
         "value": "Manuelle, 4 ou 5 rapports",
@@ -130,8 +132,9 @@
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 192,
+        "verified": true,
+        "source": "s"
       },
       "weightKg": {
         "value": 965,
@@ -159,8 +162,9 @@
         "source": "w"
       },
       "displacementCc": {
-        "value": null,
-        "verified": false
+        "value": 1971,
+        "verified": true,
+        "source": "se"
       },
       "powerCh": {
         "value": 90,
@@ -168,24 +172,28 @@
         "source": "de"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 133,
+        "verified": true,
+        "source": "se"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "se"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 185,
+        "verified": true,
+        "source": "se"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1086,
+        "verified": true,
+        "source": "se"
       },
       "from": {
         "value": 1975,
@@ -280,6 +288,20 @@
       "title": "Porsche 912",
       "publisher": "Wikipedia (de)",
       "url": "https://de.wikipedia.org/wiki/Porsche_912",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s",
+      "title": "912, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=448834",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "se",
+      "title": "912 E, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=448375",
       "accessed": "2026-12-31"
     }
   ]

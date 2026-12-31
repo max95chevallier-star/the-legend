@@ -13,6 +13,26 @@ const classique = ({ longueur: l, large: w, empattement = 2.272 }) => ({
   },
 });
 
+// Prototypes de course : très bas, moteur au centre, pilote avancé. `ouvert` = spyder, `queue` = hauteur de la poupe.
+const proto = ({ longueur: l, large: w, haut: h, empattement: e, avant = 0.9, ouvert, queue = 0.78, avance = -0.45, rayon = 0.31 }) => ({
+  moteur: "central", empattement: e, decale: avant - l / 2 + e / 2, voie: 2 * w - 0.42, rayon, assise: -0.24, avance, camera: [6.0, 4.3, 6.8], vise: [0.03, 0.38, 0], angle: l > 4.5 ? 15 : 14,
+  carrosserie: {
+    longueur: l, demiToit: ouvert ? 0.5 : 0.55, ceinture: 0.62, carre: 0.42, portes: ouvert ? [] : [1.2, 1.95],
+    haut: [[0, 0.2], [0.05, 0.3], [0.25, 0.42], [0.7, 0.52], [1.3, 0.56], [2.1, 0.6], [avant + e - 0.3, 0.66], [avant + e + 0.2, queue - 0.02], [l - 0.12, queue], [l - 0.03, queue - 0.1], [l, 0.42]],
+    bas: [[0, 0.1], [0.1, 0.07], [0.5, 0.06], [avant + e, 0.08], [l - 0.2, 0.2], [l, 0.32]],
+    largeur: [[0, 0.62], [0.05, 0.78], [0.25, w - 0.09], [0.8, w - 0.02], [1.5, w - 0.05], [2.4, w - 0.02], [avant + e, w], [l - 0.2, w - 0.05], [l, w - 0.12]],
+    ailes: [[avant, w - 0.25, 0.14, 0.42], [avant + e, w - 0.25, 0.08, 0.5]],
+    toit: ouvert
+      ? [[1.05, 0.5], [1.2, 0.62], [1.35, h - 0.1], [1.45, h - 0.12], [1.6, 0.64], [1.8, 0.6], [2.0, 0.56]]
+      : [[0.85, 0.5], [1.05, 0.62], [1.3, h - 0.06], [1.55, h], [1.9, h - 0.02], [2.3, h - 0.09], [2.8, h - 0.2], [3.3, 0.6]],
+    phares: [0.32, 0.42, w - 0.27], feux: [l - 0.03, queue - 0.16, w - 0.2],
+    aileron: { becquet: [l - 0.15, queue + 0.05], fixe: [l - 0.2, queue + 0.18], haut: [l - 0.12, queue + 0.24] },
+  },
+});
+
+// 935 : une 911 à nez plat et ailes très larges.
+const plate = (o) => { const f = classique(o); return { ...f, carrosserie: { ...f.carrosserie, haut: [[0, 0.26], [0.05, 0.38], [0.3, 0.47], [0.8, 0.6], ...f.carrosserie.haut.slice(4)], ailes: [[0.62, 0.68, 0.06, 0.5], [3.0, 0.76, 0.1, 0.5]], phareRond: false, phares: [0.14, 0.38, 0.7], aileron: { ...f.carrosserie.aileron, haut: [o.longueur - 0.25, 1.12] } } }; };
+
 // 356 : tout en rondeurs, quatre cylindres à plat derrière l'essieu arrière.
 const goutte = ({ longueur: l, large: w, haut: h, phare = 0.6 }) => ({
   moteur: "boxer", empattement: 2.1, decale: 0.82 - l / 2 + 1.05, voie: 1.42, rayon: 0.33, siegeArriere: 0.46, camera: [5.9, 4.0, 6.6], vise: [0.03, 0.5, 0], angle: 13.8,
@@ -152,6 +172,18 @@ export const formes = {
   "porsche-macan-xab": suv({ longueur: 4.784, large: 0.969, haut: 1.622, empattement: 2.893, avant: 0.89, moteur: null, coule: 0.13 }),
   "porsche-panamera-970": berline({ longueur: 4.97, large: 0.965, haut: 1.418, empattement: 2.92 }),
   "porsche-panamera-971": berline({ longueur: 5.049, large: 0.968, haut: 1.423, empattement: 2.95, fuite: 0.03 }),
+  "porsche-959": classique({ longueur: 4.26, large: 0.92 }),
+  // voitures de course
+  "porsche-911-gt1": centrale({ longueur: 4.683, large: 0.975, empattement: 2.5, coupe: true }),
+  "porsche-935": plate({ longueur: 4.68, large: 0.97 }),
+  "porsche-935-78": plate({ longueur: 4.89, large: 0.99, empattement: 2.279 }),
+  "porsche-908-lh": proto({ longueur: 4.84, large: 0.92, haut: 0.93, empattement: 2.3 }),
+  "porsche-908-02": proto({ longueur: 4.02, large: 0.92, haut: 0.85, empattement: 2.3, avant: 0.8, ouvert: true, queue: 0.7 }),
+  "porsche-908-03": proto({ longueur: 3.54, large: 0.975, haut: 0.8, empattement: 2.3, avant: 0.55, ouvert: true, queue: 0.66, avance: -0.6 }),
+  "porsche-917-k": proto({ longueur: 4.29, large: 0.99, haut: 0.92, empattement: 2.3, queue: 0.86 }),
+  "porsche-917-30": proto({ longueur: 4.56, large: 1.04, haut: 0.9, empattement: 2.5, ouvert: true, queue: 0.72 }),
+  "porsche-962": proto({ longueur: 4.77, large: 1.0, haut: 1.05, empattement: 2.65, avant: 0.95, queue: 0.76 }),
+  "porsche-919": proto({ longueur: 4.65, large: 0.95, haut: 1.05, empattement: 2.88, avant: 0.95, queue: 0.72, rayon: 0.355 }),
   "porsche-356-a": goutte({ longueur: 3.95, large: 0.835, haut: 1.295 }),
   "porsche-356-b": goutte({ longueur: 4.01, large: 0.835, haut: 1.32, phare: 0.65 }),
   // 914 : moteur central, capots plats, arceau et toit amovible

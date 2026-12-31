@@ -30,6 +30,7 @@ const GROUPES: { nom: string; lignes: Def[] }[] = [
     nom: "Châssis",
     lignes: [
       { nom: "Poids", champ: "weightKg", unite: "kg" },
+      { nom: "Structure", cle: "structure" },
       { nom: "Suspension", cle: "suspension" },
       { nom: "Roues arrière directrices", cle: "direction" },
       { nom: "Diamètre de braquage", cle: "braquage" },

@@ -139,17 +139,22 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Général : designers
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur 908 à queue longue : couple, boîte, 0 à 100 km/h, poids
-- Moteur 908/02 Spyder : couple, boîte, 0 à 100 km/h, poids, fin
-- Moteur 908/03 Spyder : couple, boîte, 0 à 100 km/h
+- Moteur 908 à queue longue : 0 à 100 km/h
+- Moteur 908/02 Spyder : couple, 0 à 100 km/h, fin
+- Moteur 908/03 Spyder : 0 à 100 km/h
 - Moteur 908 Turbo : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+- Comparaison 908 à queue longue (908) : places, suspension, direction, braquage, pav, par, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 908/02 Spyder (908) : places, suspension, direction, braquage, hauteur, jantes, pav, par, disques, pistons, etriers, sieges, interieur
+- Comparaison 908/03 Spyder (908) : places, suspension, direction, braquage, voies, jantes, pav, par, disques, pistons, etriers, sieges, interieur
+- Comparaison 908 Turbo (908) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur, structure, photo libre
 
 ### 911 GT1
 
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur 911 GT1 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 911 GT1 de route : boîte, poids
+- Moteur 911 GT1 : 0 à 100 km/h
+- Comparaison 911 GT1 (911-gt1) : places, suspension, direction, braquage, voies, pav, par, etriers, exterieur, sieges, interieur, structure
+- Comparaison 911 GT1 de route (911-gt1) : places, suspension, direction, braquage, voies, etriers, exterieur, sieges, interieur, structure, photo libre
 
 ### 911
 
@@ -317,8 +322,10 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 
 ### 912
 
-- Moteur 912 : cylindrée, couple, 0 à 100 km/h, vitesse maximale
-- Moteur 912 E : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 912 : 0 à 100 km/h
+- Moteur 912 E : 0 à 100 km/h
+- Comparaison 912 (912) : places, suspension, direction, par, disques, pistons, etriers, exterieur, sieges, interieur, structure
+- Comparaison 912 E (912) : places, suspension, direction, braquage, jantes, pav, par, disques, pistons, etriers, sieges, interieur, structure
 
 ### 914
 
@@ -335,17 +342,22 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 ### 917
 
 - Général : designers (Carrosserie mise au point en soufflerie par une équipe ; auteurs précis à confirmer)
-- Moteur 917 4.5 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+- Moteur 917 4.5 : 0 à 100 km/h, vitesse maximale, fin
 - Moteur 917 K 4.9 : couple, boîte, 0 à 100 km/h, fin
-- Moteur 917/30 : couple, boîte, 0 à 100 km/h, fin
+- Moteur 917/30 : 0 à 100 km/h, fin
+- Comparaison 917 4.5 (917) : places, suspension, direction, braquage, pav, par, etriers, exterieur, sieges, interieur, structure
+- Comparaison 917 K 4.9 (917) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 917/30 (917) : places, suspension, direction, braquage, jantes, pav, par, pistons, etriers, sieges, interieur, structure
 
 ### 919 Hybrid
 
 - Général : designers
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur 919 Hybrid : couple, boîte, 0 à 100 km/h, vitesse maximale
-- Moteur 919 Hybrid Evo : couple, boîte, 0 à 100 km/h, vitesse maximale
+- Moteur 919 Hybrid : couple, 0 à 100 km/h, vitesse maximale
+- Moteur 919 Hybrid Evo : couple, boîte, 0 à 100 km/h
+- Comparaison 919 Hybrid (919-hybrid) : places, direction, braquage, voies, par, pistons, etriers, exterieur, sieges, interieur
+- Comparaison 919 Hybrid Evo (919-hybrid) : places, direction, braquage, hauteur, voies, jantes, par, pistons, etriers, sieges, interieur, structure
 
 ### 924
 
@@ -382,10 +394,14 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Général : designers
 - Général : exemplaires produits
 - Général : prix de lancement
-- Moteur 935 : couple, boîte, 0 à 100 km/h
+- Moteur 935 : 0 à 100 km/h
 - Moteur 935/77 2.0 « Baby » : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 935/78 « Moby Dick » : couple, boîte, 0 à 100 km/h
-- Moteur 935 K3 : cylindrée, puissance, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 935/78 « Moby Dick » : 0 à 100 km/h
+- Moteur 935 K3 : 0 à 100 km/h, vitesse maximale
+- Comparaison 935 (935) : places, suspension, direction, braquage, hauteur, pav, par, etriers, exterieur, sieges, interieur, structure
+- Comparaison 935/78 « Moby Dick » (935) : places, suspension, direction, braquage, jantes, pav, par, pistons, etriers, sieges, interieur, structure
+- Comparaison 935/77 2.0 « Baby » (935) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur, structure, photo libre
+- Comparaison 935 K3 (935) : places, suspension, direction, braquage, pav, par, pistons, etriers, exterieur, sieges, interieur, structure
 
 ### 936
 
@@ -421,16 +437,21 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 ### 959
 
 - Général : designers (Wikipedia cite l’ingénieur Helmuth Bott ; auteur du dessin à confirmer)
-- Moteur 959 S : cylindrée, couple, boîte, 0 à 100 km/h, poids, début, fin
+- Moteur 959 S : début, fin
 - Édition 959 S : année
+- Comparaison 959 Confort (959) : places, direction, par, pistons, etriers, exterieur, sieges, interieur, structure
+- Comparaison 959 S (959) : direction, braquage, voies, jantes, par, disques, pistons, etriers, exterieur, structure
 
 ### 962
 
 - Général : designers
 - Général : prix de lancement
-- Moteur 962 (IMSA) : couple, boîte, 0 à 100 km/h, fin
-- Moteur 962 (IMSA) 3.2 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
-- Moteur 962 C : couple, boîte, 0 à 100 km/h
+- Moteur 962 (IMSA) : 0 à 100 km/h, fin
+- Moteur 962 (IMSA) 3.2 : 0 à 100 km/h, vitesse maximale, poids
+- Moteur 962 C : 0 à 100 km/h
+- Comparaison 962 (IMSA) (962) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges
+- Comparaison 962 (IMSA) 3.2 (962) : places, suspension, direction, braquage, hauteur, voies, jantes, pav, par, disques, pistons, etriers, exterieur, sieges, interieur, photo libre
+- Comparaison 962 C (962) : places, suspension, direction, braquage, jantes, pav, par, pistons, etriers, sieges, interieur
 
 ### 963
 

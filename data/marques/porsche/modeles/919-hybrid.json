@@ -117,8 +117,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Séquentielle, 7 rapports",
+        "verified": true,
+        "source": "mg"
       },
       "zeroToHundredS": {
         "value": null,
@@ -178,8 +179,9 @@
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 369,
+        "verified": true,
+        "source": "ev"
       },
       "weightKg": {
         "value": 849,
@@ -261,6 +263,20 @@
       "title": "24 Heures du Mans 2016",
       "publisher": "Wikipedia (en)",
       "url": "https://en.wikipedia.org/wiki/2016_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "mg",
+      "title": "919 Hybrid, données techniques 2017",
+      "publisher": "Porsche Media Guide",
+      "url": "https://presskit.porsche.de/motorsport/en/mediaguide-2017/topic/lmp1-programs/porsche-919-hybrid.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ev",
+      "title": "919 Hybrid Evo, le point technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/motorsports/porsche-919-hybrid-evo-top-5-series-technical-check-16834.html",
       "accessed": "2026-12-31"
     }
   ]

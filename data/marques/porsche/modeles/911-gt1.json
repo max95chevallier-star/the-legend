@@ -97,24 +97,28 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 648,
+        "verified": true,
+        "source": "c"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "c"
       },
       "zeroToHundredS": {
         "value": null,
         "verified": false
       },
       "topSpeedKmh": {
-        "value": null,
-        "verified": false
+        "value": 320,
+        "verified": true,
+        "source": "c"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1000,
+        "verified": true,
+        "source": "c"
       },
       "from": {
         "value": 1996,
@@ -152,8 +156,9 @@
         "source": "w"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "r"
       },
       "zeroToHundredS": {
         "value": 3.9,
@@ -166,8 +171,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1125,
+        "verified": true,
+        "source": "r"
       },
       "from": {
         "value": 1996,
@@ -247,6 +253,20 @@
       "title": "24 Heures du Mans 1998",
       "publisher": "Wikipedia (en)",
       "url": "https://en.wikipedia.org/wiki/1998_24_Hours_of_Le_Mans",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c",
+      "title": "911 GT1 de 1996, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=448182",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "r",
+      "title": "911 GT1 de route, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/porsche-911-gt1-strasenversion-1996-specifications-performance",
       "accessed": "2026-12-31"
     }
   ]

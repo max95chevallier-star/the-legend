@@ -109,12 +109,14 @@
         "source": "im"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 660,
+        "verified": true,
+        "source": "s"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "s"
       },
       "zeroToHundredS": {
         "value": null,
@@ -162,12 +164,14 @@
         "note": "Environ 720 ch."
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 720,
+        "verified": true,
+        "source": "s"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "s"
       },
       "zeroToHundredS": {
         "value": null,
@@ -214,12 +218,14 @@
         "note": "Modèle 1987."
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 710,
+        "verified": true,
+        "source": "uc"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "uc"
       },
       "zeroToHundredS": {
         "value": null,
@@ -325,6 +331,20 @@
       "title": "Porsche 962 IMSA (1984), fiche technique",
       "publisher": "Porsche",
       "url": "https://media.porsche.com/mediakit/40-years-group-c/003-datenblaetter/Datenblatt-Porsche-962-IMSA_1984.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s",
+      "title": "962, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=414022",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "uc",
+      "title": "962 C, fiche technique",
+      "publisher": "Ultimatecarpage",
+      "url": "https://www.ultimatecarpage.com/spec/754/Porsche-962C.html",
       "accessed": "2026-12-31"
     }
   ]

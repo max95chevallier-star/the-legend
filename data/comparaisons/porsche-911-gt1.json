@@ -1,0 +1,254 @@
+{
+ "generations": [
+  {
+   "slug": "911-gt1",
+   "base": "course",
+   "nom": "911 GT1",
+   "forme": "porsche-911-gt1",
+   "versions": {
+    "course": {
+     "sources": [
+      "c",
+      "w"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 173 mm",
+      "voies": null,
+      "jantes": "18 pouces, 11,5J et 13J",
+      "pav": null,
+      "par": null,
+      "disques": "380 / 380 mm, carbone",
+      "pistons": "8 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.34,
+      "jante": 0.67,
+      "pneus": [
+       0.295,
+       0.335
+      ],
+      "disques": [
+       380,
+       380
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       57.4,
+       50.3
+      ],
+      "turbos": [
+       54.9,
+       71.6
+      ],
+      "hybride": [
+       32.5,
+       41.2
+      ],
+      "integrale": [
+       44.6,
+       52
+      ],
+      "boite": [
+       72.7,
+       68.4
+      ],
+      "aileron": [
+       78.7,
+       44.9
+      ],
+      "moteurArriere": [
+       66.2,
+       58.2
+      ],
+      "moteurAvant": [
+       29.9,
+       32.4
+      ],
+      "batterie": [
+       38.5,
+       59.6
+      ],
+      "freins": [
+       53.9,
+       76.2
+      ],
+      "jantes": [
+       16.9,
+       55.7
+      ],
+      "suspension": [
+       75.1,
+       47.3
+      ],
+      "directionArriere": [
+       68.2,
+       76.3
+      ],
+      "sieges": [
+       40.1,
+       32.1
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-gt1-96",
+      "width": 1782,
+      "height": 966,
+      "alt": "Porsche 911 GT1 blanche et bleue numéro 24 de 1996, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_993_SCD_24.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#e4e4ea",
+       "#3a57b0"
+      ],
+      "wheels": [
+       [
+        43,
+        82
+       ],
+       [
+        7,
+        48
+       ]
+      ]
+     }
+    },
+    "route": {
+     "sources": [
+      "r",
+      "w"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 170 mm",
+      "voies": null,
+      "jantes": "18 pouces, 11J et 13J",
+      "pav": "295/35 R18",
+      "par": "335/30 R18",
+      "disques": "Ventilés et percés",
+      "pistons": "8 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {
+      "moteur": "Le 6-cylindres 3,2 litres biturbo passe de 600 à 544 ch",
+      "freins": "Disques ventilés et percés au lieu des disques en carbone"
+     },
+     "schema": {
+      "rayon": 0.34,
+      "jante": 0.67,
+      "pneus": [
+       0.295,
+       0.335
+      ],
+      "disques": [
+       380,
+       380
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "freins"
+      ],
+      "deuxPlaces": true,
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       57.4,
+       50.3
+      ],
+      "turbos": [
+       54.9,
+       71.6
+      ],
+      "hybride": [
+       32.5,
+       41.2
+      ],
+      "integrale": [
+       44.6,
+       52
+      ],
+      "boite": [
+       72.7,
+       68.4
+      ],
+      "aileron": [
+       78.7,
+       44.9
+      ],
+      "moteurArriere": [
+       66.2,
+       58.2
+      ],
+      "moteurAvant": [
+       29.9,
+       32.4
+      ],
+      "batterie": [
+       38.5,
+       59.6
+      ],
+      "freins": [
+       53.9,
+       76.2
+      ],
+      "jantes": [
+       16.9,
+       55.7
+      ],
+      "suspension": [
+       75.1,
+       47.3
+      ],
+      "directionArriere": [
+       68.2,
+       76.3
+      ],
+      "sieges": [
+       40.1,
+       32.1
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

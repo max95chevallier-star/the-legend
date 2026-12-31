@@ -111,3 +111,6 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   boîte devant l'essieu arrière. Les fiches de Philip Raby recopient des freins de 282 / 289 mm partout : pour les S2, Turbo et 928, suivre les tableaux EBC, Design 911 et Excellence.
 - Comparaison de la 356 (groupes a, b, c ; base = la 1600, la 1300 n'ayant duré que deux ans) et de la 914 (une seule période). Silhouettes `goutte()` et `porsche-914` dans formes.mjs ;
   options `tambours` (freins à tambour), `torsion: "travers"` (356) ou `"avant"` (914). La photo `356-b` est une Carrera 2. Sans tableau fiable, une case reste vide : ne pas la remplir par déduction.
+- Comparaison des 912, 959 et voitures de course (911 GT1, 917, 908, 935, 962, 919) : silhouettes `proto()` (prototypes, `ouvert` = spyder) et `plate()` (935) dans formes.mjs, options `refroidiAir: "dessus"`
+  (ventilateur couché), `enV` (V4 de la 919), `cylindres` jusqu'à 12. Ligne « Structure » (`structure`) pour le châssis. Les 550, 718, 804, 904, 906, 936, 956, 963, RS Spyder, 918 et Carrera GT n'ont pas de comparaison :
+  une seule version, ou trop peu de chiffres sûrs.

@@ -110,12 +110,14 @@
         "source": "w"
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 314,
+        "verified": true,
+        "source": "ul"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "ul"
       },
       "zeroToHundredS": {
         "value": null,
@@ -127,8 +129,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 650,
+        "verified": true,
+        "source": "ul"
       },
       "from": {
         "value": 1968,
@@ -165,8 +168,9 @@
         "verified": false
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "s2"
       },
       "zeroToHundredS": {
         "value": null,
@@ -178,8 +182,9 @@
         "source": "w"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 600,
+        "verified": true,
+        "source": "s2"
       },
       "from": {
         "value": 1969,
@@ -212,12 +217,14 @@
         "note": "Jusqu’à 370 ch selon les sources."
       },
       "torqueNm": {
-        "value": null,
-        "verified": false
+        "value": 365,
+        "verified": true,
+        "source": "s3"
       },
       "gearbox": {
-        "value": null,
-        "verified": false
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "s3"
       },
       "zeroToHundredS": {
         "value": null,
@@ -398,6 +405,27 @@
       "title": "Porsche 908/03 Spyder",
       "publisher": "Porsche",
       "url": "https://presskit.porsche.de/anniversaries/en/70-years-porsche-sports-cars/topic/category/rennsportwagen/items/en-porsche-908-03-spyder-603.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ul",
+      "title": "908 coupé à queue longue, fiche technique",
+      "publisher": "Ultimatecarpage",
+      "url": "https://www.ultimatecarpage.com/spec/1140/Porsche-908-L-Coupe.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s2",
+      "title": "908/02 Spyder, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/porsche-908-02-k-spyder-specifications-performance",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s3",
+      "title": "908/03 Spyder, fiche technique",
+      "publisher": "Stuttcars",
+      "url": "https://stuttcars.com/?p=413056",
       "accessed": "2026-12-31"
     }
   ]

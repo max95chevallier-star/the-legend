@@ -1,0 +1,287 @@
+{
+ "generations": [
+  {
+   "slug": "912",
+   "base": "912",
+   "nom": "912",
+   "forme": "porsche-911-f",
+   "versions": {
+    "912": {
+     "sources": [
+      "w",
+      "s"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": "11 m",
+      "hauteur": "1 320 mm",
+      "voies": "1 364 / 1 334 mm",
+      "jantes": "15 pouces, 4,5J, puis 5,5J en 1968",
+      "pav": "165 R15",
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.323,
+      "jante": 0.591,
+      "pneus": [
+       0.165,
+       0.165
+      ],
+      "disques": [
+       282,
+       285
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "torsion": true,
+      "deuxPlaces": false
+     },
+     "points": {
+      "moteur": [
+       73.8,
+       61.3
+      ],
+      "turbos": [
+       71.9,
+       84.8
+      ],
+      "hybride": [
+       36.1,
+       43.8
+      ],
+      "integrale": [
+       46.8,
+       53.5
+      ],
+      "boite": [
+       60.1,
+       59.5
+      ],
+      "aileron": [
+       16,
+       51.7
+      ],
+      "moteurArriere": [
+       66.5,
+       59.1
+      ],
+      "moteurAvant": [
+       33.5,
+       35.4
+      ],
+      "batterie": [
+       40.6,
+       61.3
+      ],
+      "freins": [
+       56.8,
+       74.6
+      ],
+      "jantes": [
+       22.9,
+       57.2
+      ],
+      "suspension": [
+       75.5,
+       47.6
+      ],
+      "directionArriere": [
+       68.5,
+       76.6
+      ],
+      "sieges": [
+       42.3,
+       33.5
+      ]
+     },
+     "image": {
+      "src": "/voitures/912",
+      "width": 1793,
+      "height": 711,
+      "alt": "Porsche 912 orange de 1968, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1968_Porsche_912_1.6_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#f67c70",
+       "#cb3627"
+      ],
+      "wheels": [
+       [
+        53,
+        99
+       ],
+       [
+        13,
+        88
+       ],
+       [
+        87,
+        93
+       ]
+      ]
+     }
+    },
+    "912e": {
+     "sources": [
+      "w",
+      "se"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": null,
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 341 mm",
+      "voies": "1 349 / 1 331 mm",
+      "jantes": null,
+      "pav": null,
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Pare-chocs à soufflets",
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {
+      "moteur": "4-cylindres 2,0 litres atmosphérique, 90 ch, au lieu du 4-cylindres 1,6 litre atmosphérique de 90 ch",
+      "boite": "Boîte manuelle à 5 rapports uniquement"
+     },
+     "schema": {
+      "rayon": 0.323,
+      "jante": 0.591,
+      "pneus": [
+       0.165,
+       0.165
+      ],
+      "disques": [
+       282,
+       285
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "cylindres": 4,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "boite"
+      ],
+      "refroidiAir": true,
+      "torsion": true,
+      "deuxPlaces": false,
+      "forme": "porsche-911-g"
+     },
+     "points": {
+      "moteur": [
+       73.2,
+       61
+      ],
+      "turbos": [
+       71.3,
+       84.3
+      ],
+      "hybride": [
+       35.3,
+       43.2
+      ],
+      "integrale": [
+       46.1,
+       53
+      ],
+      "boite": [
+       59.5,
+       59.1
+      ],
+      "aileron": [
+       15.2,
+       51.1
+      ],
+      "moteurArriere": [
+       66,
+       58.7
+      ],
+      "moteurAvant": [
+       32.7,
+       34.9
+      ],
+      "batterie": [
+       40,
+       60.8
+      ],
+      "freins": [
+       56.1,
+       74.3
+      ],
+      "jantes": [
+       22,
+       56.7
+      ],
+      "suspension": [
+       74.9,
+       47.2
+      ],
+      "directionArriere": [
+       68,
+       76.2
+      ],
+      "sieges": [
+       41.6,
+       33.1
+      ]
+     },
+     "image": {
+      "src": "/voitures/912-e",
+      "width": 1600,
+      "height": 814,
+      "alt": "Porsche 912 E noire de 1976, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Detectandpreserve",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_912E_US_Gen1_1976_frontleft_2010-03-13_U.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#929ea5",
+       "#414348"
+      ],
+      "wheels": [
+       [
+        49,
+        99
+       ],
+       [
+        10,
+        63
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "generations": [
+  {
+   "slug": "959",
+   "base": "959-confort",
+   "nom": "959",
+   "forme": "porsche-959",
+   "versions": {
+    "959-confort": {
+     "sources": [
+      "us",
+      "kit"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Hauteur et amortissement réglés électroniquement",
+      "direction": null,
+      "braquage": "11,1 m",
+      "hauteur": "1 280 mm",
+      "voies": "1 504 / 1 549 mm",
+      "jantes": "17 pouces, 8J et 10J",
+      "pav": "235/45 R17",
+      "par": null,
+      "disques": "322 / 304 mm",
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null,
+      "structure": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.32,
+      "jante": 0.67,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       322,
+       304
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [],
+      "refroidiAir": true,
+      "aileron": "becquet",
+      "deuxPlaces": false
+     },
+     "points": {
+      "moteur": [
+       73.5,
+       61.1
+      ],
+      "turbos": [
+       71.6,
+       84.5
+      ],
+      "hybride": [
+       35.5,
+       43.3
+      ],
+      "integrale": [
+       46.3,
+       53.2
+      ],
+      "boite": [
+       59.8,
+       59.3
+      ],
+      "aileron": [
+       69.7,
+       52.4
+      ],
+      "moteurArriere": [
+       66.2,
+       59.1
+      ],
+      "moteurAvant": [
+       32.9,
+       35.1
+      ],
+      "batterie": [
+       40.2,
+       61
+      ],
+      "freins": [
+       54.8,
+       76.3
+      ],
+      "jantes": [
+       20.6,
+       58.2
+      ],
+      "suspension": [
+       75.2,
+       47.4
+      ],
+      "directionArriere": [
+       68.2,
+       76.4
+      ],
+      "sieges": [
+       41.8,
+       33.2
+      ]
+     },
+     "image": {
+      "src": "/voitures/959",
+      "width": 1576,
+      "height": 748,
+      "alt": "Porsche 959 rouge de 1988, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_959_NEC26.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#f08d8d",
+       "#d6151f"
+      ],
+      "wheels": [
+       [
+        51,
+        99.5
+       ],
+       [
+        11,
+        67
+       ],
+       [
+        92,
+        92
+       ]
+      ]
+     }
+    },
+    "959-s": {
+     "sources": [
+      "adac",
+      "rs"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2",
+      "suspension": "Fixe, à combinés filetés",
+      "direction": null,
+      "braquage": null,
+      "hauteur": "1 240 mm",
+      "voies": null,
+      "jantes": null,
+      "pav": "235/45 R17",
+      "par": null,
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": null,
+      "sieges": "Sport, en tissu gris trois tons, harnais",
+      "interieur": "Arceau en partie gainé de cuir",
+      "structure": null
+     },
+     "reperes": {
+      "moteur": "Le 6-cylindres 2,8 litres biturbo passe de 450 à 515 ch",
+      "suspension": "Suspension fixe à combinés filetés, à la place de la suspension réglable",
+      "sieges": "Sièges sport à harnais, arceau, deux places"
+     },
+     "schema": {
+      "rayon": 0.32,
+      "jante": 0.67,
+      "pneus": [
+       0.235,
+       0.265
+      ],
+      "disques": [
+       322,
+       304
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "cylindres": 6,
+      "hybride": false,
+      "pneumatique": false,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "sieges"
+      ],
+      "refroidiAir": true,
+      "aileron": "becquet",
+      "deuxPlaces": true
+     },
+     "points": {
+      "moteur": [
+       73.5,
+       61.1
+      ],
+      "turbos": [
+       71.6,
+       84.5
+      ],
+      "hybride": [
+       35.5,
+       43.3
+      ],
+      "integrale": [
+       46.3,
+       53.2
+      ],
+      "boite": [
+       59.8,
+       59.3
+      ],
+      "aileron": [
+       69.7,
+       52.4
+      ],
+      "moteurArriere": [
+       66.2,
+       59.1
+      ],
+      "moteurAvant": [
+       32.9,
+       35.1
+      ],
+      "batterie": [
+       40.2,
+       61
+      ],
+      "freins": [
+       54.8,
+       76.3
+      ],
+      "jantes": [
+       20.6,
+       58.2
+      ],
+      "suspension": [
+       75.2,
+       47.4
+      ],
+      "directionArriere": [
+       68.2,
+       76.4
+      ],
+      "sieges": [
+       41.8,
+       33.2
+      ]
+     },
+     "image": {
+      "src": "/voitures/959-s",
+      "width": 1396,
+      "height": 831,
+      "alt": "Porsche 959 S blanche, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_959_Sport_%2852681356638%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c3cedb",
+       "#8496ac"
+      ],
+      "wheels": [
+       [
+        71.5,
+        97
+       ],
+       [
+        96,
+        59
+       ],
+       [
+        6,
+        82
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}
