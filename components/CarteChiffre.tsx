@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export default function CarteChiffre({ libelle, accent = false, children }: { libelle: string; accent?: boolean; children: ReactNode }) {
   return (
     <div className={`border-t-2 pt-4 ${accent ? "border-accent" : "border-filet"}`}>
-      <dd className="titre text-4xl md:text-5xl">{children}</dd>
+      <dd className="titre text-4xl md:text-[28px] lg:text-4xl xl:text-5xl">{children}</dd>
       <dt className="mt-3 text-sm text-discret">{libelle}</dt>
     </div>
   );

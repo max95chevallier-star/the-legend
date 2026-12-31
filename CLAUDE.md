@@ -89,3 +89,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Vidéos (idée de Max) : `data/videos.json`, clé `marque/modele`, section « En vidéo » de la fiche modèle (cachée si vide). En français seulement,
   chaîne reconnue ou passionné sérieux, jamais une réplique, un jeu ou une vidéo remise en ligne par un tiers. Titre et chaîne vérifiés sur YouTube.
   Un lien vers YouTube, pas de lecteur intégré. `about` = génération ou version, avec le nom employé sur le site.
+- Fiche modèle en onglets (demande de Max) : components/modele/OngletsFiche.tsx, liste `onglets` dans la page. Une seule section affichée à la fois, barre
+  collée en haut, « Suite » en bas. Tout lien `#…` ouvre l'onglet qui contient sa cible. Une section d'onglet = `<Section onglet …>` (titre lu, non affiché).

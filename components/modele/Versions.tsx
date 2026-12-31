@@ -65,7 +65,7 @@ export default function Versions({ moteurs, generations }: { moteurs: Engine[]; 
   return (
     <div>
       {generations.map((g) => (
-        <span key={g.slug} id={`versions-${g.slug}`} className="block scroll-mt-32" />
+        <span key={g.slug} id={`versions-${g.slug}`} className="block scroll-mt-20" />
       ))}
       {(parGeneration || familles.length > 1) && (
         <div className="mb-10 grid gap-6">

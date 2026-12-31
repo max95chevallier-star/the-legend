@@ -1169,3 +1169,38 @@ body {
     display: none;
   }
 }
+
+/* fiche modèle en onglets (OngletsFiche.tsx) : la barre suit la lecture */
+.fiche-barre {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--fond);
+  border-bottom: 1px solid var(--filet);
+}
+.fiche-rangee {
+  position: relative;
+  display: flex;
+  gap: clamp(20px, 3vw, 40px);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.fiche-rangee > :last-child {
+  margin-right: 40px;
+}
+@media (max-width: 767px) {
+  /* le bord droit s'efface : la rangée continue */
+  .fiche-rangee {
+    mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent);
+  }
+}
+/* une section courte ne fait pas remonter la page quand on change d'onglet */
+.fiche-panneau {
+  min-height: calc(100svh - 340px);
+}
+.fiche-panneau[data-cache] {
+  display: none;
+}
+.fiche-panneau :is(section, article)[id] {
+  scroll-margin-top: 88px;
+}
