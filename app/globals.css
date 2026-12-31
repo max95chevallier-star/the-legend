@@ -576,14 +576,8 @@ body {
     min-height: 74svh;
   }
 }
-[data-allumee="non"] .vitrine-neon {
-  opacity: 0;
-}
 [data-allumee="non"] :is(.vitrine-geant, .vitrine-voiture, .vitrine-logo, .vitrine-numero) {
   opacity: 0;
-}
-[data-allumee="oui"] .vitrine-neon {
-  animation: neon 600ms ease both;
 }
 [data-allumee="oui"] :is(.vitrine-geant, .vitrine-logo, .vitrine-numero) {
   animation: monte 1100ms var(--ease-doux) 350ms both;
@@ -599,12 +593,6 @@ body {
 }
 [data-allumee="oui"] .vitrine-voiture {
   animation: entre 1300ms cubic-bezier(0.16, 1, 0.3, 1) 450ms both;
-}
-[data-allumee="oui"] @keyframes neon {
-  0% { opacity: 0; }
-  35% { opacity: 0.9; }
-  50% { opacity: 0.4; }
-  100% { opacity: 1; }
 }
 @keyframes monte {
   from { opacity: 0; transform: translateY(18%); }

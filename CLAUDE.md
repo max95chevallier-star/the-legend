@@ -15,9 +15,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
 - Images : licence libre uniquement, avec auteur, licence et modifications affichés.
 - Avant d'envoyer : `npm run types`, `npm run lint`, `npm run build`.
 - Max n'est pas développeur : expliquer en français simple, en le tutoyant.
-- Vitrine (components/vitrine/) : une voiture détourée par écran dans une galerie
-  blanche. C'est l'effet « grandiose et futuriste » demandé par Max (inspirations :
-  sites Porsche et Aston Martin). Fond clair conservé.
+- Vitrine (components/vitrine/) : une voiture détourée en haut de chaque fiche modèle, effet « grandiose et
+  futuriste » demandé par Max (inspirations : sites Porsche et Aston Martin). Fond clair conservé.
 - Designers : ni onglet ni page. Leur nom est cliquable et mène à un petit chapitre
   dans la fiche du modèle (décision de Max).
 - Photos : `node scripts/images.mjs <png détouré> <nom>`, puis crédit dans `images`
@@ -35,13 +34,8 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   par génération (`image`). Note « Plus de » sur une donnée = la source donne un minimum.
 - Onglet Modèles : filtres dans components/modele/ExplorateurModeles.tsx, affichés dès
   que la marque a deux modèles.
-- Décor de la vitrine (demande de Max) : pas de podium, un sol complet et brillant où la
-  voiture est posée, avec un léger reflet. Les deux premiers néons visibles (à l'avant) ont la
-  couleur de la voiture, le second plus intense ; ceux du fond sont blancs et se fondent dans le mur, pour laisser
-  lire le grand logo de la marque (transparent à 65 %, un peu caché derrière la voiture).
-  Le nom du modèle est en petit devant la voiture ;
-  sur téléphone, le texte se lit dessous, sans fond. Pour chaque photo mise
-  en vitrine, remplir `neons` et `wheels` (points de contact des pneus, voir lib/types.ts).
+- Décor de la vitrine (demande de Max) : pas de podium, un sol complet et brillant où la voiture est posée, avec un
+  léger reflet. Pour chaque photo, remplir `neons` et `wheels` (points de contact des pneus, voir lib/types.ts).
 - Fiches Porsche (étape 8) : 356, 550, 917, 959, Carrera GT, 918 sur le modèle de la 911. Une voiture
   sans générations garde `generations: []`. Note « Environ… » sur une donnée = affichée avec ≈.
 - `node scripts/a-verifier.mjs` réécrit A_VERIFIER.md (toutes les données vides) : à relancer
@@ -50,17 +44,16 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   Berlinette (1963-1977) et l'A110 (2017-2026).
 - Mini-carte des usines : les numéros trop proches s'écartent tout seuls (CarteUsines.tsx).
 - Site en ligne : https://the-legend-gamma.vercel.app (Vercel republie à chaque envoi sur la branche par défaut).
-- Galerie.tsx : décor dessiné une fois en texte et partagé (vitesse) ; ne pas le repasser en éléments React.
-- Accueil (demande de Max) : film, chiffres, 911, légende du jour, histoire de l'automobile électrique et thermique
-  (data/histoire.json, même frise que « Son histoire »), designers (un nom chacun), types. Plus d'écrans par décennie.
-- Pas de doublon d'appellation (demande de Max) : à l'accueil, seuls le logo et le nom sous la voiture
-  identifient le modèle ; le carrossier n'est pas répété s'il est déjà cité comme designer.
+- Accueil (demande de Max : sobriété) : film, chiffres, histoire de l'automobile électrique et thermique
+  (data/histoire.json, même frise que « Son histoire »), designers (un nom chacun), types. Ne pas remettre d'écran de
+  voiture (décennies, 911, légende du jour) : retirés à sa demande.
+- Pas de doublon d'appellation (demande de Max) : le carrossier n'est pas répété s'il est déjà cité comme designer.
 - Défilement (demande de Max) : sur toute page avec une image en haut, l'entourer de `<Passage image={…}>`
   (components/vitrine/Passage.tsx) : l'image reste fixe et s'efface, le texte glisse par-dessus. Ne pas mettre
   d'`overflow: hidden` autour. Désactivé si l'appareil demande moins d'animations ou si l'écran fait moins de 560 px de haut.
 - Accueil : film en boucle (components/vitrine/FilmAccueil.tsx, fichiers dans public/accueil/) choisi par Max :
   quatre vidéos Pexels de Kelly en noir et blanc, seuls les feux en couleur (jaune à l'avant, rouge à l'arrière).
-  Version large pour ordinateur, version haute pour téléphone. La vitrine de la 911 vient après les chiffres.
+  Version large pour ordinateur, version haute pour téléphone.
   Scripts de montage : scripts/film/ (Python, à lancer à la main).
 - Bas des vitrines : textes dans `.bas-vitrine` (deux colonnes), le milieu reste libre pour le nom du modèle.
 - Vitrine d'un modèle : le titre et le grand logo ne se touchent jamais (`--titre` et `--place-logo` dans globals.css).
@@ -72,7 +65,7 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   marque.json : principale, claire, profonde). Inspiré d'une vidéo Pinterest envoyée par Max, recréé, jamais copié.
 - Fiches modèle (idée de Max) : plus de néons. Haut de page, générations et éditions montrent la voiture sur un sol brillant, avec
   derrière elle le logo en noir (LogoNoir.tsx, SceneVoiture.tsx) et, sur la ligne d'horizon, une lumière mobile à la couleur de la
-  voiture (`.horizon`). Sur téléphone, le logo remplit la place entre le titre et la voiture (`.vitrine-place`). Les néons ne restent que sur la vitrine de la 911, à l'accueil.
+  voiture (`.horizon`). Sur téléphone, le logo remplit la place entre le titre et la voiture (`.vitrine-place`). Plus aucun néon sur le site.
   Toute photo détourée doit donc avoir `neons` (teintes de la voiture) et `wheels`.
 - Photos de générations et d'éditions (`.photo-large`, choix de Max, « variante B ») : décor sur toute la largeur de l'écran, titre
   agrandi au-dessus de l'horizon, récit en dessous, voiture vers le bord, grand logo derrière elle côté milieu (en miroir pour les

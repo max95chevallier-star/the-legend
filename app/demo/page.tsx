@@ -11,9 +11,16 @@ import ThemeMarque from "../../components/marque/ThemeMarque";
 import Voiture from "../../components/vitrine/Voiture";
 import PanneauxObliques from "../../components/modele/PanneauxObliques";
 import TableauMotorisations from "../../components/modele/TableauMotorisations";
-import { accueil, marque, modele } from "../../lib/donnees";
+import { marque, modele } from "../../lib/donnees";
 import { periode } from "../../lib/format";
 import type { Engine, Fact } from "../../lib/types";
+
+const EXEMPLES = [
+  { brand: "mercedes-benz", model: "300-sl" },
+  { brand: "jaguar", model: "e-type" },
+  { brand: "lamborghini", model: "countach" },
+  { brand: "ferrari", model: "f40" },
+];
 
 export const metadata: Metadata = { title: "Démo des composants", robots: { index: false, follow: false } };
 
@@ -124,7 +131,7 @@ export default function Demo() {
       <Section id="generations" titre="Générations" aide="Survolez une bande ou atteignez-la au clavier : elle s’élargit et prend sa couleur. Sur téléphone, les bandes deviennent des cartes.">
         <PanneauxObliques
           label="Générations (exemple)"
-          panneaux={accueil.legends.slice(1, 5).map(modele).map((m) => ({
+          panneaux={EXEMPLES.map(modele).map((m) => ({
             href: "#generations",
             nom: m.name,
             detail: periode(m.yearStart, m.yearEnd) ?? "",

@@ -95,15 +95,12 @@ export type Edition = {
   units?: Fact<number>; summary: string; image?: Image;
 };
 
-// ---------- Designer et accueil ----------
+// ---------- Designer ----------
 export type Designer = {
   slug: string; name: string; kind: "personne" | "studio"; nationality: Fact<string>;
   born?: Fact<number>; died?: Fact<number>; studios: string[]; bio: string;
   sources: Source[];
 };
 export type ModelRef = { brand: string; model: string };
-export type HomeData = {
-  hero: ModelRef; legends: ModelRef[];
-};
 /** Grande frise de l'accueil (data/histoire.json). */
 export type History = { title: string; intro: string; chapters: Chapter[]; sources: Source[] };

@@ -2,12 +2,9 @@ import Link from "next/link";
 import Bouton from "../components/Bouton";
 import FriseHistoire from "../components/marque/FriseHistoire";
 import FilmAccueil from "../components/vitrine/FilmAccueil";
-import LegendeDuJour from "../components/vitrine/LegendeDuJour";
 import Observateur from "../components/vitrine/Observateur";
 import Passage from "../components/vitrine/Passage";
-import Vitrine from "../components/vitrine/Vitrine";
-import Voiture from "../components/vitrine/Voiture";
-import { accueil, designers, designersDe, histoire, marque, marques, modele, modeles, TYPES } from "../lib/donnees";
+import { designers, designersDe, histoire, marques, modeles, TYPES } from "../lib/donnees";
 import { nombre } from "../lib/format";
 import { liens } from "../lib/liens";
 import type { BodyType } from "../lib/types";
@@ -15,7 +12,6 @@ import type { BodyType } from "../lib/types";
 const TYPES_ACCUEIL: BodyType[] = ["berline", "coupe", "sportive", "supercar", "cabriolet", "suv", "gt"];
 
 export default function Accueil() {
-  const hero = modele(accueil.hero);
   const chiffres = [
     { valeur: marques.length, libelle: "marques" },
     { valeur: modeles.length, libelle: "modèles" },
@@ -62,48 +58,6 @@ export default function Accueil() {
             </div>
           ))}
         </dl>
-      </section>
-
-      <section aria-label={`${marque(hero.brand).name} ${hero.name}`}>
-        <Vitrine
-          marque={marque(hero.brand)}
-          modele={hero}
-          bas={
-            <div className="bas-vitrine gap-5 max-md:flex max-md:flex-col max-md:items-start">
-              <p className="titre-gamme text-xl text-balance min-[360px]:text-2xl lg:text-3xl">{hero.tagline}</p>
-              <div className="md:col-start-3 md:justify-self-end">
-                <Bouton href={liens.modele(hero.brand, hero.slug)}>Découvrir la {hero.name}</Bouton>
-              </div>
-            </div>
-          }
-        />
-      </section>
-
-      <section aria-labelledby="jour" className="conteneur py-24 md:py-40">
-        <h2 id="jour" className="text-lg text-discret md:text-xl">
-          La légende du jour
-        </h2>
-        <LegendeDuJour
-          legendes={accueil.legends.map((r) => {
-            const m = modele(r);
-            const b = marque(r.brand);
-            const image = m.images.find((i) => i.kind === "detouree");
-            return (
-              <Link key={m.slug} href={liens.modele(b.slug, m.slug)} className="group mt-4 grid items-center gap-8 lg:grid-cols-[1fr_1.5fr]">
-                <span>
-                  <span className="titre block text-[clamp(40px,6vw,88px)]">
-                    {b.name} {m.name}
-                  </span>
-                  <span className="titre-gamme mt-6 block text-2xl md:text-3xl">{m.tagline}</span>
-                  <span className="mt-8 inline-block border-b border-texte pb-1">Ouvrir la fiche</span>
-                </span>
-                <span className="block transition-transform duration-700 ease-doux group-hover:-translate-x-4">
-                  {image && <Voiture image={image} sizes="(min-width: 1024px) 760px, 92vw" decoratif />}
-                </span>
-              </Link>
-            );
-          })}
-        />
       </section>
 
       <section aria-labelledby="histoire" className="conteneur border-t border-filet pt-20 md:pt-32">
