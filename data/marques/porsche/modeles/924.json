@@ -1,0 +1,593 @@
+{
+  "slug": "924",
+  "brand": "porsche",
+  "name": "924",
+  "tagline": "Le moteur passe devant",
+  "summary": "Commandée puis abandonnée par Volkswagen, rachetée par Porsche. La 924 inaugure le moteur avant, la boîte arrière et une nouvelle clientèle.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1976,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1988,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "harm-lagaay",
+      "anatole-lapine"
+    ],
+    "verified": true,
+    "source": "tx"
+  },
+  "story": [
+    {
+      "id": "rachat",
+      "title": "La voiture rendue par Volkswagen",
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Volkswagen demande à Porsche de concevoir un coupé sportif avec des pièces de grande série. Mais la crise du pétrole passe par là, et la marque lui préfère le Scirocco. En 1975, son nouveau patron arrête le projet.",
+        "Porsche rachète sa propre étude et la vend sous son nom. La voiture est assemblée à Neckarsulm, dans l’ancienne usine NSU, et présentée à la presse en novembre 1975, dans le sud de la France."
+      ],
+      "sources": [
+        "w",
+        "tx"
+      ]
+    },
+    {
+      "id": "transaxle",
+      "title": "L’équilibre par la boîte",
+      "from": {
+        "value": 1976,
+        "verified": true,
+        "source": "tx"
+      },
+      "paragraphs": [
+        "Le moteur est à l’avant, la boîte de vitesses contre le pont arrière, et un tube rigide relie les deux. Les ingénieurs appellent cela « transaxle ». Le poids se partage presque également entre les roues, ce qui rend la voiture facile à placer.",
+        "Harm Lagaay, à peine plus de vingt-cinq ans, dessine cette ligne basse aux phares escamotables, sous la direction d’Anatole Lapine. Le grand hayon vitré en fait aussi une Porsche pratique."
+      ],
+      "sources": [
+        "tx",
+        "w"
+      ]
+    },
+    {
+      "id": "muscles",
+      "title": "Turbo, puis course",
+      "from": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "On lui reproche son moteur, d’origine Volkswagen. Porsche répond avec un turbo et 170 ch, puis avec la Carrera GT, prévue pour la course : prise d’air sur le capot, ailes gonflées, 210 ch.",
+        "En 1986, la 924 S reçoit enfin un moteur maison, celui de la 944. Au total, plus de 150 000 voitures sortent en douze ans, presque autant que de 911 sur la même période."
+      ],
+      "sources": [
+        "w",
+        "tx"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "20",
+      "name": "924 2.0",
+      "family": "Atmosphérique",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 125,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 9.6,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 204,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": 1080,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "s",
+      "name": "924 S",
+      "family": "Atmosphérique",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 150,
+        "verified": true,
+        "source": "de",
+        "note": "160 ch en 1988."
+      },
+      "torqueNm": {
+        "value": 190,
+        "verified": true,
+        "source": "de",
+        "note": "210 Nm en 1988."
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 8.5,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 215,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": 1190,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1986,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "turbo",
+      "name": "924 Turbo",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 170,
+        "verified": true,
+        "source": "de",
+        "note": "177 ch à partir de 1981."
+      },
+      "torqueNm": {
+        "value": 245,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 7.8,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 225,
+        "verified": true,
+        "source": "de",
+        "note": "230 km/h à partir de 1981."
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1979,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1982,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "gt",
+      "name": "924 Carrera GT",
+      "family": "Compétition client",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 210,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.9,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 240,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": 1180,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1980,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "gts",
+      "name": "924 Carrera GTS",
+      "family": "Compétition client",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 245,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1121,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "gtscs",
+      "name": "924 Carrera GTS Clubsport",
+      "family": "Compétition client",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 270,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 1060,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "gtr",
+      "name": "924 Carrera GTR",
+      "family": "Compétition client",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 375,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 930,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "carrera-gt",
+      "name": "924 Carrera GT",
+      "kind": "version-sportive",
+      "engine": "gt",
+      "year": {
+        "value": 1980,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 400,
+        "verified": true,
+        "source": "de",
+        "note": "406 avec les prototypes."
+      },
+      "summary": "Construite pour pouvoir engager la 924 en course. Elle coûte environ 60 000 DM, plus du double d’une 924.",
+      "image": {
+        "src": "/voitures/924-gt",
+        "width": 1675,
+        "height": 712,
+        "alt": "Porsche 924 Carrera GT noire de 1980, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1980_Porsche_924_Carrera_GT_RHD.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#a3b3bd",
+          "#484a4b"
+        ],
+        "wheels": [
+          [
+            45.5,
+            99.5
+          ],
+          [
+            7,
+            76
+          ],
+          [
+            84,
+            93
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "carrera-gts",
+      "name": "924 Carrera GTS",
+      "kind": "serie-limitee",
+      "engine": "gts",
+      "year": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 59,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "Plus légère et plus puissante encore, à 110 000 DM. L’une d’elles finit dixième du rallye de Monte-Carlo 1982."
+    }
+  ],
+  "launchPrice": {
+    "value": {
+      "amount": 23240,
+      "currency": "DEM",
+      "year": 1976
+    },
+    "verified": true,
+    "source": "de"
+  },
+  "posterEngine": "20",
+  "images": [
+    {
+      "src": "/voitures/924",
+      "width": 1808,
+      "height": 718,
+      "alt": "Porsche 924 rouge de 1981, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1981_Porsche_924_2.0_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#f86069",
+        "#e72930"
+      ],
+      "wheels": [
+        [
+          46,
+          99.5
+        ],
+        [
+          90,
+          87
+        ],
+        [
+          14,
+          86
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 924",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_924",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche 924",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_924",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tx",
+      "title": "Quand la 924 redéfinit Porsche",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/de_CH/2026/historie/porsche-transaxle-modelle-924-neuausrichtung-42963.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

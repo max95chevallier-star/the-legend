@@ -433,5 +433,125 @@
         "accessed": "2026-12-30"
       }
     ]
+  },
+  {
+    "slug": "heinrich-klie",
+    "name": "Heinrich Klie",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Designer chez Porsche, il crée la jante Fuchs à cinq branches, montrée en mai 1965 et devenue l’une des signatures de la 911. À la fin des années 1960, il dessine la 914.",
+    "sources": [
+      {
+        "id": "fuchs",
+        "title": "Les jantes Fuchs",
+        "publisher": "Porsche",
+        "url": "https://www.porsche.com/stories/innovation/what-are-porsche-fuchs-wheels/"
+      }
+    ]
+  },
+  {
+    "slug": "wolfgang-mobius",
+    "name": "Wolfgang Möbius",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il dirige le studio de Porsche quand naît la 928, qu’il dessine sous l’autorité d’Anatole Lapine, avec Hans-Georg Kasten.",
+    "sources": [
+      {
+        "id": "tx",
+        "title": "Quand la 924 redéfinit Porsche",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/de_CH/2026/historie/porsche-transaxle-modelle-924-neuausrichtung-42963.html"
+      }
+    ]
+  },
+  {
+    "slug": "grant-larson",
+    "name": "Grant Larson",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il grandit à Billings, dans le Montana, étudie le design industriel à Milwaukee puis passe par Audi avant d’entrer chez Porsche en 1989. On lui doit le prototype du Boxster et celui de la Carrera GT. Il termine sa carrière à la tête des voitures sur mesure de la marque, fin 2025.",
+    "sources": [
+      {
+        "id": "larson",
+        "title": "Grant Larson : trois décennies de Porsche",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/2025/company/porsche-grant-larson-special-projects-design-41286.html"
+      }
+    ]
+  },
+  {
+    "slug": "mitja-borkert",
+    "name": "Mitja Borkert",
+    "kind": "personne",
+    "nationality": {
+      "value": "allemande",
+      "verified": true,
+      "source": "borkert"
+    },
+    "born": {
+      "value": 1974,
+      "verified": true,
+      "source": "borkert"
+    },
+    "studios": [],
+    "bio": "Formé à Pforzheim, il travaille chez Porsche de 1999 à 2016 et y dirige le design extérieur à partir de 2014. Il participe au Boxster de 2004, au Macan et à l’étude Mission E, qui donnera la Taycan. Il dirige depuis le style de Lamborghini.",
+    "sources": [
+      {
+        "id": "borkert",
+        "title": "Mitja Borkert",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Mitja_Borkert"
+      }
+    ]
+  },
+  {
+    "slug": "emiel-burki",
+    "name": "Emiel Burki",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "Il est crédité du dessin de la Taycan avec Mitja Borkert, sous la direction de Michael Mauer.",
+    "sources": [
+      {
+        "id": "taycan",
+        "title": "Porsche Taycan",
+        "publisher": "Wikipedia (en)",
+        "url": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+      }
+    ]
+  },
+  {
+    "slug": "peter-varga",
+    "name": "Peter Varga",
+    "kind": "personne",
+    "nationality": {
+      "value": null,
+      "verified": false
+    },
+    "studios": [],
+    "bio": "D’origine hongroise, il étudie à Pforzheim et entre chez Porsche comme stagiaire. Devenu directeur du design extérieur à Weissach, il travaille notamment sur la 911 Turbo de la génération 992.",
+    "sources": [
+      {
+        "id": "varga",
+        "title": "Rencontre avec Peter Varga",
+        "publisher": "Porsche Newsroom",
+        "url": "https://newsroom.porsche.com/en/2021/products/porsche-close-up-peter-varga-christophorus-397-23819.html"
+      }
+    ]
   }
 ]

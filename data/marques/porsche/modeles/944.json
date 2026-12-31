@@ -1,0 +1,588 @@
+{
+  "slug": "944",
+  "brand": "porsche",
+  "name": "944",
+  "tagline": "Un quatre-cylindres maison",
+  "summary": "Les ailes larges de la 924 Carrera GT et un moteur entièrement conçu par Porsche. Avec plus de 163 000 exemplaires, la 944 fait vivre la marque dans les années 1980.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1982,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1991,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "harm-lagaay"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "demi-v8",
+      "title": "La moitié d’un V8",
+      "from": {
+        "value": 1981,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1982,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La 924 a une bonne tenue de route, mais son moteur vient de Volkswagen. Porsche en construit un à elle : un gros quatre-cylindres de 2,5 litres, proche par sa conception d’une moitié du V8 de la 928.",
+        "Un moteur de cette taille vibre. Porsche achète à Mitsubishi le droit d’utiliser ses arbres d’équilibrage, deux axes qui tournent à contresens et effacent les secousses. Avant même sa sortie, un prototype termine septième du Mans 1981."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "turbo",
+      "title": "Le turbo, puis tout le reste",
+      "from": {
+        "value": 1985,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La 944 Turbo de 1985 développe 220 ch, avec ou sans pot catalytique. Son nez lisse et son dessous caréné annoncent les Porsche à venir. Les dernières atteignent 250 ch.",
+        "La gamme s’étoffe : 944 S à seize soupapes, S2 de 3 litres, cabriolet. En 1987, l’ABS et les coussins gonflables arrivent à bord."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    },
+    {
+      "id": "releve",
+      "title": "Le relais",
+      "from": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Quand les ventes baissent, Porsche prépare une dernière évolution. Tant de pièces changent qu’elle prend un nouveau nom : la 968."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "25",
+      "name": "944 2.5",
+      "family": "Atmosphérique",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2479,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 163,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 205,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 8.4,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1982,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "27",
+      "name": "944 2.7",
+      "family": "Atmosphérique",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 165,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 225,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1989,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "s",
+      "name": "944 S",
+      "family": "Atmosphérique",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 190,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 232,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1296,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1986,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "s2",
+      "name": "944 S2",
+      "family": "Atmosphérique",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 211,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 280,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.8,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 240,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1989,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "turbo",
+      "name": "944 Turbo",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 220,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 245,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1985,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "turbos",
+      "name": "944 Turbo S",
+      "family": "Turbo",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 250,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 350,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "turbo250",
+      "name": "944 Turbo (250 ch)",
+      "family": "Turbo",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 250,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1989,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "turbo",
+      "name": "944 Turbo",
+      "kind": "version-sportive",
+      "engine": "turbo",
+      "year": {
+        "value": 1985,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 25245,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "Le nez lisse, sans pare-chocs apparent, la distingue des autres 944. Neuve, elle coûte 72 000 DM.",
+      "image": {
+        "src": "/voitures/944-turbo",
+        "width": 1880,
+        "height": 819,
+        "alt": "Porsche 944 Turbo rouge de 1989, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1989_Porsche_944_Turbo%2C_front_left%2C_07-05-2024.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#eb8297",
+          "#b00f1d"
+        ],
+        "wheels": [
+          [
+            49,
+            99.5
+          ],
+          [
+            93,
+            76
+          ],
+          [
+            13,
+            87
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "turbo-s",
+      "name": "944 Turbo S",
+      "kind": "serie-limitee",
+      "engine": "turbos",
+      "year": {
+        "value": 1988,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 1635,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "250 ch et des trains roulants renforcés. Elle ouvre la voie aux 944 Turbo suivantes, qui reprennent son moteur."
+    }
+  ],
+  "production": {
+    "value": 163192,
+    "verified": true,
+    "source": "de"
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 38900,
+      "currency": "DEM",
+      "year": 1982
+    },
+    "verified": true,
+    "source": "de"
+  },
+  "posterEngine": "25",
+  "images": [
+    {
+      "src": "/voitures/944",
+      "width": 1578,
+      "height": 813,
+      "alt": "Porsche 944 rouge de 1986, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1986_Porsche_944_%2846751%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#e6737f",
+        "#cc161d"
+      ],
+      "wheels": [
+        [
+          36,
+          99
+        ],
+        [
+          5,
+          69
+        ],
+        [
+          83,
+          93
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 944",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_944",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche 944",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_944",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

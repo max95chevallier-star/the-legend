@@ -1,0 +1,1936 @@
+{
+  "slug": "panamera",
+  "brand": "porsche",
+  "name": "Panamera",
+  "tagline": "Quatre portes, enfin",
+  "summary": "Porsche rêvait d’une quatre places depuis les années 1950. Présentée en 2009 au 94e étage d’une tour de Shanghai, la Panamera réalise ce projet avec un V8, puis des hybrides de près de 800 ch.",
+  "types": [
+    "berline",
+    "gt"
+  ],
+  "status": "production",
+  "yearStart": {
+    "value": 2009,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "reves",
+      "title": "Cinquante ans d’essais",
+      "from": {
+        "value": 1988,
+        "verified": true,
+        "source": "dix"
+      },
+      "to": {
+        "value": 1992,
+        "verified": true,
+        "source": "dix"
+      },
+      "paragraphs": [
+        "L’idée d’une Porsche à quatre vraies places est presque aussi vieille que la marque. Dans les années 1950, une 356 est allongée : c’est le Type 530. Suivent une 911 à quatre portes et une 928 étirée, que Ferry Porsche garde pour son usage.",
+        "En 1988, le projet 989 va plus loin : quatre portes, un V8 à l’avant, une ligne de coupé. L’argent manque, et tout s’arrête au début de 1992."
+      ],
+      "sources": [
+        "dix"
+      ]
+    },
+    {
+      "id": "shanghai",
+      "title": "Un ascenseur pour Shanghai",
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "dix"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "dix"
+      },
+      "paragraphs": [
+        "Le 19 avril 2009, la Panamera est dévoilée au 94e étage du World Financial Center de Shanghai. Pour l’y monter, il a fallu un chariot sur mesure, soixante personnes et un ascenseur de chantier.",
+        "Son nom, comme celui de la Carrera, vient de la Carrera Panamericana, une course mexicaine des années 1950. Quatre sièges séparés, un grand hayon, une boîte PDK : elle est assemblée à Leipzig, à côté du Cayenne."
+      ],
+      "sources": [
+        "dix",
+        "w"
+      ]
+    },
+    {
+      "id": "hybride",
+      "title": "L’hybride en tête",
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "dix"
+      },
+      "paragraphs": [
+        "En 2011, la Panamera S Hybrid ouvre la voie. Deux ans plus tard, la S E-Hybrid est la première voiture de luxe que l’on branche sur une prise : 36 km sans essence.",
+        "La deuxième génération place ce type de moteur au sommet de la gamme. En 2018, deux Panamera sur trois livrées en Europe sont hybrides."
+      ],
+      "sources": [
+        "dix",
+        "w"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "970",
+      "name": "970",
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La première a un dos rond qui fait parler, dessiné pour laisser de la place à la tête des passagers arrière.",
+      "phases": [
+        {
+          "name": "Hybride et diesel",
+          "year": {
+            "value": 2011,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "380 ch pour la S Hybrid"
+          ]
+        },
+        {
+          "name": "Restylage",
+          "year": {
+            "value": 2013,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Version longue Executive",
+            "S E-Hybrid rechargeable"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/panamera-970",
+        "width": 1666,
+        "height": 713,
+        "alt": "Porsche Panamera blanche de première génération, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_970_Panamera_front.JPG",
+        "edits": "détourée",
+        "neons": [
+          "#e3eef4",
+          "#a7b3bb"
+        ],
+        "wheels": [
+          [
+            64,
+            99.5
+          ],
+          [
+            9,
+            69
+          ],
+          [
+            92,
+            92
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "971",
+      "name": "971",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Avec la deuxième génération, le toit descend, la silhouette se rapproche de la 911. Une carrosserie de break, la Sport Turismo, s’ajoute en 2017.",
+      "phases": [
+        {
+          "name": "Sport Turismo",
+          "year": {
+            "value": 2017,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Présentée à Genève"
+          ]
+        },
+        {
+          "name": "Restylage",
+          "year": {
+            "value": 2020,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Turbo S de 630 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/panamera-971",
+        "width": 1586,
+        "height": 860,
+        "alt": "Porsche Panamera vert vif de deuxième génération, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_%2821717%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#84dc5a",
+          "#66c542"
+        ],
+        "wheels": [
+          [
+            60,
+            99
+          ],
+          [
+            96,
+            60
+          ],
+          [
+            15,
+            92
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "976",
+      "name": "976",
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La troisième génération est présentée le 24 novembre 2023. Les hybrides dominent la gamme, jusqu’à 782 ch, et la Sport Turismo disparaît.",
+      "phases": [],
+      "image": {
+        "src": "/voitures/panamera-976",
+        "width": 1805,
+        "height": 851,
+        "alt": "Porsche Panamera noire de troisième génération, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_972_IMG_9526.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#9ea4ac",
+          "#4b494a"
+        ],
+        "wheels": [
+          [
+            54,
+            99.5
+          ],
+          [
+            94,
+            73
+          ],
+          [
+            12,
+            84
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "970-v6",
+      "name": "Panamera",
+      "generation": "970",
+      "family": "Essence",
+      "also": [
+        "Panamera 4"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 400,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 261,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-s",
+      "name": "Panamera S",
+      "generation": "970",
+      "family": "Essence",
+      "also": [
+        "Panamera 4S"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-gts",
+      "name": "Panamera GTS",
+      "generation": "970",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 430,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 520,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 288,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-t",
+      "name": "Panamera Turbo",
+      "generation": "970",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 303,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-ts",
+      "name": "Panamera Turbo S",
+      "generation": "970",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 306,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-d",
+      "name": "Panamera Diesel",
+      "generation": "970",
+      "family": "Diesel",
+      "energy": "diesel",
+      "layout": {
+        "value": "V6 turbo diesel",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 250,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 244,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "970-sh",
+      "name": "Panamera S Hybrid",
+      "generation": "970",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 à compresseur, électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 380,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 580,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.0,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-v6b",
+      "name": "Panamera (310 ch)",
+      "generation": "970",
+      "family": "Essence",
+      "also": [
+        "Panamera 4"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 310,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-sb",
+      "name": "Panamera S (420 ch)",
+      "generation": "970",
+      "family": "Essence",
+      "also": [
+        "Panamera 4S",
+        "Executive"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 420,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 520,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 287,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-gtsb",
+      "name": "Panamera GTS (440 ch)",
+      "generation": "970",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-tb",
+      "name": "Panamera Turbo (520 ch)",
+      "generation": "970",
+      "family": "Turbo et GTS",
+      "also": [
+        "Executive"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 520,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 305,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-tsb",
+      "name": "Panamera Turbo S (570 ch)",
+      "generation": "970",
+      "family": "Turbo et GTS",
+      "also": [
+        "Executive"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 570,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "w",
+        "note": "309 km/h selon la carrosserie."
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "970-seh",
+      "name": "Panamera S E-Hybrid",
+      "generation": "970",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 à compresseur, électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 416,
+        "verified": true,
+        "source": "dix"
+      },
+      "torqueNm": {
+        "value": 590,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-v6",
+      "name": "Panamera",
+      "generation": "971",
+      "family": "Essence",
+      "also": [
+        "Panamera 4",
+        "Sport Turismo"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 330,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.6,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 262,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-4s",
+      "name": "Panamera 4S",
+      "generation": "971",
+      "family": "Essence",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 549,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 289,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-gts",
+      "name": "Panamera GTS",
+      "generation": "971",
+      "family": "Turbo et GTS",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 460,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 620,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 298,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-t",
+      "name": "Panamera Turbo",
+      "generation": "971",
+      "family": "Turbo et GTS",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 770,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.6,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 306,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-4sd",
+      "name": "Panamera 4S Diesel",
+      "generation": "971",
+      "family": "Diesel",
+      "energy": "diesel",
+      "layout": {
+        "value": "V8 biturbo diesel",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 422,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-4eh",
+      "name": "Panamera 4 E-Hybrid",
+      "generation": "971",
+      "family": "Hybrides",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 462,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 278,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-tseh",
+      "name": "Panamera Turbo S E-Hybrid",
+      "generation": "971",
+      "family": "Hybrides",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 680,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.4,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 310,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-gtsb",
+      "name": "Panamera GTS (480 ch)",
+      "generation": "971",
+      "family": "Turbo et GTS",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 480,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.9,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 300,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-ts",
+      "name": "Panamera Turbo S",
+      "generation": "971",
+      "family": "Turbo et GTS",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 630,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 820,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-4seh",
+      "name": "Panamera 4S E-Hybrid",
+      "generation": "971",
+      "family": "Hybrides",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 560,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.5,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 298,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "971-tsehb",
+      "name": "Panamera Turbo S E-Hybrid (700 ch)",
+      "generation": "971",
+      "family": "Hybrides",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 700,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 870,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "976-v6",
+      "name": "Panamera",
+      "generation": "976",
+      "family": "Essence",
+      "also": [
+        "Panamera 4"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 353,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 272,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "976-gts",
+      "name": "Panamera GTS",
+      "generation": "976",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 660,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 302,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "976-4eh",
+      "name": "Panamera 4 E-Hybrid",
+      "generation": "976",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 470,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 650,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 280,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "976-4seh",
+      "name": "Panamera 4S E-Hybrid",
+      "generation": "976",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 544,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "976-teh",
+      "name": "Panamera Turbo E-Hybrid",
+      "generation": "976",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 680,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 930,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "976-tseh",
+      "name": "Panamera Turbo S E-Hybrid",
+      "generation": "976",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 782,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 1000,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 325,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [],
+  "posterEngine": "976-tseh",
+  "images": [
+    {
+      "src": "/voitures/panamera-971",
+      "width": 1586,
+      "height": 860,
+      "alt": "Porsche Panamera vert vif de deuxième génération, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_%2821717%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#84dc5a",
+        "#66c542"
+      ],
+      "wheels": [
+        [
+          60,
+          99
+        ],
+        [
+          96,
+          60
+        ],
+        [
+          15,
+          92
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche Panamera",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "dix",
+      "title": "Dix ans de Panamera",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2019/products/porsche-10-years-panamera-gran-turismo-anniversary-17517.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

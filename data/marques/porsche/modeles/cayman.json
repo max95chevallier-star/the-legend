@@ -1,0 +1,1362 @@
+{
+  "slug": "cayman",
+  "brand": "porsche",
+  "name": "Cayman",
+  "tagline": "Le Boxster qui a pris un toit",
+  "summary": "Même châssis que le Boxster, un toit fixe et une rigidité bien supérieure. Le Cayman devient, avec la GT4, l’arme favorite des pilotes du dimanche.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 2005,
+    "verified": true,
+    "source": "w7"
+  },
+  "yearEnd": {
+    "value": 2025,
+    "verified": true,
+    "source": "w2"
+  },
+  "designers": {
+    "value": [
+      "pinky-lai"
+    ],
+    "verified": true,
+    "source": "w7"
+  },
+  "story": [
+    {
+      "id": "toit",
+      "title": "Un toit fait toute la différence",
+      "from": {
+        "value": 2005,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "w7"
+      },
+      "paragraphs": [
+        "Fin 2005, Porsche couvre le Boxster d’un toit fixe et d’un hayon. La caisse y gagne beaucoup en rigidité, et le Cayman S devient l’une des Porsche les plus précises à conduire.",
+        "Pinky Lai, déjà auteur de la 911 de 1997, dessine cette ligne de toit qui plonge entre deux ailes musclées."
+      ],
+      "sources": [
+        "w7",
+        "w"
+      ]
+    },
+    {
+      "id": "ordre",
+      "title": "Jusqu’où le laisser aller ?",
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "gt4"
+      },
+      "to": {
+        "value": 2015,
+        "verified": true,
+        "source": "gt4"
+      },
+      "paragraphs": [
+        "Moteur central, prix inférieur : la question revient à chaque génération. Le Cayman menace-t-il la 911 ? En 2011, la version R, allégée d’une cinquantaine de kilos, donne un avant-goût de la réponse.",
+        "Elle arrive en 2015 avec la GT4 : le 3,8 litres de la 911 Carrera S, 385 ch, une boîte manuelle et un grand aileron. Elle boucle la Nordschleife en 7 min 40 s."
+      ],
+      "sources": [
+        "gt4",
+        "w7",
+        "w1"
+      ]
+    },
+    {
+      "id": "rs",
+      "title": "Le moteur de la GT3",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      },
+      "paragraphs": [
+        "Devenu 718 en 2016, le Cayman suit le Boxster vers le quatre-cylindres turbo, puis retrouve un six-cylindres de 4 litres. En 2021, la GT4 RS reçoit celui de la 911 GT3 : 500 ch et 315 km/h.",
+        "Les dernières voitures, des GT4 RS et des Spyder RS, sont construites en octobre 2025."
+      ],
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "987",
+      "name": "987",
+      "from": {
+        "value": 2005,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "w7"
+      },
+      "summary": "La première, avec ses antibrouillards ronds dans le pare-chocs et ses ailes arrière gonflées.",
+      "phases": [
+        {
+          "name": "Cayman 2.7",
+          "year": {
+            "value": 2006,
+            "verified": true,
+            "source": "w7"
+          },
+          "changes": [
+            "245 ch"
+          ]
+        },
+        {
+          "name": "Injection directe et PDK",
+          "year": {
+            "value": 2009,
+            "verified": true,
+            "source": "w7"
+          },
+          "changes": [
+            "265 et 320 ch"
+          ]
+        },
+        {
+          "name": "Cayman R",
+          "year": {
+            "value": 2011,
+            "verified": true,
+            "source": "w7"
+          },
+          "changes": [
+            "330 ch",
+            "Environ 55 kg de moins"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/cayman-987",
+        "width": 1799,
+        "height": 865,
+        "alt": "Porsche Cayman S jaune, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "M 93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayman_S_front_20100724.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#f0d686",
+          "#d3a631"
+        ],
+        "wheels": [
+          [
+            62,
+            99.5
+          ],
+          [
+            95,
+            74
+          ],
+          [
+            15,
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "981",
+      "name": "981",
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "la"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      },
+      "summary": "Révélée à Los Angeles fin 2012. Plus basse, plus longue entre les roues, et jusqu’à 30 kg de moins.",
+      "phases": [
+        {
+          "name": "Cayman GTS",
+          "year": {
+            "value": 2014,
+            "verified": true,
+            "source": "w1"
+          },
+          "changes": [
+            "0 à 100 km/h en 4,9 s"
+          ]
+        },
+        {
+          "name": "Cayman GT4",
+          "year": {
+            "value": 2015,
+            "verified": true,
+            "source": "gt4"
+          },
+          "changes": [
+            "385 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/cayman-981",
+        "width": 1694,
+        "height": 749,
+        "alt": "Porsche Cayman noire de 2013, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "M 93",
+        "license": "CC BY-SA 3.0 (Allemagne)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayman_%28II%29_%E2%80%93_Frontansicht%2C_1._Juni_2013%2C_D%C3%BCsseldorf.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#768497",
+          "#313b4a"
+        ],
+        "wheels": [
+          [
+            44,
+            99.5
+          ],
+          [
+            6,
+            78
+          ],
+          [
+            82,
+            92
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "718",
+      "name": "718 (982)",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      },
+      "designers": {
+        "value": [
+          "peter-varga"
+        ],
+        "verified": true,
+        "source": "w2"
+      },
+      "summary": "Quatre cylindres et turbo pour la plupart, six cylindres et 4 litres pour les plus sportives.",
+      "phases": [
+        {
+          "name": "GTS",
+          "year": {
+            "value": 2017,
+            "verified": true,
+            "source": "w2"
+          },
+          "changes": [
+            "365 ch"
+          ]
+        },
+        {
+          "name": "GT4",
+          "year": {
+            "value": 2019,
+            "verified": true,
+            "source": "w2"
+          },
+          "changes": [
+            "420 ch"
+          ]
+        },
+        {
+          "name": "GTS 4.0",
+          "year": {
+            "value": 2020,
+            "verified": true,
+            "source": "w2"
+          },
+          "changes": [
+            "400 ch"
+          ]
+        },
+        {
+          "name": "GT4 RS",
+          "year": {
+            "value": 2021,
+            "verified": true,
+            "source": "w2"
+          },
+          "changes": [
+            "500 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/cayman-718",
+        "width": 1524,
+        "height": 725,
+        "alt": "Porsche 718 Cayman S rouge de 2022, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_718_Cayman_S.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#e3606b",
+          "#a82e33"
+        ],
+        "wheels": [
+          [
+            54,
+            99.5
+          ],
+          [
+            8,
+            67
+          ],
+          [
+            85,
+            96
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "987-s34",
+      "name": "Cayman S",
+      "generation": "987",
+      "family": "Cayman S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w7"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 295,
+        "verified": true,
+        "source": "w7"
+      },
+      "torqueNm": {
+        "value": 340,
+        "verified": true,
+        "source": "w7"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "w7"
+      },
+      "zeroToHundredS": {
+        "value": 5.4,
+        "verified": true,
+        "source": "w7"
+      },
+      "topSpeedKmh": {
+        "value": 275,
+        "verified": true,
+        "source": "w7"
+      },
+      "weightKg": {
+        "value": 1340,
+        "verified": true,
+        "source": "w7"
+      },
+      "from": {
+        "value": 2005,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "w7"
+      }
+    },
+    {
+      "id": "987-27",
+      "name": "Cayman",
+      "generation": "987",
+      "family": "Cayman",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w7"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 245,
+        "verified": true,
+        "source": "w7"
+      },
+      "torqueNm": {
+        "value": 273,
+        "verified": true,
+        "source": "w7"
+      },
+      "gearbox": {
+        "value": "Manuelle 5 rapports ou Tiptronic",
+        "verified": true,
+        "source": "w7"
+      },
+      "zeroToHundredS": {
+        "value": 6.1,
+        "verified": true,
+        "source": "w7"
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "w7"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "w7"
+      }
+    },
+    {
+      "id": "987-29",
+      "name": "Cayman 2.9",
+      "generation": "987",
+      "family": "Cayman",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w7"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 265,
+        "verified": true,
+        "source": "w7"
+      },
+      "torqueNm": {
+        "value": 300,
+        "verified": true,
+        "source": "w7"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w7"
+      },
+      "zeroToHundredS": {
+        "value": 5.8,
+        "verified": true,
+        "source": "w7"
+      },
+      "topSpeedKmh": {
+        "value": 265,
+        "verified": true,
+        "source": "w7"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "w7"
+      }
+    },
+    {
+      "id": "987-s",
+      "name": "Cayman S (320 ch)",
+      "generation": "987",
+      "family": "Cayman S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w7"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "w7"
+      },
+      "torqueNm": {
+        "value": 370,
+        "verified": true,
+        "source": "w7"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w7"
+      },
+      "zeroToHundredS": {
+        "value": 5.2,
+        "verified": true,
+        "source": "w7"
+      },
+      "topSpeedKmh": {
+        "value": 277,
+        "verified": true,
+        "source": "w7"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "w7"
+      }
+    },
+    {
+      "id": "987-r",
+      "name": "Cayman R",
+      "generation": "987",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w7"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 330,
+        "verified": true,
+        "source": "w7"
+      },
+      "torqueNm": {
+        "value": 370,
+        "verified": true,
+        "source": "w7"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w7"
+      },
+      "zeroToHundredS": {
+        "value": 5.0,
+        "verified": true,
+        "source": "w7"
+      },
+      "topSpeedKmh": {
+        "value": 282,
+        "verified": true,
+        "source": "w7"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2011,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "w7"
+      }
+    },
+    {
+      "id": "981-27",
+      "name": "Cayman",
+      "generation": "981",
+      "family": "Cayman",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w1"
+      },
+      "displacementCc": {
+        "value": 2706,
+        "verified": true,
+        "source": "w1"
+      },
+      "powerCh": {
+        "value": 275,
+        "verified": true,
+        "source": "la"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w1"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 266,
+        "verified": true,
+        "source": "la"
+      },
+      "weightKg": {
+        "value": 1310,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "la"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "981-s",
+      "name": "Cayman S",
+      "generation": "981",
+      "family": "Cayman S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w1"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 325,
+        "verified": true,
+        "source": "la"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w1"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 283,
+        "verified": true,
+        "source": "la"
+      },
+      "weightKg": {
+        "value": 1320,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "la"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "981-gts",
+      "name": "Cayman GTS",
+      "generation": "981",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w1"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": null,
+        "verified": false
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w1"
+      },
+      "zeroToHundredS": {
+        "value": 4.9,
+        "verified": true,
+        "source": "w1"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "w1"
+      },
+      "weightKg": {
+        "value": 1345,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "981-gt4",
+      "name": "Cayman GT4",
+      "generation": "981",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w1"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 385,
+        "verified": true,
+        "source": "gt4"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "gt4"
+      },
+      "zeroToHundredS": {
+        "value": 4.4,
+        "verified": true,
+        "source": "gt4"
+      },
+      "topSpeedKmh": {
+        "value": 295,
+        "verified": true,
+        "source": "gt4"
+      },
+      "weightKg": {
+        "value": 1340,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "718-20",
+      "name": "718 Cayman",
+      "generation": "718",
+      "family": "Cayman",
+      "also": [
+        "T"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, eau, turbo",
+        "verified": true,
+        "source": "w2"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "w2"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w2"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    },
+    {
+      "id": "718-s",
+      "name": "718 Cayman S",
+      "generation": "718",
+      "family": "Cayman S",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, eau, turbo",
+        "verified": true,
+        "source": "w2"
+      },
+      "displacementCc": {
+        "value": 2497,
+        "verified": true,
+        "source": "w2"
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "w2"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "w2"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w2"
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "w2"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "w2"
+      },
+      "weightKg": {
+        "value": 1355,
+        "verified": true,
+        "source": "w2"
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    },
+    {
+      "id": "718-gts",
+      "name": "718 Cayman GTS",
+      "generation": "718",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, eau, turbo",
+        "verified": true,
+        "source": "w2"
+      },
+      "displacementCc": {
+        "value": 2497,
+        "verified": true,
+        "source": "w2"
+      },
+      "powerCh": {
+        "value": 365,
+        "verified": true,
+        "source": "w2"
+      },
+      "torqueNm": {
+        "value": 430,
+        "verified": true,
+        "source": "w2"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w2"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "w2"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2020,
+        "verified": true,
+        "source": "w2"
+      }
+    },
+    {
+      "id": "718-gts4",
+      "name": "718 Cayman GTS 4.0",
+      "generation": "718",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w2"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "w2"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "w2"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w2"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 293,
+        "verified": true,
+        "source": "w2"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    },
+    {
+      "id": "718-gt4",
+      "name": "718 Cayman GT4",
+      "generation": "718",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w2"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 420,
+        "verified": true,
+        "source": "w2"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "w2"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 304,
+        "verified": true,
+        "source": "w2"
+      },
+      "weightKg": {
+        "value": 1451,
+        "verified": true,
+        "source": "w2"
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    },
+    {
+      "id": "718-rs",
+      "name": "718 Cayman GT4 RS",
+      "generation": "718",
+      "family": "GTS, GT4 et R",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "w2"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w2"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "w2"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w2"
+      },
+      "zeroToHundredS": {
+        "value": 3.4,
+        "verified": true,
+        "source": "w2"
+      },
+      "topSpeedKmh": {
+        "value": 315,
+        "verified": true,
+        "source": "w2"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "r",
+      "name": "Cayman R",
+      "kind": "version-sportive",
+      "generation": "987",
+      "engine": "987-r",
+      "year": {
+        "value": 2011,
+        "verified": true,
+        "source": "w7"
+      },
+      "units": {
+        "value": 1621,
+        "verified": true,
+        "source": "w7"
+      },
+      "summary": "Portes en aluminium, sièges baquets, sangles à la place des poignées : une cinquantaine de kilos en moins."
+    },
+    {
+      "slug": "gt4",
+      "name": "Cayman GT4",
+      "kind": "version-sportive",
+      "generation": "981",
+      "engine": "981-gt4",
+      "year": {
+        "value": 2015,
+        "verified": true,
+        "source": "gt4"
+      },
+      "units": {
+        "value": 2500,
+        "verified": true,
+        "source": "w",
+        "note": "Environ 2 500 voitures."
+      },
+      "summary": "La première version du Cayman née au service course. 85 779 € en Allemagne, et une boîte manuelle pour tout le monde.",
+      "image": {
+        "src": "/voitures/cayman-981-gt4",
+        "width": 1538,
+        "height": 663,
+        "alt": "Porsche Cayman GT4 verte de 2016, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2016_Porsche_Cayman_GT4_%2827086%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#80b7b5",
+          "#138566"
+        ],
+        "wheels": [
+          [
+            37,
+            99
+          ],
+          [
+            7,
+            87
+          ],
+          [
+            88,
+            95
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "gt4-rs",
+      "name": "718 Cayman GT4 RS",
+      "kind": "version-sportive",
+      "generation": "718",
+      "engine": "718-rs",
+      "year": {
+        "value": 2021,
+        "verified": true,
+        "source": "w2"
+      },
+      "summary": "Le moteur de la 911 GT3 derrière les sièges, des prises d’air à la place des petites vitres arrière et 500 ch.",
+      "image": {
+        "src": "/voitures/cayman-718-gt4rs",
+        "width": 1335,
+        "height": 724,
+        "alt": "Porsche 718 Cayman GT4 RS prune et noire, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Alexandre Prevot",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_718_Cayman_GT4_RS_%2854911965788%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#c3bab3",
+          "#96687b"
+        ],
+        "wheels": [
+          [
+            25,
+            99.5
+          ],
+          [
+            7,
+            85
+          ],
+          [
+            90,
+            99
+          ]
+        ]
+      }
+    }
+  ],
+  "posterEngine": "987-s34",
+  "images": [
+    {
+      "src": "/voitures/cayman-987",
+      "width": 1799,
+      "height": 865,
+      "alt": "Porsche Cayman S jaune, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "M 93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayman_S_front_20100724.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#f0d686",
+        "#d3a631"
+      ],
+      "wheels": [
+        [
+          62,
+          99.5
+        ],
+        [
+          95,
+          74
+        ],
+        [
+          15,
+          90
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w7",
+      "title": "Porsche Boxster et Cayman (987)",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_987",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w",
+      "title": "Porsche Boxster et Cayman",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w1",
+      "title": "Porsche Boxster et Cayman (981)",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_981",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w2",
+      "title": "Porsche 718 Boxster et Cayman",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_982",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt4",
+      "title": "La Porsche Cayman GT4",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/the-new-porsche-cayman-gt4-2015.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "la",
+      "title": "Première mondiale du nouveau Cayman",
+      "publisher": "Porsche",
+      "url": "https://www.newswire.ca/news-releases/lighter-lower-more-agile-world-premiere-of-the-new-porsche-cayman-511272221.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

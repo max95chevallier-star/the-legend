@@ -1,0 +1,405 @@
+{
+  "slug": "968",
+  "brand": "porsche",
+  "name": "968",
+  "tagline": "La dernière des quatre-cylindres avant",
+  "summary": "Le visage de la 928, la base de la 944 et un quatre-cylindres de 3 litres. Produite à 12 776 exemplaires, la 968 clôt la famille ouverte par la 924.",
+  "types": [
+    "sportive",
+    "coupe",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1991,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1995,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "harm-lagaay"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "nom",
+      "title": "Trop changée pour rester une 944",
+      "from": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le projet s’appelait 944 S3. Mais les ingénieurs ont remplacé tant de pièces que Porsche lui donne un nouveau numéro. L’avant, avec ses phares découverts couchés dans les ailes, rappelle la 928 ; l’arrière annonce la 911 suivante.",
+        "La production quitte Neckarsulm pour Zuffenhausen, la maison mère."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "moteur",
+      "title": "Trois litres, quatre cylindres",
+      "from": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le moteur de 240 ch adopte le VarioCam, qui décale l’ouverture des soupapes selon le régime pour gagner en souplesse. La boîte manuelle a six rapports ; une Tiptronic est proposée en option."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    },
+    {
+      "id": "fin",
+      "title": "La fin d’une famille",
+      "from": {
+        "value": 1995,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La 968 disparaît en 1995, en même temps que la 928. Porsche ne garde que la 911, le temps de préparer le Boxster. Il faudra attendre le Cayenne pour revoir une Porsche à moteur avant."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "968",
+      "name": "968",
+      "also": [
+        "Cabriolet"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 240,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 305,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "de"
+      },
+      "zeroToHundredS": {
+        "value": 6.5,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 252,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": 1400,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "cs",
+      "name": "968 Club Sport",
+      "also": [
+        "Sport"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 240,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": 1320,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1992,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "turbos",
+      "name": "968 Turbo S",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 305,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.0,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 280,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1993,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "cs",
+      "name": "968 Club Sport",
+      "kind": "version-sportive",
+      "engine": "cs",
+      "year": {
+        "value": 1992,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Moins d’équipement, des sièges baquets et 80 kg de moins. Elle est aussi moins chère que la 968 normale : 77 500 DM au lieu de 89 800."
+    },
+    {
+      "slug": "sport",
+      "name": "968 Sport",
+      "kind": "serie-limitee",
+      "engine": "cs",
+      "year": {
+        "value": 1994,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 306,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Réservée au Royaume-Uni : le châssis de la Club Sport, avec un peu de confort retrouvé.",
+      "image": {
+        "src": "/voitures/968-sport",
+        "width": 1682,
+        "height": 881,
+        "alt": "Porsche 968 Sport bleue de 1994, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1994_Porsche_968_Sport.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#92c1cf",
+          "#1f9cd0"
+        ],
+        "wheels": [
+          [
+            40,
+            97
+          ],
+          [
+            5,
+            60
+          ],
+          [
+            85,
+            92
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "turbo-s",
+      "name": "968 Turbo S",
+      "kind": "serie-limitee",
+      "engine": "turbos",
+      "year": {
+        "value": 1993,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 14,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "Un turbo, 305 ch et 280 km/h : l’une des Porsche les plus rares de son temps."
+    },
+    {
+      "slug": "turbo-rs",
+      "name": "968 Turbo RS",
+      "kind": "course",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 4,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La version de course de la Turbo S."
+    }
+  ],
+  "production": {
+    "value": 12776,
+    "verified": true,
+    "source": "de"
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 89800,
+      "currency": "DEM",
+      "year": 1991
+    },
+    "verified": true,
+    "source": "de"
+  },
+  "posterEngine": "968",
+  "images": [
+    {
+      "src": "/voitures/968",
+      "width": 1838,
+      "height": 848,
+      "alt": "Porsche 968 jaune de 1995, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1995_Porsche_968_Coup%C3%A9_in_Speed_Yellow%2C_front_right.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#eeddae",
+        "#d3b55c"
+      ],
+      "wheels": [
+        [
+          48,
+          99.5
+        ],
+        [
+          8,
+          72
+        ],
+        [
+          85,
+          91
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 968",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_968",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche 968",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_968",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,2568 @@
+{
+  "slug": "cayenne",
+  "brand": "porsche",
+  "name": "Cayenne",
+  "tagline": "Le pari qui a tout changé",
+  "summary": "Un tout-terrain chez Porsche ? En 2002, l’idée fait grincer des dents. La première génération se vend à 276 652 exemplaires et donne à la marque les moyens de ses sportives.",
+  "types": [
+    "suv"
+  ],
+  "status": "production",
+  "yearStart": {
+    "value": 2002,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "harm-lagaay",
+      "ferdinand-alexander-porsche"
+    ],
+    "verified": true,
+    "source": "colo"
+  },
+  "story": [
+    {
+      "id": "colorado",
+      "title": "Le projet Colorado",
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "ori"
+      },
+      "to": {
+        "value": 1998,
+        "verified": true,
+        "source": "ori"
+      },
+      "paragraphs": [
+        "Le Boxster a remis Porsche debout, mais la direction sait que deux sportives ne suffiront pas. Elle cherche un troisième modèle. Un monospace de luxe est envisagé, puis écarté à la demande du marché américain, qui réclame un tout-terrain.",
+        "Un accord avec Mercedes échoue fin 1996. En juin 1997, Porsche et Volkswagen s’entendent : le Cayenne et le Touareg naîtront ensemble, sous le nom de code Colorado. Ils partagent leur pare-brise et leurs quatre portes."
+      ],
+      "sources": [
+        "ori",
+        "colo"
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "La Porsche que personne n’attendait",
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "ori"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "ori"
+      },
+      "paragraphs": [
+        "Le Cayenne est présenté au Mondial de Paris en septembre 2002. Harm Lagaay et son équipe ont cherché comment donner un visage de 911 à une voiture haute ; il passe une année entière sur les phares.",
+        "Porsche espérait en vendre 25 000 par an. Il s’en vend près de 35 000. La carrosserie vient de Bratislava, la finition se fait dans l’usine construite pour lui à Leipzig."
+      ],
+      "sources": [
+        "ori",
+        "colo",
+        "w"
+      ]
+    },
+    {
+      "id": "sable",
+      "title": "Dans le sable de Sibérie",
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2009,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Deux Cayenne préparés finissent premier et deuxième du rallye Transsyberia 2006. Porsche construit alors 26 voitures pour des équipes privées. Une version de route rappelle cette aventure en 2009."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "courant",
+      "title": "Du V8 à la prise",
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La deuxième génération perd du poids et reçoit une version hybride. La troisième ajoute une carrosserie de coupé et des hybrides rechargeables qui dépassent 700 ch.",
+        "Fin 2025, un Cayenne entièrement électrique est dévoilé. Sa version la plus forte annonce 1 156 ch. Il ne remplace pas les modèles à essence : les deux familles sont vendues côte à côte."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "9pa",
+      "name": "9PA",
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Le pionnier. Redessinée en 2007, elle reçoit alors des phares plus fins et des moteurs à injection directe.",
+      "phases": [
+        {
+          "name": "Turbo S",
+          "year": {
+            "value": 2006,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "521 ch"
+          ]
+        },
+        {
+          "name": "Restylage",
+          "year": {
+            "value": 2007,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Moteurs V6 3,6 et V8 4,8 litres"
+          ]
+        },
+        {
+          "name": "GTS",
+          "year": {
+            "value": 2008,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "405 ch"
+          ]
+        },
+        {
+          "name": "Turbo S 550 ch",
+          "year": {
+            "value": 2008,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "280 km/h"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/cayenne-9pa",
+        "width": 1525,
+        "height": 792,
+        "alt": "Porsche Cayenne grise de 2008, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "order_242",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_3.6_2008_%2819596270300%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#e1e4e7",
+          "#909696"
+        ],
+        "wheels": [
+          [
+            56,
+            99.5
+          ],
+          [
+            94,
+            80
+          ],
+          [
+            15,
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "92a",
+      "name": "92A",
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La deuxième génération, présentée à Genève en 2010, est plus légère et plus basse d’allure. L’hybride et un V8 diesel de 850 Nm entrent au catalogue.",
+      "phases": [
+        {
+          "name": "Turbo S 570 ch",
+          "year": {
+            "value": 2015,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "800 Nm"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/cayenne-92a",
+        "width": 1598,
+        "height": 998,
+        "alt": "Porsche Cayenne blanche de deuxième génération, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Navigator84",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_-_Type_958_-_China_2015-04-06.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#dde2e5",
+          "#8c9698"
+        ],
+        "wheels": [
+          [
+            41,
+            99.5
+          ],
+          [
+            5,
+            61
+          ],
+          [
+            88,
+            82
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "9ya",
+      "name": "9YA",
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La troisième génération est révélée le 29 août 2017. Le Cayenne Coupé, au toit plongeant, la rejoint en 2019.",
+      "phases": [
+        {
+          "name": "Cayenne Coupé",
+          "year": {
+            "value": 2019,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Présenté à Shanghai"
+          ]
+        },
+        {
+          "name": "Turbo GT",
+          "year": {
+            "value": 2021,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "640 ch",
+            "0 à 100 km/h en 3,3 s"
+          ]
+        },
+        {
+          "name": "Restylage",
+          "year": {
+            "value": 2023,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "La S retrouve un V8"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/cayenne-9ya",
+        "width": 1722,
+        "height": 881,
+        "alt": "Porsche Cayenne GTS rouge de 2024, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Cayenne_GTS_Auto_%2825487%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#be3f53",
+          "#ce1c44"
+        ],
+        "wheels": [
+          [
+            55,
+            99.5
+          ],
+          [
+            94,
+            75
+          ],
+          [
+            13,
+            87
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "e4",
+      "name": "Electric",
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Dévoilé le 19 novembre 2025, avec une batterie de 113 kWh. Il est vendu en plus des Cayenne à essence.",
+      "phases": [],
+      "image": {
+        "src": "/voitures/cayenne-e4",
+        "width": 1781,
+        "height": 943,
+        "alt": "Porsche Cayenne Electric bleu clair, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Aos.1905",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Electric_%28E4_X1A%29_%28front_three-quarter_view%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#a8bfd6",
+          "#758b99"
+        ],
+        "wheels": [
+          [
+            55,
+            99.5
+          ],
+          [
+            95,
+            70
+          ],
+          [
+            12,
+            87
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "1-32",
+      "name": "Cayenne V6 3.2",
+      "generation": "9pa",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 250,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 310,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 9.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 214,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-s45",
+      "name": "Cayenne S 4.5",
+      "generation": "9pa",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 340,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 242,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-t450",
+      "name": "Cayenne Turbo (450 ch)",
+      "generation": "9pa",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 450,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 620,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.6,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 266,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2002,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-ts521",
+      "name": "Cayenne Turbo S (521 ch)",
+      "generation": "9pa",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 521,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 720,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2006,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-36",
+      "name": "Cayenne V6 3.6",
+      "generation": "9pa",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 290,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 385,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 8.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 227,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-s48",
+      "name": "Cayenne S 4.8",
+      "generation": "9pa",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 385,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.6,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 252,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-gts",
+      "name": "Cayenne GTS",
+      "generation": "9pa",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 405,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 253,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-t500",
+      "name": "Cayenne Turbo (500 ch)",
+      "generation": "9pa",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 275,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-ts550",
+      "name": "Cayenne Turbo S (550 ch)",
+      "generation": "9pa",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 280,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-d",
+      "name": "Cayenne Diesel",
+      "generation": "9pa",
+      "family": "Diesel",
+      "energy": "diesel",
+      "layout": {
+        "value": "V6 turbo diesel",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 240,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 8.3,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 214,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-36",
+      "name": "Cayenne V6",
+      "generation": "92a",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3598,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 400,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-s",
+      "name": "Cayenne S V8",
+      "generation": "92a",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4806,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-s36",
+      "name": "Cayenne S V6",
+      "generation": "92a",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3604,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 420,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-gts",
+      "name": "Cayenne GTS V8",
+      "generation": "92a",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4806,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 420,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 515,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-gts36",
+      "name": "Cayenne GTS V6",
+      "generation": "92a",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3604,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 600,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-t",
+      "name": "Cayenne Turbo (500 ch)",
+      "generation": "92a",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4806,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-tb",
+      "name": "Cayenne Turbo (520 ch)",
+      "generation": "92a",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4806,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 520,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-ts550",
+      "name": "Cayenne Turbo S (550 ch)",
+      "generation": "92a",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4806,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-ts570",
+      "name": "Cayenne Turbo S (570 ch)",
+      "generation": "92a",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4806,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 570,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 800,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-sh",
+      "name": "Cayenne S Hybrid",
+      "generation": "92a",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 à compresseur, électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 380,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 580,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-seh",
+      "name": "Cayenne S E-Hybrid",
+      "generation": "92a",
+      "family": "Hybrides",
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 à compresseur, électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 416,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 590,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-d",
+      "name": "Cayenne Diesel",
+      "generation": "92a",
+      "family": "Diesel",
+      "energy": "diesel",
+      "layout": {
+        "value": "V6 turbo diesel",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2967,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 262,
+        "verified": true,
+        "source": "w",
+        "note": "De 240 à 262 ch selon l’année."
+      },
+      "torqueNm": {
+        "value": 580,
+        "verified": true,
+        "source": "w",
+        "note": "De 550 à 580 Nm selon l’année."
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2010,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-sd",
+      "name": "Cayenne S Diesel",
+      "generation": "92a",
+      "family": "Diesel",
+      "energy": "diesel",
+      "layout": {
+        "value": "V8 biturbo diesel",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4134,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 385,
+        "verified": true,
+        "source": "w",
+        "note": "382 ch sur les premières."
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-340",
+      "name": "Cayenne (340 ch)",
+      "generation": "9ya",
+      "family": "Essence",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 340,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 450,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-s440",
+      "name": "Cayenne S (440 ch)",
+      "generation": "9ya",
+      "family": "Essence",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2894,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 549,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.9,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-gts",
+      "name": "Cayenne GTS (460 ch)",
+      "generation": "9ya",
+      "family": "Turbo et GTS",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 460,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 620,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-t",
+      "name": "Cayenne Turbo",
+      "generation": "9ya",
+      "family": "Turbo et GTS",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 549,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 770,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-tgt",
+      "name": "Cayenne Turbo GT (640 ch)",
+      "generation": "9ya",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 640,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.3,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-eh",
+      "name": "Cayenne E-Hybrid (462 ch)",
+      "generation": "9ya",
+      "family": "Hybrides",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 turbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 462,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 700,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.0,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 252,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-tseh",
+      "name": "Cayenne Turbo S E-Hybrid",
+      "generation": "9ya",
+      "family": "Hybrides",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 680,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 900,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.6,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 295,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-353",
+      "name": "Cayenne (353 ch)",
+      "generation": "9ya",
+      "family": "Essence",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V6 turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 353,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.0,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-s475",
+      "name": "Cayenne S (475 ch)",
+      "generation": "9ya",
+      "family": "Essence",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 475,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 600,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.0,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-gts500",
+      "name": "Cayenne GTS (500 ch)",
+      "generation": "9ya",
+      "family": "Turbo et GTS",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 660,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.7,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-tgt659",
+      "name": "Cayenne Turbo GT (659 ch)",
+      "generation": "9ya",
+      "family": "Turbo et GTS",
+      "energy": "essence",
+      "layout": {
+        "value": "V8 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 659,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-eh470",
+      "name": "Cayenne E-Hybrid (470 ch)",
+      "generation": "9ya",
+      "family": "Hybrides",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 turbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 470,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 650,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.9,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-seh",
+      "name": "Cayenne S E-Hybrid",
+      "generation": "9ya",
+      "family": "Hybrides",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V6 turbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 519,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 750,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.7,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "3-teh",
+      "name": "Cayenne Turbo E-Hybrid",
+      "generation": "9ya",
+      "family": "Hybrides",
+      "also": [
+        "Coupé"
+      ],
+      "energy": "hybride",
+      "layout": {
+        "value": "V8 biturbo électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3996,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 739,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 950,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.5,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "4",
+      "name": "Cayenne Electric",
+      "generation": "e4",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 442,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "4s",
+      "name": "Cayenne S Electric",
+      "generation": "e4",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 666,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "4t",
+      "name": "Cayenne Turbo Electric",
+      "generation": "e4",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 1156,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2025,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "transsyberia",
+      "name": "Cayenne S Transsyberia",
+      "kind": "course",
+      "generation": "9pa",
+      "year": {
+        "value": 2006,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 26,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Construit pour le rallye qui relie Moscou à la Mongolie. Une version de route lui rend hommage en 2009."
+    }
+  ],
+  "posterEngine": "3-gts500",
+  "images": [
+    {
+      "src": "/voitures/cayenne-9ya",
+      "width": 1722,
+      "height": 881,
+      "alt": "Porsche Cayenne GTS rouge de 2024, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Cayenne_GTS_Auto_%2825487%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#be3f53",
+        "#ce1c44"
+      ],
+      "wheels": [
+        [
+          55,
+          99.5
+        ],
+        [
+          94,
+          75
+        ],
+        [
+          13,
+          87
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche Cayenne",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ori",
+      "title": "Pourquoi Porsche annonce un SUV en 1998",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/fr_CH/2022/products/porsche-cayenne-anniversary-20-years-success-story-origin-28757.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "colo",
+      "title": "Projet « Colorado » : à la recherche de la bonne forme",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2022/products/porsche-cayenne-anniversary-20-years-project-colorado-design-28810.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

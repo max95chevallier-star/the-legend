@@ -187,6 +187,18 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur Sport Classic : 0 à 100 km/h, vitesse maximale, poids, fin
 - Moteur S/T : fin
 
+### 912
+
+- Moteur 912 : cylindrée, couple, 0 à 100 km/h, vitesse maximale
+- Moteur 912 E : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+
+### 914
+
+- Général : prix de lancement
+- Moteur 914 1.8 : fin
+- Moteur 914 2.0 : poids, fin
+- Moteur 914-6 GT : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids, fin
+
 ### 917
 
 - Général : designers (Carrosserie mise au point en soufflerie par une équipe ; auteurs précis à confirmer)
@@ -194,11 +206,200 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur 917 K 4.9 : couple, boîte, 0 à 100 km/h, fin
 - Moteur 917/30 : couple, boîte, 0 à 100 km/h, fin
 
+### 924
+
+- Général : exemplaires produits
+- Moteur 924 2.0 : cylindrée, couple, boîte, fin
+- Moteur 924 S : cylindrée, boîte
+- Moteur 924 Turbo : cylindrée, poids
+- Moteur 924 Carrera GT : cylindrée, couple, boîte
+- Moteur 924 Carrera GTS : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, fin
+- Moteur 924 Carrera GTS Clubsport : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, début, fin
+- Moteur 924 Carrera GTR : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, début, fin
+
+### 928
+
+- Général : prix de lancement
+- Moteur 928 : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 928 S : boîte, poids
+- Moteur 928 S (310 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 928 S4 : couple, boîte, poids
+- Moteur 928 GT : couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 928 GTS : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Édition 928 SE : année
+
+### 944
+
+- Moteur 944 2.5 : vitesse maximale, poids, fin
+- Moteur 944 2.7 : cylindrée, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 944 S : cylindrée, couple, boîte, 0 à 100 km/h, fin
+- Moteur 944 S2 : cylindrée, boîte, poids
+- Moteur 944 Turbo : cylindrée, couple, boîte, 0 à 100 km/h, poids
+- Moteur 944 Turbo S : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur 944 Turbo (250 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+
 ### 959
 
 - Général : designers (Wikipedia cite l’ingénieur Helmuth Bott ; auteur du dessin à confirmer)
 - Moteur 959 S : cylindrée, couple, boîte, 0 à 100 km/h, poids, début, fin
 - Édition 959 S : année
+
+### 968
+
+- Moteur 968 : cylindrée
+- Moteur 968 Club Sport : cylindrée, couple, boîte, 0 à 100 km/h
+- Moteur 968 Turbo S : cylindrée, boîte, poids, fin
+- Édition 968 Turbo RS : année
+
+### Boxster
+
+- Général : exemplaires produits
+- Moteur Boxster 2.5 : poids
+- Moteur Boxster 2.7 : poids
+- Moteur Boxster S : poids
+- Moteur Boxster 2.7 (228 ch) : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Boxster S (260 ch) : poids
+- Moteur Boxster S 550 Spyder : poids
+- Moteur Boxster S 3.2 : poids
+- Moteur Boxster 2.7 (245 ch) : poids
+- Moteur Boxster S 3.4 : poids
+- Moteur Boxster RS 60 Spyder : poids
+- Moteur Boxster 2.9 : poids
+- Moteur Boxster S 3.4 (310 ch) : poids
+- Moteur 718 Boxster : 0 à 100 km/h, poids
+- Moteur 718 Boxster GTS : 0 à 100 km/h, poids
+- Moteur 718 Boxster GTS 4.0 : poids
+- Moteur 718 Spyder RS : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+
+### Cayenne
+
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur Cayenne V6 3.2 : cylindrée, boîte, poids
+- Moteur Cayenne S 4.5 : cylindrée, boîte, poids
+- Moteur Cayenne Turbo (450 ch) : cylindrée, boîte, poids
+- Moteur Cayenne Turbo S (521 ch) : cylindrée, boîte, poids
+- Moteur Cayenne V6 3.6 : cylindrée, boîte, poids
+- Moteur Cayenne S 4.8 : cylindrée, boîte, poids
+- Moteur Cayenne GTS : cylindrée, couple, boîte, poids
+- Moteur Cayenne Turbo (500 ch) : cylindrée, boîte, poids
+- Moteur Cayenne Turbo S (550 ch) : cylindrée, boîte, poids
+- Moteur Cayenne Diesel : cylindrée, boîte, poids
+- Moteur Cayenne V6 : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne S V8 : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne S V6 : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne GTS V8 : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne GTS V6 : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne Turbo (500 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne Turbo (520 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne Turbo S (550 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne Turbo S (570 ch) : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne S Hybrid : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne S E-Hybrid : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne Diesel : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne S Diesel : boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne (340 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne S (440 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne GTS (460 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne Turbo : boîte, poids
+- Moteur Cayenne Turbo GT (640 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne E-Hybrid (462 ch) : boîte, poids
+- Moteur Cayenne Turbo S E-Hybrid : boîte, poids
+- Moteur Cayenne (353 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne S (475 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne GTS (500 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne Turbo GT (659 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne E-Hybrid (470 ch) : boîte, vitesse maximale, poids
+- Moteur Cayenne S E-Hybrid : boîte, vitesse maximale, poids
+- Moteur Cayenne Turbo E-Hybrid : boîte, vitesse maximale, poids
+- Moteur Cayenne Electric : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Cayenne S Electric : couple, boîte, 0 à 100 km/h, vitesse maximale, poids, début
+- Moteur Cayenne Turbo Electric : couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+
+### Cayman
+
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur Cayman S : cylindrée
+- Moteur Cayman : cylindrée, poids
+- Moteur Cayman 2.9 : cylindrée, poids
+- Moteur Cayman S (320 ch) : cylindrée, poids
+- Moteur Cayman R : cylindrée, poids
+- Moteur Cayman : couple, 0 à 100 km/h
+- Moteur Cayman S : cylindrée, couple, 0 à 100 km/h
+- Moteur Cayman GTS : cylindrée, puissance, couple
+- Moteur Cayman GT4 : cylindrée, couple
+- Moteur 718 Cayman : cylindrée, couple, 0 à 100 km/h, vitesse maximale, poids
+- Moteur 718 Cayman GTS : 0 à 100 km/h, poids
+- Moteur 718 Cayman GTS 4.0 : cylindrée, 0 à 100 km/h, poids
+- Moteur 718 Cayman GT4 : cylindrée, couple, 0 à 100 km/h
+- Moteur 718 Cayman GT4 RS : cylindrée, poids
+
+### Macan
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur Macan (252 ch) : 0 à 100 km/h, poids
+- Moteur Macan S (340 ch) : 0 à 100 km/h, poids
+- Moteur Macan GTS (360 ch) : 0 à 100 km/h, poids
+- Moteur Macan Turbo (400 ch) : 0 à 100 km/h, poids
+- Moteur Macan Turbo Performance : 0 à 100 km/h, poids, début
+- Moteur Macan S Diesel : 0 à 100 km/h, poids, fin
+- Moteur Macan : boîte, vitesse maximale, poids
+- Moteur Macan 4 : boîte, poids
+- Moteur Macan 4S : boîte, vitesse maximale, poids
+- Moteur Macan Turbo : boîte
+
+### Panamera
+
+- Général : designers
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur Panamera : cylindrée, boîte, 0 à 100 km/h, poids, début
+- Moteur Panamera S : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera GTS : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera Turbo : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera Turbo S : cylindrée, boîte, poids, début
+- Moteur Panamera Diesel : cylindrée, boîte, poids, fin
+- Moteur Panamera S Hybrid : cylindrée, boîte, poids
+- Moteur Panamera (310 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Panamera S (420 ch) : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera GTS (440 ch) : cylindrée, couple, boîte, 0 à 100 km/h, vitesse maximale, poids
+- Moteur Panamera Turbo (520 ch) : cylindrée, couple, boîte, 0 à 100 km/h, poids
+- Moteur Panamera Turbo S (570 ch) : cylindrée, couple, boîte, 0 à 100 km/h, poids
+- Moteur Panamera S E-Hybrid : cylindrée, boîte, poids
+- Moteur Panamera : cylindrée, boîte, poids
+- Moteur Panamera 4S : cylindrée, boîte, poids
+- Moteur Panamera GTS : cylindrée, boîte, poids
+- Moteur Panamera Turbo : cylindrée, boîte, poids
+- Moteur Panamera 4S Diesel : cylindrée, boîte, poids
+- Moteur Panamera 4 E-Hybrid : cylindrée, boîte, poids
+- Moteur Panamera Turbo S E-Hybrid : cylindrée, boîte, poids
+- Moteur Panamera GTS (480 ch) : cylindrée, couple, boîte, poids
+- Moteur Panamera Turbo S : cylindrée, boîte, poids
+- Moteur Panamera 4S E-Hybrid : cylindrée, boîte, poids
+- Moteur Panamera Turbo S E-Hybrid (700 ch) : cylindrée, boîte, poids
+- Moteur Panamera : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera GTS : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera 4 E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera 4S E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera Turbo E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
+- Moteur Panamera Turbo S E-Hybrid : cylindrée, boîte, 0 à 100 km/h, poids
+
+### Taycan
+
+- Général : exemplaires produits
+- Général : prix de lancement
+- Moteur Taycan : couple, poids
+- Moteur Taycan 4S : poids
+- Moteur Taycan GTS : poids
+- Moteur Taycan : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Taycan 4S : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Taycan GTS : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Taycan Turbo : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Taycan Turbo S : 0 à 100 km/h, vitesse maximale, poids
+- Moteur Taycan Turbo GT : poids
 
 ## Designers
 
@@ -221,3 +422,8 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Erwin Komenda : nationalité
 - Hakan Saracoğlu : nationalité
 - Giovanni Michelotti : nationalité
+- Heinrich Klie : nationalité
+- Wolfgang Möbius : nationalité
+- Grant Larson : nationalité
+- Emiel Burki : nationalité
+- Peter Varga : nationalité

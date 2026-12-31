@@ -1,0 +1,878 @@
+{
+  "slug": "taycan",
+  "brand": "porsche",
+  "name": "Taycan",
+  "tagline": "L’électrique, à la façon Porsche",
+  "summary": "La première Porsche entièrement électrique. Un circuit à 800 volts, deux rapports à l’arrière et, dans sa version Turbo GT, plus de 1 000 ch.",
+  "types": [
+    "berline",
+    "sportive"
+  ],
+  "status": "production",
+  "yearStart": {
+    "value": 2019,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "mitja-borkert",
+      "emiel-burki",
+      "michael-mauer"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "mission",
+      "title": "Mission E",
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Au Salon de Francfort 2015, Porsche montre une berline basse, large et silencieuse : la Mission E. L’accueil décide de la suite. Quatre ans plus tard, au même salon, la voiture de série garde presque toute la ligne de l’étude.",
+        "Son nom, d’origine turque, évoque un jeune cheval fougueux. Il renvoie au cheval cabré du blason de Stuttgart, au centre de l’écusson Porsche."
+      ],
+      "sources": [
+        "w",
+        "nom"
+      ]
+    },
+    {
+      "id": "volts",
+      "title": "Huit cents volts",
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "La plupart des voitures électriques fonctionnent alors à 400 volts. La Taycan double la mise : la charge est plus rapide et les câbles plus fins. À l’arrière, une boîte à deux rapports sert au départ, puis à grande vitesse.",
+        "Elle est construite à Zuffenhausen, tout près de la 911. Une version surélevée au toit long, la Cross Turismo, arrive en 2021, suivie de la Sport Turismo en 2022."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "gt",
+      "title": "Mille chevaux",
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Retouchée en février 2024, la Taycan reçoit une batterie plus grande et recharge plus vite. En mars, la Turbo GT dépasse la barre des 1 000 ch au démarrage : 0 à 100 km/h en un peu plus de deux secondes.",
+        "Le succès retombe pourtant. Après un sommet de 41 296 voitures en 2021, Porsche n’en livre que 16 339 en 2025."
+      ],
+      "sources": [
+        "w"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "j1",
+      "name": "Série 2019",
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Deux tailles de batterie, une ou deux machines électriques et trois carrosseries : berline, Cross Turismo et Sport Turismo.",
+      "phases": [
+        {
+          "name": "Cross Turismo",
+          "year": {
+            "value": 2021,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Garde au sol relevée"
+          ]
+        },
+        {
+          "name": "Sport Turismo",
+          "year": {
+            "value": 2022,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Le toit long, sans la hauteur"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/taycan",
+        "width": 1607,
+        "height": 970,
+        "alt": "Porsche Taycan 4S bleue de 2022, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_4S_%2876775%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#6b8fba",
+          "#4575a8"
+        ],
+        "wheels": [
+          [
+            71,
+            96
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            25,
+            98
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "j1b",
+      "name": "Série 2024",
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Phares redessinés, batteries de 89 et 105 kWh, et davantage de puissance à tous les étages.",
+      "phases": [
+        {
+          "name": "Turbo GT",
+          "year": {
+            "value": 2024,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Plus de 1 000 ch au démarrage"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/taycan-2024",
+        "width": 1455,
+        "height": 749,
+        "alt": "Porsche Taycan grise de 2024, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_%2880831%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#a5a6ad",
+          "#66686e"
+        ],
+        "wheels": [
+          [
+            68,
+            99.5
+          ],
+          [
+            95,
+            68
+          ],
+          [
+            18,
+            91
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "j1-b",
+      "name": "Taycan",
+      "generation": "j1",
+      "family": "Berline",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 408,
+        "verified": true,
+        "source": "w",
+        "note": "476 ch avec la grande batterie."
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 5.4,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 230,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1-4s",
+      "name": "Taycan 4S",
+      "generation": "j1",
+      "family": "Berline",
+      "also": [
+        "Cross Turismo",
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 530,
+        "verified": true,
+        "source": "w",
+        "note": "571 ch avec la grande batterie."
+      },
+      "torqueNm": {
+        "value": 640,
+        "verified": true,
+        "source": "w",
+        "note": "650 Nm avec la grande batterie."
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 4.0,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1-gts",
+      "name": "Taycan GTS",
+      "generation": "j1",
+      "family": "Berline",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 598,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 3.7,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1-t",
+      "name": "Taycan Turbo",
+      "generation": "j1",
+      "family": "Turbo",
+      "also": [
+        "Cross Turismo",
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 680,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 850,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 3.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 2305,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1-ts",
+      "name": "Taycan Turbo S",
+      "generation": "j1",
+      "family": "Turbo",
+      "also": [
+        "Cross Turismo",
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 761,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 1050,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 2.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 2295,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1b-b",
+      "name": "Taycan",
+      "generation": "j1b",
+      "family": "Berline",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 408,
+        "verified": true,
+        "source": "w",
+        "note": "300 kW ; 435 ch avec la grande batterie."
+      },
+      "torqueNm": {
+        "value": 410,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1b-4s",
+      "name": "Taycan 4S",
+      "generation": "j1b",
+      "family": "Berline",
+      "also": [
+        "Cross Turismo",
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 544,
+        "verified": true,
+        "source": "w",
+        "note": "400 kW ; 598 ch avec la grande batterie."
+      },
+      "torqueNm": {
+        "value": 695,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1b-gts",
+      "name": "Taycan GTS",
+      "generation": "j1b",
+      "family": "Berline",
+      "also": [
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 700,
+        "verified": true,
+        "source": "w",
+        "note": "515 kW, puissance maximale au départ."
+      },
+      "torqueNm": {
+        "value": 790,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1b-t",
+      "name": "Taycan Turbo",
+      "generation": "j1b",
+      "family": "Turbo",
+      "also": [
+        "Cross Turismo",
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 884,
+        "verified": true,
+        "source": "w",
+        "note": "650 kW, puissance maximale au départ."
+      },
+      "torqueNm": {
+        "value": 940,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1b-ts",
+      "name": "Taycan Turbo S",
+      "generation": "j1b",
+      "family": "Turbo",
+      "also": [
+        "Cross Turismo",
+        "Sport Turismo"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 952,
+        "verified": true,
+        "source": "w",
+        "note": "700 kW, puissance maximale au départ."
+      },
+      "torqueNm": {
+        "value": 1110,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "j1b-tgt",
+      "name": "Taycan Turbo GT",
+      "generation": "j1b",
+      "family": "Turbo GT",
+      "also": [
+        "Pack Weissach"
+      ],
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 1033,
+        "verified": true,
+        "source": "w",
+        "note": "760 kW pendant un court instant ; 789 ch en continu."
+      },
+      "torqueNm": {
+        "value": 1340,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "2 rapports à l’arrière",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 2.3,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "w",
+        "note": "305 km/h avec le pack Weissach."
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "turbo-gt",
+      "name": "Taycan Turbo GT",
+      "kind": "version-sportive",
+      "generation": "j1b",
+      "engine": "j1b-tgt",
+      "year": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Avec le pack Weissach, elle perd ses sièges arrière et gagne un aileron fixe. 0 à 100 km/h en 2,2 s.",
+      "image": {
+        "src": "/voitures/taycan-turbo-gt",
+        "width": 1720,
+        "height": 1069,
+        "alt": "Porsche Taycan Turbo GT violette de 2024, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Turbo_GT_Weissach_%2820327%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#797f8d",
+          "#40459b"
+        ],
+        "wheels": [
+          [
+            32,
+            92
+          ],
+          [
+            5,
+            51
+          ],
+          [
+            82,
+            96
+          ]
+        ]
+      }
+    }
+  ],
+  "posterEngine": "j1-4s",
+  "images": [
+    {
+      "src": "/voitures/taycan",
+      "width": 1607,
+      "height": 970,
+      "alt": "Porsche Taycan 4S bleue de 2022, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_4S_%2876775%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#6b8fba",
+        "#4575a8"
+      ],
+      "wheels": [
+        [
+          71,
+          96
+        ],
+        [
+          97,
+          52
+        ],
+        [
+          25,
+          98
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche Taycan",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "nom",
+      "title": "L’origine du nom Taycan",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/products/porsche-taycan-name-meaning-soul-spirited-young-horse-electric-sports-car-electromobility-emobility-16292.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,1151 @@
+{
+  "slug": "macan",
+  "brand": "porsche",
+  "name": "Macan",
+  "tagline": "Le petit frère du Cayenne",
+  "summary": "Plus compact, plus agile et moins cher que le Cayenne. En quatre ans, plus de 350 000 Macan trouvent preneur ; en 2024, il devient le premier tout-terrain électrique de Porsche.",
+  "types": [
+    "suv"
+  ],
+  "status": "production",
+  "yearStart": {
+    "value": 2014,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": null,
+    "verified": false
+  },
+  "story": [
+    {
+      "id": "cinq",
+      "title": "Une Porsche pour tous les jours",
+      "from": {
+        "value": 2013,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "de"
+      },
+      "paragraphs": [
+        "Dévoilé à Los Angeles en novembre 2013, le Macan part de la base technique de l’Audi Q5. Porsche en change les moteurs, les réglages et la boîte, une PDK à sept rapports montée sur toutes les versions.",
+        "Il est construit à Leipzig. Le succès est immédiat : plus de 80 000 voitures dans la seule année 2015, et plus de 100 000 livrées en Chine en quatre ans."
+      ],
+      "sources": [
+        "de",
+        "w"
+      ]
+    },
+    {
+      "id": "electrique",
+      "title": "Le grand saut",
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le 25 janvier 2024, Porsche présente un Macan entièrement électrique, sur une base mise au point avec Audi. La version Turbo dépasse 580 ch, et même 630 au démarrage.",
+        "En Europe, le modèle à essence s’arrête au printemps 2024 : il ne répond plus aux règles sur la protection des voitures contre le piratage. Ailleurs, il continue jusqu’à l’été 2026. Depuis, Porsche a annoncé préparer de nouveau un modèle à essence."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "95b",
+      "name": "Essence",
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2026,
+        "verified": true,
+        "source": "w",
+        "note": "Fin des ventes en Europe au printemps 2024."
+      },
+      "summary": "Quatre portes, un hayon qui descend jusqu’aux feux et des hanches de 911.",
+      "phases": [
+        {
+          "name": "Quatre-cylindres",
+          "year": {
+            "value": 2016,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "2 litres, 252 ch"
+          ]
+        },
+        {
+          "name": "Restylage",
+          "year": {
+            "value": 2019,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "Bandeau lumineux à l’arrière",
+            "V6 de 354 ch sur la S"
+          ]
+        },
+        {
+          "name": "Deuxième restylage",
+          "year": {
+            "value": 2021,
+            "verified": true,
+            "source": "w"
+          },
+          "changes": [
+            "GTS de 440 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/macan-95b",
+        "width": 1777,
+        "height": 911,
+        "alt": "Porsche Macan bleue de 2018, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Macan_2.0_Front.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#5493cc",
+          "#264f97"
+        ],
+        "wheels": [
+          [
+            49,
+            99.5
+          ],
+          [
+            93,
+            77
+          ],
+          [
+            12,
+            83
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "xab",
+      "name": "Électrique",
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Le premier tout-terrain électrique de Porsche. Les feux de jour montent sur les ailes, les phares se cachent plus bas.",
+      "phases": [],
+      "image": {
+        "src": "/voitures/macan-xab",
+        "width": 1749,
+        "height": 1025,
+        "alt": "Porsche Macan électrique jaune, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_%2843618%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#f7df25",
+          "#ccb329"
+        ],
+        "wheels": [
+          [
+            42,
+            99.5
+          ],
+          [
+            6,
+            63
+          ],
+          [
+            85,
+            95
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "1-20",
+      "name": "Macan (252 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1984,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 252,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 370,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 229,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-s",
+      "name": "Macan S (340 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2997,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 340,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 460,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 254,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-gts",
+      "name": "Macan GTS (360 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2997,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 360,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 500,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 256,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-t",
+      "name": "Macan Turbo (400 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3604,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 266,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-tp",
+      "name": "Macan Turbo Performance",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 3604,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 600,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": null,
+        "verified": false
+      },
+      "to": {
+        "value": 2018,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-sd",
+      "name": "Macan S Diesel",
+      "generation": "95b",
+      "family": "Diesel",
+      "energy": "diesel",
+      "layout": {
+        "value": "V6 turbo diesel",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2967,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 258,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 580,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 230,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "1-20b",
+      "name": "Macan (253 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1984,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 253,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 370,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 6.7,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 225,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1795,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-sb",
+      "name": "Macan S (354 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2995,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 354,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 480,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 5.3,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 256,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1865,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-gtsb",
+      "name": "Macan GTS (380 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2894,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 380,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 520,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 4.9,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 264,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1910,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-tb",
+      "name": "Macan Turbo (440 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2894,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 272,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1945,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-20c",
+      "name": "Macan (265 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "also": [
+        "Macan T"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 en ligne turbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1984,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 265,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 400,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 6.4,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 235,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1845,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2026,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-sc",
+      "name": "Macan S (380 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2894,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 380,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 520,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 4.8,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 256,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1865,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2026,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "1-gtsc",
+      "name": "Macan GTS (440 ch)",
+      "generation": "95b",
+      "family": "Essence",
+      "energy": "essence",
+      "layout": {
+        "value": "V6 biturbo",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 2894,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 440,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 550,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "PDK, 7 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 1960,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2021,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 2026,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-b",
+      "name": "Macan",
+      "generation": "xab",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 340,
+        "verified": true,
+        "source": "w",
+        "note": "359 ch au démarrage."
+      },
+      "torqueNm": {
+        "value": 563,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.7,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-4",
+      "name": "Macan 4",
+      "generation": "xab",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 387,
+        "verified": true,
+        "source": "w",
+        "note": "408 ch au démarrage."
+      },
+      "torqueNm": {
+        "value": 650,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.2,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 220,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-4s",
+      "name": "Macan 4S",
+      "generation": "xab",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 449,
+        "verified": true,
+        "source": "w",
+        "note": "515 ch au démarrage."
+      },
+      "torqueNm": {
+        "value": 820,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 4.1,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "2-t",
+      "name": "Macan Turbo",
+      "generation": "xab",
+      "family": "Électriques",
+      "energy": "electrique",
+      "layout": {
+        "value": "Électrique",
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 585,
+        "verified": true,
+        "source": "w",
+        "note": "639 ch au démarrage."
+      },
+      "torqueNm": {
+        "value": 1130,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 3.3,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 2405,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 2024,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [],
+  "posterEngine": "2-t",
+  "images": [
+    {
+      "src": "/voitures/macan-95b",
+      "width": 1777,
+      "height": 911,
+      "alt": "Porsche Macan bleue de 2018, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Macan_2.0_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#5493cc",
+        "#264f97"
+      ],
+      "wheels": [
+        [
+          49,
+          99.5
+        ],
+        [
+          93,
+          77
+        ],
+        [
+          12,
+          83
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche Macan",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche Macan",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_Macan",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "slug": "914",
+  "brand": "porsche",
+  "name": "914",
+  "tagline": "Le moteur au milieu",
+  "summary": "Deux places, un toit qui se range dans le coffre et le moteur derrière les sièges. Née d’un accord avec Volkswagen, la 914 se vend à près de 119 000 exemplaires.",
+  "types": [
+    "sportive",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1969,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1976,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "heinrich-klie",
+      "ferdinand-alexander-porsche"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "poignee",
+      "title": "Une poignée de main",
+      "from": {
+        "value": 1968,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Volkswagen veut remplacer sa Karmann Ghia, Porsche cherche une voiture moins chère que la 911. Les deux maisons dessinent une seule auto : quatre cylindres pour l’une, six pour l’autre. L’accord est verbal.",
+        "Le premier prototype roule le 1er mars 1968. Un mois plus tard, le patron de Volkswagen, Heinz Nordhoff, meurt. Son successeur, Kurt Lotz, ne se sent pas lié par la promesse : la caisse coûtera plus cher que prévu à Porsche, et la 914 à six cylindres se retrouve presque au prix d’une 911."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "centrale",
+      "title": "Deux places et deux coffres",
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Le moteur est placé juste derrière les sièges, comme sur les Porsche de course. Le toit rigide s’enlève à la main et se range dans le coffre arrière ; un second coffre se cache à l’avant.",
+        "En Europe, la voiture porte la marque VW-Porsche. Aux États-Unis, elle est vendue comme une Porsche tout court, et c’est là qu’elle trouve le plus de clients."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    },
+    {
+      "id": "piste",
+      "title": "Au Mans et en Formule 1",
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Préparée pour la course, la 914-6 GT finit sixième des 24 Heures du Mans 1970 et gagne sa catégorie. En 1973, au Grand Prix du Canada, une 914 devient la première voiture de sécurité de l’histoire de la Formule 1."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "17",
+      "name": "914 1.7",
+      "family": "Quatre cylindres",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1679,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 80,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 136,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 13.3,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 186.5,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 940,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1973,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "18",
+      "name": "914 1.8",
+      "family": "Quatre cylindres",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1795,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 86,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 138,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 12.0,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 178,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 950,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1974,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "20",
+      "name": "914 2.0",
+      "family": "Quatre cylindres",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 101,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 160,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 10.5,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 190,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1973,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    },
+    {
+      "id": "6",
+      "name": "914-6",
+      "family": "Six cylindres",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 1991,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 110,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": 160,
+        "verified": true,
+        "source": "w"
+      },
+      "gearbox": {
+        "value": "Manuelle, 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": 8.7,
+        "verified": true,
+        "source": "w"
+      },
+      "topSpeedKmh": {
+        "value": 207,
+        "verified": true,
+        "source": "w"
+      },
+      "weightKg": {
+        "value": 985,
+        "verified": true,
+        "source": "w"
+      },
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1972,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "6gt",
+      "name": "914-6 GT",
+      "family": "Six cylindres",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 210,
+        "verified": true,
+        "source": "w"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": null,
+        "verified": false
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "914-6-gt",
+      "name": "914-6 GT",
+      "kind": "course",
+      "engine": "6gt",
+      "year": {
+        "value": 1970,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Homologuée le 1er mars 1970. Sixième au général et première de sa catégorie au Mans la même année."
+    },
+    {
+      "slug": "914-8",
+      "name": "914/8",
+      "kind": "one-off",
+      "year": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 2,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Deux 914 reçoivent le huit-cylindres de la 908 de course. L’une est pour Ferdinand Piëch, l’autre pour Ferry Porsche."
+    },
+    {
+      "slug": "916",
+      "name": "916",
+      "kind": "one-off",
+      "year": {
+        "value": 1972,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 11,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "Un toit fixe en acier, des ailes élargies et un six-cylindres plus puissant. Le projet est annulé après onze prototypes."
+    }
+  ],
+  "production": {
+    "value": 118978,
+    "verified": true,
+    "source": "w"
+  },
+  "posterEngine": "6",
+  "images": [
+    {
+      "src": "/voitures/914",
+      "width": 1778,
+      "height": 742,
+      "alt": "Porsche 914-6 bleue de 1972, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_914-6_%281972%29_Classic-Gala_2021_1X7A0179.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#9ab3c1",
+        "#516e8e"
+      ],
+      "wheels": [
+        [
+          51,
+          99.5
+        ],
+        [
+          93,
+          86
+        ],
+        [
+          14,
+          91
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 914",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_914",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche 914",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_914",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

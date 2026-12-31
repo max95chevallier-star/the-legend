@@ -1,0 +1,2047 @@
+{
+  "slug": "boxster",
+  "brand": "porsche",
+  "name": "Boxster",
+  "tagline": "Celle qui a sauvé Porsche",
+  "summary": "Un moteur central, deux places et une capote. Dessiné en hommage aux 356 et 550 Spyder, le Boxster remet Porsche à flot en 1996 et reste au catalogue pendant presque trente ans.",
+  "types": [
+    "sportive",
+    "cabriolet"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1996,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 2025,
+    "verified": true,
+    "source": "noel"
+  },
+  "designers": {
+    "value": [
+      "grant-larson",
+      "pinky-lai"
+    ],
+    "verified": true,
+    "source": "w6"
+  },
+  "story": [
+    {
+      "id": "detroit",
+      "title": "La surprise de Detroit",
+      "from": {
+        "value": 1992,
+        "verified": true,
+        "source": "w6"
+      },
+      "to": {
+        "value": 1993,
+        "verified": true,
+        "source": "w6"
+      },
+      "paragraphs": [
+        "Au début des années 1990, Porsche va mal : la marque perd 240 millions de marks en 1992. Il lui faut une voiture moins chère que la 911, et vite.",
+        "Harm Lagaay, chef du style, choisit en juin 1992 la proposition de Grant Larson et Pinky Lai, nourrie des 356 Speedster et 550 Spyder. Le prototype apparaît au Salon de Detroit en janvier 1993. Le public applaudit, Porsche décide de le construire."
+      ],
+      "sources": [
+        "w6",
+        "ori",
+        "gl"
+      ]
+    },
+    {
+      "id": "partage",
+      "title": "Un avant pour deux voitures",
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "d6"
+      },
+      "to": {
+        "value": 1997,
+        "verified": true,
+        "source": "d6"
+      },
+      "paragraphs": [
+        "Pour réduire les coûts, le Boxster partage beaucoup de pièces avec la 911 suivante, jusqu’à ses phares. Son six-cylindres à plat est refroidi par eau, comme le sera la 911 un an plus tard.",
+        "La demande dépasse les ateliers de Zuffenhausen. Dès 1997, une grande partie des voitures est assemblée en Finlande, chez Valmet, à Uusikaupunki."
+      ],
+      "sources": [
+        "d6",
+        "w6",
+        "w"
+      ]
+    },
+    {
+      "id": "quatre",
+      "title": "Quatre cylindres, puis six de nouveau",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "noel"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "noel"
+      },
+      "paragraphs": [
+        "En 2016, le Boxster prend le nom de 718, celui d’une Porsche de course des années 1950, et passe au quatre-cylindres turbo. Il est plus rapide, mais sa voix divise. Porsche ramène un six-cylindres de 4 litres, sans turbo, sur la Spyder de 2019, puis sur la GTS 4.0.",
+        "La production s’arrête en 2025, après plus de 400 000 Boxster et 718 Boxster."
+      ],
+      "sources": [
+        "noel",
+        "w2"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "986",
+      "name": "986",
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "w6"
+      },
+      "to": {
+        "value": 2004,
+        "verified": true,
+        "source": "w6"
+      },
+      "summary": "Le premier. On le reconnaît à ses phares d’un seul tenant, clignotants compris, partagés avec la 911 de 1997.",
+      "phases": [
+        {
+          "name": "Boxster S",
+          "year": {
+            "value": 2000,
+            "verified": true,
+            "source": "d6"
+          },
+          "changes": [
+            "3,2 litres, 252 ch",
+            "2,7 litres sur le modèle de base"
+          ]
+        },
+        {
+          "name": "Évolution",
+          "year": {
+            "value": 2003,
+            "verified": true,
+            "source": "d6"
+          },
+          "changes": [
+            "228 et 260 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/boxster-986",
+        "width": 1775,
+        "height": 1120,
+        "alt": "Porsche Boxster verte de première génération, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_986_Boxster_roadster_green_%281%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#47ca55",
+          "#01cb02"
+        ],
+        "wheels": [
+          [
+            23,
+            94
+          ],
+          [
+            3,
+            53
+          ],
+          [
+            80,
+            98
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "987",
+      "name": "987",
+      "from": {
+        "value": 2004,
+        "verified": true,
+        "source": "d7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "d7"
+      },
+      "designers": {
+        "value": [
+          "mitja-borkert"
+        ],
+        "verified": true,
+        "source": "mb"
+      },
+      "summary": "Des phares ronds, des flancs plus tendus et un intérieur mieux fini. C’est aussi la génération qui donne naissance au Cayman.",
+      "phases": [
+        {
+          "name": "Moteur 3,4 litres",
+          "year": {
+            "value": 2007,
+            "verified": true,
+            "source": "d7"
+          },
+          "changes": [
+            "295 ch sur la S"
+          ]
+        },
+        {
+          "name": "Injection directe et PDK",
+          "year": {
+            "value": 2009,
+            "verified": true,
+            "source": "d7"
+          },
+          "changes": [
+            "310 ch sur la S",
+            "Boîte à double embrayage"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/boxster-987",
+        "width": 1681,
+        "height": 865,
+        "alt": "Porsche Boxster S bleue de 2009, capote fermée, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2009_Porsche_Boxster_S.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#8a90a5",
+          "#4e5d79"
+        ],
+        "wheels": [
+          [
+            62,
+            97
+          ],
+          [
+            96,
+            64
+          ],
+          [
+            14,
+            92
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "981",
+      "name": "981",
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      },
+      "summary": "Plus large, plus légère, avec des prises d’air qui creusent les portes et un aileron pris dans le dessin des feux.",
+      "phases": [
+        {
+          "name": "Boxster GTS",
+          "year": {
+            "value": 2014,
+            "verified": true,
+            "source": "w1"
+          },
+          "changes": [
+            "330 ch"
+          ]
+        },
+        {
+          "name": "Boxster Spyder",
+          "year": {
+            "value": 2015,
+            "verified": true,
+            "source": "w1"
+          },
+          "changes": [
+            "3,8 litres, 375 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/boxster-981",
+        "width": 1299,
+        "height": 555,
+        "alt": "Porsche Boxster rouge de 2012, capote fermée, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "LouieRBLX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2012-2016_Porsche_Boxster%2C_front-left.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#f33831",
+          "#a2221e"
+        ],
+        "wheels": [
+          [
+            52,
+            99.5
+          ],
+          [
+            95,
+            76
+          ],
+          [
+            9,
+            88
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "718",
+      "name": "718 (982)",
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "noel"
+      },
+      "designers": {
+        "value": [
+          "peter-varga"
+        ],
+        "verified": true,
+        "source": "w2"
+      },
+      "summary": "Le nom change, le moteur aussi : quatre cylindres et un turbo, avant le retour du six-cylindres de 4 litres.",
+      "phases": [
+        {
+          "name": "718 Spyder",
+          "year": {
+            "value": 2019,
+            "verified": true,
+            "source": "noel"
+          },
+          "changes": [
+            "4 litres sans turbo, 420 ch"
+          ]
+        },
+        {
+          "name": "718 Boxster GTS 4.0",
+          "year": {
+            "value": 2020,
+            "verified": true,
+            "source": "noel"
+          },
+          "changes": [
+            "400 ch"
+          ]
+        },
+        {
+          "name": "718 Spyder RS",
+          "year": {
+            "value": 2023,
+            "verified": true,
+            "source": "noel"
+          },
+          "changes": [
+            "500 ch"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/boxster-718",
+        "width": 1844,
+        "height": 695,
+        "alt": "Porsche 718 Boxster blanche de 2018, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Boxster%2C_front_right%2C_08-17-2023.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#ced7e1",
+          "#8f99a3"
+        ],
+        "wheels": [
+          [
+            54,
+            99.5
+          ],
+          [
+            8,
+            85
+          ],
+          [
+            86,
+            92
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "986-25",
+      "name": "Boxster 2.5",
+      "generation": "986",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2480,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 204,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 245,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 5 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 6.9,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 240,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1996,
+        "verified": true,
+        "source": "w6"
+      },
+      "to": {
+        "value": 1999,
+        "verified": true,
+        "source": "w6"
+      }
+    },
+    {
+      "id": "986-27",
+      "name": "Boxster 2.7",
+      "generation": "986",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2687,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 220,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 260,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 5 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 6.6,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2000,
+        "verified": true,
+        "source": "w6"
+      },
+      "to": {
+        "value": 2002,
+        "verified": true,
+        "source": "d6"
+      }
+    },
+    {
+      "id": "986-s",
+      "name": "Boxster S",
+      "generation": "986",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3179,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 252,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 305,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.9,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 260,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2000,
+        "verified": true,
+        "source": "w6"
+      },
+      "to": {
+        "value": 2002,
+        "verified": true,
+        "source": "d6"
+      }
+    },
+    {
+      "id": "986-27b",
+      "name": "Boxster 2.7 (228 ch)",
+      "generation": "986",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2687,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 228,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 260,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 5 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "d6"
+      },
+      "to": {
+        "value": 2004,
+        "verified": true,
+        "source": "w6"
+      }
+    },
+    {
+      "id": "986-sb",
+      "name": "Boxster S (260 ch)",
+      "generation": "986",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3179,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 260,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 310,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.7,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 264,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2003,
+        "verified": true,
+        "source": "d6"
+      },
+      "to": {
+        "value": 2004,
+        "verified": true,
+        "source": "w6"
+      }
+    },
+    {
+      "id": "986-550",
+      "name": "Boxster S 550 Spyder",
+      "generation": "986",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3179,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 266,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 310,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.7,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 266,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2004,
+        "verified": true,
+        "source": "d6"
+      },
+      "to": {
+        "value": 2004,
+        "verified": true,
+        "source": "d6"
+      }
+    },
+    {
+      "id": "987-27",
+      "name": "Boxster 2.7",
+      "generation": "987",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2687,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 240,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 270,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 5 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 6.2,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 256,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1295,
+        "verified": true,
+        "source": "w7"
+      },
+      "from": {
+        "value": 2004,
+        "verified": true,
+        "source": "d7"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "987-s32",
+      "name": "Boxster S 3.2",
+      "generation": "987",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3179,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 280,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 320,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.5,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 268,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2004,
+        "verified": true,
+        "source": "d7"
+      },
+      "to": {
+        "value": 2006,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "987-27b",
+      "name": "Boxster 2.7 (245 ch)",
+      "generation": "987",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2687,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 245,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 273,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 5 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 6.1,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 258,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "d7"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "987-s34",
+      "name": "Boxster S 3.4",
+      "generation": "987",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3387,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 295,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 340,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.4,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 272,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2007,
+        "verified": true,
+        "source": "d7"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "987-rs60",
+      "name": "Boxster RS 60 Spyder",
+      "generation": "987",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3387,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 303,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 340,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou Tiptronic",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.4,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 274,
+        "verified": true,
+        "source": "d7"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2008,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2008,
+        "verified": true,
+        "source": "w7"
+      }
+    },
+    {
+      "id": "987-29",
+      "name": "Boxster 2.9",
+      "generation": "987",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2893,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 255,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 290,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.9,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 263,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "987-s34b",
+      "name": "Boxster S 3.4 (310 ch)",
+      "generation": "987",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3436,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 310,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 360,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.3,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 274,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "w7"
+      },
+      "to": {
+        "value": 2012,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "987-sp",
+      "name": "Boxster Spyder",
+      "generation": "987",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3436,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 370,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.1,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 267,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1275,
+        "verified": true,
+        "source": "d7"
+      },
+      "from": {
+        "value": 2009,
+        "verified": true,
+        "source": "d7"
+      },
+      "to": {
+        "value": 2011,
+        "verified": true,
+        "source": "d7"
+      }
+    },
+    {
+      "id": "981-27",
+      "name": "Boxster",
+      "generation": "981",
+      "family": "Boxster",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2706,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 265,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 280,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.8,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 264,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1330,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "981-s",
+      "name": "Boxster S",
+      "generation": "981",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3436,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 315,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 360,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.1,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 279,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1340,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2012,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "981-gts",
+      "name": "Boxster GTS",
+      "generation": "981",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3436,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 330,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 370,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 5.0,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 281,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1345,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2014,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "981-sp",
+      "name": "Boxster Spyder",
+      "generation": "981",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3800,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 375,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle, 6 rapports",
+        "verified": true,
+        "source": "w1"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1315,
+        "verified": true,
+        "source": "w1"
+      },
+      "from": {
+        "value": 2015,
+        "verified": true,
+        "source": "w1"
+      },
+      "to": {
+        "value": 2016,
+        "verified": true,
+        "source": "w1"
+      }
+    },
+    {
+      "id": "718-20",
+      "name": "718 Boxster",
+      "generation": "718",
+      "family": "Boxster",
+      "also": [
+        "T"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, eau, turbo",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 1988,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 380,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 275,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "noel"
+      }
+    },
+    {
+      "id": "718-s",
+      "name": "718 Boxster S",
+      "generation": "718",
+      "family": "Boxster S",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, eau, turbo",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2497,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 4.6,
+        "verified": true,
+        "source": "w2"
+      },
+      "topSpeedKmh": {
+        "value": 285,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1355,
+        "verified": true,
+        "source": "w2"
+      },
+      "from": {
+        "value": 2016,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "noel"
+      }
+    },
+    {
+      "id": "718-gts",
+      "name": "718 Boxster GTS",
+      "generation": "718",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, eau, turbo",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 2497,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 366,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 430,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": 290,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2017,
+        "verified": true,
+        "source": "w2"
+      },
+      "to": {
+        "value": 2020,
+        "verified": true,
+        "source": "noel"
+      }
+    },
+    {
+      "id": "718-gts4",
+      "name": "718 Boxster GTS 4.0",
+      "generation": "718",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3995,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 400,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 4.5,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 293,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2020,
+        "verified": true,
+        "source": "noel"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "noel"
+      }
+    },
+    {
+      "id": "718-sp",
+      "name": "718 Spyder",
+      "generation": "718",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": 3995,
+        "verified": true,
+        "source": "tab"
+      },
+      "powerCh": {
+        "value": 420,
+        "verified": true,
+        "source": "tab"
+      },
+      "torqueNm": {
+        "value": 420,
+        "verified": true,
+        "source": "tab"
+      },
+      "gearbox": {
+        "value": "Manuelle 6 rapports ou PDK 7 rapports",
+        "verified": true,
+        "source": "tab"
+      },
+      "zeroToHundredS": {
+        "value": 4.4,
+        "verified": true,
+        "source": "tab"
+      },
+      "topSpeedKmh": {
+        "value": 301,
+        "verified": true,
+        "source": "tab"
+      },
+      "weightKg": {
+        "value": 1454,
+        "verified": true,
+        "source": "w2"
+      },
+      "from": {
+        "value": 2019,
+        "verified": true,
+        "source": "noel"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    },
+    {
+      "id": "718-rs",
+      "name": "718 Spyder RS",
+      "generation": "718",
+      "family": "GTS et Spyder",
+      "energy": "essence",
+      "layout": {
+        "value": "6 à plat, eau",
+        "verified": true,
+        "source": "tab"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 500,
+        "verified": true,
+        "source": "noel"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 2023,
+        "verified": true,
+        "source": "noel"
+      },
+      "to": {
+        "value": 2025,
+        "verified": true,
+        "source": "w2"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "550",
+      "name": "Boxster S 50 ans de la 550 Spyder",
+      "kind": "serie-limitee",
+      "generation": "986",
+      "engine": "986-550",
+      "year": {
+        "value": 2004,
+        "verified": true,
+        "source": "d6"
+      },
+      "units": {
+        "value": 1953,
+        "verified": true,
+        "source": "d6",
+        "note": "Un nombre choisi : c’est l’année de la 550 Spyder."
+      },
+      "summary": "Une série anniversaire pour saluer la 550 Spyder, première Porsche conçue pour la course."
+    },
+    {
+      "slug": "rs60",
+      "name": "Boxster RS 60 Spyder",
+      "kind": "serie-limitee",
+      "generation": "987",
+      "engine": "987-rs60",
+      "year": {
+        "value": 2008,
+        "verified": true,
+        "source": "w7"
+      },
+      "units": {
+        "value": 1960,
+        "verified": true,
+        "source": "d7"
+      },
+      "summary": "Son nom et son nombre rappellent la RS 60, victorieuse aux 12 Heures de Sebring en 1960."
+    },
+    {
+      "slug": "spyder-987",
+      "name": "Boxster Spyder",
+      "kind": "version-sportive",
+      "generation": "987",
+      "engine": "987-sp",
+      "year": {
+        "value": 2009,
+        "verified": true,
+        "source": "d7"
+      },
+      "units": {
+        "value": 1667,
+        "verified": true,
+        "source": "d7"
+      },
+      "summary": "Une capote de toile à monter soi-même, un capot à deux bosses et 1 275 kg : le plus léger des Boxster.",
+      "image": {
+        "src": "/voitures/boxster-987-spyder",
+        "width": 1746,
+        "height": 889,
+        "alt": "Porsche Boxster Spyder blanche de 2011, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:2011_Porsche_Boxster_Spyder_%2894106%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#cad3e5",
+          "#969ca8"
+        ],
+        "wheels": [
+          [
+            42,
+            95
+          ],
+          [
+            4,
+            57
+          ],
+          [
+            86,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "spyder-981",
+      "name": "Boxster Spyder (981)",
+      "kind": "version-sportive",
+      "generation": "981",
+      "engine": "981-sp",
+      "year": {
+        "value": 2015,
+        "verified": true,
+        "source": "w1"
+      },
+      "units": {
+        "value": 2486,
+        "verified": true,
+        "source": "w1"
+      },
+      "summary": "Le six-cylindres de 3,8 litres et la boîte manuelle, sans autre choix."
+    },
+    {
+      "slug": "spyder-718",
+      "name": "718 Spyder",
+      "kind": "version-sportive",
+      "generation": "718",
+      "engine": "718-sp",
+      "year": {
+        "value": 2019,
+        "verified": true,
+        "source": "noel"
+      },
+      "summary": "Le retour du six-cylindres sans turbo, qui monte dans les tours sous les deux bosses du capot arrière.",
+      "image": {
+        "src": "/voitures/boxster-718-spyder",
+        "width": 1629,
+        "height": 996,
+        "alt": "Porsche 718 Spyder vert foncé, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_Spyder_%2877375%29.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#79899a",
+          "#32393a"
+        ],
+        "wheels": [
+          [
+            73,
+            90
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            25,
+            99
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "25-ans",
+      "name": "718 Boxster 25 ans",
+      "kind": "serie-limitee",
+      "generation": "718",
+      "engine": "718-gts4",
+      "year": {
+        "value": 2021,
+        "verified": true,
+        "source": "noel"
+      },
+      "units": {
+        "value": 1250,
+        "verified": true,
+        "source": "noel"
+      },
+      "summary": "Une série anniversaire qui rappelle le prototype de Detroit de 1993."
+    }
+  ],
+  "launchPrice": {
+    "value": {
+      "amount": 76500,
+      "currency": "DEM",
+      "year": 1996
+    },
+    "verified": true,
+    "source": "d6"
+  },
+  "posterEngine": "718-sp",
+  "images": [
+    {
+      "src": "/voitures/boxster-718-spyder",
+      "width": 1629,
+      "height": 996,
+      "alt": "Porsche 718 Spyder vert foncé, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_Spyder_%2877375%29.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#79899a",
+        "#32393a"
+      ],
+      "wheels": [
+        [
+          73,
+          90
+        ],
+        [
+          97,
+          52
+        ],
+        [
+          25,
+          99
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche Boxster et Cayman",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w6",
+      "title": "Porsche Boxster (986)",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_986",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w7",
+      "title": "Porsche Boxster et Cayman (987)",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_987",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w1",
+      "title": "Porsche Boxster et Cayman (981)",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_981",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "w2",
+      "title": "Porsche 718 Boxster et Cayman",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_982",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d6",
+      "title": "Porsche 986",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_986",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "d7",
+      "title": "Porsche 987",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_987",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tab",
+      "title": "Boxster : les générations en chiffres",
+      "publisher": "Porsche",
+      "url": "https://media.porsche.com/mediakit/boxster-25years/technical-data/DE/Boxster_Generationen_Tabelle_einzeln_DE.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "noel",
+      "title": "La quatrième génération du Boxster",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-982-44021.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gl",
+      "title": "Grant Larson : trois décennies de Porsche",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2025/company/porsche-grant-larson-special-projects-design-41286.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ori",
+      "title": "Pourquoi Porsche annonce un SUV en 1998",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/fr_CH/2022/products/porsche-cayenne-anniversary-20-years-success-story-origin-28757.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "mb",
+      "title": "Mitja Borkert",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Mitja_Borkert",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

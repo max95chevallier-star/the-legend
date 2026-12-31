@@ -1,0 +1,692 @@
+{
+  "slug": "928",
+  "brand": "porsche",
+  "name": "928",
+  "tagline": "Le grand huit",
+  "summary": "Un V8 à l’avant, des pare-chocs invisibles et le titre de Voiture de l’année 1978. La 928 devait succéder à la 911 ; elle devient une autre idée de Porsche.",
+  "types": [
+    "gt",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1977,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1995,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "wolfgang-mobius",
+      "anatole-lapine"
+    ],
+    "verified": true,
+    "source": "tx"
+  },
+  "story": [
+    {
+      "id": "remplacante",
+      "title": "La remplaçante désignée",
+      "from": {
+        "value": 1971,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1977,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Au début des années 1970, Ernst Fuhrmann, qui dirige Porsche, pense que la 911 arrive au bout de son chemin. Il fait étudier une grande routière confortable, avec un V8 refroidi par eau. C’est la première Porsche dessinée sans rien reprendre d’une voiture existante.",
+        "Elle est dévoilée à Genève en 1977. Les pare-chocs se cachent sous la carrosserie, les phares se couchent sur les ailes et regardent le ciel, le tableau de bord bouge avec le volant."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    },
+    {
+      "id": "annee",
+      "title": "Voiture de l’année",
+      "from": {
+        "value": 1978,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "En 1978, la 928 est élue Voiture européenne de l’année : elle reste la seule sportive à avoir reçu ce prix. La boîte de vitesses est placée à l’arrière, comme sur la 924, pour équilibrer le poids du V8."
+      ],
+      "sources": [
+        "w"
+      ]
+    },
+    {
+      "id": "cohabitation",
+      "title": "Elle n’enterrera pas la 911",
+      "from": {
+        "value": 1980,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Au début des années 1980, le nouveau patron, Peter Schutz, décide de garder la 911. La 928 vivra à côté d’elle, toujours plus puissante : 300 ch, puis 320 et enfin 350.",
+        "La dernière sort en 1995, après 61 056 voitures. Porsche ne vendra plus de modèle à moteur avant jusqu’au Cayenne, si l’on met à part la 968, arrêtée la même année."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "slug": "928",
+      "name": "928 et 928 S",
+      "from": {
+        "value": 1977,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "w"
+      },
+      "summary": "La forme d’origine, sans aileron à ses débuts, avec ses phares ronds posés à plat dans les ailes.",
+      "phases": [
+        {
+          "name": "928 S",
+          "year": {
+            "value": 1980,
+            "verified": true,
+            "source": "de"
+          },
+          "changes": [
+            "V8 de 4,7 litres",
+            "300 ch"
+          ]
+        },
+        {
+          "name": "928 S 310 ch",
+          "year": {
+            "value": 1984,
+            "verified": true,
+            "source": "de"
+          },
+          "changes": [
+            "400 Nm"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/928",
+        "width": 1872,
+        "height": 708,
+        "alt": "Porsche 928 brune de 1978, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1978_Porsche_928_in_Copper_Brown_Metallic%2C_front_right.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#b4b5c7",
+          "#665d63"
+        ],
+        "wheels": [
+          [
+            54,
+            99
+          ],
+          [
+            9,
+            77
+          ],
+          [
+            86,
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "s4",
+      "name": "928 S4 et GT",
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "Un nouveau V8 à quatre soupapes par cylindre, un nez plus rond et un grand aileron noir détaché de la vitre.",
+      "phases": [
+        {
+          "name": "928 Clubsport",
+          "year": {
+            "value": 1988,
+            "verified": true,
+            "source": "de"
+          },
+          "changes": [
+            "Allégée",
+            "19 exemplaires"
+          ]
+        },
+        {
+          "name": "928 GT",
+          "year": {
+            "value": 1989,
+            "verified": true,
+            "source": "de"
+          },
+          "changes": [
+            "330 ch",
+            "Boîte manuelle seulement"
+          ]
+        }
+      ],
+      "image": {
+        "src": "/voitures/928-s4",
+        "width": 1833,
+        "height": 752,
+        "alt": "Porsche 928 S4 blanche de 1988, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_928_S4_in_Grand_Prix_White%2C_Front_Right%2C_07-27-2023.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#ccd3d9",
+          "#959697"
+        ],
+        "wheels": [
+          [
+            55,
+            99.5
+          ],
+          [
+            10,
+            74
+          ],
+          [
+            89,
+            89
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "gts",
+      "name": "928 GTS",
+      "from": {
+        "value": 1992,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "La dernière et la plus forte. Les ailes arrière s’élargissent et le V8 passe à 5,4 litres.",
+      "phases": [],
+      "image": {
+        "src": "/voitures/928-gts",
+        "width": 1855,
+        "height": 784,
+        "alt": "Porsche 928 GTS verte de 1993, vue de trois quarts avant",
+        "kind": "detouree",
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1993_Porsche_928_GTS_in_Wimbledon_Green%2C_front_right.jpg",
+        "edits": "détourée",
+        "neons": [
+          "#89b0b8",
+          "#576b75"
+        ],
+        "wheels": [
+          [
+            49,
+            99.5
+          ],
+          [
+            7,
+            72
+          ],
+          [
+            88,
+            92
+          ]
+        ]
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "928",
+      "name": "928",
+      "generation": "928",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4474,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 240,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1977,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1982,
+        "verified": true,
+        "source": "de"
+      }
+    },
+    {
+      "id": "s300",
+      "name": "928 S",
+      "generation": "928",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4664,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 300,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 385,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 6.6,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 250,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1980,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1983,
+        "verified": true,
+        "source": "de"
+      }
+    },
+    {
+      "id": "s310",
+      "name": "928 S (310 ch)",
+      "generation": "928",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4664,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 310,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": 400,
+        "verified": true,
+        "source": "de"
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1984,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1986,
+        "verified": true,
+        "source": "de"
+      }
+    },
+    {
+      "id": "s4",
+      "name": "928 S4",
+      "generation": "s4",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4957,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 320,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": 5.9,
+        "verified": true,
+        "source": "de"
+      },
+      "topSpeedKmh": {
+        "value": 270,
+        "verified": true,
+        "source": "de"
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1987,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "de"
+      }
+    },
+    {
+      "id": "gt",
+      "name": "928 GT",
+      "generation": "s4",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 4957,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 330,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle",
+        "verified": true,
+        "source": "de"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1989,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1991,
+        "verified": true,
+        "source": "de"
+      }
+    },
+    {
+      "id": "gts",
+      "name": "928 GTS",
+      "generation": "gts",
+      "energy": "essence",
+      "layout": {
+        "value": "V8",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": 5397,
+        "verified": true,
+        "source": "w"
+      },
+      "powerCh": {
+        "value": 350,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1992,
+        "verified": true,
+        "source": "de"
+      },
+      "to": {
+        "value": 1995,
+        "verified": true,
+        "source": "de"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "clubsport",
+      "name": "928 Clubsport",
+      "kind": "serie-limitee",
+      "generation": "s4",
+      "engine": "s4",
+      "year": {
+        "value": 1988,
+        "verified": true,
+        "source": "de"
+      },
+      "units": {
+        "value": 19,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "Une S4 allégée, dépouillée de son confort pour la piste."
+    },
+    {
+      "slug": "se",
+      "name": "928 SE",
+      "kind": "serie-limitee",
+      "generation": "s4",
+      "year": {
+        "value": null,
+        "verified": false
+      },
+      "units": {
+        "value": 42,
+        "verified": true,
+        "source": "de"
+      },
+      "summary": "Une S4 préparée dans l’esprit de la Clubsport, sans renoncer à tout l’équipement."
+    }
+  ],
+  "production": {
+    "value": 61056,
+    "verified": true,
+    "source": "de"
+  },
+  "posterEngine": "s4",
+  "images": [
+    {
+      "src": "/voitures/928-s4",
+      "width": 1833,
+      "height": 752,
+      "alt": "Porsche 928 S4 blanche de 1988, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1988_Porsche_928_S4_in_Grand_Prix_White%2C_Front_Right%2C_07-27-2023.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#ccd3d9",
+        "#959697"
+      ],
+      "wheels": [
+        [
+          55,
+          99.5
+        ],
+        [
+          10,
+          74
+        ],
+        [
+          89,
+          89
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 928",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_928",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche 928",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_928",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "tx",
+      "title": "Quand la 924 redéfinit Porsche",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/de_CH/2026/historie/porsche-transaxle-modelle-924-neuausrichtung-42963.html",
+      "accessed": "2026-12-31"
+    }
+  ]
+}

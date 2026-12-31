@@ -1,0 +1,281 @@
+{
+  "slug": "912",
+  "brand": "porsche",
+  "name": "912",
+  "tagline": "La 911 raisonnable",
+  "summary": "La carrosserie de la 911, un quatre-cylindres de 90 ch et un prix plus doux. À ses débuts, la 912 se vend mieux que sa grande sœur.",
+  "types": [
+    "sportive",
+    "coupe"
+  ],
+  "status": "historique",
+  "yearStart": {
+    "value": 1965,
+    "verified": true,
+    "source": "w"
+  },
+  "yearEnd": {
+    "value": 1969,
+    "verified": true,
+    "source": "w"
+  },
+  "designers": {
+    "value": [
+      "ferdinand-alexander-porsche"
+    ],
+    "verified": true,
+    "source": "w"
+  },
+  "story": [
+    {
+      "id": "raison",
+      "title": "Une 911 à quatre cylindres",
+      "from": {
+        "value": 1965,
+        "verified": true,
+        "source": "de"
+      },
+      "paragraphs": [
+        "La 911 coûte bien plus cher que la 356 qu’elle remplace. Pour ne pas perdre ses clients, Porsche glisse le quatre-cylindres de la 356 dans la nouvelle carrosserie. La 912 arrive en avril 1965, à 16 250 DM.",
+        "Moins puissante, elle est aussi plus légère de l’arrière. Avec 965 kg et 90 ch, elle mise sur l’équilibre plutôt que sur la vitesse."
+      ],
+      "sources": [
+        "de",
+        "w"
+      ]
+    },
+    {
+      "id": "succes",
+      "title": "Mieux vendue que la 911",
+      "from": {
+        "value": 1965,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Les premières années, la 912 devance la 911 dans les ventes. Une version Targa, au toit amovible et à l’arceau fixe, s’ajoute fin 1966. La boîte à cinq rapports reste une option, facturée 340 DM.",
+        "En 1969, Porsche a besoin de place dans ses ateliers pour la future 914-6, et les règles antipollution américaines se durcissent. La 912 s’arrête après plus de 30 000 voitures."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    },
+    {
+      "id": "retour",
+      "title": "Un dernier tour en Amérique",
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "paragraphs": [
+        "Entre la fin de la 914 et l’arrivée de la 924, il manque une Porsche abordable aux États-Unis. La 912 revient pour un an sous le nom de 912 E, dans la carrosserie de la 911 de l’époque, avec un moteur 2 litres d’origine Volkswagen."
+      ],
+      "sources": [
+        "w",
+        "de"
+      ]
+    }
+  ],
+  "generations": [],
+  "engines": [
+    {
+      "id": "912",
+      "name": "912",
+      "also": [
+        "Targa"
+      ],
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 90,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": "Manuelle, 4 ou 5 rapports",
+        "verified": true,
+        "source": "w"
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": 965,
+        "verified": true,
+        "source": "de"
+      },
+      "from": {
+        "value": 1965,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1969,
+        "verified": true,
+        "source": "w"
+      }
+    },
+    {
+      "id": "912e",
+      "name": "912 E",
+      "energy": "essence",
+      "layout": {
+        "value": "4 à plat, air",
+        "verified": true,
+        "source": "w"
+      },
+      "displacementCc": {
+        "value": null,
+        "verified": false
+      },
+      "powerCh": {
+        "value": 90,
+        "verified": true,
+        "source": "de"
+      },
+      "torqueNm": {
+        "value": null,
+        "verified": false
+      },
+      "gearbox": {
+        "value": null,
+        "verified": false
+      },
+      "zeroToHundredS": {
+        "value": null,
+        "verified": false
+      },
+      "topSpeedKmh": {
+        "value": null,
+        "verified": false
+      },
+      "weightKg": {
+        "value": null,
+        "verified": false
+      },
+      "from": {
+        "value": 1975,
+        "verified": true,
+        "source": "w"
+      },
+      "to": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      }
+    }
+  ],
+  "specialEditions": [
+    {
+      "slug": "912e",
+      "name": "912 E",
+      "kind": "serie-limitee",
+      "engine": "912e",
+      "year": {
+        "value": 1976,
+        "verified": true,
+        "source": "w"
+      },
+      "units": {
+        "value": 2099,
+        "verified": true,
+        "source": "de",
+        "note": "2 092 selon la version anglaise de Wikipédia."
+      },
+      "summary": "Réservée aux États-Unis pendant un an, le temps que la 924 arrive."
+    }
+  ],
+  "production": {
+    "value": 30745,
+    "verified": true,
+    "source": "de",
+    "note": "Sans la 912 E ; la version anglaise de Wikipédia annonce plus de 32 000."
+  },
+  "launchPrice": {
+    "value": {
+      "amount": 16250,
+      "currency": "DEM",
+      "year": 1965
+    },
+    "verified": true,
+    "source": "de"
+  },
+  "posterEngine": "912",
+  "images": [
+    {
+      "src": "/voitures/912",
+      "width": 1793,
+      "height": 711,
+      "alt": "Porsche 912 orange de 1968, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:1968_Porsche_912_1.6_Front.jpg",
+      "edits": "détourée",
+      "neons": [
+        "#f67c70",
+        "#cb3627"
+      ],
+      "wheels": [
+        [
+          53,
+          99
+        ],
+        [
+          13,
+          88
+        ],
+        [
+          87,
+          93
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "w",
+      "title": "Porsche 912",
+      "publisher": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Porsche_912",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "de",
+      "title": "Porsche 912",
+      "publisher": "Wikipedia (de)",
+      "url": "https://de.wikipedia.org/wiki/Porsche_912",
+      "accessed": "2026-12-31"
+    }
+  ]
+}
