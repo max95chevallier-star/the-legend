@@ -96,3 +96,5 @@ Référence d'architecture : max95chevallier-star/archive-sport-auto (lecture se
   (`--rouge`, qui ne suit pas la couleur de la marque). Valeur sans source = null. Puissance, couple, 0-100, vitesse et poids viennent de `engines`.
   Vues transparentes : `node scripts/schemas/dessiner.mjs <marque>-<modele> <three.min.js>` (réglages `schema` par version, silhouettes dans formes.mjs) ;
   à relancer après tout changement de `schema`, le script écrit aussi `points`.
+- Comparaison de la 911 : une génération à la fois, `nom` et `slug` propres quand un restylage change la version de base (« 992, avant 2024 » / « 992, depuis 2024 »),
+  `forme` = silhouette du dessin. Couple, cylindrée, boîte : à remplir dans `engines`. Les numéros du dessin s'écartent tout seuls (`ecarter`).

@@ -1,0 +1,2842 @@
+{
+ "generations": [
+  {
+   "slug": "992-2019",
+   "base": "992c",
+   "nom": "992, avant 2024",
+   "couleurs": {
+    "sources": [
+     "coul992",
+     "ct992"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Racing Yellow",
+      "teinte": "#f4c400"
+     },
+     {
+      "nom": "Carrara White Metallic",
+      "teinte": "#e9eae8"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Agate Grey Metallic",
+      "teinte": "#5a5d5f"
+     },
+     {
+      "nom": "Dolomite Silver Metallic",
+      "teinte": "#a7a9ab"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Ice Grey Metallic",
+      "teinte": "#c3c8c9"
+     },
+     {
+      "nom": "Gentian Blue Metallic",
+      "teinte": "#1f3a5f"
+     },
+     {
+      "nom": "Chalk",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     },
+     {
+      "nom": "Shark Blue",
+      "teinte": "#1d6fc4"
+     },
+     {
+      "nom": "Python Green",
+      "teinte": "#2f9b4a"
+     },
+     {
+      "nom": "Ruby Star Neo",
+      "teinte": "#a5265d"
+     }
+    ]
+   },
+   "versions": {
+    "992c": {
+     "sources": [
+      "fiche992",
+      "c992us",
+      "edm992"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "Non",
+      "braquage": "11,2 m",
+      "hauteur": "1 298 mm",
+      "voies": "1 591 / 1 557 mm",
+      "jantes": "19 et 20 pouces, Carrera",
+      "pav": "235/40 ZR19",
+      "par": "295/35 ZR20",
+      "disques": "330 / 330 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": "Cuir partiel"
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.346,
+      "jante": 0.715,
+      "pneus": [
+       0.235,
+       0.295
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.8
+      ],
+      "moteurAvant": [
+       30.9,
+       33.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       74
+      ],
+      "jantes": [
+       19.4,
+       55.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-carrera",
+      "width": 1796,
+      "height": 992,
+      "alt": "Porsche 911 Carrera argent type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2021_Porsche_911_Carrera.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#bfc2ca",
+       "#8b8e93"
+      ],
+      "wheels": [
+       [
+        37,
+        96
+       ],
+       [
+        5,
+        57
+       ],
+       [
+        90,
+        94
+       ]
+      ]
+     }
+    },
+    "992s": {
+     "sources": [
+      "s992"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,2 m ; 10,9 m avec roues arrière directrices",
+      "hauteur": "1 300 mm",
+      "voies": "1 589 / 1 557 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "245/35 ZR20",
+      "par": "305/30 ZR21",
+      "disques": "350 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 3,0 litres biturbo passe de 385 à 450 ch",
+      "freins": "Disques de 350 / 350 mm au lieu de 330 / 330, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 305 mm de large"
+     },
+     "schema": {
+      "rayon": 0.349,
+      "jante": 0.746,
+      "pneus": [
+       0.245,
+       0.305
+      ],
+      "disques": [
+       350,
+       350
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-carrera-s",
+      "width": 1634,
+      "height": 650,
+      "alt": "Porsche 911 Carrera S argent type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2021_Porsche_911_992_Carrera_S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#d0d3d8",
+       "#7c828a"
+      ],
+      "wheels": [
+       [
+        49,
+        99
+       ],
+       [
+        9,
+        88
+       ],
+       [
+        90,
+        92
+       ]
+      ]
+     }
+    },
+    "992gts": {
+     "sources": [
+      "gts992",
+      "kgts992"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "direction": "En option",
+      "braquage": "11,2 m ; 10,9 m avec roues arrière directrices",
+      "hauteur": "1 301 mm",
+      "voies": "1 595 / 1 557 mm",
+      "jantes": "20 et 21 pouces, noires, à écrou central",
+      "pav": "245/35 ZR20",
+      "par": "305/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Détails noirs",
+      "sieges": "Sport Plus",
+      "interieur": "Race-Tex"
+     },
+     "reperes": {
+      "moteur": "Le 3,0 litres biturbo passe de 385 à 480 ch",
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "freins": "Disques de 408 / 380 mm au lieu de 330 / 330, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 305 mm de large"
+     },
+     "schema": {
+      "rayon": 0.349,
+      "jante": 0.746,
+      "pneus": [
+       0.245,
+       0.305
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "suspension",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-gts",
+      "width": 1666,
+      "height": 886,
+      "alt": "Porsche 911 Carrera GTS bleue type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_911_992_Carrera_GTS.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#2176cf",
+       "#024aa6"
+      ],
+      "wheels": [
+       [
+        70,
+        96
+       ],
+       [
+        97,
+        64
+       ],
+       [
+        14,
+        92
+       ]
+      ]
+     }
+    },
+    "992ct": {
+     "sources": [
+      "ct992",
+      "ct992au"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2, sans places arrière",
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "direction": "En option",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "20 et 21 pouces, gris titane",
+      "pav": "245/35 ZR20",
+      "par": "305/30 ZR21",
+      "disques": "330 / 330 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": "Détails gris foncé",
+      "sieges": "Sport Plus",
+      "interieur": null
+     },
+     "reperes": {
+      "boite": "Boîte manuelle à 7 rapports au lieu de la PDK à 8 rapports",
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 305 mm de large",
+      "sieges": "Places arrière supprimées, sièges sport Plus"
+     },
+     "schema": {
+      "rayon": 0.349,
+      "jante": 0.746,
+      "pneus": [
+       0.245,
+       0.305
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "rouge": [
+       "boite",
+       "suspension",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-t",
+      "width": 1652,
+      "height": 921,
+      "alt": "Porsche 911 Carrera T verte type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_Carrera_T.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#4ac184",
+       "#20743a"
+      ],
+      "wheels": [
+       [
+        67,
+        95
+       ],
+       [
+        96,
+        56
+       ],
+       [
+        14,
+        93
+       ]
+      ]
+     }
+    },
+    "992ta": {
+     "sources": [
+      "ta992"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "Non",
+      "braquage": "11,2 m",
+      "hauteur": "1 297 mm",
+      "voies": "1 591 / 1 557 mm",
+      "jantes": "19 et 20 pouces",
+      "pav": "235/40 ZR19",
+      "par": "295/35 ZR20",
+      "disques": "330 / 330 mm",
+      "pistons": "4 / 4",
+      "etriers": "Noirs",
+      "exterieur": "Arceau et toit rigide escamotable",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "integrale": "Quatre roues motrices au lieu de deux"
+     },
+     "schema": {
+      "rayon": 0.346,
+      "jante": 0.715,
+      "pneus": [
+       0.235,
+       0.295
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "integrale"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.8
+      ],
+      "moteurAvant": [
+       30.9,
+       33.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       74
+      ],
+      "jantes": [
+       19.4,
+       55.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-targa-4",
+      "width": 1920,
+      "height": 782,
+      "alt": "Porsche 911 Targa 4 grise type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Aos.1905",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_Targa_4_%28992%29_%28front_three-quarter_view%29_in_Osaka.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#a9b5c1",
+       "#637588"
+      ],
+      "wheels": [
+       [
+        48,
+        99
+       ],
+       [
+        8,
+        83
+       ],
+       [
+        92,
+        88
+       ]
+      ]
+     }
+    },
+    "992tas": {
+     "sources": [
+      "ta992"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,2 m ; 10,9 m avec roues arrière directrices",
+      "hauteur": "1 299 mm",
+      "voies": "1 589 / 1 557 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "245/35 ZR20",
+      "par": "305/30 ZR21",
+      "disques": "350 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Arceau et toit rigide escamotable",
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Le 3,0 litres biturbo passe de 385 à 450 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 350 / 350 mm au lieu de 330 / 330, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 305 mm de large"
+     },
+     "schema": {
+      "rayon": 0.349,
+      "jante": 0.746,
+      "pneus": [
+       0.245,
+       0.305
+      ],
+      "disques": [
+       350,
+       350
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-targa-4s",
+      "width": 1509,
+      "height": 872,
+      "alt": "Porsche 911 Targa 4S gris foncé type 992, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2021_Porsche_911_992_Targa_4S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#8b8d88",
+       "#424343"
+      ],
+      "wheels": [
+       [
+        78,
+        98
+       ],
+       [
+        97,
+        58
+       ],
+       [
+        12,
+        92
+       ]
+      ]
+     }
+    },
+    "992tag": {
+     "sources": [
+      "kgts992"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "En option",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "20 et 21 pouces, noires, à écrou central",
+      "pav": "245/35 ZR20",
+      "par": "305/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Arceau noir, toit rigide escamotable",
+      "sieges": "Sport Plus",
+      "interieur": "Race-Tex"
+     },
+     "reperes": {
+      "moteur": "Le 3,0 litres biturbo passe de 385 à 480 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "freins": "Disques de 408 / 380 mm au lieu de 330 / 330, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 305 mm de large"
+     },
+     "schema": {
+      "rayon": 0.349,
+      "jante": 0.746,
+      "pneus": [
+       0.245,
+       0.305
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-targa-4-gts",
+      "width": 1709,
+      "height": 1107,
+      "alt": "Porsche 911 Targa 4 GTS grise type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_911_Targa_4_GTS.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7d8490",
+       "#3d4552"
+      ],
+      "wheels": [
+       [
+        82,
+        88
+       ],
+       [
+        96,
+        53
+       ],
+       [
+        12,
+        92
+       ]
+      ]
+     }
+    },
+    "992gt3": {
+     "sources": [
+      "gt3992"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm",
+      "direction": "De série",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "20 et 21 pouces, forgées",
+      "pav": "255/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": "Aileron fixe en col de cygne, capot en carbone",
+      "sieges": "Sport Plus",
+      "interieur": "Cuir noir"
+     },
+     "reperes": {
+      "moteur": "Moteur 4,0 litres atmosphérique, 510 ch, au lieu du 3,0 litres biturbo de 385 ch",
+      "aileron": "Aileron fixe en col de cygne",
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques de 408 / 380 mm au lieu de 330 / 330, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.739,
+      "pneus": [
+       0.255,
+       0.315
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       73.1,
+       49.9
+      ],
+      "moteurArriere": [
+       64.7,
+       57.5
+      ],
+      "moteurAvant": [
+       30.9,
+       33.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.8
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-gt3",
+      "width": 1618,
+      "height": 841,
+      "alt": "Porsche 911 GT3 verte type 992, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_Porsche_911_992_GT3_%2834491%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#2aa85b",
+       "#1c522e"
+      ],
+      "wheels": [
+       [
+        70,
+        98
+       ],
+       [
+        96,
+        65
+       ],
+       [
+        12,
+        88
+       ]
+      ]
+     }
+    },
+    "992gt3rs": {
+     "sources": [
+      "rs992",
+      "krs992"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm, réglable",
+      "direction": "De série",
+      "braquage": "10,5 m",
+      "hauteur": "1 322 mm",
+      "voies": "1 630 / 1 582 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "275/35 ZR20",
+      "par": "335/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": "Grand aileron réglable, portes en carbone",
+      "sieges": "Baquets en carbone",
+      "interieur": "Cuir noir et Race-Tex"
+     },
+     "reperes": {
+      "moteur": "Moteur 4,0 litres atmosphérique, 525 ch, au lieu du 3,0 litres biturbo de 385 ch",
+      "boite": "Boîte PDK à 7 rapports au lieu de la PDK à 8 rapports",
+      "aileron": "Grand aileron réglable, piloté en roulant",
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm, réglable",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques de 408 / 380 mm au lieu de 330 / 330, six pistons à l’avant",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 275 et 335 mm de large",
+      "sieges": "Sièges baquets en carbone"
+     },
+     "schema": {
+      "rayon": 0.359,
+      "jante": 0.726,
+      "pneus": [
+       0.275,
+       0.335
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "boite",
+       "aileron",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes",
+       "sieges"
+      ],
+      "aileron": "haut"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       74.1,
+       39.3
+      ],
+      "moteurArriere": [
+       64.7,
+       57.2
+      ],
+      "moteurAvant": [
+       30.9,
+       33.5
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.5
+      ],
+      "jantes": [
+       19.3,
+       55
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-gt3-rs",
+      "width": 1620,
+      "height": 841,
+      "alt": "Porsche 911 GT3 RS blanche type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_Porsche_911_992_GT3_RS_%2816578%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#c3c9d2",
+       "#838085"
+      ],
+      "wheels": [
+       [
+        43,
+        96
+       ],
+       [
+        7,
+        62
+       ],
+       [
+        90,
+        90
+       ]
+      ]
+     }
+    },
+    "992t": {
+     "sources": [
+      "t992f",
+      "t992n"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "De série",
+      "braquage": "10,9 m",
+      "hauteur": "1 303 mm",
+      "voies": "1 583 / 1 600 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "255/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "Sport, 14 réglages",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 3,7 litres biturbo, 580 ch, au lieu du 3,0 litres biturbo de 385 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques de 408 / 380 mm au lieu de 330 / 330, six pistons à l’avant, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.739,
+      "pneus": [
+       0.255,
+       0.315
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.5
+      ],
+      "moteurAvant": [
+       30.9,
+       33.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.8
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-turbo",
+      "width": 1624,
+      "height": 918,
+      "alt": "Porsche 911 Turbo gris clair type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2022_Porsche_911_992_Turbo.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#b9c9d7",
+       "#738490"
+      ],
+      "wheels": [
+       [
+        27,
+        96
+       ],
+       [
+        3,
+        58
+       ],
+       [
+        92,
+        88
+       ]
+      ]
+     }
+    },
+    "992ts": {
+     "sources": [
+      "ts992"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2 + 2",
+      "suspension": "Ressorts en acier, amortissement piloté, barres antiroulis actives",
+      "direction": "De série",
+      "braquage": null,
+      "hauteur": null,
+      "voies": "1 583 / 1 600 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "255/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "420 / 390 mm, céramique",
+      "pistons": "10 / 4",
+      "etriers": null,
+      "exterieur": "Spoiler avant et aileron arrière mobiles",
+      "sieges": "Sport adaptatifs Plus, 18 réglages",
+      "interieur": "Cuir intégral, inserts en carbone"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,7 litres biturbo, 650 ch, au lieu du 3,0 litres biturbo de 385 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Ressorts en acier, amortissement piloté, barres antiroulis actives",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques en céramique de 420 / 390 mm au lieu de 330 / 330, dix pistons à l’avant",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.739,
+      "pneus": [
+       0.255,
+       0.315
+      ],
+      "disques": [
+       420,
+       390
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ],
+      "barres": true
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.5
+      ],
+      "moteurAvant": [
+       30.9,
+       33.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.8
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-turbo-s",
+      "width": 1920,
+      "height": 941,
+      "alt": "Porsche 911 Turbo S rouge type 992, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2021_Porsche_911_992_Turbo_S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#ae4143",
+       "#ac1a27"
+      ],
+      "wheels": [
+       [
+        64,
+        99
+       ],
+       [
+        96,
+        68
+       ],
+       [
+        12,
+        88
+       ]
+      ]
+     }
+    },
+    "992sc": {
+     "sources": [
+      "sc992",
+      "sc992n"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "direction": "De série",
+      "braquage": "10,9 m",
+      "hauteur": "1 299 mm",
+      "voies": "1 577 / 1 594 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "255/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "420 / 390 mm, céramique",
+      "pistons": "10 / 4",
+      "etriers": "Noirs",
+      "exterieur": "Becquet fixe « queue de canard », toit à double bosse",
+      "sieges": null,
+      "interieur": "Tissu Pepita, cuir noir et cognac"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,7 litres biturbo, 550 ch, au lieu du 3,0 litres biturbo de 385 ch",
+      "boite": "Boîte manuelle à 7 rapports au lieu de la PDK à 8 rapports",
+      "aileron": "Becquet fixe « queue de canard »",
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques en céramique de 420 / 390 mm au lieu de 330 / 330, dix pistons à l’avant",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.739,
+      "pneus": [
+       0.255,
+       0.315
+      ],
+      "disques": [
+       420,
+       390
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "boite",
+       "aileron",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ],
+      "aileron": "becquet"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       71,
+       56.3
+      ],
+      "moteurArriere": [
+       64.7,
+       57.5
+      ],
+      "moteurAvant": [
+       30.9,
+       33.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.8
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-sport-classic",
+      "width": 1707,
+      "height": 862,
+      "alt": "Porsche 911 Sport Classic grise, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_Porsche_911_992_Sport_Classic_%2890020%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#adbbc9",
+       "#778087"
+      ],
+      "wheels": [
+       [
+        40,
+        94
+       ],
+       [
+        5,
+        62
+       ],
+       [
+        90,
+        92
+       ]
+      ]
+     }
+    },
+    "992dk": {
+     "sources": [
+      "dakarpdf"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": "2, sans places arrière",
+      "suspension": "Ressorts en acier, caisse surélevée de 50 mm, barres antiroulis actives",
+      "direction": "De série",
+      "braquage": null,
+      "hauteur": null,
+      "voies": null,
+      "jantes": "19 et 20 pouces",
+      "pav": "245/45 ZR19",
+      "par": "295/40 ZR20",
+      "disques": null,
+      "pistons": null,
+      "etriers": null,
+      "exterieur": "Garde au sol de 161 mm, becquet fixe en carbone",
+      "sieges": "Baquets en carbone",
+      "interieur": "Race-Tex"
+     },
+     "reperes": {
+      "moteur": "Le 3,0 litres biturbo passe de 385 à 480 ch",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "aileron": "Becquet fixe en carbone",
+      "suspension": "Ressorts en acier, caisse surélevée de 50 mm, barres antiroulis actives",
+      "directionArriere": "Roues arrière directrices de série",
+      "jantes": "Pneus tout-terrain de 245 et 295 mm de large",
+      "sieges": "Sièges baquets en carbone, places arrière supprimées"
+     },
+     "schema": {
+      "rayon": 0.362,
+      "jante": 0.685,
+      "pneus": [
+       0.245,
+       0.295
+      ],
+      "disques": [
+       330,
+       330
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": true,
+      "deuxPlaces": true,
+      "rouge": [
+       "moteur",
+       "integrale",
+       "aileron",
+       "suspension",
+       "directionArriere",
+       "jantes",
+       "sieges"
+      ],
+      "jantes": "Pneus tout-terrain de 245 et 295 mm de large",
+      "aileron": "becquet",
+      "barres": true
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       71,
+       56.3
+      ],
+      "moteurArriere": [
+       64.7,
+       57.1
+      ],
+      "moteurAvant": [
+       30.9,
+       33.4
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.4
+      ],
+      "jantes": [
+       19.3,
+       54.9
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-dakar",
+      "width": 1651,
+      "height": 863,
+      "alt": "Porsche 911 Dakar, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_Dakar_%2845101%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#81929a",
+       "#516169"
+      ],
+      "wheels": [
+       [
+        55,
+        99
+       ],
+       [
+        95,
+        70
+       ],
+       [
+        12,
+        88
+       ]
+      ]
+     }
+    },
+    "992st": {
+     "sources": [
+      "st992",
+      "kst992"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2, sans places arrière",
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm",
+      "direction": "Non",
+      "braquage": "10,4 m",
+      "hauteur": "1 280 mm",
+      "voies": "1 600 / 1 552 mm",
+      "jantes": "20 et 21 pouces, magnésium, à écrou central",
+      "pav": "255/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "410 / 390 mm, céramique",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": "Capot, ailes, toit et portes en carbone",
+      "sieges": "Baquets en carbone",
+      "interieur": null
+     },
+     "reperes": {
+      "moteur": "Moteur 4,0 litres atmosphérique, 525 ch, au lieu du 3,0 litres biturbo de 385 ch",
+      "boite": "Boîte manuelle à 6 rapports au lieu de la PDK à 8 rapports",
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm",
+      "freins": "Disques en céramique de 410 / 390 mm au lieu de 330 / 330, six pistons à l’avant",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 315 mm de large",
+      "sieges": "Sièges baquets en carbone, places arrière supprimées"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.739,
+      "pneus": [
+       0.255,
+       0.315
+      ],
+      "disques": [
+       410,
+       390
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": true,
+      "rouge": [
+       "moteur",
+       "boite",
+       "suspension",
+       "freins",
+       "jantes",
+       "sieges"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.5
+      ],
+      "moteurAvant": [
+       30.9,
+       33.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.8
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-s-t",
+      "width": 1569,
+      "height": 918,
+      "alt": "Porsche 911 S/T bleu foncé, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_S-T.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#717f9f",
+       "#242835"
+      ],
+      "wheels": [
+       [
+        76,
+        93
+       ],
+       [
+        97,
+        64
+       ],
+       [
+        12,
+        92
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slug": "992-2024",
+   "base": "9922c",
+   "nom": "992, depuis 2024",
+   "couleurs": {
+    "sources": [
+     "coul9922"
+    ],
+    "liste": [
+     {
+      "nom": "White",
+      "teinte": "#f1f1ee"
+     },
+     {
+      "nom": "Black",
+      "teinte": "#0f0f10"
+     },
+     {
+      "nom": "Guards Red",
+      "teinte": "#c8102e"
+     },
+     {
+      "nom": "Crayon",
+      "teinte": "#cfccc3"
+     },
+     {
+      "nom": "Ice Grey Metallic",
+      "teinte": "#c3c8c9"
+     },
+     {
+      "nom": "GT Silver Metallic",
+      "teinte": "#b9bbba"
+     },
+     {
+      "nom": "Vanadium Grey Metallic",
+      "teinte": "#55534f"
+     },
+     {
+      "nom": "Slate Grey Neo",
+      "teinte": "#6c7075"
+     },
+     {
+      "nom": "Jet Black Metallic",
+      "teinte": "#1b1c20"
+     },
+     {
+      "nom": "Gentian Blue Metallic",
+      "teinte": "#1f3a5f"
+     },
+     {
+      "nom": "Lugano Blue",
+      "teinte": "#2f8fd0"
+     },
+     {
+      "nom": "Shade Green Metallic",
+      "teinte": "#5f6d5c"
+     },
+     {
+      "nom": "Cartagena Yellow Metallic",
+      "teinte": "#d8b52a"
+     },
+     {
+      "nom": "Carmine Red",
+      "teinte": "#9c1723"
+     }
+    ]
+   },
+   "versions": {
+    "9922c": {
+     "sources": [
+      "c9922",
+      "c9922us"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": "2 ; 2 + 2 en option gratuite",
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "Non",
+      "braquage": "11,2 m",
+      "hauteur": "1 302 mm",
+      "voies": "1 597 / 1 551 mm",
+      "jantes": "19 et 20 pouces, Carrera",
+      "pav": "235/40 ZR19",
+      "par": "295/35 ZR20",
+      "disques": "350 / 350 mm",
+      "pistons": "6 / 4",
+      "etriers": "Noirs",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": null
+     },
+     "reperes": {},
+     "schema": {
+      "rayon": 0.346,
+      "jante": 0.715,
+      "pneus": [
+       0.235,
+       0.295
+      ],
+      "disques": [
+       350,
+       350
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": []
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.8
+      ],
+      "moteurAvant": [
+       30.9,
+       33.9
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       74
+      ],
+      "jantes": [
+       19.4,
+       55.5
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-carrera-2024",
+      "width": 1651,
+      "height": 1097,
+      "alt": "Porsche 911 Carrera bleue de 2024, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_Carrera.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#37aaee",
+       "#334876"
+      ],
+      "wheels": [
+       [
+        21,
+        91
+       ],
+       [
+        3,
+        49
+       ],
+       [
+        92,
+        88
+       ]
+      ]
+     }
+    },
+    "9922s": {
+     "sources": [
+      "s9922",
+      "s9922us"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier, amortissement piloté",
+      "direction": "En option",
+      "braquage": "11,2 m ; 10,9 m avec roues arrière directrices",
+      "hauteur": "1 303 mm",
+      "voies": "1 601 / 1 555 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "245/35 ZR20",
+      "par": "305/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": null,
+      "interieur": "Pack cuir noir"
+     },
+     "reperes": {
+      "moteur": "Le 3,0 litres biturbo passe de 394 à 480 ch",
+      "freins": "Disques de 408 / 380 mm au lieu de 350 / 350, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 305 mm de large"
+     },
+     "schema": {
+      "rayon": 0.349,
+      "jante": 0.746,
+      "pneus": [
+       0.245,
+       0.305
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 2,
+      "integrale": false,
+      "directionArriere": false,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "freins",
+       "jantes"
+      ]
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.4
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-carrera-s-2025",
+      "width": 1621,
+      "height": 812,
+      "alt": "Porsche 911 Carrera S bleue de 2025, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "TTTNIS",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2025_Porsche_911_Carrera_S.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#1b66e8",
+       "#0a40a7"
+      ],
+      "wheels": [
+       [
+        65,
+        99
+       ],
+       [
+        94,
+        69
+       ],
+       [
+        10,
+        88
+       ]
+      ]
+     }
+    },
+    "9922gts": {
+     "sources": [
+      "gts9922",
+      "gts9922us",
+      "k9922"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "direction": "De série",
+      "braquage": "10,9 m",
+      "hauteur": "1 296 mm",
+      "voies": "1 602 / 1 555 mm",
+      "jantes": "20 et 21 pouces, anthracite, à écrou central",
+      "pav": "245/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": "Rouges",
+      "exterieur": null,
+      "sieges": "Sport",
+      "interieur": "Race-Tex"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,6 litres à turbo électrique, 541 ch, au lieu du 3,0 litres biturbo de 394 ch",
+      "turbos": "Un seul turbo, électrique, au lieu de deux",
+      "hybride": "Moteur électrique de 40 kW dans la boîte et petite batterie de 1,9 kWh",
+      "suspension": "Ressorts en acier, amortissement piloté, caisse abaissée de 10 mm",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques de 408 / 380 mm au lieu de 350 / 350, étriers rouges",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 245 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.35,
+      "jante": 0.743,
+      "pneus": [
+       0.245,
+       0.315
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 1,
+      "integrale": false,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "hybride",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ],
+      "hybride": true
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.6
+      ],
+      "moteurAvant": [
+       30.9,
+       33.8
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.9
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-gts-2024",
+      "width": 1560,
+      "height": 730,
+      "alt": "Porsche 911 Carrera GTS gris foncé de 2024, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Charles",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_GTS_Coup%C3%A9_%28992.2%2C_2025%29_%2854871336795%29.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#758092",
+       "#4f545b"
+      ],
+      "wheels": [
+       [
+        58,
+        99
+       ],
+       [
+        95,
+        64
+       ],
+       [
+        12,
+        88
+       ]
+      ]
+     }
+    },
+    "9922gt3": {
+     "sources": [
+      "gt39922",
+      "kgt39922"
+     ],
+     "valeurs": {
+      "roues": "Arrière",
+      "places": null,
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm",
+      "direction": "De série",
+      "braquage": "10,4 m",
+      "hauteur": "1 279 mm",
+      "voies": "1 601 / 1 553 mm",
+      "jantes": "20 et 21 pouces",
+      "pav": "255/35 ZR20",
+      "par": "315/30 ZR21",
+      "disques": "408 / 380 mm",
+      "pistons": "6 / 4",
+      "etriers": null,
+      "exterieur": null,
+      "sieges": "Sport Plus",
+      "interieur": "Noir"
+     },
+     "reperes": {
+      "moteur": "Moteur 4,0 litres atmosphérique, 510 ch, au lieu du 3,0 litres biturbo de 394 ch",
+      "aileron": "Aileron fixe",
+      "suspension": "Doubles triangles à l’avant, amortissement piloté, caisse abaissée de 20 mm",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques de 408 / 380 mm au lieu de 350 / 350",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 315 mm de large"
+     },
+     "schema": {
+      "rayon": 0.352,
+      "jante": 0.739,
+      "pneus": [
+       0.255,
+       0.315
+      ],
+      "disques": [
+       408,
+       380
+      ],
+      "turbos": 0,
+      "integrale": false,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "aileron",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ],
+      "aileron": "fixe"
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       73.1,
+       49.9
+      ],
+      "moteurArriere": [
+       64.7,
+       57.5
+      ],
+      "moteurAvant": [
+       30.9,
+       33.7
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.8
+      ],
+      "jantes": [
+       19.3,
+       55.3
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-gt3-2025",
+      "width": 1804,
+      "height": 778,
+      "alt": "Porsche 911 GT3 Touring gris-vert de 2025, vue de trois quarts arrière",
+      "kind": "detouree",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_GT3_with_touring_package_DSC_2717.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#89979b",
+       "#384343"
+      ],
+      "wheels": [
+       [
+        59,
+        99
+       ],
+       [
+        94,
+        72
+       ],
+       [
+        12,
+        87
+       ]
+      ]
+     },
+     "noteImage": "Photo : la GT3 Touring, sans grand aileron."
+    },
+    "9922ts": {
+     "sources": [
+      "ts9922",
+      "kts9922"
+     ],
+     "valeurs": {
+      "roues": "Aux quatre roues",
+      "places": null,
+      "suspension": "Ressorts en acier, amortissement piloté, barres antiroulis actives",
+      "direction": "De série",
+      "braquage": "10,9 m",
+      "hauteur": "1 305 mm",
+      "voies": "1 583 / 1 588 mm",
+      "jantes": "20 et 21 pouces, Turbonite, à écrou central",
+      "pav": "255/35 ZR20",
+      "par": "325/30 ZR21",
+      "disques": "420 / 410 mm, céramique",
+      "pistons": "10 / 4",
+      "etriers": "Jaunes",
+      "exterieur": "Détails Turbonite",
+      "sieges": "Sport adaptatifs Plus, 18 réglages",
+      "interieur": "Cuir noir, touches Turbonite"
+     },
+     "reperes": {
+      "moteur": "Moteur 3,6 litres à deux turbos électriques, 711 ch, au lieu du 3,0 litres biturbo de 394 ch",
+      "turbos": "Deux turbos électriques",
+      "hybride": "Moteur électrique dans la boîte et petite batterie de 1,9 kWh",
+      "integrale": "Quatre roues motrices au lieu de deux",
+      "suspension": "Ressorts en acier, amortissement piloté, barres antiroulis actives",
+      "directionArriere": "Roues arrière directrices de série",
+      "freins": "Disques en céramique de 420 / 410 mm au lieu de 350 / 350, dix pistons à l’avant, étriers jaunes",
+      "jantes": "Jantes de 20 et 21 pouces au lieu de 19 et 20 pouces, pneus de 255 et 325 mm de large"
+     },
+     "schema": {
+      "rayon": 0.354,
+      "jante": 0.736,
+      "pneus": [
+       0.255,
+       0.325
+      ],
+      "disques": [
+       420,
+       410
+      ],
+      "turbos": 2,
+      "integrale": true,
+      "directionArriere": true,
+      "deuxPlaces": false,
+      "rouge": [
+       "moteur",
+       "turbos",
+       "hybride",
+       "integrale",
+       "suspension",
+       "directionArriere",
+       "freins",
+       "jantes"
+      ],
+      "barres": true,
+      "hybride": true
+     },
+     "points": {
+      "moteur": [
+       71.5,
+       60.8
+      ],
+      "turbos": [
+       69.8,
+       82.9
+      ],
+      "hybride": [
+       33.4,
+       42.5
+      ],
+      "integrale": [
+       44.6,
+       52.4
+      ],
+      "boite": [
+       58.6,
+       59
+      ],
+      "aileron": [
+       15.2,
+       50.4
+      ],
+      "moteurArriere": [
+       64.7,
+       57.4
+      ],
+      "moteurAvant": [
+       30.9,
+       33.6
+      ],
+      "batterie": [
+       38.8,
+       59.7
+      ],
+      "freins": [
+       53.9,
+       73.7
+      ],
+      "jantes": [
+       19.3,
+       55.2
+      ],
+      "suspension": [
+       73.2,
+       47.7
+      ],
+      "directionArriere": [
+       66.6,
+       75.2
+      ],
+      "sieges": [
+       40.3,
+       33.6
+      ]
+     },
+     "image": {
+      "src": "/voitures/911-992-turbo-s-2025",
+      "width": 1774,
+      "height": 738,
+      "alt": "Porsche 911 Turbo S grise de 2025, vue de trois quarts avant",
+      "kind": "detouree",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Turbo_S_coupes_IAA_2025_DSC_1835.jpg",
+      "edits": "détourée",
+      "neons": [
+       "#7e8491",
+       "#3f4146"
+      ],
+      "wheels": [
+       [
+        54,
+        99
+       ],
+       [
+        8,
+        78
+       ],
+       [
+        92,
+        86
+       ]
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

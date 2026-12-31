@@ -114,7 +114,7 @@ export type History = { title: string; intro: string; chapters: Chapter[]; sourc
 
 // ---------- Comparaison des versions ----------
 /** Organe dessiné dans la vue transparente (scripts/schemas/scene.js). */
-export type Organe = "moteurAvant" | "moteurArriere" | "batterie" | "suspension" | "directionArriere" | "freins" | "jantes" | "sieges";
+export type Organe = "moteur" | "turbos" | "hybride" | "boite" | "integrale" | "aileron" | "moteurAvant" | "moteurArriere" | "batterie" | "suspension" | "directionArriere" | "freins" | "jantes" | "sieges";
 export type VersionComparee = {
   sources: string[]; // ids des sources du modèle
   valeurs: Record<string, string | null>; // clés de LIGNES (components/modele/Comparateur.tsx) ; null = pas de source fiable
@@ -127,6 +127,8 @@ export type VersionComparee = {
 export type Comparaison = {
   generations: {
     slug: string; base: string;
+    nom?: string; // quand une génération a deux bases (avant et après un restylage)
+    forme?: string; // silhouette du dessin (scripts/schemas/formes.mjs), sinon celle du modèle
     couleurs?: { sources: string[]; note?: string; liste: { nom: string; teinte: string }[] };
     interieurs?: { nom: string; teintes: string[] }[];
     versions: Record<string, VersionComparee>;

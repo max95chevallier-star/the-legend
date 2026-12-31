@@ -2,19 +2,22 @@
 
 import { useState } from "react";
 import { nombre, valeur } from "../../lib/format";
-import type { Comparaison, Engine, Organe, VersionComparee } from "../../lib/types";
+import type { Comparaison, Engine, Organe, Point, VersionComparee } from "../../lib/types";
 import Filtres from "../Filtres";
 import Credit from "../vitrine/Credit";
 import Voiture from "../vitrine/Voiture";
 
-type Champ = "powerCh" | "torqueNm" | "zeroToHundredS" | "topSpeedKmh" | "weightKg";
-type Def = { nom: string } & ({ champ: Champ; unite: string } | { cle: string });
+type Champ = "displacementCc" | "powerCh" | "torqueNm" | "zeroToHundredS" | "topSpeedKmh" | "weightKg";
+type Def = { nom: string } & ({ champ: Champ; unite: string } | { texte: "layout" | "gearbox" } | { cle: string });
 const GROUPES: { nom: string; lignes: Def[] }[] = [
   {
     nom: "Moteur et batterie",
     lignes: [
+      { nom: "Moteur", texte: "layout" },
+      { nom: "Cylindrée", champ: "displacementCc", unite: "cm³" },
       { nom: "Puissance", champ: "powerCh", unite: "ch" },
       { nom: "Couple", champ: "torqueNm", unite: "Nm" },
+      { nom: "Boîte", texte: "gearbox" },
       { nom: "Roues motrices", cle: "roues" },
       { nom: "Batterie", cle: "batterie" },
       { nom: "Recharge rapide", cle: "recharge" },
@@ -33,6 +36,7 @@ const GROUPES: { nom: string; lignes: Def[] }[] = [
       { nom: "Hauteur", cle: "hauteur" },
       { nom: "Voies avant / arrière", cle: "voies" },
       { nom: "Coffres avant + arrière", cle: "coffres" },
+      { nom: "Places", cle: "places" },
     ],
   },
   {
@@ -70,13 +74,16 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
   const [mb, mv] = [moteur(g.base), moteur(id)];
   const [vb, vv] = [g.versions[g.base], g.versions[id]];
   const reperes = Object.entries(vv.reperes) as [Organe, string][];
+  const places = ecarter(reperes.map(([o]) => vv.points[o]));
 
+  const electrique = mb.energy === "electrique";
   const groupes = GROUPES.map(({ nom, lignes }) => ({
-    nom,
+    nom: electrique ? nom : nom.replace(" et batterie", ""),
     lignes: lignes
+      .filter((l) => !(electrique && "texte" in l && l.texte === "layout"))
       .map((l) => {
         if (!("champ" in l)) {
-          const [a, b] = [vb.valeurs[l.cle] ?? null, vv.valeurs[l.cle] ?? null];
+          const [a, b] = "texte" in l ? [valeur(mb[l.texte]), valeur(mv[l.texte])] : [vb.valeurs[l.cle] ?? null, vv.valeurs[l.cle] ?? null];
           return { nom: l.nom, a, b, ecart: null, change: a !== null && b !== null && a !== b };
         }
         const [a, b] = [valeur(mb[l.champ]), valeur(mv[l.champ])];
@@ -93,7 +100,7 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
         {comparaison.generations.length > 1 && (
           <div>
             <p className="mb-3 text-sm text-discret">Génération</p>
-            <Filtres label="Génération à comparer" tous={null} options={comparaison.generations.map((x) => ({ cle: x.slug, label: generations.find((y) => y.slug === x.slug)?.name ?? x.slug }))} choix={gen} onChoix={(c) => c && setGen(c)} />
+            <Filtres label="Génération à comparer" tous={null} options={comparaison.generations.map((x) => ({ cle: x.slug, label: x.nom ?? generations.find((y) => y.slug === x.slug)?.name ?? x.slug }))} choix={gen} onChoix={(c) => c && setGen(c)} />
           </div>
         )}
         <div>
@@ -113,7 +120,7 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
             {/* eslint-disable-next-line @next/next/no-img-element -- dessin déjà préparé par scripts/schemas */}
             <img src={`${schemas}-${id}.webp`} width={1440} height={680} loading="lazy" decoding="async" className="block h-auto w-full" alt={`Vue transparente de la ${mv.name}, ce qui change face à la ${mb.name} est en rouge`} />
             {reperes.map(([o], i) => (
-              <span key={o} aria-hidden="true" className="repere" style={{ left: `${vv.points[o][0]}%`, top: `${vv.points[o][1]}%` }}>
+              <span key={o} aria-hidden="true" className="repere" style={{ left: `${places[i][0]}%`, top: `${places[i][1]}%` }}>
                 {i + 1}
               </span>
             ))}
@@ -208,6 +215,23 @@ export default function Comparateur({ comparaison, moteurs, generations, schemas
       )}
     </div>
   );
+}
+
+// Repousse les numéros trop proches pour qu'ils restent lisibles sur téléphone
+// (8 % de la largeur entre deux centres ; le dessin est deux fois plus large que haut).
+function ecarter(points: Point[], min = 8): Point[] {
+  const p = points.map(([x, y]): Point => [x, y / 2.12]);
+  for (let tour = 0; tour < 40; tour++)
+    for (let i = 0; i < p.length; i++)
+      for (let j = i + 1; j < p.length; j++) {
+        const [dx, dy] = [p[j][0] - p[i][0] || 0.1, p[j][1] - p[i][1]];
+        const d = Math.hypot(dx, dy);
+        if (d >= min) continue;
+        const k = (min - d) / d / 2;
+        p[i] = [p[i][0] - dx * k, p[i][1] - dy * k];
+        p[j] = [p[j][0] + dx * k, p[j][1] + dy * k];
+      }
+  return p.map(([x, y]) => [Math.round(x * 10) / 10, Math.round(y * 21.2) / 10]);
 }
 
 function Fiche({ nom, role, version }: { nom: string; role: string; version: VersionComparee }) {

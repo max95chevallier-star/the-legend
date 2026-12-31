@@ -218,17 +218,31 @@ Fichier écrit par `node scripts/a-verifier.mjs`. Chaque ligne est une donnée l
 - Moteur Turbo (2016) : 0 à 100 km/h, fin
 - Moteur Turbo S (2016) : 0 à 100 km/h, fin
 - Moteur Turbo S Exclusive Series : 0 à 100 km/h, fin
-- Moteur Carrera GTS : 0 à 100 km/h
-- Moteur Carrera T : poids
-- Moteur Carrera S (2025) : boîte, 0 à 100 km/h, poids
+- Moteur Carrera S (2025) : boîte, poids
 - Moteur Targa 4 : fin
 - Moteur Targa 4S : fin
 - Moteur Targa 4 GTS : boîte, 0 à 100 km/h, fin
-- Moteur GT3 RS : 0 à 100 km/h, fin
-- Moteur GT3 (2025) : poids
-- Moteur Turbo S T-Hybrid : poids
+- Moteur GT3 RS : fin
 - Moteur Sport Classic : 0 à 100 km/h, vitesse maximale, poids, fin
 - Moteur S/T : fin
+- Comparaison Carrera (992-2019) : exterieur, sieges
+- Comparaison Carrera S (992-2019) : exterieur, sieges, interieur
+- Comparaison Carrera T (992-2019) : braquage, hauteur, voies, interieur
+- Comparaison Targa 4 (992-2019) : sieges, interieur
+- Comparaison Targa 4S (992-2019) : sieges, interieur
+- Comparaison Targa 4 GTS (992-2019) : braquage, hauteur, voies
+- Comparaison GT3 (2021) (992-2019) : places, braquage, hauteur, voies
+- Comparaison GT3 RS (992-2019) : places, etriers
+- Comparaison Turbo (992-2019) : exterieur, interieur
+- Comparaison Turbo S (992-2019) : braquage, hauteur, etriers
+- Comparaison Sport Classic (992-2019) : places, sieges
+- Comparaison Dakar (992-2019) : braquage, hauteur, voies, disques, pistons, etriers
+- Comparaison S/T (992-2019) : etriers, interieur
+- Comparaison Carrera (2024) (992-2024) : exterieur, sieges, interieur
+- Comparaison Carrera S (2025) (992-2024) : places, exterieur, sieges
+- Comparaison Carrera GTS T-Hybrid (992-2024) : places, exterieur
+- Comparaison GT3 (2025) (992-2024) : places, etriers, exterieur
+- Comparaison Turbo S T-Hybrid (992-2024) : places
 
 ### 912
 

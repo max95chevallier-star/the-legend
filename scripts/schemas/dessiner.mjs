@@ -25,7 +25,7 @@ for (const g of donnees.generations)
       const c = document.createElement("canvas");
       const points = window.dessiner(c, W, H, f, o);
       return { image: c.toDataURL("image/png"), points };
-    }, [W, H, formes[nom], v.schema]);
+    }, [W, H, formes[g.forme ?? nom], v.schema]);
     v.points = points;
     await sharp(Buffer.from(image.split(",")[1], "base64")).webp({ quality: 84, alphaQuality: 90 }).toFile(`public/schemas/${nom}-${id}.webp`);
     console.log(id);

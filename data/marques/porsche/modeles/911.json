@@ -5862,8 +5862,9 @@
         "source": "wiki992"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.4,
+        "verified": true,
+        "source": "gts992"
       },
       "topSpeedKmh": {
         "value": 312,
@@ -5928,8 +5929,9 @@
         "source": "wiki992"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1470,
+        "verified": true,
+        "source": "ct992"
       },
       "from": {
         "value": 2022,
@@ -5987,9 +5989,9 @@
         "source": "t992"
       },
       "weightKg": {
-        "value": 1516,
+        "value": 1520,
         "verified": true,
-        "source": "wiki992"
+        "source": "c9922"
       },
       "from": {
         "value": 2024,
@@ -6031,8 +6033,9 @@
         "verified": false
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.3,
+        "verified": true,
+        "source": "s9922"
       },
       "topSpeedKmh": {
         "value": 308,
@@ -6363,8 +6366,9 @@
         "source": "wiki992"
       },
       "zeroToHundredS": {
-        "value": null,
-        "verified": false
+        "value": 3.2,
+        "verified": true,
+        "source": "rs992"
       },
       "topSpeedKmh": {
         "value": 296,
@@ -6431,8 +6435,10 @@
         "source": "wiki992"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1479,
+        "verified": true,
+        "source": "gt39922",
+        "note": "Avec la boîte PDK."
       },
       "from": {
         "value": 2025,
@@ -6605,8 +6611,9 @@
         "source": "wiki992"
       },
       "weightKg": {
-        "value": null,
-        "verified": false
+        "value": 1725,
+        "verified": true,
+        "source": "ts9922"
       },
       "from": {
         "value": 2025,
@@ -7297,6 +7304,223 @@
       "title": "Porsche 997",
       "publisher": "Wikipedia (de)",
       "url": "https://de.wikipedia.org/wiki/Porsche_997",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c992us",
+      "title": "911 Carrera (2019), fiche technique américaine",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:683ce58d-5a57-4bd0-bf5f-b1bf5fe1931d/2020_911_Carrera_and_911_Carrera_Cabriolet_US_specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "edm992",
+      "title": "911 (2022), équipement par version",
+      "publisher": "Edmunds",
+      "url": "https://www.edmunds.com/porsche/911/2022/trims",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s992",
+      "title": "911 Carrera S (2019), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c96d5ec7-0422-48c9-941a-216511da809c/2020_911_Carrera_S_and_911_Carrera_4S_PDK_and_manual_transmission_US_specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts992",
+      "title": "911 Carrera GTS (2021), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:4d2ef307-026f-4090-9b8d-7f6e67c674a3/PAG_911-Carrera-GTS_PDK_TD_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "kgts992",
+      "title": "911 GTS (2021), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:51ff1da3-7997-4859-9bc8-b44c8994d149/PAG-911-GTS-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ct992",
+      "title": "911 Carrera T (2022)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2022/products/porsche-new-911-carrera-t-touring-world-premiere-30087.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ct992au",
+      "title": "911 Carrera T (2022) : les points forts",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AU/2023/products/porsche-911-carrera-t-product-highlights-32961.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ta992",
+      "title": "911 Targa 4 et Targa 4S (992), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:2fb3a836-c1ab-4e0d-9cef-55716d24522e/Type_992_911_Targa_4_and_Targa_4S_Technical_Specification_Sheet_2024_Update.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt3992",
+      "title": "911 GT3 (2021) : les points forts",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_AU/2021/products/porsche-911-gt3-product-highlights-25719.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "rs992",
+      "title": "911 GT3 RS (2022), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:1d390f77-93c3-49c0-89c7-634f5f02b26a/S22_3515_en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "krs992",
+      "title": "911 GT3 RS (2022), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:46a23375-e7ee-4507-a577-d9761b784d33/992%20911%20GT3%20RS%20Press%20Kit%201.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t992f",
+      "title": "911 Turbo (2020), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:49a6f302-6529-46ae-be5b-d7cc0bf5d456/Type%20992%20911%20Turbo%20Technical%20Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "t992n",
+      "title": "911 Turbo (2020)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en_US/products/porsche-new-911-turbo-coupe-cabriolet-premiere-21501.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ts992",
+      "title": "911 Turbo S (2020), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:17f739a0-1faf-49fc-a298-eb739bde18ac/PAG-911-Turbo-S_PM_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc992",
+      "title": "911 Sport Classic (2022), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:b0770348-cd6b-4266-80f4-fd24d9ec36b9/2023%20Porsche%20911%20Sport%20Classic%20Technical%20Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "sc992n",
+      "title": "911 Sport Classic (2022)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2022/products/porsche-911-sport-classic-world-premiere-28164.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "st992",
+      "title": "911 S/T (2023), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:c3844b84-bf9d-4522-a392-6f617e57d625/Porsche%20911%20ST%20Technical%20Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "kst992",
+      "title": "911 S/T (2023), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:932c56d1-36c2-412d-887c-6ac61000ea09/pag-press-kit-911-s-t-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c9922",
+      "title": "911 Carrera (2024), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:7f3751ae-477c-48a5-b087-31f4fde1c124/pag-911-carrera-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "c9922us",
+      "title": "911 Carrera (2024), fiche technique américaine",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:86fc9a9b-ece1-4cca-9930-39a78e89baf3/992.2%20911%20Carrera%20and%20Carrera%20Cabriolet%20Technical%20Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s9922",
+      "title": "911 Carrera S (2025)",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/2025/products/porsche-911-carrera-s-and-cabriolet-38315.html",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "s9922us",
+      "title": "911 Carrera S (2025), fiche technique américaine",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:bfdc5085-68fd-4472-9a20-6ea1d0c8cf44/Type%20992.2%20911%20Carrera%20S%20and%20911%20Carrera%20S%20Cabriolet%20U.S.%20specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts9922",
+      "title": "911 Carrera GTS (2024), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:edc58e9d-b613-49a7-ab54-000fc797f228/pag-911-carrera-gts-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gts9922us",
+      "title": "911 GTS (2024), fiche technique américaine",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:cf6c602d-4fd1-4b74-a47a-02ab1fe50d33/Type%20992-2%20911%20GTS%20Technical%20Specifications.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "k9922",
+      "title": "911 (2024), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:baaedc84-1430-447f-9bd1-94636087e9bc/PAG_Pressemappe_911-EN_EmpCo.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "gt39922",
+      "title": "911 GT3 (2025), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:ca1882c7-1588-4a2e-995c-fe19ef1281fc/pag-911-gt3-pdk-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "kgt39922",
+      "title": "911 GT3 (2025), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:94dbeef5-0a13-4fd2-95e7-9f05de55d62d/PAG_Porsche_911_GT3_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "ts9922",
+      "title": "911 Turbo S (2025), fiche technique",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:be13fd23-11cf-4783-b509-a702aed10df3/pag-911-turbo-s-en.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "kts9922",
+      "title": "911 Turbo S (2025), dossier de presse",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/dam/jcr:fb3bbe09-bf25-4d9b-8a9e-15183ffa36ff/PAG_Porsche_911_Turbo_S_EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul992",
+      "title": "911, les couleurs par génération",
+      "publisher": "CarWhere",
+      "url": "https://www.carwhere.com/porsche/colors/911",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "coul9922",
+      "title": "911 (2024), carrosserie et couleurs",
+      "publisher": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/en/press-kits/911/Exterior--design-and-body.html",
       "accessed": "2026-12-31"
     }
   ],
